@@ -16,7 +16,7 @@ menu_background {
   instance_identifier = dragons_edge_background
   background_type = image
   show_background = true
-  image_path = [source:local]/config/fancymenu/assets/dragons_edge/background.png
+  image_path = [source:local]/config/fancymenu/assets/dragons_edge/background.jpg
   slide = false
   repeat_texture = false
   parallax = false
@@ -162,6 +162,34 @@ vanilla_button {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 604322
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 604346
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 376485
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 376355
   is_hidden = true
   anchor_point = vanilla
 }
