@@ -451,4 +451,119 @@
 	quest.7C181B3049FDC3D0.quest_desc: ["Citizens who study become better at their jobs."]
 	quest.7C181B3049FDC3D0.quest_subtitle: "Build a Library"
 	quest.7C181B3049FDC3D0.title: "Higher Learning"
+	chapter.3505F601C57FB632.chapter_subtitle: ["Every dragon, a full Book and a thriving village."]
+	chapter.3505F601C57FB632.title: "Chief"
+	quest.0B736E8FBF4DD982.quest_desc: ["Every species earns trust in its own way. Learn them all, and tame one of each."]
+	quest.0B736E8FBF4DD982.quest_subtitle: "Tame a dragon of every species"
+	quest.0B736E8FBF4DD982.title: "The Soul of a Dragon"
+	quest.0C31305C1A3E6023.quest_desc: [
+		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
+		""
+		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+	]
+	quest.0C31305C1A3E6023.quest_subtitle: "Enter this stronghold"
+	quest.0C31305C1A3E6023.title: "Coliseum"
+	quest.1D1A473C13E0D135.quest_desc: [
+		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
+		""
+		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+	]
+	quest.1D1A473C13E0D135.quest_subtitle: "Enter this stronghold"
+	quest.1D1A473C13E0D135.title: "Heavenly Challenger"
+	quest.23FFA813AA7EEE5A.quest_desc: ["The Book has a page for every species. Fill most of each one."]
+	quest.23FFA813AA7EEE5A.quest_subtitle: "Learn most of what there is to know about every species"
+	quest.23FFA813AA7EEE5A.title: "Every Dragon We Know Of"
+	quest.24CDACC94C7DE313.quest_desc: [
+		"A dragon of every species trusts you. The Book of Dragons is complete, and you wrote it. Fifty people live in a village that began as a camp on a beach."
+		""
+		"There is nothing left this book can teach you. The Edge is yours."
+		""
+		"Tick this off. Then go flying."
+	]
+	quest.24CDACC94C7DE313.quest_subtitle: "You have done it all"
+	quest.24CDACC94C7DE313.title: "Chief of the Edge"
+	quest.27F46741F23582EF.quest_desc: [
+		"You ride a dragon and people live in a village you founded. Most would stop here."
+		""
+		"This chapter is for those who will not. There is no enemy to beat at the end of it. A chief is measured by the village they keep and the dragons that trust them."
+		""
+		"Tick this off to begin."
+	]
+	quest.27F46741F23582EF.quest_subtitle: "You have a dragon and a village"
+	quest.27F46741F23582EF.title: "A Chief's Work"
+	quest.28839D14143B0DD6.quest_desc: [
+		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
+		""
+		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+	]
+	quest.28839D14143B0DD6.quest_subtitle: "Enter this stronghold"
+	quest.28839D14143B0DD6.title: "Shiraz Palace"
+	quest.28BBC82B8475A7E4.quest_desc: ["Fifty citizens is enough for one of every worker, and then some."]
+	quest.28BBC82B8475A7E4.quest_subtitle: "Reach 50 citizens"
+	quest.28BBC82B8475A7E4.title: "Village"
+	quest.2A09D9DF00979D08.quest_desc: ["Dragons shed. Collect a scale from every species."]
+	quest.2A09D9DF00979D08.quest_subtitle: "Pick up a scale of every species"
+	quest.2A09D9DF00979D08.title: "Scale Collector"
+	quest.3220D7E2760F3077.quest_desc: [
+		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
+		""
+		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+	]
+	quest.3220D7E2760F3077.quest_subtitle: "Enter this stronghold"
+	quest.3220D7E2760F3077.title: "Foundry"
+	quest.392D3D6D091671C9.quest_desc: [
+		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
+		""
+		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+	]
+	quest.392D3D6D091671C9.quest_subtitle: "Enter this stronghold"
+	quest.392D3D6D091671C9.title: "Keep Kayra"
+	quest.3D642E599624E86F.quest_desc: ["Any Viking will tell you these are bad luck. See one anyway."]
+	quest.3D642E599624E86F.quest_subtitle: "See a Hobgobbler"
+	quest.3D642E599624E86F.title: "Bad Omen"
+	quest.43BACD90E04CB939.quest_desc: ["For the chief who has everything."]
+	quest.43BACD90E04CB939.quest_subtitle: "Collect every dragon plush"
+	quest.43BACD90E04CB939.title: "Dragon Plush Hoarder"
+	quest.456654905229BD4A.quest_desc: ["Every dragon carries its own colours and markings. Most coats are common. Some you will remember."]
+	quest.456654905229BD4A.quest_subtitle: "See a dragon unlike the rest of its kind"
+	quest.456654905229BD4A.title: "Hide and Pray"
+	quest.46CFBDA4F80E638E.quest_desc: ["Every fact, about every dragon. When this is done, the Book is no longer something you were sold. It is something you wrote."]
+	quest.46CFBDA4F80E638E.quest_subtitle: "Fill every entry in the Book of Dragons"
+	quest.46CFBDA4F80E638E.title: "Dragon Master"
+	quest.4BA028039D8DF029.quest_desc: ["You settled. You survived. You thrived."]
+	quest.4BA028039D8DF029.quest_subtitle: "Reach 75 citizens"
+	quest.4BA028039D8DF029.title: "Town"
+	quest.55B7C4201CCBA39D.quest_desc: ["Eight guards is a small army, but an army has to start somewhere."]
+	quest.55B7C4201CCBA39D.quest_subtitle: "Have 8 guards"
+	quest.55B7C4201CCBA39D.title: "Standing Guard"
+	quest.6BD1978CE48D05BF.quest_desc: ["It does nothing but make your citizens proud. Research it and build one."]
+	quest.6BD1978CE48D05BF.quest_subtitle: "Build a Mystical Site"
+	quest.6BD1978CE48D05BF.title: "Candy for Your Eyes"
+	quest.6EEB923D51253255.quest_desc: [
+		"The rarest and the fastest. Never engage this dragon. Your only chance: hide and pray it does not find you."
+		""
+		"Or earn its trust."
+	]
+	quest.6EEB923D51253255.quest_subtitle: "Tame a Night Fury"
+	quest.6EEB923D51253255.title: "Offspring of Lightning and Death"
+	quest.718CFA5B1D52B31E.quest_desc: ["Take the Town Hall all the way to level 5. Your Builder's Hut will have to get there first."]
+	quest.718CFA5B1D52B31E.quest_subtitle: "Upgrade the Town Hall to level 5"
+	quest.718CFA5B1D52B31E.title: "The Masterpiece"
+	quest.730E8F13E15EC553.quest_desc: [
+		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
+		""
+		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+	]
+	quest.730E8F13E15EC553.quest_subtitle: "Enter this stronghold"
+	quest.730E8F13E15EC553.title: "Heavenly Conqueror"
+	quest.77D915975939342D.quest_desc: ["A Barracks houses many guards in a small space, for a village with something worth defending."]
+	quest.77D915975939342D.quest_subtitle: "Build a Barracks"
+	quest.77D915975939342D.title: "Take Arms"
+	quest.7CAA69180AC1ADE6.quest_desc: [
+		"Not every chief goes looking for trouble. This branch is for the ones who do."
+		""
+		"Enter any three of the strongholds, then tick this off."
+	]
+	quest.7CAA69180AC1ADE6.quest_subtitle: "Enter any three great strongholds"
+	quest.7CAA69180AC1ADE6.title: "Into the Deep End"
 }

@@ -47,7 +47,7 @@ Questlines guide players without forcing an order. They are built in FTB Quests 
 | 2 | **The Book of Dragons** | Done | Meet the Hooligans, get the Book, study dragons, find a roost, earn trust, tame your first dragon, fly and bond. Tracked through Book of Dragons' own advancements; unlocks once you have iron. |
 | 3 | **Cartographer** | Done | Craft the compasses and a waystone, visit a village, five kinds of country, the towers, a sky village and the great landmarks. Optional collections for every tower type and every roost type. |
 | 4 | **Founding a Village** | Done | Found a MineColonies colony: supply camp, town hall, builder, tavern and houses, then farm, fisher, restaurant, warehouse and guard tower, up to 10 citizens. Optional crafters, herders and a Hooligan trader. Building a home for your dragons is a manual checkmark, as nothing can detect it. |
-| 5 | **Chief** | Planned | Mastery rather than combat: a top-level town hall, a large population, a dragon of every species tamed and every Book entry filled. The largest dungeons are an optional side branch. |
+| 5 | **Chief** | Done | Mastery rather than combat: tame a Night Fury and a dragon of every species, fill every Book entry, reach 50 citizens and a level 5 Town Hall. Optional collections, a barracks, and a side branch for entering the largest strongholds. |
 
 ## Installing
 
