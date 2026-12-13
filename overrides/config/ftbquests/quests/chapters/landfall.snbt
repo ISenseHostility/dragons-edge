@@ -14,12 +14,12 @@
 			id: "63B1FD332C0919EA"
 			rewards: [
 				{
-					id: "231504895BFEB659"
+					id: "0AD7F5FF70A9811C"
 					item: { count: 8, id: "minecraft:bread" }
 					type: "item"
 				}
 				{
-					id: "5ADC787DF0A1FBBE"
+					id: "3B3630DBB80DFDAA"
 					item: { count: 16, id: "minecraft:torch" }
 					type: "item"
 				}
@@ -37,9 +37,9 @@
 			id: "2944C2DE0A2BA6B3"
 			rewards: [
 				{
-					id: "1FDBD539390D497A"
+					id: "22E5329D24025492"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			tasks: [{
@@ -57,12 +57,12 @@
 			id: "5EA172608C89F956"
 			rewards: [
 				{
-					id: "1B6771E8034E6262"
+					id: "3980FC6511091BF9"
 					type: "xp"
-					xp: 30
+					xp: 20
 				}
 				{
-					id: "3FBCA08959476753"
+					id: "01BCB02C0D95730B"
 					item: { count: 16, id: "minecraft:torch" }
 					type: "item"
 				}
@@ -82,7 +82,12 @@
 			id: "7DB8432D545D9191"
 			rewards: [
 				{
-					id: "0014AFCFDAC3A47B"
+					id: "715FDC513F79105C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4728253D5B53C2F2"
 					item: { count: 4, id: "minecraft:cooked_cod" }
 					type: "item"
 				}
@@ -101,14 +106,14 @@
 			id: "48619F07F25AD5C5"
 			rewards: [
 				{
-					id: "233253F711181D27"
-					item: { count: 8, id: "minecraft:bone_meal" }
-					type: "item"
-				}
-				{
-					id: "1F6136BDAD384B0A"
+					id: "2E3B3D2CEB3D3160"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "4A99A077A804DCC3"
+					item: { count: 8, id: "minecraft:bone_meal" }
+					type: "item"
 				}
 			]
 			tasks: [{
@@ -126,7 +131,12 @@
 			id: "018CB4908321DA61"
 			rewards: [
 				{
-					id: "0DDA727066CAA289"
+					id: "71E0CF259AB51255"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "053C4D33015C13BF"
 					item: { count: 1, id: "aquaculture:iron_fishing_rod" }
 					type: "item"
 				}
@@ -147,9 +157,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "73550F7DC42098C6"
+					id: "47B94451B9167465"
 					type: "xp"
-					xp: 20
+					xp: 15
 				}
 			]
 			tasks: [{
@@ -166,12 +176,12 @@
 			id: "04A1A82FA8813F15"
 			rewards: [
 				{
-					id: "414B57D53DA80AF9"
+					id: "004B60443A1CF71F"
 					type: "xp"
-					xp: 50
+					xp: 40
 				}
 				{
-					id: "67CC3EFFEA92AE13"
+					id: "2DC605FDF0BF23E1"
 					item: { count: 4, id: "minecraft:iron_ingot" }
 					type: "item"
 				}
@@ -194,14 +204,14 @@
 			id: "7B98CC4834A466BC"
 			rewards: [
 				{
-					id: "4B0250776541936B"
-					item: { count: 1, id: "farmersdelight:flint_knife" }
-					type: "item"
-				}
-				{
-					id: "76B473B6E37962F7"
+					id: "027B48E2803C77C9"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "4C24937D3BD313AF"
+					item: { count: 1, id: "farmersdelight:flint_knife" }
+					type: "item"
 				}
 			]
 			tasks: [{
@@ -219,7 +229,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "1DF728CE08305E58"
+					id: "4482B2D38E0EAD27"
 					type: "xp"
 					xp: 30
 				}
@@ -239,9 +249,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "19F0040C485B4D56"
+					id: "509E813ED41CF74B"
 					type: "xp"
-					xp: 50
+					xp: 40
 				}
 			]
 			tasks: [{
@@ -262,12 +272,12 @@
 			id: "7ADFAC844E51E9E6"
 			rewards: [
 				{
-					id: "3A6BD5C9E69CAEFE"
+					id: "6763C94509E76F53"
 					type: "xp"
-					xp: 100
+					xp: 150
 				}
 				{
-					id: "66EA7E6842A38E96"
+					id: "30796595230A3DEE"
 					item: { count: 8, id: "minecraft:emerald" }
 					type: "item"
 				}
@@ -286,9 +296,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "7BAD5CF8CE9F4EFC"
+					id: "3DC58B79EE1D740B"
 					type: "xp"
-					xp: 30
+					xp: 20
 				}
 			]
 			tasks: [

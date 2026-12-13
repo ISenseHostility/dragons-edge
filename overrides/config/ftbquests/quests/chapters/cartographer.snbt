@@ -15,7 +15,7 @@
 			id: "1D6A0F63C6898DA5"
 			rewards: [
 				{
-					id: "62DC5272054C86EB"
+					id: "0BC4AD867DB43FE2"
 					type: "xp"
 					xp: 30
 				}
@@ -36,7 +36,7 @@
 			id: "15F91F7C3FCE0E7C"
 			rewards: [
 				{
-					id: "6DBB7A27925B5D1F"
+					id: "0279734E11DF60C2"
 					type: "xp"
 					xp: 40
 				}
@@ -57,12 +57,12 @@
 			id: "0EA5761DCDEDBFBA"
 			rewards: [
 				{
-					id: "1149CA9C2A54D2A9"
+					id: "0BA4A0A45A36B13C"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "59188E9C1D351E7D"
+					id: "32A36B7693365A5C"
 					item: { count: 2, id: "waystones:warp_scroll" }
 					type: "item"
 				}
@@ -83,12 +83,12 @@
 			id: "09F005A0CAA33B4B"
 			rewards: [
 				{
-					id: "4B8B322ADBEFE076"
+					id: "464645090CA28D6D"
 					type: "xp"
-					xp: 50
+					xp: 60
 				}
 				{
-					id: "7649C86C6E3C616C"
+					id: "26085DF9E91D0C1B"
 					item: { count: 6, id: "minecraft:emerald" }
 					type: "item"
 				}
@@ -109,12 +109,12 @@
 			id: "74FA2D0434E1346E"
 			rewards: [
 				{
-					id: "4207EBC8F6C2E738"
+					id: "64354BBA5633027B"
 					type: "xp"
-					xp: 200
+					xp: 250
 				}
 				{
-					id: "0ED830275B653088"
+					id: "5C196D3A3EF0F0A1"
 					item: { count: 10, id: "minecraft:emerald" }
 					type: "item"
 				}
@@ -156,9 +156,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "5114637FC469D13D"
+					id: "59575B965F4658D4"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -178,9 +178,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "42E8ED8F0526A8BA"
+					id: "41B2DD6C7EAA2336"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -200,9 +200,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "17BA54ADCA501096"
+					id: "2033329E10C8AF9C"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -222,9 +222,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "124744300C61DD8C"
+					id: "7B80B625691F902B"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -244,9 +244,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "58E21948143ED191"
+					id: "10E1A443C7F63828"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -266,9 +266,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "4AC5646D15D45C15"
+					id: "61A7F69D2D195005"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -288,9 +288,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "0CE88973E646F612"
+					id: "719B384439C26A2C"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -310,9 +310,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "2C4C91977EE45ED0"
+					id: "755617FD7C34B402"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -332,9 +332,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "17DF4EC84A605501"
+					id: "729762D309C554A8"
 					type: "xp"
-					xp: 40
+					xp: 50
 				}
 			]
 			tasks: [
@@ -364,9 +364,9 @@
 			min_required_dependencies: 1
 			rewards: [
 				{
-					id: "3953B29EF352E8D2"
+					id: "079883F80C64E1FB"
 					type: "xp"
-					xp: 80
+					xp: 100
 				}
 			]
 			tasks: [
@@ -396,12 +396,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "2BF83F886D76894D"
+					id: "3EB125E14E2D9F3F"
 					type: "xp"
-					xp: 300
+					xp: 400
 				}
 				{
-					id: "0B6F8D998CDA5484"
+					id: "3C804B5958FD5CA1"
 					item: { count: 2, id: "minecraft:diamond" }
 					type: "item"
 				}
@@ -424,12 +424,12 @@
 			id: "3F96C52377A7AE7D"
 			rewards: [
 				{
-					id: "3D3A3CDE5853451A"
+					id: "09A4BF6A8A46CF3A"
 					type: "xp"
-					xp: 200
+					xp: 250
 				}
 				{
-					id: "5AEE205DD4B21E9B"
+					id: "6010846E03A4BC31"
 					item: { count: 12, id: "minecraft:emerald" }
 					type: "item"
 				}
@@ -451,9 +451,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "01088AB53A4AADF4"
+					id: "7F2D354F51D40358"
 					type: "xp"
-					xp: 60
+					xp: 75
 				}
 			]
 			tasks: [
@@ -473,9 +473,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "2D3173CD71F88DEC"
+					id: "0385F209932F0B03"
 					type: "xp"
-					xp: 60
+					xp: 75
 				}
 			]
 			tasks: [
@@ -495,9 +495,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "1EDED2BCED184556"
+					id: "1F6A7FEC92B93E51"
 					type: "xp"
-					xp: 60
+					xp: 75
 				}
 			]
 			tasks: [
@@ -517,9 +517,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "11E70C47EF6115B4"
+					id: "115E71CF4EAFAECD"
 					type: "xp"
-					xp: 60
+					xp: 75
 				}
 			]
 			tasks: [
@@ -539,9 +539,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "527810A24CC9AF69"
+					id: "7124A25DE6D16620"
 					type: "xp"
-					xp: 60
+					xp: 75
 				}
 			]
 			tasks: [
@@ -567,12 +567,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "4C93C16C1E99345D"
+					id: "575917F6F920074B"
 					type: "xp"
-					xp: 400
+					xp: 500
 				}
 				{
-					id: "67A509F70EDE9026"
+					id: "6A0A818237875747"
 					item: { count: 16, id: "minecraft:emerald" }
 					type: "item"
 				}
@@ -593,9 +593,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "0B86A95B74189095"
+					id: "5A13279A51FC7208"
 					type: "xp"
-					xp: 80
+					xp: 100
 				}
 			]
 			tasks: [
@@ -615,9 +615,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "348AD4ED5966FE6E"
+					id: "3F1AB118E601B7D4"
 					type: "xp"
-					xp: 80
+					xp: 100
 				}
 			]
 			tasks: [
@@ -637,9 +637,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "6C0651A4C1687226"
+					id: "00640A9FC210D8E6"
 					type: "xp"
-					xp: 80
+					xp: 100
 				}
 			]
 			tasks: [
@@ -659,9 +659,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "5923730DC09D5392"
+					id: "1C2E5555FE0E6B14"
 					type: "xp"
-					xp: 80
+					xp: 100
 				}
 			]
 			tasks: [
@@ -681,9 +681,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "49564A0216AAA335"
+					id: "60E3E53A13A6BEA2"
 					type: "xp"
-					xp: 80
+					xp: 100
 				}
 			]
 			tasks: [
@@ -709,9 +709,9 @@
 			min_required_dependencies: 2
 			rewards: [
 				{
-					id: "4A8D6C6E6420DCA5"
+					id: "3579E29613F713A4"
 					type: "xp"
-					xp: 200
+					xp: 250
 				}
 			]
 			tasks: [
@@ -735,13 +735,18 @@
 			id: "3C7D64C633EEAD37"
 			rewards: [
 				{
-					id: "1D59F8659A44B309"
+					id: "03DC94FB5E3D57CD"
 					type: "xp"
 					xp: 500
 				}
 				{
-					id: "3FAAEE82B20380EC"
+					id: "60FC9557A445E5B1"
 					item: { count: 24, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "0C354E9DD0D28F90"
+					item: { count: 4, id: "waystones:warp_scroll" }
 					type: "item"
 				}
 			]
@@ -761,9 +766,9 @@
 			optional: true
 			rewards: [
 				{
-					id: "111A5AE6E328D73F"
+					id: "2D0C027E0E3184DC"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 			]
 			tasks: [
