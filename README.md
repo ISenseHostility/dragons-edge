@@ -67,7 +67,7 @@ Three optional chapters sit in their own group in the quest book and can be done
 
 ### Recommended Java arguments
 
-A CurseForge pack can set the memory amount but not other Java arguments, so these have to be added by hand in the launcher's Java settings for the profile:
+A CurseForge pack can set the memory amount but not other Java arguments, so these have to be added by hand in the launcher's Java settings for the profile. Only use them with 12 GB of RAM or more allocated: ZGC needs more headroom than the default collector, and at 8 GB the pack ran out of memory with them while Distant Horizons was generating terrain.
 
 ```
 -XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch
