@@ -1,64 +1,53 @@
-# Dragon's Edge
+# CurseForge listing
 
-**Explore a wild world, befriend dragons, and build a village worth coming home to.**
+Copy each block into the matching field on the CurseForge project page.
 
-Dragon's Edge is a *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.curseforge.com/minecraft/mc-mods/book-of-dragons). You wash ashore with nothing. By the end you ride a dragon you earned the trust of, over a village you founded.
+## Title
 
-There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.
+```
+Dragon's Edge
+```
 
-- **Minecraft** 1.21.1
-- **NeoForge** 21.1.268
-- **208 mods**
-- **8 GB RAM** recommended
+## Summary
 
-## What you do
+```
+Befriend and ride dragons, chart a wild world, and build a Viking village. A How to Train Your Dragon pack built on Book of Dragons, with 177 quests to guide you.
+```
 
-### Befriend dragons
-Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.
+## Description
 
-### Explore
-A world made to be seen from the air: Terralith and Tectonic terrain, towers in every biome, a village in the clouds, overhauled dungeons and temples, and vast strongholds. Before you can fly, Small Ships gives you a longship.
+Paste this into the description editor's source-code view (the `<>` button).
 
-### Build a village
-MineColonies turns your camp into a living settlement. Place a town hall, recruit citizens, and put builders, farmers, fishers, cooks and guards to work. A full set of roofs, bridges, windows, furniture and decorative blocks is there for everything you build by hand, including a home for your dragons.
+The images load from this repository's `branding/` folder, which only works
+while the repository is public. If it is private, upload the files from
+`branding/` in the editor instead, in the order they appear.
 
-### Farm, fish and feast
-Farmer's Delight cooking, kegs for mead and cheese, deep fishing with Aquaculture, and seasons that change what grows.
-
-## Guided by quests
-
-A quest book with **177 quests** leads you through the pack without forcing an order.
-
-**Five main questlines**
-1. **Landfall** — survive the first nights and turn a beach into a camp.
-2. **The Book of Dragons** — meet the Hooligans, study dragons, tame your first and take off.
-3. **Cartographer** — chart the world: towers, roosts, landmarks and the sky village.
-4. **Founding a Village** — grow the camp into a colony with room for dragons.
-5. **Chief** — every dragon species, a complete Book and a thriving town. There is no final boss.
-
-**Three side chapters**
-- **Hearth** — cooking, fishing, storage and home comforts.
-- **Wilds** — the world's animals, the sea and old ruins.
-- **Craft** — armour, enchanting and trade.
-
-## Also in the pack
-
-- **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined + Euphoria Patches, Dynamic Trees, falling leaves, auroras, ambient and physical sound.
-- **Maps and travel:** Xaero's Minimap and World Map, Waystones, Nature's and Explorer's Compass.
-- **Quality of life:** JEI, Jade, inventory sorting, backpacks, storage drawers, right-click harvesting, vein mining, a corpse that keeps your items.
-- **Multiplayer:** per-player loot chests, land claims, proximity voice chat, shared quest progress for teams.
-- **Performance:** Sodium, Lithium, ModernFix, FerriteCore and Chunky for pre-generating the world.
-
-## Getting started
-
-1. Install the pack and create a new world. Tectonic changes terrain, so old worlds will not match.
-2. Open the quest book and begin **Landfall**.
-3. Get your first iron. That is what brings the travelling Hooligan merchant, who sells the Book of Dragons.
-
-**Tip:** dragons fly faster than the world generates. Pre-generating the area around your base with Chunky makes flying much smoother.
-
-## Credits
-
-Every mod belongs to its author; the full list is on the pack's dependencies page. Special thanks to MrMagister for Book of Dragons.
-
-*How to Train Your Dragon* is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.
+```html
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/banner.png" alt="Dragon's Edge" width="800"></p>
+<p><strong>Explore a wild world, befriend dragons, and build a village worth coming home to.</strong></p>
+<p>Dragon's Edge is a <em>How to Train Your Dragon</em> modpack built around <a href="https://www.curseforge.com/minecraft/mc-mods/book-of-dragons">Book of Dragons</a>. You wash ashore with nothing. By the end you ride a dragon whose trust you earned, over a village you founded.</p>
+<p>There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.</p>
+<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>208 mods</strong>, <strong>177 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/header-1-dragons.png" alt="Befriend Dragons" width="800"></p>
+<p>Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.</p>
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/header-2-explore.png" alt="Explore" width="800"></p>
+<p>A world made to be seen from the air: Terralith and Tectonic terrain, towers in every biome, a village in the clouds, overhauled dungeons and temples, and vast strongholds. Before you can fly, Small Ships gives you a longship.</p>
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/header-3-village.png" alt="Build a Village" width="800"></p>
+<p>MineColonies turns your camp into a living settlement. Place a town hall, recruit citizens, and put builders, farmers, fishers, cooks and guards to work. A full set of roofs, bridges, windows, furniture and decorative blocks is there for everything you build by hand, including a home for your dragons.</p>
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/header-4-food.png" alt="Farm, Fish and Feast" width="800"></p>
+<p>Farmer's Delight cooking, kegs for mead and cheese, deep fishing with Aquaculture, and seasons that change what grows.</p>
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/header-5-quests.png" alt="Guided by Quests" width="800"></p>
+<p>A quest book with <strong>177 quests</strong> leads you through the pack without forcing an order.</p>
+<p><strong>Five main questlines</strong></p>
+<ol><li><strong>Landfall</strong> &ndash; survive the first nights and turn a beach into a camp.</li><li><strong>The Book of Dragons</strong> &ndash; meet the Hooligans, study dragons, tame your first and take off.</li><li><strong>Cartographer</strong> &ndash; chart the world: towers, roosts, landmarks and the sky village.</li><li><strong>Founding a Village</strong> &ndash; grow the camp into a colony with room for dragons.</li><li><strong>Chief</strong> &ndash; every dragon species, a complete Book and a thriving town. There is no final boss.</li></ol>
+<p><strong>Three side chapters</strong></p>
+<ul><li><strong>Hearth</strong> &ndash; cooking, fishing, storage and home comforts.</li><li><strong>Wilds</strong> &ndash; the world's animals, the sea and old ruins.</li><li><strong>Craft</strong> &ndash; armour, enchanting and trade.</li></ul>
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/header-6-more.png" alt="Also in the Pack" width="800"></p>
+<ul><li><strong>Looks and sound:</strong> Distant Horizons, Iris with Complementary Reimagined + Euphoria Patches, Dynamic Trees, falling leaves, auroras, ambient and physical sound.</li><li><strong>Maps and travel:</strong> Xaero's Minimap and World Map, Waystones, Nature's and Explorer's Compass.</li><li><strong>Quality of life:</strong> JEI, Jade, inventory sorting, backpacks, storage drawers, right-click harvesting, vein mining, a corpse that keeps your items.</li><li><strong>Multiplayer:</strong> per-player loot chests, land claims, proximity voice chat, shared quest progress for teams.</li><li><strong>Performance:</strong> Sodium, Lithium, ModernFix, FerriteCore and Chunky for pre-generating the world.</li></ul>
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/header-7-start.png" alt="Getting Started" width="800"></p>
+<ol><li>Install the pack and create a new world. Tectonic changes terrain, so old worlds will not match.</li><li>Open the quest book and begin <strong>Landfall</strong>.</li><li>Get your first iron. That is what brings the travelling Hooligan merchant, who sells the Book of Dragons.</li></ol>
+<p><strong>Tip:</strong> dragons fly faster than the world generates. Pre-generating the area around your base with Chunky makes flying much smoother.</p>
+<p><img src="https://raw.githubusercontent.com/ISenseHostility/httyd-modpack/main/branding/header-8-credits.png" alt="Credits" width="800"></p>
+<p>Every mod belongs to its author; the full list is on the pack's dependencies page. Special thanks to MrMagister for Book of Dragons.</p>
+<p><em>How to Train Your Dragon is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.</em></p>
+```
