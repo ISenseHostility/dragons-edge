@@ -167,4 +167,174 @@
 	]
 	quest.68AC0D32260123D9.quest_subtitle: "Give a wild dragon what it asks of you"
 	quest.68AC0D32260123D9.title: "Earning Trust"
+	chapter.2D16D7A5EC6D0C9A.chapter_subtitle: ["Chart the world: towers, roosts, landmarks and a village in the clouds."]
+	chapter.2D16D7A5EC6D0C9A.title: "Cartographer"
+	quest.043A79C96BF95F2B.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.043A79C96BF95F2B.quest_subtitle: "Enter this kind of roost"
+	quest.043A79C96BF95F2B.title: "Cliff Roost"
+	quest.09F005A0CAA33B4B.quest_desc: [
+		"You are not alone out here. Find a village and walk its streets."
+		""
+		"Villages come in many styles depending on where they were built. Remember where this one is: villagers will matter when you found a settlement of your own."
+	]
+	quest.09F005A0CAA33B4B.quest_subtitle: "Visit a village"
+	quest.09F005A0CAA33B4B.title: "Neighbours"
+	quest.0EA5761DCDEDBFBA.quest_desc: ["Place a waystone at home before you leave. Waystones you find or place out in the world let you travel between them."]
+	quest.0EA5761DCDEDBFBA.quest_subtitle: "Craft a waystone"
+	quest.0EA5761DCDEDBFBA.title: "A Way Back"
+	quest.15F91F7C3FCE0E7C.quest_desc: [
+		"Where the Nature's Compass finds biomes, the Explorer's Compass finds structures: towers, villages, roosts and ruins."
+		""
+		"Every place this chapter asks you to visit can be searched for by name with it."
+	]
+	quest.15F91F7C3FCE0E7C.quest_subtitle: "Craft an Explorer's Compass"
+	quest.15F91F7C3FCE0E7C.title: "Places Worth Finding"
+	quest.17154CFE44667A0B.quest_desc: [
+		"A light on the coast, built by someone long gone."
+		""
+		"Places like this are guarded. Go prepared, or just look from a safe distance on dragonback and come back later."
+	]
+	quest.17154CFE44667A0B.quest_subtitle: "Find this landmark"
+	quest.17154CFE44667A0B.title: "Lighthouse"
+	quest.18DA53A187C1D878.quest_desc: [
+		"This kind of tower stands a ruin in hills and mountains."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.18DA53A187C1D878.quest_subtitle: "Reach this tower"
+	quest.18DA53A187C1D878.title: "Derelict Tower"
+	quest.1D6A0F63C6898DA5.quest_desc: [
+		"The world beyond your camp is large and strange. A Nature's Compass points you to any biome you name."
+		""
+		"Your minimap and world map fill in as you travel. Open the world map to see how much is still blank."
+	]
+	quest.1D6A0F63C6898DA5.quest_subtitle: "Craft a Nature's Compass"
+	quest.1D6A0F63C6898DA5.title: "Which Way Is Up"
+	quest.1DB1AA29960DA564.quest_desc: ["One tower is a landmark. Five is a hobby. Reach five different kinds, then tick this off."]
+	quest.1DB1AA29960DA564.quest_subtitle: "Reach five different kinds of tower"
+	quest.1DB1AA29960DA564.title: "Tower Collector"
+	quest.376F9F33F740E03A.quest_desc: [
+		"This kind of tower stands in deep lukewarm ocean."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.376F9F33F740E03A.quest_subtitle: "Reach this tower"
+	quest.376F9F33F740E03A.title: "Warm Ocean Tower"
+	quest.38E4A2244F0D2871.quest_desc: [
+		"A ship that should have sunk long ago. Its crew did not get the message."
+		""
+		"Places like this are guarded. Go prepared, or just look from a safe distance on dragonback and come back later."
+	]
+	quest.38E4A2244F0D2871.quest_subtitle: "Find this landmark"
+	quest.38E4A2244F0D2871.title: "Ghost Ship"
+	quest.393849EF77BB6377.quest_desc: ["The world holds structures far larger and stranger than towers. Find any two of the landmarks above, then tick this off."]
+	quest.393849EF77BB6377.quest_subtitle: "Find any two great landmarks"
+	quest.393849EF77BB6377.title: "Landmarks"
+	quest.3C36B5D1BECA7AA9.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.3C36B5D1BECA7AA9.quest_subtitle: "Enter this kind of roost"
+	quest.3C36B5D1BECA7AA9.title: "Wetland Roost"
+	quest.3C7D64C633EEAD37.quest_desc: [
+		"You have crossed oceans and mountains, climbed a tower, walked a village in the clouds and found places few have seen."
+		""
+		"You know the world now. Somewhere out there you passed the perfect spot for a village of your own."
+		""
+		"Tick this quest off when you are ready."
+	]
+	quest.3C7D64C633EEAD37.quest_subtitle: "The map is no longer blank"
+	quest.3C7D64C633EEAD37.title: "Cartographer"
+	quest.3F96C52377A7AE7D.quest_desc: ["Somewhere up there is a village that never touches the ground. You have a dragon now. Go and find it."]
+	quest.3F96C52377A7AE7D.quest_subtitle: "Set foot in a sky village"
+	quest.3F96C52377A7AE7D.title: "Above the Clouds"
+	quest.4AF6B760114919AF.quest_desc: [
+		"This kind of tower stands out in the deep ocean."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.4AF6B760114919AF.quest_subtitle: "Reach this tower"
+	quest.4AF6B760114919AF.title: "Ocean Tower"
+	quest.53C08AD4B66A26CA.quest_desc: [
+		"This kind of tower stands in deserts."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.53C08AD4B66A26CA.quest_subtitle: "Reach this tower"
+	quest.53C08AD4B66A26CA.title: "Desert Tower"
+	quest.5553D08BA9EB8F0D.quest_desc: [
+		"This kind of tower stands in the badlands."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.5553D08BA9EB8F0D.quest_subtitle: "Reach this tower"
+	quest.5553D08BA9EB8F0D.title: "Badlands Tower"
+	quest.56A077177BEECE84.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.56A077177BEECE84.quest_subtitle: "Enter this kind of roost"
+	quest.56A077177BEECE84.title: "Cave Roost"
+	quest.58F630143C28CCF5.quest_desc: [
+		"This kind of tower stands a ruin reclaimed by grass, in forests and plains."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.58F630143C28CCF5.quest_subtitle: "Reach this tower"
+	quest.58F630143C28CCF5.title: "Overgrown Tower"
+	quest.627D8AD10A4CAAF3.quest_desc: [
+		"This kind of tower stands in snowy and frozen country."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.627D8AD10A4CAAF3.quest_subtitle: "Reach this tower"
+	quest.627D8AD10A4CAAF3.title: "Ice Tower"
+	quest.6614387DAF8F59ED.quest_desc: [
+		"A quiet place, high up and far away."
+		""
+		"Places like this are guarded. Go prepared, or just look from a safe distance on dragonback and come back later."
+	]
+	quest.6614387DAF8F59ED.quest_subtitle: "Find this landmark"
+	quest.6614387DAF8F59ED.title: "Monastery"
+	quest.6668614DD684CC16.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.6668614DD684CC16.quest_subtitle: "Enter this kind of roost"
+	quest.6668614DD684CC16.title: "Barrens Roost"
+	quest.69CBC75A54FA0F21.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.69CBC75A54FA0F21.quest_subtitle: "Enter this kind of roost"
+	quest.69CBC75A54FA0F21.title: "Glade Roost"
+	quest.6BA6EAC1C5BD7DAE.quest_desc: [
+		"This kind of tower stands in forests, plains, taiga and swamps."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.6BA6EAC1C5BD7DAE.quest_subtitle: "Reach this tower"
+	quest.6BA6EAC1C5BD7DAE.title: "Woodland Tower"
+	quest.6E4CA56334951ACC.quest_desc: [
+		"A great cage in the wild."
+		""
+		"Places like this are guarded. Go prepared, or just look from a safe distance on dragonback and come back later."
+	]
+	quest.6E4CA56334951ACC.quest_subtitle: "Find this landmark"
+	quest.6E4CA56334951ACC.title: "Aviary"
+	quest.74FA2D0434E1346E.quest_desc: ["A cartographer who has only seen one coastline is not much of a cartographer. Visit an ocean, a mountain, a jungle, the badlands and somewhere snowy."]
+	quest.74FA2D0434E1346E.quest_subtitle: "Stand in five kinds of country"
+	quest.74FA2D0434E1346E.title: "Lay of the Land"
+	quest.7504BFE0297E80BF.quest_desc: [
+		"Tall stone towers dot the wild. Reach any one of the tower types above, then tick this off."
+		""
+		"Towers are easy to spot from the air and make good landmarks."
+	]
+	quest.7504BFE0297E80BF.quest_subtitle: "Reach any one tower"
+	quest.7504BFE0297E80BF.title: "Tower Climber"
+	quest.76DFD7A5BE259BB6.quest_desc: ["Visit a cliff, cave, glade, wetland and barrens roost, then tick this off. By then you will know where every kind of dragon makes its home."]
+	quest.76DFD7A5BE259BB6.quest_subtitle: "Visit all five kinds of roost"
+	quest.76DFD7A5BE259BB6.title: "Every Roost"
+	quest.7BC459E36C49EFF0.quest_desc: [
+		"A fortress in the sky. You will need wings to reach it, and it will not welcome you."
+		""
+		"Places like this are guarded. Go prepared, or just look from a safe distance on dragonback and come back later."
+	]
+	quest.7BC459E36C49EFF0.quest_subtitle: "Find this landmark"
+	quest.7BC459E36C49EFF0.title: "Heavenly Rider"
+	quest.7ED70F35FEA83FD1.quest_desc: [
+		"This kind of tower stands in jungles."
+		""
+		"Go to one. The view from the top is the reward, along with whatever is in the chest."
+	]
+	quest.7ED70F35FEA83FD1.quest_subtitle: "Reach this tower"
+	quest.7ED70F35FEA83FD1.title: "Jungle Tower"
 }
