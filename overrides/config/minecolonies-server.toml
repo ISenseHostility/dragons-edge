@@ -1,0 +1,8 @@
+# Dragon's Edge overrides. MineColonies fills in every other setting with its default on first launch.
+[combat]
+	# Default 5. Lower for a relaxed build-a-home pack; raids still happen so guards matter.
+	raidDifficulty = 3
+	# Default true. Raiders no longer tunnel through player-built walls and houses.
+	raidersbreakblocks = false
+	# Default 14.
+	averagenumberofnightsbetweenraids = 20

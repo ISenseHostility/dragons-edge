@@ -1,0 +1,7 @@
+# Dragon's Edge overrides. Toast Control fills in every other setting with its default on first launch.
+[client]
+	[client.blocked_toasts]
+		# Default true. Left visible so Book of Dragons and MineColonies advancements show up.
+		advancements = false
+		recipes = true
+		tutorial = true

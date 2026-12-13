@@ -30,7 +30,7 @@
 	quest.48619F07F25AD5C5.quest_desc: [
 		"Till some soil near water and plant seeds. Right-click a grown crop to harvest and replant it in one go."
 		""
-		"Crops follow the seasons: most will not grow in winter, so stock up before the cold."
+		"Crops follow the seasons: each grows well in some and slowly in the rest, so stock up before winter."
 	]
 	quest.48619F07F25AD5C5.quest_subtitle: "Plant your first seeds"
 	quest.48619F07F25AD5C5.title: "Break Ground"
