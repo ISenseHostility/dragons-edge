@@ -1,0 +1,21 @@
+enabled = true
+#XAERO: Xaero's top-face texture colours, biome tints and see-through water, to match explored
+#terrain. DH: Distant Horizons' own colours (whole-model average).
+#Allowed Values: XAERO, DH
+colorMode = "XAERO"
+#512x512-block regions of colours kept in memory (~1 MB each).
+# Default: 48
+# Range: 4 ~ 256
+cacheRegions = 48
+#Height shading against the north/west neighbours, 0 = flat, 1 = about Xaero's slopes.
+# Default: 1.0
+# Range: 0.0 ~ 2.0
+shadeStrength = 1.0
+#On servers without MapHorizons, paint all Distant Horizons data.
+paintWithoutServer = true
+#Only fetch shared terrain within this many blocks of you.
+# Default: 16384
+# Range: 512 ~ 1000000
+fetchMaxDistance = 16384
+#Log each painted region (sections indexed / empty / columns) to latest.log.
+debugLogging = false

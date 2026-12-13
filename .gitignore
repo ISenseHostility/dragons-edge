@@ -1,0 +1,18 @@
+# Machine-local / runtime data — not part of the pack definition
+overrides/logs/
+overrides/crash-reports/
+overrides/saves/
+overrides/screenshots/
+overrides/downloads/
+overrides/.cache/
+overrides/dynamic-data-pack-cache/
+overrides/dynamic-resource-pack-cache/
+overrides/data/
+overrides/cosmetics/
+overrides/xaero/
+overrides/XaeroWaypoints_BACKUP*/
+overrides/justzoom_instance_data/
+overrides/usercache.json
+overrides/supportercache.json
+overrides/cherishedworlds-favorites.dat
+overrides/patchouli_data.json

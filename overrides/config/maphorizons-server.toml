@@ -1,0 +1,27 @@
+#Opt-in restriction (needs FTB Teams): only paint what your team explored.
+#False (default) = no team restriction.
+teamScoped = false
+#With teamScoped: also paint what FTB Teams allies explored. False = your own team only.
+shareWithAllies = true
+#Paint terrain nobody has explored. Default true with teamScoped=false = paint everything
+#your Distant Horizons has (full atlas). False = only what players explored.
+#Warning: with team scoping this reveals where other teams have been; the unpainted gaps
+#trace their trails and bases.
+showUnexploredTerrain = true
+#Seconds between exploration syncs.
+# Default: 5
+# Range: 1 ~ 300
+syncIntervalSeconds = 5
+#Send players the server's Distant Horizons terrain for areas they may see but have not loaded
+#themselves (needs Distant Horizons on the server). Team mode: the team's (and allies') exploration.
+#Otherwise everyone's exploration is fetchable by everyone.
+#Sharing works per 64x64-block section, so it can reveal up to ~48 blocks past the explored edge.
+shareTerrain = true
+#Terrain sharing bandwidth per player, KB/s.
+# Default: 512
+# Range: 16 ~ 65536
+shareKBps = 512
+#Terrain sharing bandwidth for all players together, KB/s.
+# Default: 4096
+# Range: 16 ~ 1048576
+shareGlobalKBps = 4096
