@@ -1,0 +1,71 @@
+{
+	chapter.5E01E224C9CEADF5.chapter_subtitle: ["Survive the first nights and turn a beach into a camp."]
+	chapter.5E01E224C9CEADF5.title: "Landfall"
+	file.0000000000000001.title: "Dragon's Edge"
+	quest.018CB4908321DA61.quest_desc: [
+		"Craft a fishing rod and catch something. The waters here hold far more than cod and salmon."
+	]
+	quest.018CB4908321DA61.quest_subtitle: "Catch a fish"
+	quest.018CB4908321DA61.title: "Cast a Line"
+	quest.04A1A82FA8813F15.quest_desc: [
+		"Dig down, find iron and smelt your first ingot."
+		""
+		"Word travels fast on the Edge. Once you have iron to your name, a certain travelling merchant starts to take an interest in you."
+	]
+	quest.04A1A82FA8813F15.quest_subtitle: "Smelt an iron ingot"
+	quest.04A1A82FA8813F15.title: "Acquire Hardware"
+	quest.2944C2DE0A2BA6B3.quest_desc: [
+		"Punch a tree, build a crafting table and work your way up to a stone pickaxe."
+		""
+		"Trees here fall as a whole once you cut through the trunk, so stand clear."
+	]
+	quest.2944C2DE0A2BA6B3.quest_subtitle: "Make your first tools"
+	quest.2944C2DE0A2BA6B3.title: "Stone and Timber"
+	quest.37122F71B25FEEA9.quest_desc: ["A calendar tells you the current season and how long it has left. Handy for planning harvests."]
+	quest.37122F71B25FEEA9.quest_subtitle: "Craft a calendar"
+	quest.37122F71B25FEEA9.title: "Know the Seasons"
+	quest.467AB40371BF3014.quest_desc: ["You will be travelling a lot. A backpack lets you carry the trip home with you."]
+	quest.467AB40371BF3014.quest_subtitle: "Craft a backpack"
+	quest.467AB40371BF3014.title: "Pack for the Road"
+	quest.48619F07F25AD5C5.quest_desc: [
+		"Till some soil near water and plant seeds. Right-click a grown crop to harvest and replant it in one go."
+		""
+		"Crops follow the seasons: most will not grow in winter, so stock up before the cold."
+	]
+	quest.48619F07F25AD5C5.quest_subtitle: "Plant your first seeds"
+	quest.48619F07F25AD5C5.title: "Break Ground"
+	quest.5EA172608C89F956.quest_desc: [
+		"Nights on the Edge are not kind. Find wool, build a bed and put four walls around it."
+		""
+		"Sleeping also sets your spawn point, so this is the first corner of your future village."
+	]
+	quest.5EA172608C89F956.quest_subtitle: "Sleep in a bed"
+	quest.5EA172608C89F956.title: "A Roof for the Night"
+	quest.63B1FD332C0919EA.quest_desc: [
+		"You have landed on the edge of an untamed world with nothing but your hands."
+		""
+		"This book will guide you, but it will never rush you. Follow the lines, or wander off and come back later."
+		""
+		"Tick this quest off to begin."
+	]
+	quest.63B1FD332C0919EA.quest_subtitle: "Welcome to the Edge"
+	quest.63B1FD332C0919EA.title: "Washed Ashore"
+	quest.6D249FD25377118B.quest_desc: ["Until you can fly, the sea is your road. A dockyard lets you build proper ships, from a small cog up to a longship."]
+	quest.6D249FD25377118B.quest_subtitle: "Build a dockyard"
+	quest.6D249FD25377118B.title: "Seaworthy"
+	quest.7ADFAC844E51E9E6.quest_desc: [
+		"You have a bed, a fire, a field, a kitchen and iron in your chest. This is no longer a wreck on a beach. It is a camp."
+		""
+		"Keep an eye out for a travelling Hooligan merchant. He sells a book you will want."
+		""
+		"Tick this quest off when you are ready for what comes next."
+	]
+	quest.7ADFAC844E51E9E6.quest_subtitle: "Your camp stands"
+	quest.7ADFAC844E51E9E6.title: "Landfall"
+	quest.7B98CC4834A466BC.quest_desc: ["Raw fish and bread only get you so far. A cooking pot over a heat source turns your harvest into real meals."]
+	quest.7B98CC4834A466BC.quest_subtitle: "Craft a cooking pot"
+	quest.7B98CC4834A466BC.title: "A Proper Kitchen"
+	quest.7DB8432D545D9191.quest_desc: ["A camp is not a camp without a fire. A campfire cooks food without fuel and keeps the dark back."]
+	quest.7DB8432D545D9191.quest_subtitle: "Light a campfire"
+	quest.7DB8432D545D9191.title: "Campfire"
+}

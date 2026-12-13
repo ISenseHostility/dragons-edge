@@ -37,15 +37,17 @@ There is no tech tree, no gear grind and no rush. Progress is measured by how fa
 
 The full list is in [`modlist.html`](modlist.html).
 
-## Questlines (planned)
+## Questlines
 
-Questlines will guide players without forcing an order. They will be built in FTB Quests; none are implemented yet, this is the intended shape:
+Questlines guide players without forcing an order. They are built in FTB Quests and live in `overrides/config/ftbquests/quests/`.
 
-1. **Landfall** — survive the first nights, set up a camp, start a farm and a fishing spot.
-2. **The Book of Dragons** — find, study and tame your first dragon, then learn to fly.
-3. **Cartographer** — chart the world: climb towers, reach a sky village, visit towns in each biome, clear the major structures.
-4. **Founding a Village** — turn the camp into a settlement: housing, farms, a MineColonies town hall, citizens with jobs, a trading post, dragon stables.
-5. **Chief** — the capstone: a thriving village, a roster of dragons, and the toughest things the world has to offer.
+| # | Questline | Status | What it covers |
+|---|---|---|---|
+| 1 | **Landfall** | Done | Survive the first nights: tools, a bed, a campfire, a farm, fishing, a kitchen. Ends with your first iron, which is what brings the travelling Hooligan merchant who sells the Book of Dragons. |
+| 2 | **The Book of Dragons** | Planned | Get the Book, find a roost, tame your first dragon, learn to fly, bond. Tracked through Book of Dragons' own advancements. |
+| 3 | **Cartographer** | Planned | Chart the world: towers, the sky village, towns, dragon roosts of every kind, the large dungeons. |
+| 4 | **Founding a Village** | Planned | Grow the camp into a MineColonies colony: town hall, builder, farms, fisher, cook, warehouse, guards, a Hooligan trader. Building a home for your dragons is a manual checkmark, as nothing can detect it. |
+| 5 | **Chief** | Planned | Mastery rather than combat: a top-level town hall, a large population, a dragon of every species tamed and every Book entry filled. The largest dungeons are an optional side branch. |
 
 ## Installing
 
@@ -60,6 +62,7 @@ Questlines will guide players without forcing an order. They will be built in FT
 | `manifest.json` | CurseForge manifest: Minecraft version, NeoForge version, mod file IDs |
 | `modlist.html` | Human-readable mod list |
 | `overrides/config/` | Mod configuration |
+| `overrides/config/ftbquests/quests/` | Quest chapters and their text |
 | `overrides/shaderpacks/` | Bundled shader pack and its settings |
 | `overrides/options.txt` | Default game options |
 | `profileImage/` | Pack icon |
