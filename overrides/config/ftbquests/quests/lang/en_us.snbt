@@ -372,7 +372,7 @@
 	quest.3182740DDD354CAF.quest_desc: [
 		"Use the Build Tool to place the Town Hall. You choose the building style and the exact position before anything is built."
 		""
-		"The style you pick sets the look of your whole village, so browse before you commit."
+		"The style you pick sets the look of your whole village, so browse before you commit. There are many to choose from."
 	]
 	quest.3182740DDD354CAF.quest_subtitle: "Place the Town Hall"
 	quest.3182740DDD354CAF.title: "Start Your Colony"
@@ -384,7 +384,7 @@
 	quest.318DC0C77F96EE97.quest_subtitle: "Give your village a Hooligan trader"
 	quest.318DC0C77F96EE97.title: "A Hooligan of Your Own"
 	quest.32690CDAF504388A.quest_desc: [
-		"A village on the Edge is not finished until the dragons have somewhere to sleep. Build them a stable, a hall, a cave or a perch: open to the sky, big enough to land in, and yours to design."
+		"A village on the Edge is not finished until the dragons have somewhere to sleep. Build them a stable, a hall, a cave or a perch: open to the sky, big enough to land in, and yours to design. Proper roofs, fences, bridges and lamps are all there to build with."
 		""
 		"Nothing can check this for you. Tick it off when you are proud of it."
 	]
@@ -566,4 +566,20 @@
 	]
 	quest.7CAA69180AC1ADE6.quest_subtitle: "Enter any three great strongholds"
 	quest.7CAA69180AC1ADE6.title: "Into the Deep End"
+	quest.008CBC1CDC1D4F66.quest_desc: [
+		"On some nights the sky itself puts on a show. Travel to cold country, wait for dark and look up."
+		""
+		"Nothing can check this for you. Tick it off once you have seen one, ideally from the back of a dragon."
+	]
+	quest.008CBC1CDC1D4F66.quest_subtitle: "See an aurora"
+	quest.008CBC1CDC1D4F66.title: "Northern Lights"
+	quest.10BA7ACBEE88B4E6.quest_desc: ["A fish trap set in water catches fish on its own while you get on with other things. Bait it and check back later."]
+	quest.10BA7ACBEE88B4E6.quest_subtitle: "Craft a fish trap"
+	quest.10BA7ACBEE88B4E6.title: "Let the Sea Work"
+	quest.1974CC9F9AF0597B.quest_desc: ["No Viking village is complete without something to drink. A keg ferments drinks and cheeses over time, and some recipes want it kept warm or cold."]
+	quest.1974CC9F9AF0597B.quest_subtitle: "Place a keg"
+	quest.1974CC9F9AF0597B.title: "The Mead Hall"
+	quest.290BC7CC6FC13E05.quest_desc: ["Ferment honey into mead and raise a tankard to the village."]
+	quest.290BC7CC6FC13E05.quest_subtitle: "Brew mead"
+	quest.290BC7CC6FC13E05.title: "Skol"
 }

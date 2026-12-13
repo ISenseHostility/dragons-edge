@@ -711,5 +711,55 @@
 			x: 22.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["5DFAA477F78E4C7B"]
+			icon: { id: "brewinandchewin:keg" }
+			id: "1974CC9F9AF0597B"
+			optional: true
+			rewards: [
+				{
+					id: "03C93B7F573A8372"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "brewinandchewin:main/place_keg"
+					criterion: ""
+					id: "280C81F2BAB07696"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1974CC9F9AF0597B"]
+			icon: { id: "brewinandchewin:tankard" }
+			id: "290BC7CC6FC13E05"
+			optional: true
+			rewards: [
+				{
+					id: "1B5110BF11BE81FC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "222A17D4328CB738"
+					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "091493ED997D24AC"
+					item: { count: 1, id: "brewinandchewin:mead" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
 	]
 }

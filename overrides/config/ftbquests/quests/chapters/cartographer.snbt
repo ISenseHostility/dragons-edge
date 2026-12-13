@@ -754,5 +754,26 @@
 			x: 15.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["74FA2D0434E1346E"]
+			icon: { id: "minecraft:light_blue_dye" }
+			id: "008CBC1CDC1D4F66"
+			optional: true
+			rewards: [
+				{
+					id: "111A5AE6E328D73F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4DAFC97BC06AAF7D"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
 	]
 }

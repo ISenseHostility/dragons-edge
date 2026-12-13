@@ -279,5 +279,27 @@
 			x: 10.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["018CB4908321DA61"]
+			icon: { id: "fishermens_trap:fishtrap" }
+			id: "10BA7ACBEE88B4E6"
+			optional: true
+			rewards: [
+				{
+					id: "7BAD5CF8CE9F4EFC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3DA414E44D445E5C"
+					item: { count: 1, id: "fishermens_trap:fishtrap" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
 	]
 }
