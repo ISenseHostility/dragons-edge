@@ -8,7 +8,7 @@ A *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.
 | **Mod loader** | NeoForge 21.1.268 |
 | **Mods** | 208 |
 | **Recommended RAM** | 8 GB |
-| **Pack version** | 0.3.0 |
+| **Pack version** | 1.0.0 |
 
 ## The goal
 
