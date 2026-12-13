@@ -6,7 +6,7 @@ A *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.
 |---|---|
 | **Minecraft** | 1.21.1 |
 | **Mod loader** | NeoForge 21.1.268 |
-| **Mods** | 211 |
+| **Mods** | 210 |
 | **Recommended RAM** | 8 GB |
 | **Pack version** | 1.0.0 |
 
@@ -33,7 +33,7 @@ There is no tech tree, no gear grind and no rush. Progress is measured by how fa
 
 **Atmosphere** — Dynamic Trees, Falling Leaves, Snow! Real Magic!, AmbientSounds, Sound Physics Remastered, Auroras, dynamic lights, Distant Horizons, Iris with Complementary Reimagined + Euphoria Patches.
 
-**Performance and quality of life** — Chunky world pre-generation, Lithium, Jade (with Jade Addons), Inventory Essentials, Crafting Tweaks, TrashSlot, Polymorph, Trade Cycling, Configured, Simple Voice Chat, Sodium, ModernFix, FerriteCore, ImmediatelyFast, Entity Culling, JEI, AppleSkin, Clumps, Ore Excavation, Corpse, Mouse Tweaks.
+**Performance and quality of life** — Lithium, Jade (with Jade Addons), Inventory Essentials, Crafting Tweaks, TrashSlot, Polymorph, Trade Cycling, Configured, Simple Voice Chat, Sodium, ModernFix, FerriteCore, ImmediatelyFast, Entity Culling, JEI, AppleSkin, Clumps, Ore Excavation, Corpse, Mouse Tweaks.
 
 The full list is in [`modlist.html`](modlist.html).
 
@@ -64,6 +64,14 @@ Three optional chapters sit in their own group in the quest book and can be done
 1. Download or clone this repository and zip its contents (`manifest.json` at the root of the zip).
 2. In the CurseForge app: **Create Custom Profile → Import**, and select the zip.
 3. Launch. Mods are downloaded by CurseForge from `manifest.json`.
+
+### Recommended Java arguments
+
+A CurseForge pack can set the memory amount but not other Java arguments, so these have to be added by hand in the launcher's Java settings for the profile:
+
+```
+-XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch
+```
 
 ## Repository layout
 
