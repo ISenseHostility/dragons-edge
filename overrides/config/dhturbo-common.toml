@@ -4,7 +4,7 @@ enabled = true
 #One LOD tile is split across all of them. Takes effect after a game restart.
 # Default: 0
 # Range: 0 ~ 64
-threads = 0
+threads = 4
 #Let caves shape the height of LOD columns up to 4 blocks wide everywhere, as they do at cell corners.
 #Every column already has its own height; this changes few of them and costs about twice the time.
 full_resolution = false
