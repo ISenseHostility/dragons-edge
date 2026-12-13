@@ -44,7 +44,7 @@ Questlines guide players without forcing an order. They are built in FTB Quests 
 | # | Questline | Status | What it covers |
 |---|---|---|---|
 | 1 | **Landfall** | Done | Survive the first nights: tools, a bed, a campfire, a farm, fishing, a kitchen. Ends with your first iron, which is what brings the travelling Hooligan merchant who sells the Book of Dragons. |
-| 2 | **The Book of Dragons** | Planned | Get the Book, find a roost, tame your first dragon, learn to fly, bond. Tracked through Book of Dragons' own advancements. |
+| 2 | **The Book of Dragons** | Done | Meet the Hooligans, get the Book, study dragons, find a roost, earn trust, tame your first dragon, fly and bond. Tracked through Book of Dragons' own advancements; unlocks once you have iron. |
 | 3 | **Cartographer** | Planned | Chart the world: towers, the sky village, towns, dragon roosts of every kind, the large dungeons. |
 | 4 | **Founding a Village** | Planned | Grow the camp into a MineColonies colony: town hall, builder, farms, fisher, cook, warehouse, guards, a Hooligan trader. Building a home for your dragons is a manual checkmark, as nothing can detect it. |
 | 5 | **Chief** | Planned | Mastery rather than combat: a top-level town hall, a large population, a dragon of every species tamed and every Book entry filled. The largest dungeons are an optional side branch. |

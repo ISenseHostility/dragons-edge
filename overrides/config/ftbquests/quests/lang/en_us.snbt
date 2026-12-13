@@ -68,4 +68,103 @@
 	quest.7DB8432D545D9191.quest_desc: ["A camp is not a camp without a fire. A campfire cooks food without fuel and keeps the dark back."]
 	quest.7DB8432D545D9191.quest_subtitle: "Light a campfire"
 	quest.7DB8432D545D9191.title: "Campfire"
+	chapter.50B3B54E7EED063F.chapter_subtitle: ["Find, study and befriend your first dragon."]
+	chapter.50B3B54E7EED063F.title: "The Book of Dragons"
+	quest.17534C3E10C9D304.quest_desc: [
+		"Go and find one. Dragons see, hear and remember, and each has its own temperament."
+		""
+		"Watch for a while before you walk up. You will learn a lot, and so will your Book."
+	]
+	quest.17534C3E10C9D304.quest_subtitle: "See a dragon"
+	quest.17534C3E10C9D304.title: "We Have Dragons"
+	quest.17C6F3EEFBC47F88.quest_desc: [
+		"Dragons gather at roosts. Hooligans sell maps that point to the nearest one."
+		""
+		"Right-click a roost map to locate the roost, then make your way there."
+	]
+	quest.17C6F3EEFBC47F88.quest_subtitle: "Approach a dragon roost"
+	quest.17C6F3EEFBC47F88.title: "Trail Tracker"
+	quest.1F73E74823A4F40F.quest_desc: ["Go inside. Carefully."]
+	quest.1F73E74823A4F40F.quest_subtitle: "Find and enter a dragon roost"
+	quest.1F73E74823A4F40F.title: "Roost Discoverer"
+	quest.21FBEAE302E319C4.quest_desc: [
+		"A Dragon Whistle calls one dragon to you from anywhere, as long as you are outside in the Overworld. Right-click a tamed dragon with it to bind."
+		""
+		"A Rattle-Staff commands every dragon you own at once."
+	]
+	quest.21FBEAE302E319C4.quest_subtitle: "Bind a dragon to a Dragon Whistle or a Rattle-Staff"
+	quest.21FBEAE302E319C4.title: "Call and Command"
+	quest.2B5A34415F0B2943.quest_desc: [
+		"Now that you have iron to your name, a travelling Hooligan merchant will start turning up near you."
+		""
+		"Hooligans are Vikings who know dragons. Trade with one to get started."
+	]
+	quest.2B5A34415F0B2943.quest_subtitle: "Trade with a Hooligan"
+	quest.2B5A34415F0B2943.title: "A Stranger in Camp"
+	quest.2EB9B34739508C45.quest_desc: ["Flying straight is only half of it. Learn to dodge."]
+	quest.2EB9B34739508C45.quest_subtitle: "Dodge in the air on a dragon"
+	quest.2EB9B34739508C45.title: "Position Four"
+	quest.2FCD829FDC623F6D.quest_desc: [
+		"Craft a Viking Anvil or buy one from a Hooligan."
+		""
+		"Placed in your village, it turns an unemployed villager into a Hooligan trader of your own."
+	]
+	quest.2FCD829FDC623F6D.quest_subtitle: "Get a Viking Anvil"
+	quest.2FCD829FDC623F6D.title: "Viking Anvil"
+	quest.31C707D752B8468A.quest_desc: [
+		"Any Hooligan worth their salt carries a Book of Dragons. Buy your own copy."
+		""
+		"The Book starts almost empty. It fills in as you watch, approach and befriend dragons, so check it often."
+	]
+	quest.31C707D752B8468A.quest_subtitle: "Get the Book from a Hooligan"
+	quest.31C707D752B8468A.title: "The Book of Dragons"
+	quest.32A4066E0E2328A2.quest_desc: [
+		"Keep at it until the dragon is yours."
+		""
+		"Shift and right-click a tamed dragon with the Book to see its details. A tamed dragon that is badly hurt collapses and recovers instead of dying."
+	]
+	quest.32A4066E0E2328A2.quest_subtitle: "Tame your first dragon"
+	quest.32A4066E0E2328A2.title: "Dragon Tamer"
+	quest.3766F5E64F49FAB8.quest_desc: ["Keep observing until the Book records its first fact about a dragon."]
+	quest.3766F5E64F49FAB8.quest_subtitle: "Write a first fact in the Book"
+	quest.3766F5E64F49FAB8.title: "Everything We Know"
+	quest.3C022C516E753FC5.quest_desc: ["Not every dragon breathes fire. Some are stuffed with wool."]
+	quest.3C022C516E753FC5.quest_subtitle: "Pick up your first plush"
+	quest.3C022C516E753FC5.title: "A Friend to Hug"
+	quest.3D81E3FD963C9316.quest_desc: ["Dragons are sorted into classes. See at least one of each."]
+	quest.3D81E3FD963C9316.quest_subtitle: "See a dragon of every class"
+	quest.3D81E3FD963C9316.title: "Strike, Fear, Mystery"
+	quest.40FD7492AC0FF96F.quest_desc: ["Taming is the beginning. Spend time with your dragon until you truly bond."]
+	quest.40FD7492AC0FF96F.quest_subtitle: "Bond with a dragon"
+	quest.40FD7492AC0FF96F.title: "True Bond"
+	quest.4772F0105EA8C29A.quest_desc: ["Your dragon has a breath attack. Use it while riding."]
+	quest.4772F0105EA8C29A.quest_subtitle: "Fire a dragon's breath from its back"
+	quest.4772F0105EA8C29A.title: "Not So Fireproof"
+	quest.5216E5CD256BB9E9.quest_desc: ["Some dragons need to be shown you will not let go. Hold on."]
+	quest.5216E5CD256BB9E9.quest_subtitle: "Hold on until a wild dragon stops bucking"
+	quest.5216E5CD256BB9E9.title: "Dragon Rider"
+	quest.53819A1B4628BFB0.quest_desc: ["Climb on and leave the ground."]
+	quest.53819A1B4628BFB0.quest_subtitle: "Take off on a dragon"
+	quest.53819A1B4628BFB0.title: "Nice and Slow"
+	quest.57666416C056CC65.quest_desc: [
+		"You have a dragon that trusts you, comes when you call and carries you into the sky."
+		""
+		"The world just got a great deal bigger. Time to see it."
+		""
+		"Tick this quest off when you are ready."
+	]
+	quest.57666416C056CC65.quest_subtitle: "You have a dragon"
+	quest.57666416C056CC65.title: "Rider of the Edge"
+	quest.630435A4EAA4080C.quest_desc: ["Pick a species and stick with it until the Book knows it well."]
+	quest.630435A4EAA4080C.quest_subtitle: "Learn most of what there is to know about one species"
+	quest.630435A4EAA4080C.title: "Know Your Dragon"
+	quest.68AC0D32260123D9.quest_desc: [
+		"Taming is a slow process of befriending a dragon."
+		""
+		"Take off all your armour and put away any weapon or shield before you approach. Pay attention to the dragon and tend to what it asks for."
+		""
+		"Food is only the start. Every species has its own idea of how trust is earned."
+	]
+	quest.68AC0D32260123D9.quest_subtitle: "Give a wild dragon what it asks of you"
+	quest.68AC0D32260123D9.title: "Earning Trust"
 }
