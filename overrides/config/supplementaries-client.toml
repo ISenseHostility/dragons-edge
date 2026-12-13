@@ -148,7 +148,7 @@
 	# Range: -10000 ~ 10000
 	configs_button_y_offset = 0
 	#Outline the config button with a rainbow when hovered
-	configs_button_rainbow_outline = true
+	configs_button_rainbow_outline = false
 	#Show some tooltip hints to guide players through the mod
 	tooltip_hints = true
 	#Show tooltips items that have been made placeable
@@ -159,10 +159,10 @@
 	[general.configs_button_position]
 		# Default: -1
 		# Range: -1 ~ 10000
-		x = -1
+		x = 6
 		# Default: -1
 		# Range: -1 ~ 10000
-		y = -1
+		y = 6
 
 [tweaks]
 	#Adds an overlay to projectile weapons in gui displaying currently selected ammo

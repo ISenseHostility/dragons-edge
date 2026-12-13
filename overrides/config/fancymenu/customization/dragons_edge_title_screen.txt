@@ -182,15 +182,15 @@ vanilla_button {
 
 vanilla_button {
   element_type = vanilla_button
-  instance_identifier = 376485
-  is_hidden = true
-  anchor_point = vanilla
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = 376355
-  is_hidden = true
-  anchor_point = vanilla
+  instance_identifier = 66
+  is_hidden = false
+  anchor_point = mid-left
+  x = 24
+  y = 80
+  width = 20
+  height = 20
+  stay_on_screen = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/dragons_edge/button_square.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/dragons_edge/button_square_hover.png
 }
 
