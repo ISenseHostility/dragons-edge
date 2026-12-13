@@ -76,6 +76,8 @@ Three optional chapters sit in their own group in the quest book and can be done
 | `overrides/shaderpacks/` | Bundled shader pack and its settings |
 | `overrides/options.txt` | Default game options |
 | `profileImage/` | Pack icon |
+| `branding/` | Icon at full size and the page it is rendered from |
+| `CURSEFORGE.md` | Description for the CurseForge project page |
 
 Mod jars are not stored here. Worlds, logs, caches and other per-machine files are ignored via `.gitignore`.
 
