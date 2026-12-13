@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Dragon's Edge",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -1111,6 +1111,156 @@
     {
       "projectID": 955399,
       "fileID": 8109792,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 485681,
+      "fileID": 6383261,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 827507,
+      "fileID": 9447179,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1006214,
+      "fileID": 7856281,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 368825,
+      "fileID": 9035078,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 388800,
+      "fileID": 6794589,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 583345,
+      "fileID": 9056575,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 457570,
+      "fileID": 7276577,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 551736,
+      "fileID": 10148785,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 686836,
+      "fileID": 8855043,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1105290,
+      "fileID": 6040674,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 637808,
+      "fileID": 8309583,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 883029,
+      "fileID": 6418935,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 416089,
+      "fileID": 8601207,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 570431,
+      "fileID": 9155549,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 235577,
+      "fileID": 8163135,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 233071,
+      "fileID": 8697050,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1119394,
+      "fileID": 7317479,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 400933,
+      "fileID": 7256148,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 360438,
+      "fileID": 8330365,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 511319,
+      "fileID": 10158855,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 271740,
+      "fileID": 6751464,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 900364,
+      "fileID": 5653504,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 453925,
+      "fileID": 7308338,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 502372,
+      "fileID": 7304075,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 975812,
+      "fileID": 8094330,
       "required": true,
       "isLocked": false
     }
