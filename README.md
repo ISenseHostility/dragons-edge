@@ -6,7 +6,7 @@ A *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.
 |---|---|
 | **Minecraft** | 1.21.1 |
 | **Mod loader** | NeoForge 21.1.268 |
-| **Mods** | 209 |
+| **Mods** | 211 |
 | **Recommended RAM** | 8 GB |
 | **Pack version** | 1.0.0 |
 
@@ -76,7 +76,8 @@ Three optional chapters sit in their own group in the quest book and can be done
 | `overrides/shaderpacks/` | Bundled shader pack and its settings |
 | `overrides/options.txt` | Default game options |
 | `profileImage/` | Pack icon |
-| `branding/` | Icon at full size and the page it is rendered from |
+| `branding/` | Icon, banner, section headers and main menu art, with the pages they are rendered from |
+| `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
 | `CURSEFORGE.md` | Description for the CurseForge project page |
 
 Mod jars are not stored here. Worlds, logs, caches and other per-machine files are ignored via `.gitignore`.
