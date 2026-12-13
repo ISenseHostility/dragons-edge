@@ -1,0 +1,289 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft"
+	group: "0D578979369BB77C"
+	icon: { id: "minecraft:anvil" }
+	id: "63D413ED862156DD"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["04A1A82FA8813F15"]
+			icon: { id: "minecraft:iron_chestplate" }
+			id: "383CD2EE5C4352F2"
+			rewards: [
+				{
+					id: "5E413FEDD0A5B9B7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/obtain_armor"
+					criterion: ""
+					id: "16614CEB674D8ED4"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["383CD2EE5C4352F2"]
+			icon: { id: "magistuarmory:iron_roundshield" }
+			id: "64A9065985BD2E3F"
+			rewards: [
+				{
+					id: "61204B17FCD9BA7C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3549C064131B844A"
+					item: { count: 1, id: "magistuarmory:iron_roundshield" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64A9065985BD2E3F"]
+			icon: { id: "magistuarmory:chainmail_chestplate" }
+			id: "14E41C2968747B0D"
+			rewards: [
+				{
+					id: "7413FD03EB428FE0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0E50917FD9A65762"
+					item: { count: 1, id: "magistuarmory:chainmail_chestplate" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14E41C2968747B0D"]
+			icon: { id: "minecraft:diamond_chestplate" }
+			id: "6A9123062F0A3089"
+			optional: true
+			rewards: [
+				{
+					id: "6BAC996772963A98"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/shiny_gear"
+					criterion: ""
+					id: "46EA293D0DFC7C9B"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["383CD2EE5C4352F2"]
+			icon: { id: "minecraft:enchanting_table" }
+			id: "000A0B32FA2005DD"
+			rewards: [
+				{
+					id: "532151F7FF9313D0"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+					id: "1B6ED26357B08C8B"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000A0B32FA2005DD"]
+			icon: { id: "minecraft:anvil" }
+			id: "04E2076BEC87E85D"
+			rewards: [
+				{
+					id: "10188F40A0C8752F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "010F4E6601974139"
+					item: { count: 1, id: "minecraft:anvil" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04E2076BEC87E85D"]
+			icon: { id: "disenchanting_table:disenchanting_table" }
+			id: "63D4DA1191139715"
+			rewards: [
+				{
+					id: "513D0412DC452867"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "04CA2F680D4EEB1D"
+					item: { count: 1, id: "disenchanting_table:disenchanting_table" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["383CD2EE5C4352F2"]
+			icon: { id: "minecraft:emerald" }
+			id: "4627261010DE4515"
+			rewards: [
+				{
+					id: "0B4D3C73F593990D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1768F745ED4CAEB6"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:adventure/trade"
+					criterion: ""
+					id: "288D8BECF1E04CE5"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4627261010DE4515"]
+			icon: { id: "tradingpost:trading_post" }
+			id: "1858BE9BAA01F431"
+			rewards: [
+				{
+					id: "47344F398D8BF108"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "6A5C4F831292E0BD"
+					item: { count: 1, id: "tradingpost:trading_post" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4627261010DE4515"]
+			icon: { id: "minecraft:apple" }
+			id: "578888694DFFA8F6"
+			optional: true
+			rewards: [
+				{
+					id: "674F35C3A072B0D5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7EC27472EA97C57B"
+					observe_type: 5
+					timer: 20L
+					to_observe: "goblintraders:goblin_trader"
+					type: "observation"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["578888694DFFA8F6"]
+			icon: { id: "minecraft:netherrack" }
+			id: "59D1D7FC9005B201"
+			optional: true
+			rewards: [
+				{
+					id: "4F9C2D5292E10306"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "57DC9B3BCF683B2D"
+					observe_type: 5
+					timer: 20L
+					to_observe: "goblintraders:vein_goblin_trader"
+					type: "observation"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"14E41C2968747B0D"
+				"63D4DA1191139715"
+				"1858BE9BAA01F431"
+			]
+			icon: { id: "minecraft:anvil" }
+			id: "72B5703795BEF30E"
+			rewards: [
+				{
+					id: "41BD54AF29F790C9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7EA9EFF4DB3980EC"
+					item: { count: 16, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "360C8123E165DAD9"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+	]
+}
