@@ -230,6 +230,8 @@
 		"A tamed Gronckle can eat rock and cough up something better. Feed it blocks of raw iron, sandstone, dripstone and magma; it tells you how much of each it still needs."
 		""
 		"Once it has the full recipe it digests for a while, then produces Gronckle Iron."
+		""
+		"Keep what it makes. Magnum Torches, which stop monsters from spawning around a village, cannot be built without it."
 	]
 	quest.10B473145703A1A1.quest_subtitle: "Have a Gronckle make Gronckle Iron"
 	quest.10B473145703A1A1.title: "Gronckle Iron"
@@ -1003,6 +1005,8 @@
 	quest.4AF0E21FD1FDF043.title: "A Clean Slate"
 	quest.4CD5F3ED7199C558.quest_desc: [
 		"Guards deal with what turns up. A Diamond Magnum Torch stops monsters from spawning in the first place, for four chunks in every direction."
+		""
+		"The crown of the torch is forged from two pieces of Gronckle Iron, not gold. Have a tamed Gronckle make it, or look in the chests of Gronckle roosts and old ruins."
 		""
 		"Stand one in the middle of the village. It will not stop a raid, which arrives from outside."
 	]

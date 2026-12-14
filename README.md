@@ -6,7 +6,7 @@ A *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.
 |---|---|
 | **Minecraft** | 1.21.1 |
 | **Mod loader** | NeoForge 21.1.268 |
-| **Mods** | 210 |
+| **Mods** | 211 |
 | **Recommended RAM** | 8 GB |
 | **Pack version** | 1.1.0 |
 
@@ -34,6 +34,8 @@ There is no tech tree, no gear grind and no rush. Progress is measured by how fa
 **Atmosphere** — Dynamic Trees, Falling Leaves, Snow! Real Magic!, AmbientSounds, Sound Physics Remastered, Auroras, dynamic lights, Distant Horizons, Iris with Complementary Reimagined + Euphoria Patches.
 
 **Performance and quality of life** — Lithium, Jade (with Jade Addons), Inventory Essentials, Crafting Tweaks, TrashSlot, Polymorph, Trade Cycling, Configured, Simple Voice Chat, Sodium, ModernFix, FerriteCore, ImmediatelyFast, Entity Culling, JEI, AppleSkin, Clumps, Ore Excavation, Corpse, Mouse Tweaks.
+
+**Glue** — a small datapack (loaded by Open Loader) ties the mods together. Catfish, piranha and perch each exist once, as the Aquaculture fish, with a one-step crafting conversion for strays; Supplementaries rope converts to Farmer's Delight rope and both work in a safety net. Duplicate wildlife is switched off so each animal comes from one mod. Towers, sky villages, shipwrecks, buried treasure, pillager outposts and the treasure rooms of When Dungeons Arise can hold roost maps, paintballs, saddles and Gronckle Iron. Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle or raiding a roost.
 
 The full list is in [`modlist.html`](modlist.html).
 
@@ -81,6 +83,7 @@ A CurseForge pack can set the memory amount but not other Java arguments, so the
 | `modlist.html` | Human-readable mod list |
 | `overrides/config/` | Mod configuration |
 | `overrides/config/ftbquests/quests/` | Quest chapters and their text |
+| `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, unified duplicates and extra structure loot |
 | `overrides/shaderpacks/` | Bundled shader pack and its settings |
 | `overrides/options.txt` | Default game options |
 | `profileImage/` | Pack icon |

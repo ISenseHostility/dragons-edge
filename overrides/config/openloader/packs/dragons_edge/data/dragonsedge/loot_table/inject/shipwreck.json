@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bookofdragons:barrens_roost_map",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bookofdragons:cave_roost_map",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bookofdragons:cliff_roost_map",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bookofdragons:glade_roost_map",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bookofdragons:wetland_roost_map",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bookofdragons:gronckle_iron",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:saddle",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 30
+        }
+      ]
+    }
+  ],
+  "random_sequence": "dragonsedge:inject/shipwreck"
+}
