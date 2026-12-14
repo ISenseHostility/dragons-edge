@@ -1,0 +1,10 @@
+{
+	id: "2FBAD03F83D2F947"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "6DEF25F7A2A0FE92", item: { count: 1, id: "magistuarmory:wood_roundshield" }, type: "item" }
+		{ id: "65E187B896F41453", item: { count: 1, id: "minecraft:bow" }, type: "item" }
+		{ id: "4B31DC30F0BFA54F", item: { count: 1, id: "minecraft:leather_chestplate" }, type: "item" }
+	]
+}
