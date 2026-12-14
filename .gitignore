@@ -23,5 +23,10 @@ overrides/patchouli_data.json
 overrides/shaderpacks/*/
 overrides/shaderpacks/*.zip
 
+# Per-player data written on first launch (the Sounds mod puts the player's own
+# name in chat.json; Euphoria Patcher keeps timestamps in .data.json)
+overrides/config/sounds/chat.json
+overrides/config/euphoria_patcher/.data.json
+
 # Server pack build output
 build/

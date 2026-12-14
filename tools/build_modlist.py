@@ -9,14 +9,26 @@ entry in manifest.json. Run this after adding, removing or describing a mod:
 
 It stops with a list of what to fix if manifest.json and tools/modlist.json
 disagree. Mods listed in server/client-only-mods.json are marked client only.
+
+It also checks the settings that name files or the pack version, which go
+stale without any error in the game:
+  - the resource packs switched on in overrides/options.txt
+  - the default shader in overrides/config/iris.properties, and its settings
+    file in overrides/shaderpacks/
+  - the version shown on the main menu
 """
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "MODS.md"
+OPTIONS = ROOT / "overrides" / "options.txt"
+IRIS = ROOT / "overrides" / "config" / "iris.properties"
+SHADERPACKS = ROOT / "overrides" / "shaderpacks"
+MENU = ROOT / "overrides" / "config" / "fancymenu" / "customization" / "dragons_edge_title_screen.txt"
 BADGE = "https://img.shields.io/badge/{label}-{value}-f3b867?style=for-the-badge&amp;labelColor=0c1b33"
 
 
@@ -54,9 +66,57 @@ def load():
     for pid in sorted(in_manifest - seen):
         problems.append(f"in manifest.json but not in tools/modlist.json: project {pid} "
                         f"(https://www.curseforge.com/projects/{pid})")
+    problems += check_files(manifest, data)
     if problems:
-        sys.exit("tools/modlist.json needs updating:\n  " + "\n  ".join(problems))
+        sys.exit("Fix these, then run the script again:\n  " + "\n  ".join(problems))
     return manifest, data, client_only
+
+
+def check_files(manifest, data):
+    """Settings that name a file or the pack version, checked against the manifest."""
+    problems = []
+    file_ids = {f["projectID"]: f["fileID"] for f in manifest["files"]}
+    named = [m for m in data["mods"] if "file" in m]
+    for m in named:
+        current = file_ids.get(m["projectID"])
+        if current is not None and current != m["file"]["id"]:
+            problems.append(f"{m['name']} is now file {current} in manifest.json, but tools/modlist.json records "
+                            f"file {m['file']['id']} ({m['file']['name']}). Put the new file's id and name in "
+                            f"tools/modlist.json; this check then says what else to rename.")
+
+    # Resource packs are switched on by exact file name.
+    line = next((l for l in OPTIONS.read_text(encoding="utf-8").splitlines() if l.startswith("resourcePacks:")), "[]")
+    enabled = {p[5:] for p in json.loads(line.split(":", 1)[1]) if p.startswith("file/")}
+    packs = {m["file"]["name"]: m for m in named if m["file"]["use"] == "resource pack"}
+    for name in sorted(enabled - packs.keys()):
+        problems.append(f'overrides/options.txt switches on "file/{name}", which is not the file of any resource pack '
+                        f"in tools/modlist.json")
+    for name in sorted(packs.keys() - enabled):
+        problems.append(f'{packs[name]["name"]} is off: add "file/{name}" to resourcePacks in overrides/options.txt')
+
+    # Euphoria Patcher names the patched shader after both files' versions.
+    shader = next((m for m in named if m["file"]["use"] == "shader"), None)
+    patch = next((m for m in named if m["file"]["use"] == "shader patch"), None)
+    if shader:
+        expected = shader["file"]["name"].removesuffix(".zip")
+        if patch:
+            v = re.match(r"EuphoriaPatcher-([0-9.]+)-", patch["file"]["name"])
+            expected += f" + EuphoriaPatches_{v.group(1)}" if v else ""
+        props = IRIS.read_text(encoding="utf-8")
+        current = re.search(r"^shaderPack=(.*?)\r?$", props, re.M)
+        current = current.group(1) if current else ""
+        if current != expected:
+            problems.append(f"overrides/config/iris.properties sets shaderPack={current}, but the shader files make it "
+                            f"{expected}. Change it, and rename overrides/shaderpacks/{current}.txt to match.")
+        elif not (SHADERPACKS / f"{expected}.txt").exists():
+            problems.append(f"no shader settings file overrides/shaderpacks/{expected}.txt")
+
+    # The main menu shows the pack version.
+    shown = re.search(r"Dragon's Edge (\d[^%\s]*)", MENU.read_text(encoding="utf-8"))
+    if not shown or shown.group(1) != manifest["version"]:
+        problems.append(f"the main menu shows {shown.group(1) if shown else 'no version'}, but the pack is "
+                        f"{manifest['version']}: change the text in {MENU.relative_to(ROOT)}")
+    return problems
 
 
 def render(manifest, data, client_only):

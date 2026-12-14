@@ -12,10 +12,10 @@ darknessEffectScale:1.0
 glintSpeed:0.5
 glintStrength:0.75
 prioritizeChunkUpdates:0
-fullscreen:true
+fullscreen:false
 gamma:1.0
 graphicsMode:1
-guiScale:3
+guiScale:0
 maxFps:200
 mipmapLevels:4
 narrator:0
@@ -23,7 +23,7 @@ particles:0
 reducedDebugInfo:false
 renderClouds:"false"
 renderDistance:12
-simulationDistance:12
+simulationDistance:8
 screenEffectScale:1.0
 soundDevice:""
 autoJump:false
@@ -240,7 +240,7 @@ key_key.mute_microphone:key.keyboard.comma
 key_key.disable_voice_chat:key.keyboard.n
 key_key.hide_icons:key.keyboard.unknown
 soundCategory_master:0.3
-soundCategory_music:0.0
+soundCategory_music:0.5
 soundCategory_record:1.0
 soundCategory_weather:0.3
 soundCategory_block:1.0
