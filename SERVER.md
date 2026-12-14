@@ -1,17 +1,47 @@
-# Running a Dragon's Edge server
+<p align="center">
+  <img src="branding/banner-server.png" alt="Dragon's Edge server guide" width="100%">
+</p>
 
-The pack is built for small groups: Simple Voice Chat, FTB Teams, Open Parties and Claims and MineColonies all work across players. This page covers building the server pack, starting a server, and how teams, claims and colonies fit together.
+<p align="center">
+  <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
+  <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
+  <a href="https://adoptium.net"><img src="https://img.shields.io/badge/Java-21-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Java 21"></a>
+  <img src="https://img.shields.io/badge/Memory-8_GB-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="8 GB of memory">
+</p>
 
-## Requirements
+<p align="center">
+  Dragon's Edge is built for small groups: voice chat, shared quests, land claims and colonies all work across players.<br>
+  This page covers building the server pack, starting a server, and how teams, claims and colonies fit together.
+</p>
 
-| | |
+<p align="center">
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><b>Download</b></a> ·
+  <a href="README.md">README</a> ·
+  <a href="MODS.md">Mod list</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="#setup">Setting up</a> · <a href="#distant-horizons">Distant Horizons</a> · <a href="#teams">Teams, claims &amp; colonies</a> · <a href="#client-only">Client-only mods</a>
+</p>
+
+<br>
+
+<a name="setup"></a>
+<img src="branding/server/setup.png" alt="Setting up" width="100%">
+
+### Requirements
+
+| Requirement | |
 |---|---|
 | **Java** | 21 |
 | **NeoForge** | 21.1.268 |
 | **Memory** | 8 GB for the server for a small group; more for larger ones |
 | **Ports** | TCP 25565 (game), UDP 24454 (Simple Voice Chat) |
 
-## Building the server pack
+### Building the server pack
 
 Mod jars are not stored in this repository, so the server pack is assembled by a script. It takes the mod list, leaves out the client-only mods listed in [`server/client-only-mods.json`](server/client-only-mods.json), and adds the pack's configuration and the server defaults from `server/overrides/`.
 
@@ -29,7 +59,7 @@ python3 server/build_server_pack.py --download
 
 Either way the result is `build/DragonsEdge-Server-<version>.zip`.
 
-## Starting the server
+### Starting the server
 
 1. Unzip the server pack into an empty folder.
 2. Download the NeoForge 21.1.268 installer from [neoforged.net](https://neoforged.net) into that folder and install the server files:
@@ -54,7 +84,10 @@ Memory is set in `user_jvm_args.txt` (8 GB by default).
 | `simulation-distance` | `6` | Keeps tick cost down. |
 | `spawn-protection` | `0` | Players wash ashore at spawn and need to build there. |
 
-## Distant Horizons
+<p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
+
+<a name="distant-horizons"></a>
+<img src="branding/server/dh.png" alt="Distant Horizons" width="100%">
 
 **The server runs Distant Horizons and generates distant terrain for its players.** Without it, a player on a server only sees distant terrain for places someone has already walked, and a pack about flying loses its views.
 
@@ -71,17 +104,25 @@ Distant generation is the heaviest thing the server does besides the game itself
 
 Distant terrain is stored in the world folder next to the region files and grows as players explore. It is not saved as real chunks, so it does not bloat the world itself.
 
-To tune it:
+### Tuning it
 
-- **A strong server** (8 or more cores): raise `numberOfThreads` to 4 and `threadRunTimeRatio` to `0.75`.
-- **A weak or shared server**: set `generatorPlan = "DISABLED"`. Players still receive distant terrain for areas that have been visited, and nothing is generated ahead of them.
-- **No Distant Horizons at all**: delete the Distant Horizons, Turbo for Distant Horizons and MapHorizons jars from `mods`. Clients keep working and build distant terrain only from chunks they load themselves.
+| Your server | What to change |
+|---|---|
+| **Strong** (8 or more cores) | Raise `numberOfThreads` to 4 and `threadRunTimeRatio` to `0.75`. |
+| **Weak or shared** | Set `generatorPlan = "DISABLED"`. Players still receive distant terrain for areas that have been visited, and nothing is generated ahead of them. |
+| **No Distant Horizons at all** | Delete the Distant Horizons, Turbo for Distant Horizons and MapHorizons jars from `mods`. Clients keep working and build distant terrain only from chunks they load themselves. |
 
 Distant Horizons logs a suggestion to use ZGC. On a server with 12 GB or more, add `-XX:+UseZGC -XX:+ZGenerational` to `user_jvm_args.txt`; below that, keep the default collector.
 
-## Teams, claims and colonies
+<p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
+
+<a name="teams"></a>
+<img src="branding/server/teams.png" alt="Teams, claims and colonies" width="100%">
 
 Three mods have their own idea of a group. The pack is set up so that one group covers all three.
+
+> [!TIP]
+> **The short version:** make one FTB Teams party for your whole group before anyone starts questing. Let one member found the colony, and make every member who builds an Officer in its town hall.
 
 ### One party for quests and claims
 
@@ -104,17 +145,33 @@ MineColonies workers break and place blocks in the name of the colony's owner. R
 - Inside a claim owned by the colony owner, or by a party the owner is in, workers are treated like the owner and can work.
 - Inside a claim owned by someone outside that party, a worker is treated as a stranger and is blocked.
 
-So keep other parties' claims out of your colony's border, and found colonies at least a few hundred blocks apart. This was checked by reading the code, not by playing it on a live server: if workers stall near a claim edge, that is the first thing to look at.
+So keep other parties' claims out of your colony's border, and found colonies at least a few hundred blocks apart.
+
+> [!NOTE]
+> This was checked by reading the code, not by playing it on a live server. If workers stall near a claim edge, that is the first thing to look at.
 
 ### Smaller points
 
-- **Lootr** gives every player their own loot in each structure chest, so nobody arrives to an empty tower.
-- **Waystones** are shared: any player can activate and use a waystone that someone else placed. Only the player who placed it can rename or remove it.
-- **Corpse** keeps a dead player's items in a corpse that anyone can open, so a friend can bring your things back. On a server where that is a problem, set `only_owner = true` in `config/corpse-server.toml`.
-- **Voice chat** is proximity-based. Players without a working microphone can still hear others.
+| Mod | On a server |
+|---|---|
+| **Lootr** | Every player gets their own loot in each structure chest, so nobody arrives to an empty tower. |
+| **Waystones** | Shared: any player can activate and use a waystone that someone else placed. Only the player who placed it can rename or remove it. |
+| **Corpse** | A dead player's items stay in a corpse that anyone can open, so a friend can bring your things back. Where that is a problem, set `only_owner = true` in `config/corpse-server.toml`. |
+| **Simple Voice Chat** | Proximity-based. Players without a working microphone can still hear others. |
 
-## Mods left out of the server pack
+<p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
-46 of the pack's mods are not on the server. All are client-only: rendering and shaders (Sodium, Iris, Entity Culling, ImmediatelyFast and the entity texture mods), interface (FancyMenu, tooltips, Controlling, Catalogue, Configured), sound, and player animation mods. The full list with a reason for each is in [`server/client-only-mods.json`](server/client-only-mods.json).
+<a name="client-only"></a>
+<img src="branding/server/left.png" alt="Client-only mods" width="100%">
+
+46 of the pack's mods are not on the server. All are client-only: rendering and shaders (Sodium, Iris, Entity Culling, ImmediatelyFast and the entity texture mods), interface (FancyMenu, tooltips, Controlling, Catalogue, Configured), sound, and player animation mods. Shader packs and resource packs stay on the client too.
+
+They are marked <sub><b>client only</b></sub> in the [mod list](MODS.md). The list the build script reads, with a reason for each mod, is [`server/client-only-mods.json`](server/client-only-mods.json).
 
 Some mods that are mostly visual stay on the server because they have a server half: Distant Horizons, Xaero's Minimap and World Map, What Are They Up To, JEI and Jade.
+
+<p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
+
+<br>
+
+<sub><em>How to Train Your Dragon</em> is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.</sub>
