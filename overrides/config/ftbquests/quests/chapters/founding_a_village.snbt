@@ -47,8 +47,9 @@
 					xp: 80
 				}
 				{
+					count: 2
 					id: "52C6173757ED22D0"
-					item: { count: 2, id: "minecolonies:scroll_tp" }
+					item: { count: 1, id: "minecolonies:scroll_tp" }
 					type: "item"
 				}
 			]
@@ -488,8 +489,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "629E2663C1117E2F"
-					item: { count: 2, id: "minecraft:white_bed" }
+					item: { count: 1, id: "minecraft:white_bed" }
 					type: "item"
 				}
 			]
@@ -579,8 +581,9 @@
 					xp: 120
 				}
 				{
+					count: 2
 					id: "31858582A8778C53"
-					item: { count: 2, id: "minecraft:fishing_rod" }
+					item: { count: 1, id: "minecraft:fishing_rod" }
 					type: "item"
 				}
 			]
@@ -811,8 +814,9 @@
 					xp: 100
 				}
 				{
+					count: 2
 					id: "43EE986B3AA83F8C"
-					item: { count: 2, id: "minecraft:stone_axe" }
+					item: { count: 1, id: "minecraft:stone_axe" }
 					type: "item"
 				}
 			]
@@ -838,8 +842,9 @@
 					xp: 100
 				}
 				{
+					count: 2
 					id: "5021049B8830FCC6"
-					item: { count: 2, id: "minecraft:stone_pickaxe" }
+					item: { count: 1, id: "minecraft:stone_pickaxe" }
 					type: "item"
 				}
 				{
@@ -938,8 +943,9 @@
 					xp: 150
 				}
 				{
+					count: 2
 					id: "71D0E5DEF6CC94E5"
-					item: { count: 2, id: "minecolonies:scroll_highlight" }
+					item: { count: 1, id: "minecolonies:scroll_highlight" }
 					type: "item"
 				}
 			]

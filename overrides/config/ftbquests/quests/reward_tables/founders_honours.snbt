@@ -4,8 +4,8 @@
 	order_index: 16
 	rewards: [
 		{ id: "471F21E1E9412995", item: { count: 1, id: "minecolonies:chiefsword" }, type: "item" }
-		{ id: "4D0BD35292CADF50", item: { count: 4, id: "minecolonies:ancienttome" }, type: "item" }
+		{ count: 4, id: "4D0BD35292CADF50", item: { count: 1, id: "minecolonies:ancienttome" }, type: "item" }
 		{ id: "4C11C84643EC1F85", item: { count: 6, id: "minecraft:diamond" }, type: "item" }
-		{ id: "14B4017BD67C8720", item: { count: 8, id: "minecolonies:scroll_tp" }, type: "item" }
+		{ count: 8, id: "14B4017BD67C8720", item: { count: 1, id: "minecolonies:scroll_tp" }, type: "item" }
 	]
 }
