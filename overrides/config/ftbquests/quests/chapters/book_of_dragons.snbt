@@ -46,6 +46,11 @@
 					type: "xp"
 					xp: 50
 				}
+				{
+					id: "7489054C6E03BB80"
+					item: { count: 1, id: "minecraft:writable_book" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -69,6 +74,11 @@
 					type: "xp"
 					xp: 30
 				}
+				{
+					id: "3903A3951D8E4CC0"
+					item: { count: 6, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -90,6 +100,16 @@
 					id: "5B3D9759CA61BC65"
 					type: "xp"
 					xp: 10
+				}
+				{
+					id: "2E32D27FEFD8912F"
+					item: { count: 6, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					id: "46B14020A5DF526C"
+					item: { count: 2, id: "minecraft:string" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -114,6 +134,11 @@
 					type: "xp"
 					xp: 10
 				}
+				{
+					id: "4E86D658879D748D"
+					item: { count: 1, id: "minecraft:lantern" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -133,6 +158,11 @@
 					id: "5239682295857EA3"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "637717D52E9BD35D"
+					item: { count: 1, id: "minecraft:spyglass" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -273,6 +303,11 @@
 					type: "xp"
 					xp: 10
 				}
+				{
+					id: "1E5CDC6B528C30E6"
+					item: { components: { "minecraft:potion_contents": { potion: "minecraft:fire_resistance" } }, count: 1, id: "minecraft:potion" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -294,9 +329,9 @@
 					xp: 60
 				}
 				{
-					id: "70A2F671AB92C103"
-					item: { count: 1, id: "minecraft:spyglass" }
-					type: "item"
+					id: "12D6C9C8699B3602"
+					table_id: 3165016342019007464L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -323,6 +358,11 @@
 					type: "xp"
 					xp: 150
 				}
+				{
+					id: "4AFBC7AE559D7E88"
+					item: { count: 6, id: "minecraft:tropical_fish" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -345,6 +385,11 @@
 					id: "1C0B747839C294FD"
 					type: "xp"
 					xp: 150
+				}
+				{
+					id: "3FA979D45DBBDF0C"
+					item: { count: 3, id: "minecraft:gold_ore" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -372,6 +417,11 @@
 				{
 					id: "1EA73A7D8EAC4017"
 					item: { count: 4, id: "minecraft:ink_sac" }
+					type: "item"
+				}
+				{
+					id: "5D2B26A6BC8C761B"
+					item: { count: 2, id: "minecraft:glow_ink_sac" }
 					type: "item"
 				}
 			]
@@ -432,6 +482,11 @@
 					type: "xp"
 					xp: 10
 				}
+				{
+					id: "5E40798EE83BDBAC"
+					item: { count: 8, id: "minecraft:gold_nugget" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -451,6 +506,11 @@
 					id: "1819A8545D6320ED"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "57BE049B02448505"
+					item: { count: 4, id: "minecraft:amethyst_shard" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -474,6 +534,11 @@
 					id: "6AAB4BA582F690C2"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "7EEE21D022FD8D5A"
+					item: { components: { "minecraft:potion_contents": { potion: "minecraft:slow_falling" } }, count: 1, id: "minecraft:potion" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -506,6 +571,11 @@
 					id: "4A6D229FA5DF7EB2"
 					item: { count: 10, id: "minecraft:emerald" }
 					type: "item"
+				}
+				{
+					id: "783AF75EDAE9EA07"
+					table_id: 2788183171831966582L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -557,6 +627,11 @@
 					type: "xp"
 					xp: 80
 				}
+				{
+					id: "68F68EE1028D60BF"
+					item: { count: 2, id: "minecraft:lead" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -580,6 +655,11 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "46BE308942178A61"
+					item: { count: 8, id: "minecraft:hay_block" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -600,6 +680,11 @@
 					id: "490953CEE20DD665"
 					type: "xp"
 					xp: 200
+				}
+				{
+					id: "160E7930903ECDA1"
+					item: { count: 16, id: "minecraft:cooked_salmon" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -624,6 +709,11 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "234F096E8855A9DC"
+					item: { count: 2, id: "minecraft:slime_ball" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -646,6 +736,16 @@
 					type: "xp"
 					xp: 80
 				}
+				{
+					id: "75EFB53CC0E0ACFC"
+					item: { count: 4, id: "minecraft:magma_block" }
+					type: "item"
+				}
+				{
+					id: "27DFB9CEB666C03F"
+					item: { count: 4, id: "minecraft:pointed_dripstone" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -666,6 +766,11 @@
 					id: "678992DABB1CAC76"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "2A64EA590165D684"
+					item: { count: 6, id: "minecraft:leather" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -689,6 +794,11 @@
 					type: "xp"
 					xp: 10
 				}
+				{
+					id: "295FD32C60725050"
+					item: { count: 8, id: "minecraft:feather" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -708,6 +818,11 @@
 					id: "0BB1AD14C3A4BB36"
 					type: "xp"
 					xp: 150
+				}
+				{
+					id: "5DFD47B493B2140E"
+					table_id: 7854071886665214688L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -734,6 +849,11 @@
 					type: "xp"
 					xp: 50
 				}
+				{
+					id: "1FE5B536A6AC8BEC"
+					item: { count: 4, id: "minecraft:fire_charge" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -757,6 +877,11 @@
 					type: "xp"
 					xp: 50
 				}
+				{
+					id: "11AE7BD5CD62003B"
+					item: { count: 3, id: "minecraft:phantom_membrane" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -778,6 +903,11 @@
 					id: "0B2A58E599687CF8"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "2E2748212E4923EA"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -837,6 +967,11 @@
 					id: "643ECF856D2F92AD"
 					item: { count: 16, id: "minecraft:emerald" }
 					type: "item"
+				}
+				{
+					id: "5AEDB7F430D24273"
+					table_id: 4283457607219598547L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"

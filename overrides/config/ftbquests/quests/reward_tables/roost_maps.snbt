@@ -1,0 +1,12 @@
+{
+	id: "6CFF44C4AD0FEAE0"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{ id: "7FA1BB84F7F9F5BF", item: { count: 1, id: "bookofdragons:cliff_roost_map" }, type: "item" }
+		{ id: "7D5975FACE87AB6D", item: { count: 1, id: "bookofdragons:cave_roost_map" }, type: "item" }
+		{ id: "4748908C9ACE001C", item: { count: 1, id: "bookofdragons:glade_roost_map" }, type: "item" }
+		{ id: "20B24F22CE3989F9", item: { count: 1, id: "bookofdragons:wetland_roost_map" }, type: "item" }
+		{ id: "4C3E2BF5063EEE13", item: { count: 1, id: "bookofdragons:barrens_roost_map" }, type: "item" }
+	]
+}

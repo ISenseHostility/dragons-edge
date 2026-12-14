@@ -1,0 +1,11 @@
+{
+	id: "2BEC6598165963E8"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ id: "7FCA3FE69574725F", item: { count: 8, id: "minecraft:chicken" }, type: "item" }
+		{ id: "60176D0E65D30ABE", item: { count: 8, id: "minecraft:mutton" }, type: "item" }
+		{ id: "2695E5CFEA2736DC", item: { count: 8, id: "minecraft:cod" }, type: "item" }
+		{ id: "7647E60A9D4EA394", item: { count: 8, id: "minecraft:salmon" }, type: "item" }
+	]
+}
