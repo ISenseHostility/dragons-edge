@@ -1,0 +1,11 @@
+{
+	id: "372BF2809B85A888"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{ id: "60E064669D6EC9FC", item: { count: 1, id: "farmersdelight:roast_chicken_block" }, type: "item" }
+		{ id: "19A552160117348F", item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }, type: "item" }
+		{ id: "61E20046B57152A6", item: { count: 1, id: "farmersdelight:shepherds_pie_block" }, type: "item" }
+		{ id: "4C19BB39279F25F5", item: { count: 1, id: "farmersdelight:stuffed_pumpkin_block" }, type: "item" }
+	]
+}

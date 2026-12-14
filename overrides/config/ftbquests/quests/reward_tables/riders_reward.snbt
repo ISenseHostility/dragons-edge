@@ -1,0 +1,10 @@
+{
+	id: "3B71E5FFC0C4D4D3"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ id: "5B4CF2F0737C6AFE", item: { count: 1, id: "minecraft:saddle" }, type: "item" }
+		{ id: "231C6BF53AB5D167", item: { count: 1, id: "bookofdragons:strike_roost_map" }, type: "item" }
+		{ id: "2775686A58DCC06A", item: { count: 3, id: "minecraft:golden_apple" }, type: "item" }
+	]
+}

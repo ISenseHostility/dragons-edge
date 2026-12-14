@@ -1,0 +1,11 @@
+{
+	id: "17B5358B929463A5"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{ id: "5C388EC293FBFEC3", item: { count: 1, id: "naturalist:capture_net" }, type: "item" }
+		{ id: "2FADD6E974D32C6F", item: { count: 1, id: "crittersandcompanions:grappling_hook" }, type: "item" }
+		{ id: "266F086EA5272F45", item: { count: 1, id: "crittersandcompanions:silk_lead" }, type: "item" }
+		{ id: "2D4F6D25790A5302", item: { count: 4, id: "minecraft:name_tag" }, type: "item" }
+	]
+}

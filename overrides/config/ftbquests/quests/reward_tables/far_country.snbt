@@ -1,0 +1,12 @@
+{
+	id: "2EEF4E61F869F15F"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ id: "42EB0E218EDEAB18", item: { count: 8, id: "minecraft:bamboo" }, type: "item" }
+		{ id: "6CFC721960E27573", item: { count: 8, id: "minecraft:cocoa_beans" }, type: "item" }
+		{ id: "72C4E92A2462D4A3", item: { count: 6, id: "minecraft:cactus" }, type: "item" }
+		{ id: "33E131B45423D570", item: { count: 8, id: "minecraft:glow_berries" }, type: "item" }
+		{ id: "77212938C782BC89", item: { count: 6, id: "minecraft:sea_pickle" }, type: "item" }
+	]
+}

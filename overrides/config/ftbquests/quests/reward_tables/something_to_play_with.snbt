@@ -1,0 +1,11 @@
+{
+	id: "26B19DD285C42B76"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ id: "3A4DFC3EF02BDC17", item: { count: 1, id: "bookofdragons:ball_plush" }, type: "item" }
+		{ id: "27A1BD744922573F", item: { count: 1, id: "bookofdragons:fish_plush" }, type: "item" }
+		{ id: "618D7DBED93D6AAC", item: { count: 1, id: "bookofdragons:steak_plush" }, type: "item" }
+		{ id: "17770DE86C11083F", item: { count: 1, id: "bookofdragons:sheep_plush" }, type: "item" }
+	]
+}

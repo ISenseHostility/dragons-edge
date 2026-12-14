@@ -1,0 +1,11 @@
+{
+	id: "29A38BC65BD3A140"
+	loot_size: 1
+	order_index: 29
+	rewards: [
+		{ id: "4FBD024AC3F09721", item: { count: 1, id: "betterarcheology:diamond_brush" }, type: "item" }
+		{ id: "1443442462E9D91F", item: { count: 1, id: "betterarcheology:growth_totem" }, type: "item" }
+		{ id: "4416F8766ABEF3E0", item: { count: 1, id: "betterarcheology:radiance_totem" }, type: "item" }
+		{ id: "33B62FB0CCC78930", item: { count: 1, id: "betterarcheology:torrent_totem" }, type: "item" }
+	]
+}

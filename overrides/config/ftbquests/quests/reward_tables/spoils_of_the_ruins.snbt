@@ -1,0 +1,11 @@
+{
+	id: "4EA9C8A07AA3AD41"
+	loot_size: 1
+	order_index: 30
+	rewards: [
+		{ id: "75443F360073D385", item: { count: 3, id: "minecraft:diamond" }, type: "item" }
+		{ id: "18754C75A108D379", item: { count: 3, id: "minecraft:golden_apple" }, type: "item" }
+		{ id: "2F1B81532CDCBE32", item: { count: 16, id: "minecraft:experience_bottle" }, type: "item" }
+		{ id: "2BA0675BA1F7A673", item: { count: 6, id: "minecraft:ender_pearl" }, type: "item" }
+	]
+}

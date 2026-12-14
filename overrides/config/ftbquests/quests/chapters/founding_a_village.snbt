@@ -19,6 +19,11 @@
 					type: "xp"
 					xp: 50
 				}
+				{
+					id: "370D6C3FC4CFBB8A"
+					item: { count: 64, id: "minecraft:oak_planks" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -40,6 +45,12 @@
 					id: "559B0F52C112D91A"
 					type: "xp"
 					xp: 80
+				}
+				{
+					count: 2
+					id: "52C6173757ED22D0"
+					item: { count: 1, id: "minecolonies:scroll_tp" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -64,6 +75,11 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "4DD1ACBACD2EE163"
+					item: { count: 1, id: "minecolonies:build_goggles" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -87,6 +103,11 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "791F71E434F4F040"
+					item: { count: 8, id: "minecraft:paper" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -107,6 +128,21 @@
 					id: "5C93CA0BAB35619C"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "61C2C66F9BE1092E"
+					item: { count: 1, id: "minecraft:golden_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "584BD38186EE6241"
+					item: { count: 1, id: "minecraft:golden_shovel" }
+					type: "item"
+				}
+				{
+					id: "119B2D0450B51605"
+					item: { count: 1, id: "minecraft:golden_axe" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -159,6 +195,11 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "62B53161C4EF7978"
+					item: { count: 4, id: "minecolonies:blockminecoloniesrack" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -179,6 +220,11 @@
 					id: "2C573AF4F78EB459"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "4799FB848343B946"
+					item: { count: 16, id: "minecraft:glass" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -202,6 +248,11 @@
 					id: "7698D5F187A61CDC"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "54EE3467AF517DF1"
+					item: { count: 16, id: "minecraft:oak_log" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -234,6 +285,11 @@
 					item: { count: 64, id: "minecraft:cobblestone" }
 					type: "item"
 				}
+				{
+					id: "75F2A614A36B1E87"
+					table_id: 3621807627289736038L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -259,6 +315,11 @@
 					type: "xp"
 					xp: 200
 				}
+				{
+					id: "5C5A42EFAAAA1310"
+					item: { count: 1, id: "minecolonies:assistanthammer_iron" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -281,6 +342,11 @@
 					id: "7A59CF7D05203D09"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "7AB07B25E3DD7FFA"
+					item: { count: 16, id: "minecraft:coal" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -336,6 +402,11 @@
 					item: { count: 16, id: "minecraft:bread" }
 					type: "item"
 				}
+				{
+					id: "45B20D9DAB20DD48"
+					item: { count: 4, id: "brewinandchewin:tankard" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -359,6 +430,11 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "5149D9905FE0A658"
+					item: { count: 1, id: "minecolonies:scroll_buff" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -380,6 +456,11 @@
 					id: "51EEAFD1423AF15F"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "7C75B2090826C069"
+					item: { count: 6, id: "minecraft:lily_of_the_valley" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -405,6 +486,12 @@
 				{
 					id: "46D539A873FB1956"
 					item: { count: 32, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					count: 2
+					id: "629E2663C1117E2F"
+					item: { count: 1, id: "minecraft:white_bed" }
 					type: "item"
 				}
 			]
@@ -434,6 +521,11 @@
 					item: { count: 8, id: "minecraft:iron_ingot" }
 					type: "item"
 				}
+				{
+					id: "6CE7ED322E747C1F"
+					item: { count: 1, id: "minecolonies:banner_rally_guards" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -461,6 +553,11 @@
 					item: { count: 16, id: "minecraft:bone_meal" }
 					type: "item"
 				}
+				{
+					id: "4E52E876E9E4B2DD"
+					item: { count: 16, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -483,6 +580,12 @@
 					type: "xp"
 					xp: 120
 				}
+				{
+					count: 2
+					id: "31858582A8778C53"
+					item: { count: 1, id: "minecraft:fishing_rod" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -504,6 +607,11 @@
 					id: "7B212B09D7F253AA"
 					type: "xp"
 					xp: 200
+				}
+				{
+					id: "3ADE05342B8D6F81"
+					table_id: 6339396221102492028L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -530,6 +638,11 @@
 					type: "xp"
 					xp: 120
 				}
+				{
+					id: "56F0254F5640230E"
+					item: { count: 32, id: "minecraft:wheat" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -553,6 +666,16 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "6C8EFA3212C32F37"
+					item: { count: 8, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					id: "419EB31274EEAFD8"
+					item: { count: 4, id: "minecraft:cactus" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -574,6 +697,16 @@
 					id: "17A23DD76B6A2CC8"
 					type: "xp"
 					xp: 300
+				}
+				{
+					id: "73ADB49892BB2BFD"
+					item: { count: 4, id: "minecraft:lead" }
+					type: "item"
+				}
+				{
+					id: "121663E1560B0CB9"
+					item: { count: 32, id: "minecraft:wheat" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -598,6 +731,11 @@
 					type: "xp"
 					xp: 100
 				}
+				{
+					id: "5B08A8B630665BC3"
+					item: { count: 16, id: "minecolonies:compost" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -620,6 +758,11 @@
 					id: "5BA27B5219B017A8"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "7A71FED2169179E2"
+					item: { count: 6, id: "minecraft:flower_pot" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -644,6 +787,11 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "3E87ABC0A0D96ADE"
+					item: { count: 6, id: "minecraft:honeycomb" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -664,6 +812,12 @@
 					id: "111EB031C544C76D"
 					type: "xp"
 					xp: 100
+				}
+				{
+					count: 2
+					id: "43EE986B3AA83F8C"
+					item: { count: 1, id: "minecraft:stone_axe" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -686,6 +840,17 @@
 					id: "315557C82708B6D4"
 					type: "xp"
 					xp: 100
+				}
+				{
+					count: 2
+					id: "5021049B8830FCC6"
+					item: { count: 1, id: "minecraft:stone_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "797BCF17B942004E"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -714,6 +879,16 @@
 					item: { count: 8, id: "minecraft:chest" }
 					type: "item"
 				}
+				{
+					id: "17A51C73E8BE44F2"
+					item: { count: 8, id: "minecolonies:blockminecoloniesrack" }
+					type: "item"
+				}
+				{
+					id: "34D36DF6A38873B0"
+					table_id: 7624867502290611757L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -739,6 +914,11 @@
 					type: "xp"
 					xp: 80
 				}
+				{
+					id: "4F54EF29FDE62703"
+					item: { count: 2, id: "minecolonies:blockstash" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -761,6 +941,12 @@
 					id: "535D8799BE66BB87"
 					type: "xp"
 					xp: 150
+				}
+				{
+					count: 2
+					id: "71D0E5DEF6CC94E5"
+					item: { count: 1, id: "minecolonies:scroll_highlight" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -785,6 +971,11 @@
 					type: "xp"
 					xp: 150
 				}
+				{
+					id: "6C32A6D9A147123A"
+					item: { count: 32, id: "minecraft:oak_log" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -807,6 +998,11 @@
 					id: "69C618031219DBCC"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "55A75DBF3BBE584B"
+					item: { count: 6, id: "minecraft:oak_door" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -831,6 +1027,11 @@
 					type: "xp"
 					xp: 150
 				}
+				{
+					id: "23AE766E2D768558"
+					item: { count: 12, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -853,6 +1054,11 @@
 					id: "307094A342725091"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "54A819B9FDF0F1DF"
+					item: { count: 32, id: "minecraft:clay_ball" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -877,6 +1083,11 @@
 					type: "xp"
 					xp: 150
 				}
+				{
+					id: "4075A47B71CABF31"
+					item: { count: 64, id: "minecraft:stone" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -900,6 +1111,11 @@
 					type: "xp"
 					xp: 100
 				}
+				{
+					id: "4B0BBFD4C06C250E"
+					item: { count: 64, id: "minecraft:cobblestone" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -922,6 +1138,11 @@
 					id: "5BF4DC7438A8FBBC"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "114CA9B50B4C1837"
+					item: { count: 1, id: "minecolonies:sifter_mesh_iron" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -982,6 +1203,11 @@
 					item: { count: 32, id: "minecraft:bread" }
 					type: "item"
 				}
+				{
+					id: "4A695C14227D8219"
+					table_id: 7904791896944405316L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -1035,6 +1261,11 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "12B06A7031740BD3"
+					item: { count: 16, id: "minecraft:paper" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -1057,6 +1288,11 @@
 					type: "xp"
 					xp: 80
 				}
+				{
+					id: "7641FDA341A0F665"
+					item: { count: 8, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -1078,6 +1314,11 @@
 					id: "48249177FF3451F2"
 					type: "xp"
 					xp: 80
+				}
+				{
+					id: "67ACFA505A1FC977"
+					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
 				}
 			]
 			tasks: [
@@ -1105,6 +1346,11 @@
 				{
 					id: "46F06E33DD7E39E8"
 					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+				{
+					id: "612FB5386F2C39DB"
+					item: { count: 4, id: "brewinandchewin:coaster" }
 					type: "item"
 				}
 			]
@@ -1246,6 +1492,11 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "100BA4C36B9C898B"
+					item: { count: 12, id: "minecraft:white_wool" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -1272,6 +1523,11 @@
 					item: { count: 32, id: "minecraft:emerald" }
 					type: "item"
 				}
+				{
+					id: "5F0D03671BCE9331"
+					table_id: 3844315421606918277L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 2.0d
@@ -1295,6 +1551,11 @@
 					type: "xp"
 					xp: 30
 				}
+				{
+					id: "52A350D47C73708C"
+					item: { count: 16, id: "minecraft:spruce_log" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -1316,6 +1577,11 @@
 					id: "46E1F0D330F24BBB"
 					type: "xp"
 					xp: 80
+				}
+				{
+					id: "1A92F4E9D1F7FBE4"
+					item: { count: 8, id: "minecraft:lantern" }
+					type: "item"
 				}
 			]
 			tasks: [

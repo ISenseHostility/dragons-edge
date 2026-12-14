@@ -1,0 +1,11 @@
+{
+	id: "3856B139175B67B1"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ id: "2B60747ACAF8606F", item: { count: 8, id: "farmersdelight:tomato" }, type: "item" }
+		{ id: "7DCDF94F39203C08", item: { count: 8, id: "farmersdelight:cabbage" }, type: "item" }
+		{ id: "6C87E2E4404CEF84", item: { count: 6, id: "minecraft:beef" }, type: "item" }
+		{ id: "3FF39EFD5235356E", item: { count: 8, id: "minecraft:brown_mushroom" }, type: "item" }
+	]
+}

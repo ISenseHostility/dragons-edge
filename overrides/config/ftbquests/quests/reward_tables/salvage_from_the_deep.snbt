@@ -1,0 +1,11 @@
+{
+	id: "66B28B2F28341703"
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{ id: "4E50DF7BA053D093", item: { count: 4, id: "minecraft:sponge" }, type: "item" }
+		{ id: "6EFDB689169D6785", item: { count: 8, id: "minecraft:sea_lantern" }, type: "item" }
+		{ id: "35F1683FAD088DBD", item: { count: 32, id: "minecraft:prismarine_bricks" }, type: "item" }
+		{ id: "22190FB089FED7CA", item: { count: 1, id: "minecraft:heart_of_the_sea" }, type: "item" }
+	]
+}

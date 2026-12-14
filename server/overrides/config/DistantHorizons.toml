@@ -1,0 +1,28 @@
+# Dragon's Edge server settings for Distant Horizons. This file replaces the
+# client copy in the server pack; every option not listed keeps its default.
+_version = 6
+
+[common]
+
+	[common.worldGenerator]
+		# Generate distant terrain for players who ask for it. Set to "DISABLED"
+		# to stop the server generating anything beyond normal view distance.
+		generatorPlan = "SURFACE_THEN_CHUNKS"
+		chunkGeneratorMode = "FEATURES"
+		# Pause distant generation while the server is falling behind.
+		limitIfServerUnhealthy = true
+
+	[common.multiThreading]
+		# Default 4 on the client. Kept low so generation does not starve the game.
+		numberOfThreads = 2
+		threadRunTimeRatio = "0.5"
+
+[server]
+	# Default 4096. 128 chunks matches the render distance the pack ships.
+	maxGenerationRequestDistance = 128
+	maxSyncOnLoadRequestDistance = 128
+	realTimeUpdateDistanceRadiusInChunks = 128
+	generationRequestRateLimit = 20
+	# KB/s. Per player, and for the whole server (0 = no limit).
+	playerBandwidthLimit = 500
+	globalBandwidthLimit = 4000

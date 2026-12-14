@@ -1,0 +1,11 @@
+{
+	id: "6DB3765950C1EB44"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ count: 2, id: "1D0F8A0D72C53633", item: { count: 1, id: "minecolonies:ancienttome" }, type: "item" }
+		{ count: 4, id: "159E1AA6E7C834D3", item: { count: 1, id: "minecolonies:scroll_tp" }, type: "item" }
+		{ count: 2, id: "6564C89617BF6B18", item: { count: 1, id: "minecolonies:scroll_guard_help" }, type: "item" }
+		{ id: "2028F338246595DF", item: { count: 3, id: "minecraft:golden_apple" }, type: "item" }
+	]
+}

@@ -1,0 +1,11 @@
+{
+	id: "7EFF57C02FD2A929"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{ id: "1655DAD2ECDF20A3", item: { count: 1, id: "aquaculture:gold_fishing_rod" }, type: "item" }
+		{ id: "6A8CC986471D3E0D", item: { count: 1, id: "aquaculture:double_hook" }, type: "item" }
+		{ id: "60F904C59B27D65F", item: { count: 1, id: "aquaculture:light_hook" }, type: "item" }
+		{ id: "7CC7EEB888D96C79", item: { count: 1, id: "aquaculture:heavy_hook" }, type: "item" }
+	]
+}

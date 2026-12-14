@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "dragonsedge_convert",
+  "ingredients": [
+    {
+      "item": "supplementaries:rope"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:rope"
+  }
+}

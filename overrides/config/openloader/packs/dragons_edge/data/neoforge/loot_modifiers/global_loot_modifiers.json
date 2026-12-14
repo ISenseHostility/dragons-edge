@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "entries": [
+    "dragonsedge:tower",
+    "dragonsedge:dungeon_treasure",
+    "dragonsedge:sky_village",
+    "dragonsedge:shipwreck",
+    "dragonsedge:outpost"
+  ]
+}

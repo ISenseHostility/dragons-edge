@@ -1,0 +1,11 @@
+{
+	id: "249BA068BD4F282C"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ id: "1DF04D1BF0FB9EB0", item: { count: 1, id: "minecraft:iron_axe" }, type: "item" }
+		{ id: "6610427EB4CBFF68", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }
+		{ id: "364BB9BF5119460B", item: { count: 1, id: "minecraft:iron_shovel" }, type: "item" }
+		{ id: "341D8C2020E2328F", item: { count: 1, id: "minecraft:shield" }, type: "item" }
+	]
+}

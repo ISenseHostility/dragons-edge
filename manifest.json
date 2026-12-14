@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Dragon's Edge",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "ISenseHostility",
   "overrides": "overrides",
   "files": [
@@ -68,12 +68,6 @@
       "projectID": 915902,
       "fileID": 10204692,
       "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 630834,
-      "fileID": 7112434,
-      "required": false,
       "isLocked": false
     },
     {
@@ -227,20 +221,8 @@
       "isLocked": false
     },
     {
-      "projectID": 531351,
-      "fileID": 5981335,
-      "required": false,
-      "isLocked": false
-    },
-    {
       "projectID": 520110,
       "fileID": 10170717,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 889079,
-      "fileID": 9195559,
       "required": true,
       "isLocked": false
     },
@@ -344,12 +326,6 @@
       "projectID": 228525,
       "fileID": 7606240,
       "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 890127,
-      "fileID": 8654089,
-      "required": false,
       "isLocked": false
     },
     {
@@ -1273,6 +1249,12 @@
     {
       "projectID": 938643,
       "fileID": 5453382,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 354339,
+      "fileID": 6546293,
       "required": true,
       "isLocked": false
     }

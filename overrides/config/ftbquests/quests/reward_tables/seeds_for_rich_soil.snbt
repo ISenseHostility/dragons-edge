@@ -1,0 +1,12 @@
+{
+	id: "2F14016BE66A3733"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{ count: 8, id: "7A09FFE338F7E030", item: { count: 1, id: "farmersdelight:cabbage_seeds" }, type: "item" }
+		{ count: 8, id: "5CA0BA13CEDC267A", item: { count: 1, id: "farmersdelight:tomato_seeds" }, type: "item" }
+		{ count: 8, id: "589A00704D0A73EE", item: { count: 1, id: "farmersdelight:onion" }, type: "item" }
+		{ count: 8, id: "27369B99BCB7D9C4", item: { count: 1, id: "farmersdelight:rice" }, type: "item" }
+		{ count: 8, id: "234D12DA59DF9F7C", item: { count: 1, id: "supplementaries:flax_seeds" }, type: "item" }
+	]
+}

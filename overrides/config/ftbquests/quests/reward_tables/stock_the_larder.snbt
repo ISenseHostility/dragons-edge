@@ -1,0 +1,11 @@
+{
+	id: "57FA0F468944897C"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{ id: "3B9F46BB550AE889", item: { count: 32, id: "minecraft:cooked_cod" }, type: "item" }
+		{ id: "16A4B6A5DA22594F", item: { count: 32, id: "minecraft:bread" }, type: "item" }
+		{ id: "2149901628DFA298", item: { count: 32, id: "minecraft:baked_potato" }, type: "item" }
+		{ id: "57CD9A645653D4BD", item: { count: 24, id: "minecraft:cooked_beef" }, type: "item" }
+	]
+}
