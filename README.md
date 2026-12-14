@@ -1,107 +1,164 @@
-# Dragon's Edge
+<p align="center">
+  <img src="branding/banner.png" alt="Dragon's Edge: befriend dragons, chart the wild, build a home" width="100%">
+</p>
 
-A *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.curseforge.com/minecraft/mc-mods/book-of-dragons). Explore a wild world, bond with dragons, and build a village worth coming home to.
+<p align="center">
+  <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
+  <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/github/v/release/ISenseHostility/dragons-edge?style=for-the-badge&amp;label=Release&amp;labelColor=0c1b33&amp;color=f3b867" alt="Latest release"></a>
+  <a href="MODS.md"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FISenseHostility%2Fdragons-edge%2Fmain%2Fmanifest.json&amp;query=%24.files.length&amp;label=Mods&amp;style=for-the-badge&amp;labelColor=0c1b33&amp;color=f3b867" alt="Mod count"></a>
+  <a href="#questlines"><img src="https://img.shields.io/badge/Quests-402-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="402 quests"></a>
+</p>
 
-| | |
-|---|---|
-| **Minecraft** | 1.21.1 |
-| **Mod loader** | NeoForge 21.1.268 |
-| **Mods** | 207 |
-| **Recommended RAM** | 8 GB |
-| **Pack version** | 1.2.0 |
+<p align="center">
+  A <em>How to Train Your Dragon</em> modpack built around <a href="https://www.curseforge.com/minecraft/mc-mods/book-of-dragons">Book of Dragons</a>.<br>
+  Explore a wild world, befriend dragons, and build a village worth coming home to.
+</p>
 
-## The goal
+<p align="center">
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><b>Download</b></a> ·
+  <a href="#installing">Install</a> ·
+  <a href="SERVER.md">Run a server</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="MODS.md">Mod list</a>
+</p>
 
-You start with nothing on the edge of an untamed world. The pack has two pillars:
+<br>
 
-- **Exploration** — the world is worth travelling. Towers, sky villages, overhauled towns and dungeons give you reasons to head out, and dragons are how you eventually get there.
-- **Building a home** — everything you find feeds back into a village of your own: farms, fisheries, traders, storage, stables for your dragons.
+You wash ashore with nothing on the edge of an untamed world. By the end you ride a dragon whose trust you earned, over a village you founded.
+
+The pack has two pillars. **Exploration**: the world is worth travelling, and dragons are how you eventually cross it. **A home**: everything you find feeds back into a village of your own, with farms, fisheries, traders, storage and stables for your dragons.
 
 There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.
 
-## What's in the pack
+<img src="branding/header-1-dragons.png" alt="Befriend Dragons" width="100%">
 
-**Dragons** — Book of Dragons (with FAUNA Engine) is the centrepiece. Naturalist, Critters and Companions and Friends & Foes fill out the rest of the wildlife.
+Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.
 
-**Exploration** — Terralith and Tectonic terrain, Towers of the Wild, Sky Villages, Towns and Towers, YUNG's Better structures (dungeons, mineshafts, strongholds, temples, monuments, fortresses, witch huts), Better Archeology, When Dungeons Arise. Small Ships for crossing the sea before you can fly, and Lootr so every player gets their own loot. Navigation via Xaero's Minimap and World Map, Nature's Compass, Explorer's Compass and Waystones.
+Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Friends & Foes and Waddles fill out the rest of the wildlife, with duplicate animals between them switched off.
 
-**Village and home** — MineColonies is the heart of village building: found a colony, recruit citizens and put them to work, with Stylecolonies for extra building styles and TownTalk for citizen voices. Around it: Macaw's Roofs, Bridges, Doors, Windows, Paths, Stairs, Trapdoors, Fences and Lights, Handcrafted, Chipped, Storage Drawers, Supplementaries, Amendments, Comforts, Double Doors, Trading Post, Goblin Traders, Villager Names, Smarter Farmers, Open Parties and Claims, Sophisticated Backpacks.
+<img src="branding/header-2-explore.png" alt="Explore" width="100%">
 
-**Farming and fishing** — Farmer's Delight, Brewin' and Chewin', Fisherman's Trap, Fancy Crops, Serene Seasons, Aquaculture 2 (with Aquaculture Delight), Upgrade Aquatic, RightClickHarvest, Snad, Just Enough Breeding.
+A world made to be seen from the air. Terralith and Tectonic shape the terrain; Towers of the Wild, Sky Villages, Towns and Towers, When Dungeons Arise, Better Archeology and YUNG's Better dungeons, mineshafts, strongholds, temples, monuments, fortresses and witch huts fill it.
 
-**Gear and quests** — FTB Quests for the questlines, Epic Knights for Viking-age armour and weapons, Easy Anvils, Dis-Enchanting Table, Apothic Spawners.
+Before you can fly, Small Ships gives you a longship. Xaero's Minimap and World Map, Nature's Compass, Explorer's Compass and Waystones help you find your way, and Lootr gives every player their own loot in every structure chest. Towers, sky villages and treasure rooms can hold roost maps, saddles and Gronckle Iron.
 
-**Atmosphere** — Dynamic Trees, Falling Leaves, Snow! Real Magic!, AmbientSounds, Sound Physics Remastered, Auroras, dynamic lights, Distant Horizons, Iris with Complementary Reimagined + Euphoria Patches.
+<img src="branding/header-3-village.png" alt="Build a Village" width="100%">
 
-**Performance and quality of life** — Lithium, Jade (with Jade Addons), Inventory Essentials, Crafting Tweaks, TrashSlot, Polymorph, Trade Cycling, Configured, Simple Voice Chat, Sodium, ModernFix, FerriteCore, ImmediatelyFast, Entity Culling, JEI, AppleSkin, Clumps, Ore Excavation, Corpse, Mouse Tweaks.
+MineColonies turns your camp into a living settlement. Place a town hall, recruit citizens, and put builders, farmers, fishers, cooks and guards to work, with Stylecolonies for extra building styles and TownTalk for citizen voices.
 
-**Glue** — a small datapack (loaded by Open Loader) ties the mods together. Catfish, piranha and perch each exist once, as the Aquaculture fish, with a one-step crafting conversion for strays; Supplementaries rope converts to Farmer's Delight rope and both work in a safety net. Duplicate wildlife is switched off so each animal comes from one mod. Towers, sky villages, shipwrecks, buried treasure, pillager outposts and the treasure rooms of When Dungeons Arise can hold roost maps, paintballs, saddles and Gronckle Iron. Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle or raiding a roost.
+For everything you build by hand: the full Macaw's set (roofs, bridges, doors, windows, paths, stairs, trapdoors, fences and lights), Handcrafted, Chipped, Supplementaries, Amendments, Storage Drawers, Sophisticated Backpacks, Comforts, Trading Post and Goblin Traders.
 
-The full list is in [`modlist.html`](modlist.html).
+<img src="branding/header-4-food.png" alt="Farm, Fish and Feast" width="100%">
 
-## Questlines
+Farmer's Delight cooking, kegs for mead and cheese from Brewin' and Chewin', deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
 
-The quest book has 402 quests in eight chapters. It guides players without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you pick a reward from a small set. Each chapter is laid out in stages or rows, and the larger hexagon quests are the gates that the chapter's last quest asks for. Most other quests are optional. The quests are built in FTB Quests and live in `overrides/config/ftbquests/quests/`.
+<img src="branding/header-5-quests.png" alt="Guided by Quests" width="100%">
+
+### Questlines
+
+A quest book with **402 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
 
 | # | Questline | Quests | What it covers |
-|---|---|---|---|
-| 1 | **Landfall** | 30 | The first day and night, then food, then iron: tools, shelter, a campfire, a farm, fishing, livestock and a kitchen. Optional quests cover seasons, backpacks, waystones and a first ship. Getting iron is what brings the travelling Hooligan merchant who sells the Book of Dragons. |
-| 2 | **The Book of Dragons** | 34 | Five stages: meet the Hooligans, study dragons (with field notes for the common species), earn trust and tame your first dragon, keep and command it, then saddle up, fly and find a roost. Unlocks once you have iron. |
-| 3 | **Cartographer** | 52 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country and dragon roosts. Each set needs only some of its places. Ends above the clouds at a sky village, with a waystone of your own asked for only by the last quest. |
-| 4 | **Founding a Village** | 54 | Found a MineColonies colony and raise the first buildings, then grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons, which is a manual checkmark because nothing can detect it. Optional crafters, herders, a school, a tavern, an Architect's Cutter, a Magnum Torch and a Hooligan trader. |
-| 5 | **Chief** | 55 | Mastery, with no final boss: find the five feared dragons, tame a Night Fury and one of every species, complete the Book, reach 50 citizens and a level 5 Town Hall. Optional branches for colony production, a standing guard, specialist huts, the great strongholds and raider holds. |
+|:-:|---|:-:|---|
+| 1 | **Landfall** | 30 | The first day and night, then food, then iron: tools, shelter, a campfire, a farm, fishing, livestock and a kitchen. Getting iron brings the travelling Hooligan merchant who sells the Book of Dragons. |
+| 2 | **The Book of Dragons** | 34 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. |
+| 3 | **Cartographer** | 52 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country and dragon roosts. Ends above the clouds at a sky village. |
+| 4 | **Founding a Village** | 54 | Found a MineColonies colony and grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons. |
+| 5 | **Chief** | 55 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. |
 
-### Side quests
-
-Three optional chapters sit in their own group in the quest book and can be done at any time.
+Three side chapters can be done at any time:
 
 | Chapter | Quests | What it covers |
-|---|---|---|
-| **Hearth** | 73 | Five rows: the garden (compost, rich soil, crops), the kitchen (cutting board to feast), the cellar (kegs, cheese and brews), the fishing shed (tackle, fillets, neptunium) and the home (storage, backpacks, furniture, decoration and a row of Macaw's roofs, windows, doors, fences, paths, bridges, lights and stairs). |
-| **Wilds** | 71 | Spotting animals in four rings by habitat, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifact shards, temples, dungeons, odd places and the Nether fortress). |
-| **Craft** | 33 | The forge (steel, chainmail, plate and weapons from Epic Knights), the enchanter (enchanting table, anvil, dis-enchanting table), spawners (moving and modifying them with Apothic Spawners) and trade (trading post, goblin traders, raids and cured villagers). |
+|---|:-:|---|
+| **Hearth** | 73 | The garden, the kitchen, the cellar (kegs, cheese and brews), the fishing shed and the home. |
+| **Wilds** | 71 | Spotting animals by habitat, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples and the Nether fortress). |
+| **Craft** | 33 | The forge (Epic Knights steel, chainmail and plate), the enchanter, spawners and trade. |
 
-## Playing together
+<img src="branding/header-6-more.png" alt="Also in the Pack" width="100%">
 
-The pack is built for small groups. One FTB Teams party shares a quest book and, through Open Parties and Claims, its land; add the same people as officers of your MineColonies colony and the village quests count for everyone. Simple Voice Chat gives proximity voice.
+- **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined and Euphoria Patches, Dynamic Trees, Falling Leaves, Snow! Real Magic!, Auroras, AmbientSounds, Sound Physics Remastered and a main menu of its own.
+- **Quality of life:** JEI, Jade, AppleSkin, Inventory Essentials, Crafting Tweaks, TrashSlot, Right Click Harvest, Ore Excavation and Corpse.
+- **Performance:** Sodium, Lithium, ModernFix, FerriteCore, ImmediatelyFast and Entity Culling.
+- **Glue:** a small datapack ties the mods together. Duplicate fish and rope are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle.
 
-A server pack is built with `server/build_server_pack.py`. It leaves out the 46 client-only mods and ships server settings, including Distant Horizons generating distant terrain on the server within a limit. See [`SERVER.md`](SERVER.md).
+<p align="center">
+  <img src="branding/menu/preview.png" alt="The Dragon's Edge main menu" width="80%"><br>
+  <sub>The pack's own main menu</sub>
+</p>
 
-## Installing
+### Playing together
 
-1. Download or clone this repository and zip its contents (`manifest.json` at the root of the zip).
-2. In the CurseForge app: **Create Custom Profile → Import**, and select the zip.
-3. Launch. Mods are downloaded by CurseForge from `manifest.json`.
+The pack is built for small groups. One FTB Teams party shares a quest book and, through Open Parties and Claims, its land. Make the same players officers of your MineColonies colony and the village quests count for everyone. Simple Voice Chat adds proximity voice.
 
-### Recommended Java arguments
+A server pack without the client-only mods can be built with one command. [`SERVER.md`](SERVER.md) covers building it, the settings it ships, Distant Horizons on a server, and how teams, claims and colonies fit together.
 
-A CurseForge pack can set the memory amount but not other Java arguments, so these have to be added by hand in the launcher's Java settings for the profile. Only use them with 12 GB of RAM or more allocated: ZGC needs more headroom than the default collector, and at 8 GB the pack ran out of memory with them while Distant Horizons was generating terrain.
+<img src="branding/header-7-start.png" alt="Getting Started" width="100%">
+
+### Installing
+
+You need the [CurseForge app](https://www.curseforge.com/download/app) and 8 GB of RAM for the game.
+
+1. Download `DragonsEdge-<version>.zip` from the [latest release](https://github.com/ISenseHostility/dragons-edge/releases/latest).
+2. In the CurseForge app, choose **Create Custom Profile → Import** and select the zip.
+3. Launch. CurseForge downloads every mod and sets the memory.
+
+Then create a new world (Tectonic changes terrain, so old worlds will not match), open the quest book and begin **Landfall**. Your first iron brings the Hooligan merchant who sells the Book of Dragons.
+
+<details>
+<summary><b>Recommended Java arguments (12 GB or more)</b></summary>
+
+<br>
+
+If you can give the game 12 GB of RAM or more, these make dragon flight smoother. Add them in the profile's Java settings in the launcher:
 
 ```
 -XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch
 ```
 
-## Repository layout
+At 8 GB leave them out: ZGC needs more headroom, and the game ran out of memory with them while Distant Horizons was generating terrain.
+
+</details>
+
+<details>
+<summary><b>Installing from this repository</b></summary>
+
+<br>
+
+To play an unreleased version, zip `manifest.json`, `modlist.html` and the `overrides/` folder from a clone, with `manifest.json` at the root of the zip, and import that zip the same way.
+
+</details>
+
+<details>
+<summary><b>Repository layout</b></summary>
+
+<br>
 
 | Path | Contents |
 |---|---|
 | `manifest.json` | CurseForge manifest: Minecraft version, NeoForge version, mod file IDs |
-| `modlist.html` | Human-readable mod list |
+| `MODS.md` | The mod list, grouped by what each mod does, generated from `tools/modlist.json` |
+| `modlist.html` | Plain mod list in the CurseForge export format |
 | `overrides/config/` | Mod configuration |
 | `overrides/config/ftbquests/quests/` | Quest chapters, their text and reward tables |
 | `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, unified duplicates and extra structure loot |
+| `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
 | `overrides/shaderpacks/` | Bundled shader pack and its settings |
 | `overrides/options.txt` | Default game options |
-| `profileImage/` | Pack icon |
-| `branding/` | Icon, banner, section headers and main menu art, with the pages they are rendered from |
-| `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
-| `CURSEFORGE.md` | Description for the CurseForge project page |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
-| `SERVER.md` | How to build and run a server, and how teams, claims and colonies fit together |
+| `tools/` | Mod list data and the script that builds `MODS.md` from it |
+| `branding/` | Icon, banner, section headers and main menu art, with the pages they are rendered from |
+| `profileImage/` | Pack icon |
+| `SERVER.md` | Building and running a server |
 | `CHANGELOG.md` | What changed in each version |
+| `CURSEFORGE.md` | Description for the CurseForge project page |
 
 Mod jars are not stored here. Worlds, logs, caches and other per-machine files are ignored via `.gitignore`.
 
-## Credits
+</details>
 
-All mods belong to their respective authors (see `modlist.html`). *How to Train Your Dragon* is a trademark of DreamWorks Animation; this is an unofficial fan project.
+<img src="branding/header-8-credits.png" alt="Credits" width="100%">
+
+Every mod belongs to its author; the full list, with what each one does and who made it, is in the [mod list](MODS.md). Special thanks to MrMagister for Book of Dragons.
+
+<sub><em>How to Train Your Dragon</em> is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.</sub>

@@ -1,0 +1,1728 @@
+{
+  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing.",
+  "categories": [
+    {
+      "key": "dragons",
+      "title": "Dragons & Wildlife",
+      "intro": "The dragons, and every other creature that shares their world."
+    },
+    {
+      "key": "world",
+      "title": "World & Structures",
+      "intro": "Terrain, biomes and the places worth flying to."
+    },
+    {
+      "key": "travel",
+      "title": "Maps & Travel",
+      "intro": "Finding your way, and getting there before you can fly."
+    },
+    {
+      "key": "village",
+      "title": "Village & Building",
+      "intro": "Your colony, and everything you build by hand."
+    },
+    {
+      "key": "food",
+      "title": "Farm, Fish & Feast",
+      "intro": "Crops, fishing, cooking and brewing."
+    },
+    {
+      "key": "gear",
+      "title": "Gear & Combat",
+      "intro": "Armour, weapons, enchanting and spawners."
+    },
+    {
+      "key": "quests",
+      "title": "Quests & Guidance",
+      "intro": "The quest book and what helps you along."
+    },
+    {
+      "key": "together",
+      "title": "Playing Together",
+      "intro": "Teams, claims, voice and fair loot for groups."
+    },
+    {
+      "key": "looks",
+      "title": "Looks & Sound",
+      "intro": "Distance, light, animation and sound."
+    },
+    {
+      "key": "packs",
+      "title": "Resource Packs & Shaders",
+      "intro": "Complementary Reimagined with Euphoria Patches is on from the start. The resource packs are installed but switched off: turn them on under Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack."
+    },
+    {
+      "key": "qol",
+      "title": "Quality of Life",
+      "intro": "Recipe lookup, inventory handling and tooltips."
+    },
+    {
+      "key": "perf",
+      "title": "Performance & Fixes",
+      "intro": "Faster rendering, lighter game logic and less memory."
+    },
+    {
+      "key": "libs",
+      "title": "Libraries",
+      "intro": "Code that other mods need. Each says which mods require it."
+    }
+  ],
+  "mods": [
+    {
+      "projectID": 1413424,
+      "name": "Book of Dragons",
+      "author": "MrMagister",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/book-of-dragons",
+      "category": "dragons",
+      "note": "The heart of the pack: dragons to study, befriend, tame and ride, and the Book that records them."
+    },
+    {
+      "projectID": 1766276,
+      "name": "FAUNA Engine",
+      "author": "MrMagister",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/fauna-engine",
+      "category": "dragons",
+      "note": "The animal behaviour engine Book of Dragons is built on."
+    },
+    {
+      "projectID": 627986,
+      "name": "Naturalist",
+      "author": "crispytwig",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/naturalist",
+      "category": "dragons",
+      "note": "Real-world animals: bears, deer, alligators, birds, snakes and more."
+    },
+    {
+      "projectID": 574913,
+      "name": "Critters and Companions",
+      "author": "joosh_7889",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/critters-and-companions",
+      "category": "dragons",
+      "note": "Small creatures such as otters, ferrets, red pandas, koi and dragonflies."
+    },
+    {
+      "projectID": 602059,
+      "name": "Friends & Foes",
+      "author": "Faboslav",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge",
+      "category": "dragons",
+      "note": "Mobs from Minecraft's mob votes: copper golems, glares, mooblooms, wildfires and more."
+    },
+    {
+      "projectID": 251767,
+      "name": "Waddles",
+      "author": "Girafi",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/waddles",
+      "category": "dragons",
+      "note": "Adélie penguins on cold shores."
+    },
+    {
+      "projectID": 326895,
+      "name": "Upgrade Aquatic",
+      "author": "TeamAbnormals",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic",
+      "category": "dragons",
+      "note": "A livelier ocean: new fish, jellyfish, thrashers, coral and underwater blocks."
+    },
+    {
+      "projectID": 686058,
+      "name": "Nyf's Spiders",
+      "author": "Nyfaria",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/nyfs-spiders",
+      "category": "dragons",
+      "note": "Spiders climb walls and ceilings properly."
+    },
+    {
+      "projectID": 513688,
+      "name": "Terralith",
+      "author": "Starmute",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/terralith",
+      "category": "world",
+      "note": "Nearly a hundred new biomes, built from vanilla blocks."
+    },
+    {
+      "projectID": 686836,
+      "name": "Tectonic",
+      "author": "Apollo",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tectonic",
+      "category": "world",
+      "note": "Bigger mountains, deeper valleys and more dramatic terrain."
+    },
+    {
+      "projectID": 859365,
+      "name": "Towers of the Wild Modded",
+      "author": "celsiusqc",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-modded",
+      "category": "world",
+      "note": "Towers in nearly every biome, with loot at the top."
+    },
+    {
+      "projectID": 545467,
+      "name": "Sky Villages",
+      "author": "Aureljz",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sky-villages-forge",
+      "category": "world",
+      "note": "Villages on floating islands above the clouds."
+    },
+    {
+      "projectID": 626761,
+      "name": "Towns and Towers",
+      "author": "Biban_Auriu",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/towns-and-towers",
+      "category": "world",
+      "note": "Varied villages and pillager outposts for every kind of biome."
+    },
+    {
+      "projectID": 442508,
+      "name": "When Dungeons Arise",
+      "author": "Aureljz",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise",
+      "category": "world",
+      "note": "Huge structures to raid: fortresses, ships, keeps and towers."
+    },
+    {
+      "projectID": 1015112,
+      "name": "YUNG's Better Dungeons",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons-neoforge",
+      "category": "world",
+      "note": "Vanilla dungeons replaced with larger, themed ones."
+    },
+    {
+      "projectID": 1015105,
+      "name": "YUNG's Better Strongholds",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds-neoforge",
+      "category": "world",
+      "note": "Strongholds rebuilt as vast, varied labyrinths."
+    },
+    {
+      "projectID": 1015096,
+      "name": "YUNG's Better Mineshafts",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-neoforge",
+      "category": "world",
+      "note": "Mineshafts that change with the biome and hold more to find."
+    },
+    {
+      "projectID": 1015114,
+      "name": "YUNG's Better Desert Temples",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-desert-temples-neoforge",
+      "category": "world",
+      "note": "Desert temples with real interiors, traps and puzzles."
+    },
+    {
+      "projectID": 1015123,
+      "name": "YUNG's Better Jungle Temples",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples-neoforge",
+      "category": "world",
+      "note": "Jungle temples expanded with traps and puzzles."
+    },
+    {
+      "projectID": 1015115,
+      "name": "YUNG's Better Ocean Monuments",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-ocean-monuments-neoforge",
+      "category": "world",
+      "note": "Ocean monuments with more rooms and more to find."
+    },
+    {
+      "projectID": 1015118,
+      "name": "YUNG's Better Nether Fortresses",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses-neoforge",
+      "category": "world",
+      "note": "Nether fortresses rebuilt as grand, sprawling keeps."
+    },
+    {
+      "projectID": 1015144,
+      "name": "YUNG's Better Witch Huts",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-witch-huts-neoforge",
+      "category": "world",
+      "note": "Witch huts rebuilt with more character."
+    },
+    {
+      "projectID": 835687,
+      "name": "Better Archeology",
+      "author": "ruven",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/better-archeology",
+      "category": "world",
+      "note": "More to dig up: fossils, artifacts and new archeology finds."
+    },
+    {
+      "projectID": 252818,
+      "name": "Dynamic Trees",
+      "author": "MaxHyper",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/dynamictrees",
+      "category": "world",
+      "note": "Trees that grow branch by branch and fall when you cut them."
+    },
+    {
+      "projectID": 852886,
+      "name": "Dynamic Trees - Terralith",
+      "author": "MaxHyper",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/dynamic-trees-terralith",
+      "category": "world",
+      "note": "Dynamic trees for Terralith's biomes."
+    },
+    {
+      "projectID": 478155,
+      "name": "Dynamic Trees Plus",
+      "author": "MaxHyper",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/dynamictreesplus",
+      "category": "world",
+      "note": "Dynamic versions of cacti and huge mushrooms."
+    },
+    {
+      "projectID": 308663,
+      "name": "Snow! Real Magic!",
+      "author": "Snownee",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/snow-real-magic",
+      "category": "world",
+      "note": "Snow that settles in layers on stairs, fences and plants."
+    },
+    {
+      "projectID": 353942,
+      "name": "Snow Under Trees",
+      "author": "bl4ckscor3",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/snow-under-trees",
+      "category": "world",
+      "note": "Snow settles under trees in snowy biomes."
+    },
+    {
+      "projectID": 373774,
+      "name": "Rare Ice",
+      "author": "shedaniel",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/rare-ice",
+      "category": "world",
+      "note": "Items frozen inside ice in cold places, waiting to be broken out."
+    },
+    {
+      "projectID": 263420,
+      "name": "Xaero's Minimap",
+      "author": "xaero96",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
+      "category": "travel",
+      "note": "A minimap with waypoints."
+    },
+    {
+      "projectID": 317780,
+      "name": "Xaero's World Map",
+      "author": "xaero96",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
+      "category": "travel",
+      "note": "A full map of everywhere you have been."
+    },
+    {
+      "projectID": 1761933,
+      "name": "MapHorizons",
+      "author": "Volcanic_Disruption",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/maphorizons",
+      "category": "travel",
+      "note": "Shows Distant Horizons terrain on Xaero's maps."
+    },
+    {
+      "projectID": 252848,
+      "name": "Nature's Compass",
+      "author": "Chaosyr",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/natures-compass",
+      "category": "travel",
+      "note": "Points you to any biome you name."
+    },
+    {
+      "projectID": 491794,
+      "name": "Explorer's Compass",
+      "author": "Chaosyr",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/explorers-compass",
+      "category": "travel",
+      "note": "Points you to any structure you name."
+    },
+    {
+      "projectID": 245755,
+      "name": "Waystones",
+      "author": "BlayTheNinth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/waystones",
+      "category": "travel",
+      "note": "Travel between waystones you have found."
+    },
+    {
+      "projectID": 241160,
+      "name": "NetherPortalFix",
+      "author": "BlayTheNinth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/netherportalfix",
+      "category": "travel",
+      "note": "A Nether portal always leads back to the portal you came through."
+    },
+    {
+      "projectID": 450659,
+      "name": "Small Ships",
+      "author": "talhanation",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/small-ships",
+      "category": "travel",
+      "note": "Ships to sail, from small cogs to Viking drakkars."
+    },
+    {
+      "projectID": 542110,
+      "name": "Jumpy Boats",
+      "author": "LobsterJonn",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jumpy-boats",
+      "category": "travel",
+      "note": "Boats can jump over small obstacles."
+    },
+    {
+      "projectID": 276951,
+      "name": "Comforts",
+      "author": "TheIllusiveC4",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/comforts",
+      "category": "travel",
+      "note": "Sleeping bags and hammocks for nights away from home."
+    },
+    {
+      "projectID": 245506,
+      "name": "MineColonies",
+      "author": "Raycoms",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies",
+      "category": "village",
+      "note": "Found a colony, recruit citizens and give them jobs."
+    },
+    {
+      "projectID": 298744,
+      "name": "Structurize",
+      "author": "Raycoms",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/structurize",
+      "category": "village",
+      "note": "The build tool and schematics behind MineColonies."
+    },
+    {
+      "projectID": 527361,
+      "name": "Domum Ornamentum",
+      "author": "OrionOnline",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum",
+      "category": "village",
+      "note": "The Architect's Cutter and the mix-and-match blocks colony buildings use."
+    },
+    {
+      "projectID": 827507,
+      "name": "Stylecolonies",
+      "author": "Raycoms",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/stylecolonies",
+      "category": "village",
+      "note": "Extra building styles for colonies."
+    },
+    {
+      "projectID": 900364,
+      "name": "TownTalk",
+      "author": "Raycoms",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/towntalk",
+      "category": "village",
+      "note": "Voices for colony citizens."
+    },
+    {
+      "projectID": 1006214,
+      "name": "Compatibility addon for MineColonies",
+      "author": "gisellevonbingen",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility",
+      "category": "village",
+      "note": "Lets colony workers handle other mods' crops, food and items."
+    },
+    {
+      "projectID": 975812,
+      "name": "Tweaks addon for MineColonies",
+      "author": "supernover0102",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks",
+      "category": "village",
+      "note": "Extra options and fixes for MineColonies."
+    },
+    {
+      "projectID": 491290,
+      "name": "Smarter Farmers",
+      "author": "MehVahdJukaar",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/smarter-farmers-farmers-replant",
+      "category": "village",
+      "note": "Villager farmers replant what they harvest."
+    },
+    {
+      "projectID": 345854,
+      "name": "Villager Names",
+      "author": "Serilum",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/villager-names",
+      "category": "village",
+      "note": "Every villager gets a name."
+    },
+    {
+      "projectID": 539057,
+      "name": "Trading Post",
+      "author": "Fuzs",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/trading-post",
+      "category": "village",
+      "note": "Trade with every nearby villager from a single block."
+    },
+    {
+      "projectID": 570431,
+      "name": "Trade Cycling",
+      "author": "henkelmax",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/trade-cycling",
+      "category": "village",
+      "note": "Refresh a villager's trades before you first trade with them."
+    },
+    {
+      "projectID": 363703,
+      "name": "Goblin Traders",
+      "author": "MrCrayfish",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/goblin-traders",
+      "category": "village",
+      "note": "Goblins that turn up underground and in the Nether with odd trades."
+    },
+    {
+      "projectID": 593981,
+      "name": "Magnum Torch",
+      "author": "Fuzs",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/magnum-torch",
+      "category": "village",
+      "note": "Torches that stop monsters spawning across a wide area. Needs Gronckle Iron in this pack."
+    },
+    {
+      "projectID": 352039,
+      "name": "Macaw's Roofs",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-roofs",
+      "category": "village",
+      "note": "Roofs of every shape and material."
+    },
+    {
+      "projectID": 351725,
+      "name": "Macaw's Bridges",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-bridges",
+      "category": "village",
+      "note": "Bridges, piers and supports."
+    },
+    {
+      "projectID": 378646,
+      "name": "Macaw's Doors",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-doors",
+      "category": "village",
+      "note": "Doors in every wood and style."
+    },
+    {
+      "projectID": 363569,
+      "name": "Macaw's Windows",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-windows",
+      "category": "village",
+      "note": "Windows, shutters, curtains and blinds."
+    },
+    {
+      "projectID": 629153,
+      "name": "Macaw's Paths and Pavings",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-paths-and-pavings",
+      "category": "village",
+      "note": "Paths, paving and cobbled roads."
+    },
+    {
+      "projectID": 1119394,
+      "name": "Macaw's Stairs",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-stairs",
+      "category": "village",
+      "note": "Stairs, railings and balconies."
+    },
+    {
+      "projectID": 400933,
+      "name": "Macaw's Trapdoors",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors",
+      "category": "village",
+      "note": "Trapdoors in every wood and style."
+    },
+    {
+      "projectID": 453925,
+      "name": "Macaw's Fences and Walls",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls",
+      "category": "village",
+      "note": "Fences, hedges and walls."
+    },
+    {
+      "projectID": 502372,
+      "name": "Macaw's Lights and Lamps",
+      "author": "sketch_macaw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-lights-and-lamps",
+      "category": "village",
+      "note": "Lamps, lanterns, chandeliers and candles."
+    },
+    {
+      "projectID": 538214,
+      "name": "Handcrafted",
+      "author": "terrariumearth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/handcrafted",
+      "category": "village",
+      "note": "Furniture: chairs, tables, shelves, cupboards and more."
+    },
+    {
+      "projectID": 456956,
+      "name": "Chipped",
+      "author": "terrariumearth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/chipped",
+      "category": "village",
+      "note": "Thousands of decorative variants of vanilla blocks, made at workbenches."
+    },
+    {
+      "projectID": 412082,
+      "name": "Supplementaries",
+      "author": "MehVahdJukaar",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/supplementaries",
+      "category": "village",
+      "note": "Jars, signposts, flags, globes, ropes and dozens of other decorations."
+    },
+    {
+      "projectID": 896746,
+      "name": "Amendments",
+      "author": "plantspookable",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/amendments",
+      "category": "village",
+      "note": "Small improvements to vanilla blocks such as lanterns, cauldrons and hanging signs."
+    },
+    {
+      "projectID": 223852,
+      "name": "Storage Drawers",
+      "author": "Texelsaur",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/storage-drawers",
+      "category": "village",
+      "note": "Drawer blocks for tidy bulk storage."
+    },
+    {
+      "projectID": 348831,
+      "name": "Double Doors",
+      "author": "Serilum",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/double-doors",
+      "category": "village",
+      "note": "Opening one half of a double door opens both."
+    },
+    {
+      "projectID": 241895,
+      "name": "KleeSlabs",
+      "author": "BlayTheNinth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/kleeslabs",
+      "category": "village",
+      "note": "Break one half of a double slab at a time."
+    },
+    {
+      "projectID": 398521,
+      "name": "Farmer's Delight",
+      "author": "vectorwing",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight",
+      "category": "food",
+      "note": "Cooking pots, cutting boards, new crops and dozens of meals."
+    },
+    {
+      "projectID": 637808,
+      "name": "Brewin' and Chewin'",
+      "author": "lumpazl",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/brewin-and-chewin",
+      "category": "food",
+      "note": "Kegs for mead, beer and cheese."
+    },
+    {
+      "projectID": 60028,
+      "name": "Aquaculture 2",
+      "author": "Shadow",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/aquaculture",
+      "category": "food",
+      "note": "Deeper fishing: dozens of fish, tackle, lures and fillet knives."
+    },
+    {
+      "projectID": 961988,
+      "name": "Aquaculture Delight",
+      "author": "NoCube",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/aquaculture-delight",
+      "category": "food",
+      "note": "Cook Aquaculture's fish in Farmer's Delight recipes."
+    },
+    {
+      "projectID": 883029,
+      "name": "Fisherman's Trap",
+      "author": "TooManyKitKats",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/fishermans-trap",
+      "category": "food",
+      "note": "A trap that catches fish while you are away."
+    },
+    {
+      "projectID": 291874,
+      "name": "Serene Seasons",
+      "author": "TheAdubbz",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/serene-seasons",
+      "category": "food",
+      "note": "Seasons that change the weather and which crops will grow."
+    },
+    {
+      "projectID": 452834,
+      "name": "RightClickHarvest",
+      "author": "jamalam360",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/rightclickharvest",
+      "category": "food",
+      "note": "Right-click a ripe crop to harvest and replant it."
+    },
+    {
+      "projectID": 241344,
+      "name": "Snad",
+      "author": "TheRoBrit",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/snad",
+      "category": "food",
+      "note": "Sand that grows sugar cane and cacti faster."
+    },
+    {
+      "projectID": 509041,
+      "name": "Epic Knights",
+      "author": "magistu_",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/epic-knights-armor-and-weapons",
+      "category": "gear",
+      "note": "Medieval armour, shields and weapons, from chainmail to plate."
+    },
+    {
+      "projectID": 557556,
+      "name": "Responsive Shields",
+      "author": "Revvilo",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/responsive-shields",
+      "category": "gear",
+      "note": "Shields block the moment you raise them."
+    },
+    {
+      "projectID": 682567,
+      "name": "Easy Anvils",
+      "author": "Fuzs",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/easy-anvils",
+      "category": "gear",
+      "note": "Friendlier anvils, with your items shown on the block."
+    },
+    {
+      "projectID": 933354,
+      "name": "Dis-Enchanting Table",
+      "author": "Lupin",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/dis-enchanting-table",
+      "category": "gear",
+      "note": "Move enchantments from your items onto books."
+    },
+    {
+      "projectID": 986583,
+      "name": "Apothic Spawners",
+      "author": "Shadows_of_Fire",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/apothic-spawners",
+      "category": "gear",
+      "note": "Spawners you can pick up, move and modify."
+    },
+    {
+      "projectID": 237307,
+      "name": "Cosmetic Armor Reworked",
+      "author": "LainMI",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked",
+      "category": "gear",
+      "note": "Wear one set of armour for looks and another for protection."
+    },
+    {
+      "projectID": 255902,
+      "name": "Wither Skeleton Tweaks",
+      "author": "Shadows_of_Fire",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks",
+      "category": "gear",
+      "note": "Changes to wither skeletons, including where they spawn."
+    },
+    {
+      "projectID": 289412,
+      "name": "FTB Quests",
+      "author": "FTB",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
+      "category": "quests",
+      "note": "The quest book: 402 quests in eight chapters."
+    },
+    {
+      "projectID": 272515,
+      "name": "Better Advancements",
+      "author": "way2muchnoise",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/better-advancements",
+      "category": "quests",
+      "note": "A larger, clearer advancements screen."
+    },
+    {
+      "projectID": 499826,
+      "name": "Advancement Plaques",
+      "author": "Grend_G",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/advancement-plaques",
+      "category": "quests",
+      "note": "Advancements pop up as plaques at the top of the screen."
+    },
+    {
+      "projectID": 306549,
+      "name": "Tips",
+      "author": "DarkhaxDev",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tips",
+      "category": "quests",
+      "note": "Gameplay tips on loading screens."
+    },
+    {
+      "projectID": 416089,
+      "name": "Simple Voice Chat",
+      "author": "henkelmax",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat",
+      "category": "together",
+      "note": "Proximity voice chat."
+    },
+    {
+      "projectID": 404468,
+      "name": "FTB Teams",
+      "author": "FTB",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge",
+      "category": "together",
+      "note": "Parties that share quest progress and, with Open Parties and Claims, land."
+    },
+    {
+      "projectID": 636608,
+      "name": "Open Parties and Claims",
+      "author": "xaero96",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims",
+      "category": "together",
+      "note": "Claim land and share it with your party."
+    },
+    {
+      "projectID": 361276,
+      "name": "Lootr",
+      "author": "Noobanidus",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/lootr",
+      "category": "together",
+      "note": "Every player gets their own loot from each structure chest."
+    },
+    {
+      "projectID": 945479,
+      "name": "What Are They Up To",
+      "author": "Corosus",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/what-are-they-up-to",
+      "category": "together",
+      "note": "Shows what other players are doing: typing, in a menu, reading a book."
+    },
+    {
+      "projectID": 407206,
+      "name": "Chat Heads",
+      "author": "dzwdz",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/chat-heads",
+      "category": "together",
+      "note": "Player heads next to chat messages."
+    },
+    {
+      "projectID": 904356,
+      "name": "Fast IP Ping",
+      "author": "Fallen_Breath",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/fast-ip-ping",
+      "category": "together",
+      "note": "Faster pings in the server list."
+    },
+    {
+      "projectID": 334853,
+      "name": "Simple Discord Rich Presence",
+      "author": "Sunekaer",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/simple-discord-rich-presence",
+      "category": "together",
+      "note": "Shows Dragon's Edge in your Discord status."
+    },
+    {
+      "projectID": 508933,
+      "name": "Distant Horizons",
+      "author": "James_Seibel",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/distant-horizons",
+      "category": "looks",
+      "note": "Draws terrain far beyond the normal view distance."
+    },
+    {
+      "projectID": 1734835,
+      "name": "Turbo for Distant Horizons",
+      "author": "Pocky",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/turbo-for-distant-horizons",
+      "category": "looks",
+      "note": "Generates Distant Horizons terrain faster."
+    },
+    {
+      "projectID": 455508,
+      "name": "Iris Shaders",
+      "author": "coderbot",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/irisshaders",
+      "category": "looks",
+      "note": "Shader pack support."
+    },
+    {
+      "projectID": 1571926,
+      "name": "Faster Iris Shadow Mapper",
+      "author": "maDU59_",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/faster-iris-shadow-mapper",
+      "category": "looks",
+      "note": "Faster shadows with shaders on."
+    },
+    {
+      "projectID": 551736,
+      "name": "Sodium Dynamic Lights",
+      "author": "ol1v3",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/dynamiclights-reforged",
+      "category": "looks",
+      "note": "Held torches and lanterns light up the area around you."
+    },
+    {
+      "projectID": 463155,
+      "name": "Falling Leaves",
+      "author": "Cheaterpaul",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/falling-leaves-forge",
+      "category": "looks",
+      "note": "Leaves drift down from trees."
+    },
+    {
+      "projectID": 1105290,
+      "name": "Auroras",
+      "author": "Verph",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/auroras",
+      "category": "looks",
+      "note": "Auroras in the night sky."
+    },
+    {
+      "projectID": 521480,
+      "name": "Skin Layers 3D",
+      "author": "tr7zw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d",
+      "category": "looks",
+      "note": "Player skin layers rendered in 3D."
+    },
+    {
+      "projectID": 433760,
+      "name": "Not Enough Animations",
+      "author": "tr7zw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-animations",
+      "category": "looks",
+      "note": "More player animations, such as eating, map reading and climbing."
+    },
+    {
+      "projectID": 333287,
+      "name": "First-person Model",
+      "author": "tr7zw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/first-person-model",
+      "category": "looks",
+      "note": "See your own body in first person."
+    },
+    {
+      "projectID": 281993,
+      "name": "SlimyBoyos",
+      "author": "Jaredlll08",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/slimyboyos",
+      "category": "looks",
+      "note": "Slimes that look properly slimy."
+    },
+    {
+      "projectID": 482444,
+      "name": "Boat Item View",
+      "author": "50ap5ud5",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/boat-item-view-forge",
+      "category": "looks",
+      "note": "Keeps your held item in view while rowing a boat."
+    },
+    {
+      "projectID": 568563,
+      "name": "Entity Texture Features",
+      "author": "Traben",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric",
+      "category": "looks",
+      "note": "Lets resource packs give mobs varied and emissive textures."
+    },
+    {
+      "projectID": 844662,
+      "name": "Entity Model Features",
+      "author": "Traben",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/entity-model-features",
+      "category": "looks",
+      "note": "Lets resource packs change mob models."
+    },
+    {
+      "projectID": 676136,
+      "name": "Model Gap Fix",
+      "author": "MehVahdJukaar",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/model-gap-fix",
+      "category": "looks",
+      "note": "Removes the gaps between pixels in item models."
+    },
+    {
+      "projectID": 367706,
+      "name": "FancyMenu",
+      "author": "Keksuccino",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/fancymenu",
+      "category": "looks",
+      "note": "The pack's own main menu."
+    },
+    {
+      "projectID": 254284,
+      "name": "AmbientSounds",
+      "author": "CreativeMD",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ambientsounds",
+      "category": "looks",
+      "note": "Ambient sounds for every biome, time of day and weather."
+    },
+    {
+      "projectID": 535489,
+      "name": "Sound Physics Remastered",
+      "author": "henkelmax",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
+      "category": "looks",
+      "note": "Echoes and muffled sound that depend on your surroundings."
+    },
+    {
+      "projectID": 925889,
+      "name": "Sounds",
+      "author": "IMB11",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sound",
+      "category": "looks",
+      "note": "New and improved sounds for blocks, items and menus."
+    },
+    {
+      "projectID": 231275,
+      "name": "Ding",
+      "author": "iChun",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ding",
+      "category": "looks",
+      "note": "A chime when the game has finished loading."
+    },
+    {
+      "projectID": 627557,
+      "name": "Complementary Reimagined",
+      "author": "EminGT",
+      "url": "https://www.curseforge.com/minecraft/shaders/complementary-reimagined",
+      "category": "packs",
+      "note": "The shader pack the game starts with."
+    },
+    {
+      "projectID": 915902,
+      "name": "Euphoria Patches",
+      "author": "SpacEagle17",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/euphoria-patches",
+      "category": "packs",
+      "note": "Extra effects and options for Complementary Reimagined."
+    },
+    {
+      "projectID": 1113130,
+      "name": "Mellow",
+      "author": "TheCMK",
+      "url": "https://www.curseforge.com/minecraft/shaders/mellow",
+      "category": "packs",
+      "note": "A second shader pack to switch to in the shader menu."
+    },
+    {
+      "projectID": 884709,
+      "name": "Fancy Crops",
+      "author": "bebebea_loste",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/fancy-crops",
+      "category": "packs",
+      "note": "Nicer crop textures, Farmer's Delight crops included."
+    },
+    {
+      "projectID": 860903,
+      "name": "Fresh Waystones Texture",
+      "author": "zozozrob",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/fresh-waystones-texture",
+      "category": "packs",
+      "note": "New textures for waystones and their menus."
+    },
+    {
+      "projectID": 888795,
+      "name": "Icon Xaero's",
+      "author": "godkyo98",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/icon-xaeros",
+      "category": "packs",
+      "note": "Mob icons for Xaero's Minimap and World Map, modded mobs included."
+    },
+    {
+      "projectID": 478165,
+      "name": "xali's Enchanted Books",
+      "author": "xalixilax",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/xalis-enchanted-books",
+      "category": "packs",
+      "note": "A different cover for each enchanted book."
+    },
+    {
+      "projectID": 1277995,
+      "name": "Enchantment Glows",
+      "author": "Sinnelar",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/enchantment-glows",
+      "category": "packs",
+      "note": "A glow for enchanted tools."
+    },
+    {
+      "projectID": 322713,
+      "name": "Blinking Ender Eyes",
+      "author": "Futureazoo",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/blinking-ender-eyes",
+      "category": "packs",
+      "note": "Animated, blinking eyes of ender."
+    },
+    {
+      "projectID": 580036,
+      "name": "Enhanced Boss Bars",
+      "author": "Nakuring",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/enhanced-boss-bars",
+      "category": "packs",
+      "note": "Better-looking boss bars."
+    },
+    {
+      "projectID": 580683,
+      "name": "Low On Fire",
+      "author": "Haikis",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/low-on-fire",
+      "category": "packs",
+      "note": "A lower fire overlay, so burning does not block your view."
+    },
+    {
+      "projectID": 580181,
+      "name": "Slightly Improved Font",
+      "author": "Lat",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/slightly-improved-font",
+      "category": "packs",
+      "note": "A cleaner version of the Minecraft font."
+    },
+    {
+      "projectID": 858484,
+      "name": "Alternative Rain Sounds",
+      "author": "paoleks",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/alternative-rain-sounds",
+      "category": "packs",
+      "note": "New sounds for rain and thunder."
+    },
+    {
+      "projectID": 238222,
+      "name": "Just Enough Items",
+      "author": "mezz",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jei",
+      "category": "qol",
+      "note": "Look up any item and how to make or use it."
+    },
+    {
+      "projectID": 240630,
+      "name": "Just Enough Resources",
+      "author": "way2muchnoise",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer",
+      "category": "qol",
+      "note": "Ore heights, mob drops and chest loot in JEI."
+    },
+    {
+      "projectID": 417645,
+      "name": "Just Enough Professions",
+      "author": "Mrbysco",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/just-enough-professions-jep",
+      "category": "qol",
+      "note": "Villager professions and their workstations in JEI."
+    },
+    {
+      "projectID": 899386,
+      "name": "Just Enough Breeding",
+      "author": "Christofmeg",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/justenoughbreeding",
+      "category": "qol",
+      "note": "What each animal is bred with, in JEI."
+    },
+    {
+      "projectID": 324717,
+      "name": "Jade",
+      "author": "Snownee",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jade",
+      "category": "qol",
+      "note": "Shows what you are looking at."
+    },
+    {
+      "projectID": 583345,
+      "name": "Jade Addons",
+      "author": "Snownee",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jade-addons",
+      "category": "qol",
+      "note": "Extra information in Jade."
+    },
+    {
+      "projectID": 248787,
+      "name": "AppleSkin",
+      "author": "squeek502",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/appleskin",
+      "category": "qol",
+      "note": "Shows how much hunger and saturation food restores."
+    },
+    {
+      "projectID": 368825,
+      "name": "Inventory Essentials",
+      "author": "BlayTheNinth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-essentials",
+      "category": "qol",
+      "note": "Shortcuts for moving stacks between inventories."
+    },
+    {
+      "projectID": 233071,
+      "name": "Crafting Tweaks",
+      "author": "BlayTheNinth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks",
+      "category": "qol",
+      "note": "Rotate, balance and clear the crafting grid."
+    },
+    {
+      "projectID": 235577,
+      "name": "TrashSlot",
+      "author": "BlayTheNinth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/trashslot",
+      "category": "qol",
+      "note": "A slot in your inventory for throwing items away."
+    },
+    {
+      "projectID": 388800,
+      "name": "Polymorph",
+      "author": "TheIllusiveC4",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/polymorph",
+      "category": "qol",
+      "note": "Choose the result when two recipes clash."
+    },
+    {
+      "projectID": 60089,
+      "name": "Mouse Tweaks",
+      "author": "YaLTeR",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+      "category": "qol",
+      "note": "Drag and scroll to move items around."
+    },
+    {
+      "projectID": 500273,
+      "name": "Visual Workbench",
+      "author": "Fuzs",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/visual-workbench",
+      "category": "qol",
+      "note": "Items stay on the crafting table when you close it."
+    },
+    {
+      "projectID": 422301,
+      "name": "Sophisticated Backpacks",
+      "author": "P3pp3rF1y",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+      "category": "qol",
+      "note": "Upgradeable backpacks."
+    },
+    {
+      "projectID": 316582,
+      "name": "Corpse",
+      "author": "henkelmax",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/corpse",
+      "category": "qol",
+      "note": "Your items stay in your corpse when you die."
+    },
+    {
+      "projectID": 250898,
+      "name": "Ore Excavation",
+      "author": "Funwayguy",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ore-excavation",
+      "category": "qol",
+      "note": "Mine a whole vein of ore at once."
+    },
+    {
+      "projectID": 915308,
+      "name": "Clean Swing Through Grass",
+      "author": "Raycoms",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass",
+      "category": "qol",
+      "note": "Hit mobs through grass and flowers."
+    },
+    {
+      "projectID": 532127,
+      "name": "Legendary Tooltips",
+      "author": "Grend_G",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips",
+      "category": "qol",
+      "note": "Framed, easier-to-read tooltips."
+    },
+    {
+      "projectID": 511040,
+      "name": "Durability Tooltip",
+      "author": "SuperMartijn642",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/durability-tooltip",
+      "category": "qol",
+      "note": "Shows durability in item tooltips."
+    },
+    {
+      "projectID": 513769,
+      "name": "Item Borders",
+      "author": "Grend_G",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/item-borders",
+      "category": "qol",
+      "note": "Coloured borders that show item rarity."
+    },
+    {
+      "projectID": 391382,
+      "name": "More Overlays Updated",
+      "author": "RiDGo8",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/more-overlays-updated",
+      "category": "qol",
+      "note": "Light level and chunk border overlays."
+    },
+    {
+      "projectID": 401648,
+      "name": "BetterF3",
+      "author": "cominixo",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/betterf3",
+      "category": "qol",
+      "note": "A tidier F3 debug screen."
+    },
+    {
+      "projectID": 561885,
+      "name": "Just Zoom",
+      "author": "Keksuccino",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/just-zoom",
+      "category": "qol",
+      "note": "Zoom in with a key."
+    },
+    {
+      "projectID": 271740,
+      "name": "Toast Control",
+      "author": "Shadows_of_Fire",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/toast-control",
+      "category": "qol",
+      "note": "Control which pop-up notifications appear."
+    },
+    {
+      "projectID": 250398,
+      "name": "Controlling",
+      "author": "Jaredlll08",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/controlling",
+      "category": "qol",
+      "note": "Search key bindings and find conflicts."
+    },
+    {
+      "projectID": 459701,
+      "name": "Catalogue",
+      "author": "MrCrayfish",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/catalogue",
+      "category": "qol",
+      "note": "A better list of installed mods."
+    },
+    {
+      "projectID": 457570,
+      "name": "Configured",
+      "author": "MrCrayfish",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/configured",
+      "category": "qol",
+      "note": "Change mod settings in game."
+    },
+    {
+      "projectID": 308240,
+      "name": "Cherished Worlds",
+      "author": "TheIllusiveC4",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/cherished-worlds",
+      "category": "qol",
+      "note": "Pin favourite worlds and servers to the top of the list."
+    },
+    {
+      "projectID": 394468,
+      "name": "Sodium",
+      "author": "JellySquid",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sodium",
+      "category": "perf",
+      "note": "A much faster renderer."
+    },
+    {
+      "projectID": 511319,
+      "name": "Reese's Sodium Options",
+      "author": "FlashyReese",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options",
+      "category": "perf",
+      "note": "A better video settings screen for Sodium."
+    },
+    {
+      "projectID": 360438,
+      "name": "Lithium",
+      "author": "JellySquid",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/lithium",
+      "category": "perf",
+      "note": "Faster game logic, without changing how it plays."
+    },
+    {
+      "projectID": 790626,
+      "name": "ModernFix",
+      "author": "embeddedt",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/modernfix",
+      "category": "perf",
+      "note": "Faster loading and less memory use."
+    },
+    {
+      "projectID": 429235,
+      "name": "FerriteCore",
+      "author": "malte0811",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ferritecore",
+      "category": "perf",
+      "note": "Less memory use."
+    },
+    {
+      "projectID": 686911,
+      "name": "ImmediatelyFast",
+      "author": "RaphiMC",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast",
+      "category": "perf",
+      "note": "Faster drawing of text, menus and entities."
+    },
+    {
+      "projectID": 448233,
+      "name": "Entity Culling",
+      "author": "tr7zw",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/entityculling",
+      "category": "perf",
+      "note": "Skips drawing mobs and blocks you cannot see."
+    },
+    {
+      "projectID": 233019,
+      "name": "AI Improvements",
+      "author": "QueenOfMissiles",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements",
+      "category": "perf",
+      "note": "Lighter mob AI."
+    },
+    {
+      "projectID": 256717,
+      "name": "Clumps",
+      "author": "Jaredlll08",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+      "category": "perf",
+      "note": "Merges experience orbs to cut lag."
+    },
+    {
+      "projectID": 230976,
+      "name": "Fast Leaf Decay",
+      "author": "olafskiii",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay",
+      "category": "perf",
+      "note": "Leaves disappear quickly after a tree is cut."
+    },
+    {
+      "projectID": 656346,
+      "name": "Load My F***ing Tags",
+      "author": "Blodhgarm",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/lmft",
+      "category": "perf",
+      "note": "A broken tag entry no longer stops a world from loading."
+    },
+    {
+      "projectID": 419699,
+      "name": "Architectury API",
+      "author": "shedaniel",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
+      "category": "libs",
+      "note": "Required by Better Archeology, Critters and Companions, Epic Knights, FTB Library, FTB Quests, FTB Teams, JamLib, Rare Ice, RightClickHarvest, Simple Discord Rich Presence and Sky Villages."
+    },
+    {
+      "projectID": 841890,
+      "name": "Athena",
+      "author": "terrariumearth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/athena",
+      "category": "libs",
+      "note": "Required by Chipped."
+    },
+    {
+      "projectID": 531761,
+      "name": "Balm",
+      "author": "BlayTheNinth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/balm",
+      "category": "libs",
+      "note": "Required by Crafting Tweaks, Inventory Essentials, KleeSlabs, NetherPortalFix, TrashSlot and Waystones."
+    },
+    {
+      "projectID": 522992,
+      "name": "BlockUI",
+      "author": "Raycoms",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/blockui",
+      "category": "libs",
+      "note": "Required by MineColonies and Structurize."
+    },
+    {
+      "projectID": 382216,
+      "name": "Blueprint",
+      "author": "TeamAbnormals",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/blueprint",
+      "category": "libs",
+      "note": "Required by Upgrade Aquatic."
+    },
+    {
+      "projectID": 228525,
+      "name": "Bookshelf",
+      "author": "DarkhaxDev",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/bookshelf",
+      "category": "libs",
+      "note": "Required by Tips."
+    },
+    {
+      "projectID": 348521,
+      "name": "Cloth Config API",
+      "author": "shedaniel",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/cloth-config",
+      "category": "libs",
+      "note": "Required by BetterF3, Epic Knights and Simple Discord Rich Presence."
+    },
+    {
+      "projectID": 342584,
+      "name": "Collective",
+      "author": "Serilum",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/collective",
+      "category": "libs",
+      "note": "Required by Double Doors and Villager Names."
+    },
+    {
+      "projectID": 237749,
+      "name": "CoroUtil",
+      "author": "Corosus",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/coroutil",
+      "category": "libs",
+      "note": "Required by What Are They Up To."
+    },
+    {
+      "projectID": 257814,
+      "name": "CreativeCore",
+      "author": "CreativeMD",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/creativecore",
+      "category": "libs",
+      "note": "Required by AmbientSounds."
+    },
+    {
+      "projectID": 856996,
+      "name": "Cristel Lib",
+      "author": "Cristelknight",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/cristel-lib",
+      "category": "libs",
+      "note": "Required by Towns and Towers."
+    },
+    {
+      "projectID": 549225,
+      "name": "Framework",
+      "author": "MrCrayfish",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/framework",
+      "category": "libs",
+      "note": "Required by Goblin Traders."
+    },
+    {
+      "projectID": 404465,
+      "name": "FTB Library",
+      "author": "FTB",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge",
+      "category": "libs",
+      "note": "Required by FTB Quests and FTB Teams."
+    },
+    {
+      "projectID": 388172,
+      "name": "GeckoLib",
+      "author": "Gecko",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
+      "category": "libs",
+      "note": "Required by Critters and Companions."
+    },
+    {
+      "projectID": 955399,
+      "name": "GlitchCore",
+      "author": "TheAdubbz",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/glitchcore",
+      "category": "libs",
+      "note": "Required by Serene Seasons."
+    },
+    {
+      "projectID": 520110,
+      "name": "Iceberg",
+      "author": "Grend_G",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/iceberg",
+      "category": "libs",
+      "note": "Required by Advancement Plaques, Item Borders and Legendary Tooltips."
+    },
+    {
+      "projectID": 229060,
+      "name": "iChunUtil",
+      "author": "iChun",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ichunutil",
+      "category": "libs",
+      "note": "Required by Ding."
+    },
+    {
+      "projectID": 623764,
+      "name": "JamLib",
+      "author": "jamalam360",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jamlib",
+      "category": "libs",
+      "note": "Required by RightClickHarvest."
+    },
+    {
+      "projectID": 303657,
+      "name": "Kiwi",
+      "author": "Snownee",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/kiwi",
+      "category": "libs",
+      "note": "Required by Snow! Real Magic!"
+    },
+    {
+      "projectID": 410295,
+      "name": "Konkrete",
+      "author": "Keksuccino",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/konkrete",
+      "category": "libs",
+      "note": "Required by FancyMenu and Just Zoom."
+    },
+    {
+      "projectID": 936015,
+      "name": "Lithostitched",
+      "author": "Apollo",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/lithostitched",
+      "category": "libs",
+      "note": "Required by Tectonic and Terralith."
+    },
+    {
+      "projectID": 938643,
+      "name": "Melody",
+      "author": "Keksuccino",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/melody",
+      "category": "libs",
+      "note": "Required by FancyMenu."
+    },
+    {
+      "projectID": 1689768,
+      "name": "MezzConfig",
+      "author": "mezz",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig",
+      "category": "libs",
+      "note": "Required by Just Enough Items."
+    },
+    {
+      "projectID": 968432,
+      "name": "MonoLib",
+      "author": "jason13official",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/monolib",
+      "category": "libs",
+      "note": "Required by Dis-Enchanting Table."
+    },
+    {
+      "projectID": 499980,
+      "name": "Moonlight Lib",
+      "author": "MehVahdJukaar",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/selene",
+      "category": "libs",
+      "note": "Required by Amendments, Smarter Farmers and Supplementaries."
+    },
+    {
+      "projectID": 669659,
+      "name": "MRU",
+      "author": "IMB11",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/mru",
+      "category": "libs",
+      "note": "Required by Sounds."
+    },
+    {
+      "projectID": 354339,
+      "name": "Open Loader",
+      "author": "DarkhaxDev",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/open-loader",
+      "category": "libs",
+      "note": "Loads Dragon's Edge's own datapack: recipe changes and structure loot."
+    },
+    {
+      "projectID": 306770,
+      "name": "Patchouli",
+      "author": "Vazkii",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/patchouli",
+      "category": "libs",
+      "note": "Library. Nothing in the pack currently requires it."
+    },
+    {
+      "projectID": 283644,
+      "name": "Placebo",
+      "author": "Shadows_of_Fire",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/placebo",
+      "category": "libs",
+      "note": "Required by Apothic Spawners, Toast Control and Wither Skeleton Tweaks."
+    },
+    {
+      "projectID": 1023259,
+      "name": "Prickle",
+      "author": "DarkhaxDev",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/prickle",
+      "category": "libs",
+      "note": "Required by Open Loader and Tips."
+    },
+    {
+      "projectID": 638111,
+      "name": "Prism",
+      "author": "Grend_G",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/prism-lib",
+      "category": "libs",
+      "note": "Required by Item Borders and Legendary Tooltips."
+    },
+    {
+      "projectID": 495476,
+      "name": "Puzzles Lib",
+      "author": "Fuzs",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/puzzles-lib",
+      "category": "libs",
+      "note": "Required by Easy Anvils, Magnum Torch, Trading Post and Visual Workbench."
+    },
+    {
+      "projectID": 714059,
+      "name": "Resourceful Config",
+      "author": "ThatGravyBoat",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/resourceful-config",
+      "category": "libs",
+      "note": "Required by Better Archeology."
+    },
+    {
+      "projectID": 570073,
+      "name": "Resourceful Lib",
+      "author": "ThatGravyBoat",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/resourceful-lib",
+      "category": "libs",
+      "note": "Required by Chipped and Handcrafted."
+    },
+    {
+      "projectID": 858542,
+      "name": "Searchables",
+      "author": "Jaredlll08",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/searchables",
+      "category": "libs",
+      "note": "Required by Controlling."
+    },
+    {
+      "projectID": 618298,
+      "name": "Sophisticated Core",
+      "author": "P3pp3rF1y",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core",
+      "category": "libs",
+      "note": "Required by Sophisticated Backpacks."
+    },
+    {
+      "projectID": 438332,
+      "name": "SuperMartijn642's Config Lib",
+      "author": "SuperMartijn642",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib",
+      "category": "libs",
+      "note": "Required by Durability Tooltip."
+    },
+    {
+      "projectID": 367806,
+      "name": "UnionLib",
+      "author": "Stereowalker",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/unionlib",
+      "category": "libs",
+      "note": "Library. Nothing in the pack currently requires it."
+    },
+    {
+      "projectID": 667299,
+      "name": "YetAnotherConfigLib",
+      "author": "isXander",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yacl",
+      "category": "libs",
+      "note": "Required by Critters and Companions and Sounds."
+    },
+    {
+      "projectID": 1015100,
+      "name": "YUNG's API",
+      "author": "YUNGNICKYOUNG",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge",
+      "category": "libs",
+      "note": "Required by all eight YUNG's Better mods."
+    }
+  ]
+}
