@@ -1,0 +1,11 @@
+{
+	id: "4032BFE5666989AD"
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{ id: "177D23D26C04ABCC", item: { count: 1, id: "naturalist:music_disc_wild_ones" }, type: "item" }
+		{ id: "7277BE023FF98330", item: { count: 1, id: "friendsandfoes:music_disc_around_the_corner" }, type: "item" }
+		{ id: "2A3B9154684B21C2", item: { count: 1, id: "upgrade_aquatic:music_disc_atlantis" }, type: "item" }
+		{ id: "5650721B05970887", item: { count: 1, id: "betterarcheology:music_disc_swings" }, type: "item" }
+	]
+}
