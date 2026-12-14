@@ -17,5 +17,11 @@ overrides/supportercache.json
 overrides/cherishedworlds-favorites.dat
 overrides/patchouli_data.json
 
+# Shader packs: Complementary is installed from CurseForge and Euphoria Patcher builds
+# the patched copy at launch. Both licences forbid shipping the files directly;
+# only the settings (.txt) belong here.
+overrides/shaderpacks/*/
+overrides/shaderpacks/*.zip
+
 # Server pack build output
 build/

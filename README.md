@@ -8,6 +8,7 @@
   <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/github/v/release/ISenseHostility/dragons-edge?style=for-the-badge&amp;label=Release&amp;labelColor=0c1b33&amp;color=f3b867" alt="Latest release"></a>
   <a href="MODS.md"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FISenseHostility%2Fdragons-edge%2Fmain%2Fmanifest.json&amp;query=%24.files.length&amp;label=Mods&amp;style=for-the-badge&amp;labelColor=0c1b33&amp;color=f3b867" alt="Mod count"></a>
   <a href="#questlines"><img src="https://img.shields.io/badge/Quests-402-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="402 quests"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="MIT licence"></a>
 </p>
 
 <p align="center">
@@ -143,7 +144,7 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `overrides/config/ftbquests/quests/` | Quest chapters, their text and reward tables |
 | `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, unified duplicates and extra structure loot |
 | `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
-| `overrides/shaderpacks/` | Bundled shader pack and its settings |
+| `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/options.txt` | Default game options |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
 | `tools/` | Mod list data and the script that builds `MODS.md` from it |
@@ -152,6 +153,7 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `SERVER.md` | Building and running a server |
 | `CHANGELOG.md` | What changed in each version |
 | `CURSEFORGE.md` | Description for the CurseForge project page |
+| `LICENSE` | MIT licence for the repository's own work |
 
 Mod jars are not stored here. Worlds, logs, caches and other per-machine files are ignored via `.gitignore`.
 
@@ -159,6 +161,8 @@ Mod jars are not stored here. Worlds, logs, caches and other per-machine files a
 
 <img src="branding/header-8-credits.png" alt="Credits" width="100%">
 
-Every mod belongs to its author; the full list, with what each one does and who made it, is in the [mod list](MODS.md). Special thanks to MrMagister for Book of Dragons.
+Every mod belongs to its author; the full list, with what each one does and who made it, is in the [mod list](MODS.md). Special thanks to MrMagister for Book of Dragons. The default shader is [Complementary Reimagined](https://www.complementary.dev) by EminGT, with [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) by SpacEagle17.
+
+The repository's own work (quests, configuration, the datapack, scripts and art) is under the [MIT licence](LICENSE). Mods, resource packs and shaders are downloaded from CurseForge and keep their own licences.
 
 <sub><em>How to Train Your Dragon</em> is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.</sub>

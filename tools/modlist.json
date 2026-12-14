@@ -49,7 +49,7 @@
     {
       "key": "packs",
       "title": "Resource Packs & Shaders",
-      "intro": "Complementary Reimagined with Euphoria Patches is on from the start. The resource packs are installed but switched off: turn them on under Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack."
+      "intro": "Complementary Reimagined with Euphoria Patches and all the resource packs are on from the start. Euphoria Patcher builds the patched shader pack the first time the game starts. Change them under Options → Video Settings → Shader Packs and Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack."
     },
     {
       "key": "qol",
@@ -1037,22 +1037,6 @@
       "note": "Mob icons for Xaero's Minimap and World Map, modded mobs included."
     },
     {
-      "projectID": 478165,
-      "name": "xali's Enchanted Books",
-      "author": "xalixilax",
-      "url": "https://www.curseforge.com/minecraft/texture-packs/xalis-enchanted-books",
-      "category": "packs",
-      "note": "A different cover for each enchanted book."
-    },
-    {
-      "projectID": 1277995,
-      "name": "Enchantment Glows",
-      "author": "Sinnelar",
-      "url": "https://www.curseforge.com/minecraft/texture-packs/enchantment-glows",
-      "category": "packs",
-      "note": "A glow for enchanted tools."
-    },
-    {
       "projectID": 322713,
       "name": "Blinking Ender Eyes",
       "author": "Futureazoo",
@@ -1626,7 +1610,7 @@
       "author": "Vazkii",
       "url": "https://www.curseforge.com/minecraft/mc-mods/patchouli",
       "category": "libs",
-      "note": "Library. Nothing in the pack currently requires it."
+      "note": "Runs the in-game guide books of Dynamic Trees, Dynamic Trees Plus and Storage Drawers."
     },
     {
       "projectID": 283644,
@@ -1699,14 +1683,6 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib",
       "category": "libs",
       "note": "Required by Durability Tooltip."
-    },
-    {
-      "projectID": 367806,
-      "name": "UnionLib",
-      "author": "Stereowalker",
-      "url": "https://www.curseforge.com/minecraft/mc-mods/unionlib",
-      "category": "libs",
-      "note": "Library. Nothing in the pack currently requires it."
     },
     {
       "projectID": 667299,
