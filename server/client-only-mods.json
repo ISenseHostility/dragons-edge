@@ -1,0 +1,293 @@
+{
+  "_comment": "Mods left out of the server pack. server/build_server_pack.py matches jars by modId and manifest entries by projectID.",
+  "mods": [
+    {
+      "modId": "skinlayers3d",
+      "projectID": 521480,
+      "name": "3d-Skin-Layers",
+      "reason": "Player and entity visuals"
+    },
+    {
+      "modId": "advancementplaques",
+      "projectID": 499826,
+      "name": "Advancement Plaques",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "ambientsounds",
+      "projectID": 254284,
+      "name": "AmbientSounds",
+      "reason": "Client-side sound"
+    },
+    {
+      "modId": "auroras",
+      "projectID": 1105290,
+      "name": "Auroras",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "betteradvancements",
+      "projectID": 272515,
+      "name": "Better Advancements",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "betterf3",
+      "projectID": 401648,
+      "name": "BetterF3",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "boatiview",
+      "projectID": 482444,
+      "name": "Boat Item View",
+      "reason": "Player and entity visuals"
+    },
+    {
+      "modId": "catalogue",
+      "projectID": 459701,
+      "name": "Catalogue",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "chat_heads",
+      "projectID": 407206,
+      "name": "Chat Heads",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "cherishedworlds",
+      "projectID": 308240,
+      "name": "Cherished Worlds",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "cleanswing",
+      "projectID": 915308,
+      "name": "Clean Swing",
+      "reason": "Client utility"
+    },
+    {
+      "modId": "configured",
+      "projectID": 457570,
+      "name": "Configured",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "continuity",
+      "projectID": 531351,
+      "name": "Continuity",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "controlling",
+      "projectID": 250398,
+      "name": "Controlling",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "ding",
+      "projectID": 231275,
+      "name": "Ding",
+      "reason": "Client-side sound"
+    },
+    {
+      "modId": "durabilitytooltip",
+      "projectID": 511040,
+      "name": "Durability Tooltip",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "entity_model_features",
+      "projectID": 844662,
+      "name": "Entity Model Features",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "entity_texture_features",
+      "projectID": 568563,
+      "name": "Entity Texture Features",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "entityculling",
+      "projectID": 448233,
+      "name": "EntityCulling",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "euphoria_patcher",
+      "projectID": 915902,
+      "name": "Euphoria Patcher",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "fallingleaves",
+      "projectID": 463155,
+      "name": "Fallingleaves",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "fancymenu",
+      "projectID": 367706,
+      "name": "FancyMenu",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "fastipping",
+      "projectID": 904356,
+      "name": "Fast IP Ping",
+      "reason": "Client utility"
+    },
+    {
+      "modId": "fism",
+      "projectID": 1571926,
+      "name": "Faster Iris Shadow Mapper",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "firstperson",
+      "projectID": 333287,
+      "name": "FirstPerson",
+      "reason": "Player and entity visuals"
+    },
+    {
+      "modId": "iceberg",
+      "projectID": 520110,
+      "name": "Iceberg",
+      "reason": "Library used only by client-only mods"
+    },
+    {
+      "modId": "immediatelyfast",
+      "projectID": 686911,
+      "name": "ImmediatelyFast",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "iris",
+      "projectID": 455508,
+      "name": "Iris",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "itemborders",
+      "projectID": 513769,
+      "name": "Item Borders",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "justzoom",
+      "projectID": 561885,
+      "name": "Just Zoom",
+      "reason": "Client utility"
+    },
+    {
+      "modId": "konkrete",
+      "projectID": 410295,
+      "name": "Konkrete",
+      "reason": "Library used only by client-only mods"
+    },
+    {
+      "modId": "legendarytooltips",
+      "projectID": 532127,
+      "name": "Legendary Tooltips",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "melody",
+      "projectID": 938643,
+      "name": "Melody",
+      "reason": "Library used only by client-only mods"
+    },
+    {
+      "modId": "modelfix",
+      "projectID": 676136,
+      "name": "Model Gap Fix",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "moreoverlays",
+      "projectID": 391382,
+      "name": "More Overlays Updated",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "mousetweaks",
+      "projectID": 60089,
+      "name": "Mouse Tweaks",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "notenoughanimations",
+      "projectID": 433760,
+      "name": "NotEnoughAnimations",
+      "reason": "Player and entity visuals"
+    },
+    {
+      "modId": "prism",
+      "projectID": 638111,
+      "name": "Prism",
+      "reason": "Library used only by client-only mods"
+    },
+    {
+      "modId": "reeses_sodium_options",
+      "projectID": 511319,
+      "name": "Reese's Sodium Options",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "searchables",
+      "projectID": 858542,
+      "name": "Searchables",
+      "reason": "Library used only by client-only mods"
+    },
+    {
+      "modId": "sdrp",
+      "projectID": 334853,
+      "name": "Simple Discord Rich Presence",
+      "reason": "Client utility"
+    },
+    {
+      "modId": "simply_houses",
+      "projectID": 630834,
+      "name": "Simply Houses",
+      "reason": "Not client-only. Version 1.1.5 asks for a newer mod loader than NeoForge 21.1.268 provides and stops the server from starting."
+    },
+    {
+      "modId": "sodium",
+      "projectID": 394468,
+      "name": "Sodium",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "sodium_dynamic_lights",
+      "projectID": 551736,
+      "name": "Sodium Dynamic Lights",
+      "reason": "Rendering and shaders"
+    },
+    {
+      "modId": "sound_physics_remastered",
+      "projectID": 535489,
+      "name": "Sound Physics Remastered",
+      "reason": "Client-side sound"
+    },
+    {
+      "modId": "sounds",
+      "projectID": 925889,
+      "name": "Sounds",
+      "reason": "Client-side sound"
+    },
+    {
+      "modId": "tipsmod",
+      "projectID": 306549,
+      "name": "Tips",
+      "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "toastcontrol",
+      "projectID": 271740,
+      "name": "Toast Control",
+      "reason": "Menus, tooltips and other interface"
+    }
+  ]
+}

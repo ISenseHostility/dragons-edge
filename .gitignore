@@ -16,3 +16,6 @@ overrides/usercache.json
 overrides/supportercache.json
 overrides/cherishedworlds-favorites.dat
 overrides/patchouli_data.json
+
+# Server pack build output
+build/
