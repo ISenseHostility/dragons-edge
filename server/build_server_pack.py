@@ -82,6 +82,8 @@ def download(manifest, dest, client_only_projects):
         if entry["projectID"] in client_only_projects:
             dropped.append(str(entry["projectID"]))
             continue
+        if not entry.get("required", True):
+            continue  # switched off in the client pack
         url = DOWNLOAD_URL.format(project=entry["projectID"], file=entry["fileID"])
         with opener.open(url, timeout=120) as resp:
             name = urllib.parse.unquote(urllib.parse.urlparse(resp.geturl()).path.rsplit("/", 1)[-1])

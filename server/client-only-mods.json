@@ -248,12 +248,6 @@
       "reason": "Client utility"
     },
     {
-      "modId": "simply_houses",
-      "projectID": 630834,
-      "name": "Simply Houses",
-      "reason": "Not client-only. Version 1.1.5 asks for a newer mod loader than NeoForge 21.1.268 provides and stops the server from starting."
-    },
-    {
       "modId": "sodium",
       "projectID": 394468,
       "name": "Sodium",

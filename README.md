@@ -6,7 +6,7 @@ A *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.
 |---|---|
 | **Minecraft** | 1.21.1 |
 | **Mod loader** | NeoForge 21.1.268 |
-| **Mods** | 211 |
+| **Mods** | 210 |
 | **Recommended RAM** | 8 GB |
 | **Pack version** | 1.2.0 |
 
@@ -23,7 +23,7 @@ There is no tech tree, no gear grind and no rush. Progress is measured by how fa
 
 **Dragons** — Book of Dragons (with FAUNA Engine) is the centrepiece. Naturalist, Critters and Companions and Friends & Foes fill out the rest of the wildlife.
 
-**Exploration** — Terralith and Tectonic terrain, Towers of the Wild, Sky Villages, Towns and Towers, Simply Houses, YUNG's Better structures (dungeons, mineshafts, strongholds, temples, monuments, fortresses, witch huts), Better Archeology, When Dungeons Arise. Small Ships for crossing the sea before you can fly, and Lootr so every player gets their own loot. Navigation via Xaero's Minimap and World Map, Nature's Compass, Explorer's Compass and Waystones.
+**Exploration** — Terralith and Tectonic terrain, Towers of the Wild, Sky Villages, Towns and Towers, YUNG's Better structures (dungeons, mineshafts, strongholds, temples, monuments, fortresses, witch huts), Better Archeology, When Dungeons Arise. Small Ships for crossing the sea before you can fly, and Lootr so every player gets their own loot. Navigation via Xaero's Minimap and World Map, Nature's Compass, Explorer's Compass and Waystones.
 
 **Village and home** — MineColonies is the heart of village building: found a colony, recruit citizens and put them to work, with Stylecolonies for extra building styles and TownTalk for citizen voices. Around it: Macaw's Roofs, Bridges, Doors, Windows, Paths, Stairs, Trapdoors, Fences and Lights, Handcrafted, Chipped, Storage Drawers, Supplementaries, Amendments, Comforts, Double Doors, Trading Post, Goblin Traders, Villager Names, Smarter Farmers, Open Parties and Claims, Sophisticated Backpacks.
 

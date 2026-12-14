@@ -13,6 +13,7 @@
 - Duplicate animals no longer spawn: Naturalist's catfish, piranha, jellyfish, dragonfly and snail, and Friends & Foes' crab and penguin.
 - Towers, sky villages, shipwrecks, buried treasure, pillager outposts and When Dungeons Arise treasure rooms can hold roost maps, paintballs, saddles and Gronckle Iron.
 - Magnum Torches need two Gronckle Iron in place of gold.
+- Removed Simply Houses: version 1.1.5 does not load on NeoForge 21.1.268.
 
 **Multiplayer**
 - Added a server pack builder (`server/build_server_pack.py`) and a server guide (`SERVER.md`).
