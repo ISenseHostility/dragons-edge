@@ -14,9 +14,10 @@
 - Towers, sky villages, shipwrecks, buried treasure, pillager outposts and When Dungeons Arise treasure rooms can hold roost maps, paintballs, saddles and Gronckle Iron.
 - Magnum Torches need two Gronckle Iron in place of gold.
 - Removed Simply Houses: version 1.1.5 does not load on NeoForge 21.1.268.
+- Removed Sinytra Connector and Continuity, which were switched off.
 
 **Multiplayer**
 - Added a server pack builder (`server/build_server_pack.py`) and a server guide (`SERVER.md`).
-- The server pack leaves out 47 client-only mods and ships its own settings, including `allow-flight` so dragon riders are not kicked.
+- The server pack leaves out 46 client-only mods and ships its own settings, including `allow-flight` so dragon riders are not kicked.
 - The server runs Distant Horizons and generates distant terrain for players within 128 chunks, on two throttled threads.
 - Open Parties and Claims now uses FTB Teams parties, so one party shares quests and claims.

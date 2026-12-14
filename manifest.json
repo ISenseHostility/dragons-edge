@@ -221,12 +221,6 @@
       "isLocked": false
     },
     {
-      "projectID": 531351,
-      "fileID": 5981335,
-      "required": false,
-      "isLocked": false
-    },
-    {
       "projectID": 520110,
       "fileID": 10170717,
       "required": true,
@@ -338,12 +332,6 @@
       "projectID": 228525,
       "fileID": 7606240,
       "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 890127,
-      "fileID": 8654089,
-      "required": false,
       "isLocked": false
     },
     {

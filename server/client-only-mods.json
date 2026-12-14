@@ -74,12 +74,6 @@
       "reason": "Menus, tooltips and other interface"
     },
     {
-      "modId": "continuity",
-      "projectID": 531351,
-      "name": "Continuity",
-      "reason": "Rendering and shaders"
-    },
-    {
       "modId": "controlling",
       "projectID": 250398,
       "name": "Controlling",

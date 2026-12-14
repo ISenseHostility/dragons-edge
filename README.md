@@ -6,7 +6,7 @@ A *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.
 |---|---|
 | **Minecraft** | 1.21.1 |
 | **Mod loader** | NeoForge 21.1.268 |
-| **Mods** | 210 |
+| **Mods** | 208 |
 | **Recommended RAM** | 8 GB |
 | **Pack version** | 1.2.0 |
 
@@ -65,7 +65,7 @@ Three optional chapters sit in their own group in the quest book and can be done
 
 The pack is built for small groups. One FTB Teams party shares a quest book and, through Open Parties and Claims, its land; add the same people as officers of your MineColonies colony and the village quests count for everyone. Simple Voice Chat gives proximity voice.
 
-A server pack is built with `server/build_server_pack.py`. It leaves out the 47 client-only mods and ships server settings, including Distant Horizons generating distant terrain on the server within a limit. See [`SERVER.md`](SERVER.md).
+A server pack is built with `server/build_server_pack.py`. It leaves out the 46 client-only mods and ships server settings, including Distant Horizons generating distant terrain on the server within a limit. See [`SERVER.md`](SERVER.md).
 
 ## Installing
 

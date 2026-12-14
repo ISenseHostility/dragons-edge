@@ -29,8 +29,6 @@ python3 server/build_server_pack.py --download
 
 Either way the result is `build/DragonsEdge-Server-<version>.zip`.
 
-Mods that the manifest marks as optional (currently Sinytra Connector and Continuity, which are switched off in the client pack) are not downloaded. With `--mods-dir`, jars the launcher has disabled are skipped the same way.
-
 ## Starting the server
 
 1. Unzip the server pack into an empty folder.
@@ -117,6 +115,6 @@ So keep other parties' claims out of your colony's border, and found colonies at
 
 ## Mods left out of the server pack
 
-47 of the pack's mods are not on the server. All are client-only: rendering and shaders (Sodium, Iris, Entity Culling, ImmediatelyFast and the entity texture mods), interface (FancyMenu, tooltips, Controlling, Catalogue, Configured), sound, and player animation mods. The full list with a reason for each is in [`server/client-only-mods.json`](server/client-only-mods.json).
+46 of the pack's mods are not on the server. All are client-only: rendering and shaders (Sodium, Iris, Entity Culling, ImmediatelyFast and the entity texture mods), interface (FancyMenu, tooltips, Controlling, Catalogue, Configured), sound, and player animation mods. The full list with a reason for each is in [`server/client-only-mods.json`](server/client-only-mods.json).
 
 Some mods that are mostly visual stay on the server because they have a server half: Distant Horizons, Xaero's Minimap and World Map, What Are They Up To, JEI and Jade.
