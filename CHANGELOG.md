@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.1
+
+**Pack**
+- Resource packs are on from the start: Fancy Crops, Fresh Waystones Texture, Blinking Ender Eyes, Low On Fire, Icon Xaero's, Enhanced Boss Bars, Slightly Improved Font and Alternative Rain Sounds.
+- xali's Enchanted Books and Enchantment Glows stay installed but off. On 1.21.1 they need OptiFine-style custom item textures, which no mod in the pack provides.
+- Removed UnionLib, which no mod in the pack uses.
+- Removed a leftover entry for the Fabric API resource pack from the default options.
+
+**Documentation**
+- New [mod list](MODS.md): every mod grouped by what it does, with a note and author for each, and client-only mods marked.
+- Reworked README and server guide.
+
 ## 1.2.0
 
 **Quests**

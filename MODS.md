@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Mods-207-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="207 mods">
+  <img src="https://img.shields.io/badge/Mods-206-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="206 mods">
   <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
   <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/badge/Pack-1.2.0-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Pack version 1.2.0"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/badge/Pack-1.2.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Pack version 1.2.1"></a>
 </p>
 
 <p align="center">
-  All 207 mods, resource packs and shaders in Dragon's Edge 1.2.0, grouped by what they do in the pack.<br>
+  All 206 mods, resource packs and shaders in Dragon's Edge 1.2.1, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -29,7 +29,7 @@
   <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>8</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>10</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
   <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>8</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>7</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
   <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>13</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>28</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>11</sub><br>
-  <a href="#libs">Libraries</a>&nbsp;<sub>40</sub>
+  <a href="#libs">Libraries</a>&nbsp;<sub>39</sub>
 </p>
 
 <br>
@@ -260,7 +260,7 @@ Distance, light, animation and sound.
 <a name="packs"></a>
 <img src="branding/mods/packs.png" alt="Resource Packs &amp; Shaders" width="100%">
 
-Complementary Reimagined with Euphoria Patches is on from the start. The resource packs are installed but switched off: turn them on under Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack.
+Complementary Reimagined with Euphoria Patches is on from the start, and so are the resource packs, except the two marked off by default. Change either under Options → Shader Packs and Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack.
 
 | Mod | What it does | By |
 |:--|:--|:--|
@@ -270,8 +270,8 @@ Complementary Reimagined with Euphoria Patches is on from the start. The resourc
 | [**Fancy Crops**](https://www.curseforge.com/minecraft/texture-packs/fancy-crops) | Nicer crop textures, Farmer's Delight crops included. | bebebea\_loste |
 | [**Fresh Waystones Texture**](https://www.curseforge.com/minecraft/texture-packs/fresh-waystones-texture) | New textures for waystones and their menus. | zozozrob |
 | [**Icon Xaero's**](https://www.curseforge.com/minecraft/texture-packs/icon-xaeros) | Mob icons for Xaero's Minimap and World Map, modded mobs included. | godkyo98 |
-| [**xali's Enchanted Books**](https://www.curseforge.com/minecraft/texture-packs/xalis-enchanted-books) | A different cover for each enchanted book. | xalixilax |
-| [**Enchantment Glows**](https://www.curseforge.com/minecraft/texture-packs/enchantment-glows) | A glow for enchanted tools. | Sinnelar |
+| [**xali's Enchanted Books**](https://www.curseforge.com/minecraft/texture-packs/xalis-enchanted-books) | A different cover for each enchanted book. Off by default: it needs OptiFine-style custom item textures, which no mod in the pack provides on 1.21.1. | xalixilax |
+| [**Enchantment Glows**](https://www.curseforge.com/minecraft/texture-packs/enchantment-glows) | A glow for enchanted tools. Off by default: it needs OptiFine-style custom item textures, which no mod in the pack provides on 1.21.1. | Sinnelar |
 | [**Blinking Ender Eyes**](https://www.curseforge.com/minecraft/texture-packs/blinking-ender-eyes) | Animated, blinking eyes of ender. | Futureazoo |
 | [**Enhanced Boss Bars**](https://www.curseforge.com/minecraft/texture-packs/enhanced-boss-bars) | Better-looking boss bars. | Nakuring |
 | [**Low On Fire**](https://www.curseforge.com/minecraft/texture-packs/low-on-fire) | A lower fire overlay, so burning does not block your view. | Haikis |
@@ -379,7 +379,7 @@ Code that other mods need. Each says which mods require it.
 | [**Moonlight Lib**](https://www.curseforge.com/minecraft/mc-mods/selene) | Required by Amendments, Smarter Farmers and Supplementaries. | MehVahdJukaar |
 | [**MRU**](https://www.curseforge.com/minecraft/mc-mods/mru) | Required by Sounds. | IMB11 |
 | [**Open Loader**](https://www.curseforge.com/minecraft/mc-mods/open-loader) | Loads Dragon's Edge's own datapack: recipe changes and structure loot. | DarkhaxDev |
-| [**Patchouli**](https://www.curseforge.com/minecraft/mc-mods/patchouli) | Library. Nothing in the pack currently requires it. | Vazkii |
+| [**Patchouli**](https://www.curseforge.com/minecraft/mc-mods/patchouli) | Runs the in-game guide books of Dynamic Trees, Dynamic Trees Plus and Storage Drawers. | Vazkii |
 | [**Placebo**](https://www.curseforge.com/minecraft/mc-mods/placebo) | Required by Apothic Spawners, Toast Control and Wither Skeleton Tweaks. | Shadows\_of\_Fire |
 | [**Prickle**](https://www.curseforge.com/minecraft/mc-mods/prickle) | Required by Open Loader and Tips. | DarkhaxDev |
 | [**Prism**](https://www.curseforge.com/minecraft/mc-mods/prism-lib)<br><sub>client only</sub> | Required by Item Borders and Legendary Tooltips. | Grend\_G |
@@ -389,7 +389,6 @@ Code that other mods need. Each says which mods require it.
 | [**Searchables**](https://www.curseforge.com/minecraft/mc-mods/searchables)<br><sub>client only</sub> | Required by Controlling. | Jaredlll08 |
 | [**Sophisticated Core**](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | Required by Sophisticated Backpacks. | P3pp3rF1y |
 | [**SuperMartijn642's Config Lib**](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) | Required by Durability Tooltip. | SuperMartijn642 |
-| [**UnionLib**](https://www.curseforge.com/minecraft/mc-mods/unionlib) | Library. Nothing in the pack currently requires it. | Stereowalker |
 | [**YetAnotherConfigLib**](https://www.curseforge.com/minecraft/mc-mods/yacl) | Required by Critters and Companions and Sounds. | isXander |
 | [**YUNG's API**](https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge) | Required by all eight YUNG's Better mods. | YUNGNICKYOUNG |
 

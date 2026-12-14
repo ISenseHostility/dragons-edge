@@ -48,7 +48,7 @@ mouseSensitivity:0.125
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["fabric"]
+resourcePacks:["vanilla","mod_resources","file/Fancy Crops v1.3.zip","file/waystones_update_7.zip","file/EnderEyes_26.3_v3.1.zip","file/LowOnFire 1.21.3.zip","file/Icon-Xaero-s-1.23.zip","file/[1.6] Enhanced Boss Bars.zip","file/slightly-improved-font-1.1.6.zip","file/[Compressed] Alternative Rain Sounds 1.21-1.21.1.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -200,7 +200,6 @@ key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
 key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
 key_cos.key.opencosarmorinventory:key.keyboard.unknown
-key_key.unionlib.open_union_inventory:key.keyboard.unknown
 key_key.sophisticatedcore.sort:key.mouse.middle
 key_key.sophisticatedcore.transfer_to_storage:key.keyboard.left.bracket
 key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
@@ -240,7 +239,6 @@ key_key.voice_chat_group:key.keyboard.unknown
 key_key.mute_microphone:key.keyboard.comma
 key_key.disable_voice_chat:key.keyboard.n
 key_key.hide_icons:key.keyboard.unknown
-key_key.unionlib.test_bind:key.keyboard.unknown
 soundCategory_master:0.3
 soundCategory_music:0.0
 soundCategory_record:1.0
