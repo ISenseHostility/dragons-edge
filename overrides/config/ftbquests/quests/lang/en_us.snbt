@@ -814,36 +814,101 @@
 	quest.7F46EC5EEE14BD44.title: "A Closer Look"
 	chapter.3E75DF048785092F.chapter_subtitle: ["Turn empty ground into a living village, with room for dragons."]
 	chapter.3E75DF048785092F.title: "Founding a Village"
-	quest.030A89F614F49B76.quest_desc: ["With couriers running, crafters become useful. The Sawmill is the first of them."]
+	quest.029988953A16BB80.quest_desc: [
+		"The Brick Yard fires stone, brick and glass for your other crafters."
+	]
+	quest.029988953A16BB80.quest_subtitle: "Build a Brick Yard"
+	quest.029988953A16BB80.title: "Getting Hot in Here"
+	quest.02D174ED1EED5506.quest_desc: [
+		"The Sifter works through what the Crusher makes and finds what is hiding in it."
+	]
+	quest.02D174ED1EED5506.quest_subtitle: "Build a Sifter’s Hut"
+	quest.02D174ED1EED5506.title: "Diamond in the Rough"
+	quest.030A89F614F49B76.quest_desc: [
+		"With couriers running, crafters become useful. The Sawmill is the first of them."
+	]
 	quest.030A89F614F49B76.quest_subtitle: "Build a Sawmill"
 	quest.030A89F614F49B76.title: "A Saw Point"
-	quest.11900C8037BC572E.quest_desc: ["One place where the whole village keeps its goods."]
+	quest.0A84C9C5E40A0307.quest_desc: [
+		"Not everyone makes it. A Graveyard gives the fallen a resting place and the village an Undertaker to tend it."
+	]
+	quest.0A84C9C5E40A0307.quest_subtitle: "Craft a Graveyard hut"
+	quest.0A84C9C5E40A0307.title: "A Quiet Corner"
+	quest.10B009B6792A61D1.quest_desc: [
+		"A Beekeeper tends hives for honey and honeycomb. You will want the honey for mead."
+	]
+	quest.10B009B6792A61D1.quest_subtitle: "Craft an Apiary hut"
+	quest.10B009B6792A61D1.title: "The Apiary"
+	quest.1167D13C80D3F9A4.quest_desc: [
+		"A Smelter turns the Miner's ore into ingots. At higher levels they get more out of every block."
+	]
+	quest.1167D13C80D3F9A4.quest_subtitle: "Build a Smeltery"
+	quest.1167D13C80D3F9A4.title: "Smelts Good"
+	quest.11900C8037BC572E.quest_desc: [
+		"One place where the whole village keeps its goods."
+	]
 	quest.11900C8037BC572E.quest_subtitle: "Build a Warehouse"
 	quest.11900C8037BC572E.title: "Central Storage"
-	quest.119578957E9D183D.quest_desc: ["Citizens need food to work. Put some in their inventory, and they will eat when they are hungry."]
+	quest.119578957E9D183D.quest_desc: [
+		"Citizens need food to work. Put some in their inventory, and they will eat when they are hungry."
+	]
 	quest.119578957E9D183D.quest_subtitle: "A citizen eats"
 	quest.119578957E9D183D.title: "Another Mouth to Feed"
-	quest.1279B067B65AEDC5.quest_desc: ["Craft a Builder's Hut and place it with the Build Tool. A citizen is hired as Builder automatically. Open the hut and tell them to build it."]
+	quest.1279B067B65AEDC5.quest_desc: [
+		"Craft a Builder's Hut and place it with the Build Tool. A citizen is hired as Builder automatically. Open the hut and tell them to build it."
+	]
 	quest.1279B067B65AEDC5.quest_subtitle: "Order your first building"
 	quest.1279B067B65AEDC5.title: "The Builder Begins"
-	quest.19DFC1BA7395B6DB.quest_desc: ["A dining hall where a cook prepares food and serves it to your citizens, so you no longer have to feed them by hand."]
+	quest.1960FCB58FD85F4D.quest_desc: [
+		"Your colony has a flag, set in the Town Hall. A Colony Flag Banner shows it wherever you hang one: over the gate, on the docks, above the dragon stable."
+	]
+	quest.1960FCB58FD85F4D.quest_subtitle: "Craft a Colony Flag Banner"
+	quest.1960FCB58FD85F4D.title: "Colours of the Clan"
+	quest.1974CC9F9AF0597B.quest_desc: [
+		"No Viking village is complete without something to drink. A keg ferments drinks and cheeses over time, and some recipes want it kept warm or cold."
+	]
+	quest.1974CC9F9AF0597B.quest_subtitle: "Place a keg"
+	quest.1974CC9F9AF0597B.title: "The Mead Hall"
+	quest.19DFC1BA7395B6DB.quest_desc: [
+		"A dining hall where a cook prepares food and serves it to your citizens, so you no longer have to feed them by hand."
+	]
 	quest.19DFC1BA7395B6DB.quest_subtitle: "Build a Restaurant"
 	quest.19DFC1BA7395B6DB.title: "Feeding the Masses"
-	quest.1DC7DF282075F4BA.quest_desc: ["Build a Fisher's Hut close to water. No Viking village is complete without one."]
-	quest.1DC7DF282075F4BA.quest_subtitle: "Build a Fisher's Hut"
+	quest.1DC7DF282075F4BA.quest_desc: [
+		"Build a Fisher's Hut close to water. No Viking village is complete without one."
+	]
+	quest.1DC7DF282075F4BA.quest_subtitle: "Build a Fisher’s Hut"
 	quest.1DC7DF282075F4BA.title: "Something Smells Fishy"
-	quest.21B4B6284997C99E.quest_desc: ["Shepherd, cowhand, swineherd, chicken farmer and more. Bring the animals to their huts yourself."]
+	quest.1FF8CEE0702EA940.quest_desc: [
+		"A Planter grows the crops a Farmer cannot: sugar cane, bamboo, cactus and more. Paper, sugar and scaffolding without leaving home."
+	]
+	quest.1FF8CEE0702EA940.quest_subtitle: "Craft a Plantation hut"
+	quest.1FF8CEE0702EA940.title: "Cane and Cactus"
+	quest.21B4B6284997C99E.quest_desc: [
+		"Shepherd, cowhand, swineherd, chicken farmer and more. Bring the animals to their huts yourself."
+	]
 	quest.21B4B6284997C99E.quest_subtitle: "Build every kind of herder hut"
 	quest.21B4B6284997C99E.title: "Unherd Of"
-	quest.222DB932F21B1C32.quest_desc: ["Your Builder cannot conjure materials. Open their request screen and hand over the tools and resources they ask for."]
+	quest.222DB932F21B1C32.quest_desc: [
+		"Your Builder cannot conjure materials. Open their request screen and hand over the tools and resources they ask for."
+	]
 	quest.222DB932F21B1C32.quest_subtitle: "Fulfil a request"
 	quest.222DB932F21B1C32.title: "What the Builder Needs"
-	quest.2235FC33D6A9DCBB.quest_desc: ["Bread, for a village that has outgrown fish."]
+	quest.2235FC33D6A9DCBB.quest_desc: [
+		"Bread, for a village that has outgrown fish."
+	]
 	quest.2235FC33D6A9DCBB.quest_subtitle: "Build a Bakery"
 	quest.2235FC33D6A9DCBB.title: "A Legend in the Baking"
-	quest.27740C78BE025E21.quest_desc: ["Couriers carry goods between the Warehouse and your workers, so requests get filled without you."]
-	quest.27740C78BE025E21.quest_subtitle: "Build a Courier's Hut"
+	quest.27740C78BE025E21.quest_desc: [
+		"Couriers carry goods between the Warehouse and your workers, so requests get filled without you."
+	]
+	quest.27740C78BE025E21.quest_subtitle: "Build a Courier’s Hut"
 	quest.27740C78BE025E21.title: "Special Delivery"
+	quest.290BC7CC6FC13E05.quest_desc: [
+		"Ferment honey into mead and raise a tankard to the village."
+	]
+	quest.290BC7CC6FC13E05.quest_subtitle: "Brew mead"
+	quest.290BC7CC6FC13E05.title: "Skol"
 	quest.3182740DDD354CAF.quest_desc: [
 		"Use the Build Tool to place the Town Hall. You choose the building style and the exact position before anything is built."
 		""
@@ -854,65 +919,166 @@
 	quest.318DC0C77F96EE97.quest_desc: [
 		"Place a Viking Anvil in your village and an unemployed villager can take it up as a Hooligan trader. No more waiting for the travelling merchant."
 		""
-		"Nothing can check this for you. Tick it off once your trader has set up shop."
+		"This opens once you have a Viking Anvil. Nothing can check it for you: tick it off once your trader has set up shop."
 	]
 	quest.318DC0C77F96EE97.quest_subtitle: "Give your village a Hooligan trader"
 	quest.318DC0C77F96EE97.title: "A Hooligan of Your Own"
 	quest.32690CDAF504388A.quest_desc: [
 		"A village on the Edge is not finished until the dragons have somewhere to sleep. Build them a stable, a hall, a cave or a perch: open to the sky, big enough to land in, and yours to design. Proper roofs, fences, bridges and lamps are all there to build with."
 		""
-		"Nothing can check this for you. Tick it off when you are proud of it."
+		"This opens once you have tamed a dragon. Nothing can check it for you: tick it off when you are proud of it."
 	]
 	quest.32690CDAF504388A.quest_subtitle: "Build a home for your dragons"
 	quest.32690CDAF504388A.title: "Room for Dragons"
-	quest.35E32E927B5EEE93.quest_desc: ["Now have the Builder construct the Town Hall itself. It is the heart of the colony."]
+	quest.35E32E927B5EEE93.quest_desc: [
+		"Now have the Builder construct the Town Hall itself. It is the heart of the colony."
+	]
 	quest.35E32E927B5EEE93.quest_subtitle: "Build the Town Hall"
 	quest.35E32E927B5EEE93.title: "The Centrepiece"
-	quest.3992ACF4B5E9434A.quest_desc: ["Ten people call this place home."]
+	quest.3992ACF4B5E9434A.quest_desc: [
+		"Ten people call this place home."
+	]
 	quest.3992ACF4B5E9434A.quest_subtitle: "Reach 10 citizens"
 	quest.3992ACF4B5E9434A.title: "Settlement"
-	quest.3C95E836BDE13917.quest_desc: ["Right-click the Builder's Hut block to read the guide. MineColonies is a big mod, and five minutes here saves an hour later."]
+	quest.3AD7545151C1C17F.quest_desc: [
+		"Cobblestone into gravel, gravel into sand, sand into clay."
+	]
+	quest.3AD7545151C1C17F.quest_subtitle: "Build a Crusher’s Hut"
+	quest.3AD7545151C1C17F.title: "A Crushing Feeling"
+	quest.3C95E836BDE13917.quest_desc: [
+		"Right-click the Builder's Hut block to read the guide. MineColonies is a big mod, and five minutes here saves an hour later."
+	]
 	quest.3C95E836BDE13917.quest_subtitle: "Check out the guide"
 	quest.3C95E836BDE13917.title: "Read the Manual"
-	quest.3EEF45A220A74001.quest_desc: ["Build a Farm, then place a Field to mark where the Farmer should work. This is where the village starts feeding itself."]
+	quest.3CB1E0E835C03D6A.quest_desc: [
+		"Children who go to School grow up smarter, and smarter citizens make better workers."
+	]
+	quest.3CB1E0E835C03D6A.quest_subtitle: "Craft a School hut"
+	quest.3CB1E0E835C03D6A.title: "Class of the Edge"
+	quest.3EEF45A220A74001.quest_desc: [
+		"Build a Farm, then place a Field to mark where the Farmer should work. This is where the village starts feeding itself."
+	]
 	quest.3EEF45A220A74001.quest_subtitle: "Build a Farm"
 	quest.3EEF45A220A74001.title: "Have a Field Day"
-	quest.419A5D1DA0D3780E.quest_desc: ["A growing village gets noticed. Build a Guard Tower and hire a guard before trouble arrives."]
+	quest.419A5D1DA0D3780E.quest_desc: [
+		"A growing village gets noticed. Build a Guard Tower and hire a guard before trouble arrives."
+	]
 	quest.419A5D1DA0D3780E.quest_subtitle: "Build a Guard Tower"
 	quest.419A5D1DA0D3780E.title: "Watch on the Wall"
-	quest.48D192A68E963B6A.quest_desc: ["Twenty-five citizens. Someone should start naming the streets."]
+	quest.428AB5420DAA9BBD.quest_desc: [
+		"Your Builder can learn small recipes. Open the hut, find the recipe page and teach them the torch, and they will craft their own from then on."
+		""
+		"Every crafter in the colony learns recipes the same way."
+	]
+	quest.428AB5420DAA9BBD.quest_subtitle: "Teach your Builder to craft torches"
+	quest.428AB5420DAA9BBD.title: "Never Craft Again"
+	quest.45542B370D8B63A8.quest_desc: [
+		"A Clipboard shows every open request in your colony in one place, so you can see who is waiting on what without visiting each hut."
+	]
+	quest.45542B370D8B63A8.quest_subtitle: "Craft a Clipboard"
+	quest.45542B370D8B63A8.title: "On the List"
+	quest.457C41A1E3C4700B.quest_desc: [
+		"Teach the Sawmill's Carpenter a door recipe. Crafters only work when another worker asks for something, so the info tab in their hut is worth a read."
+	]
+	quest.457C41A1E3C4700B.quest_subtitle: "Teach your Carpenter to craft a door"
+	quest.457C41A1E3C4700B.title: "Adoorable Crafting"
+	quest.48D192A68E963B6A.quest_desc: [
+		"Twenty-five citizens. Someone should start naming the streets."
+	]
 	quest.48D192A68E963B6A.quest_subtitle: "Reach 25 citizens"
 	quest.48D192A68E963B6A.title: "Hamlet"
-	quest.4DAE41D01DA65CB5.quest_desc: ["Keep your Builder fed and supplied until the hut is finished. From here on, everything in your village is built by them."]
-	quest.4DAE41D01DA65CB5.quest_subtitle: "Finish the Builder's Hut"
+	quest.4AF0E21FD1FDF043.quest_desc: [
+		"The Stonemason crafts anything made mainly of stone: bricks, stairs, walls and slabs for the Builder."
+	]
+	quest.4AF0E21FD1FDF043.quest_subtitle: "Build a Stonemason’s Hut"
+	quest.4AF0E21FD1FDF043.title: "A Clean Slate"
+	quest.4DAE41D01DA65CB5.quest_desc: [
+		"Keep your Builder fed and supplied until the hut is finished. From here on, everything in your village is built by them."
+		""
+		"Three paths open here. Straight on: shelter for your people. Up: food. Down: wood, stone and storage."
+	]
+	quest.4DAE41D01DA65CB5.quest_subtitle: "Finish the Builder’s Hut"
 	quest.4DAE41D01DA65CB5.title: "First Roof"
-	quest.5A1F68250AF80F17.quest_desc: ["A building can never be a higher level than the Builder's Hut. Upgrade it so everything else can follow."]
-	quest.5A1F68250AF80F17.quest_subtitle: "Upgrade the Builder's Hut to level 2"
+	quest.4F2FE80AEDF43BCF.quest_desc: [
+		"The Florist uses compost to grow flowers: dyes for the village and colour for its streets."
+	]
+	quest.4F2FE80AEDF43BCF.quest_subtitle: "Build a Flower Shop"
+	quest.4F2FE80AEDF43BCF.title: "Floral Arrangements"
+	quest.50DCA2A8F94C1E63.quest_desc: [
+		"Racks are the colony's own storage. Workers use the racks in their hut and couriers move goods between them, so build with racks where you would otherwise use chests."
+	]
+	quest.50DCA2A8F94C1E63.quest_subtitle: "Craft a Rack"
+	quest.50DCA2A8F94C1E63.title: "Racks"
+	quest.53A38E961E833CE4.quest_desc: [
+		"Right-click a Builder's Hut with a Resource Scroll and it lists everything the current build still needs. Take it with you when you go gathering."
+	]
+	quest.53A38E961E833CE4.quest_subtitle: "Craft a Resource Scroll"
+	quest.53A38E961E833CE4.title: "Shopping List"
+	quest.5564A9943F6B1E38.quest_desc: [
+		"Citizens get hurt and fall ill. A Hospital and its Healer get them back on their feet instead of leaving them in bed."
+	]
+	quest.5564A9943F6B1E38.quest_subtitle: "Craft a Hospital hut"
+	quest.5564A9943F6B1E38.title: "House of Healing"
+	quest.5A1F68250AF80F17.quest_desc: [
+		"A building can never be a higher level than the Builder's Hut. Upgrade it so everything else can follow."
+	]
+	quest.5A1F68250AF80F17.quest_subtitle: "Upgrade the Builder’s Hut to level 2"
 	quest.5A1F68250AF80F17.title: "Level Up"
 	quest.5C1E933D09A67AA4.quest_desc: [
 		"Time to stop camping and start founding. Pick your spot with care: flat ground, water nearby, room to grow, and somewhere your dragons can land."
 		""
 		"Craft a Supply Camp, or a Supply Ship if you are settling on the coast, and right-click it on the ground. Inside you will find the Town Hall and a Build Tool."
+		""
+		"This chapter runs along the middle row: claim, first builder, shelter, then a living village. Food branches off above and industry below, and both have to be in place before the village counts as a hometown."
 	]
 	quest.5C1E933D09A67AA4.quest_subtitle: "Place a Supply Camp or Supply Ship"
 	quest.5C1E933D09A67AA4.title: "Stake Your Claim"
-	quest.5DFAA477F78E4C7B.quest_desc: ["A Tavern gives your first citizens a bed, and visitors who stop there can be recruited."]
+	quest.5DFAA477F78E4C7B.quest_desc: [
+		"A Tavern gives your first citizens a bed, and visitors who stop there can be recruited."
+	]
 	quest.5DFAA477F78E4C7B.quest_subtitle: "Build a Tavern"
 	quest.5DFAA477F78E4C7B.title: "Any Shelter Will Do"
-	quest.660C3F1D7E36BD2D.quest_desc: ["Tools for every worker, made in the village."]
-	quest.660C3F1D7E36BD2D.quest_subtitle: "Build a Blacksmith's Hut"
+	quest.5F6199FE80BA1523.quest_desc: [
+		"A Postbox lets you request items from the Warehouse and a Stash lets you drop things off for it, from anywhere in the colony. Couriers do the walking."
+	]
+	quest.5F6199FE80BA1523.quest_subtitle: "Place a Postbox and a Stash"
+	quest.5F6199FE80BA1523.title: "Express Shipping"
+	quest.6016215584A8F6B5.quest_desc: [
+		"Researchers at the University unlock improvements for the whole colony: more citizens, stronger guards, better harvests. Open it to see the research trees."
+	]
+	quest.6016215584A8F6B5.quest_subtitle: "Craft a University hut"
+	quest.6016215584A8F6B5.title: "Deep Thought"
+	quest.660C3F1D7E36BD2D.quest_desc: [
+		"Tools for every worker, made in the village."
+	]
+	quest.660C3F1D7E36BD2D.quest_subtitle: "Build a Blacksmith’s Hut"
 	quest.660C3F1D7E36BD2D.title: "Good Old Smithy"
-	quest.6A71D5E9F8C68213.quest_desc: ["A Miner digs out ore and cobblestone while you are away flying."]
+	quest.6A71D5E9F8C68213.quest_desc: [
+		"A Miner digs out ore and cobblestone while you are away flying."
+	]
 	quest.6A71D5E9F8C68213.quest_subtitle: "Build a Mine"
 	quest.6A71D5E9F8C68213.title: "The Mine"
-	quest.6F3B8ED34CA3C12F.quest_desc: ["Children are born when there is a free bed. Keep them fed and rested and they grow up into workers."]
-	quest.6F3B8ED34CA3C12F.quest_subtitle: "Reach 5 citizens"
+	quest.6CC670A2DC68EEAD.quest_desc: [
+		"A Composter turns spare saplings, leaves and scraps into compost, which your Farmer uses as fertiliser."
+	]
+	quest.6CC670A2DC68EEAD.quest_subtitle: "Build a Composter’s Hut"
+	quest.6CC670A2DC68EEAD.title: "Fertile Lands"
+	quest.6F3B8ED34CA3C12F.quest_desc: [
+		"Five people, a guard on the wall, a Restaurant to feed them and a Warehouse to supply them. This needs the food row above and the storage row below as well as the Guard Tower."
+		""
+		"Children are born when there is a free bed. Keep them fed and rested and they grow up into workers."
+	]
+	quest.6F3B8ED34CA3C12F.quest_subtitle: "Reach 5 citizens, fed, stocked and guarded"
 	quest.6F3B8ED34CA3C12F.title: "Hometown"
-	quest.6FF8B97FE03A55EA.quest_desc: ["Each level of a house is home to one more citizen. More houses, more people."]
+	quest.6FF8B97FE03A55EA.quest_desc: [
+		"Each level of a house is home to one more citizen. More houses, more people."
+	]
 	quest.6FF8B97FE03A55EA.quest_subtitle: "Build a house"
 	quest.6FF8B97FE03A55EA.title: "Home Sweet Home"
-	quest.79D725164DDAB40D.quest_desc: ["A Forester keeps the wood coming for every building after this one."]
-	quest.79D725164DDAB40D.quest_subtitle: "Build a Forester's Hut"
+	quest.79D725164DDAB40D.quest_desc: [
+		"A Forester keeps the wood coming for every building after this one."
+	]
+	quest.79D725164DDAB40D.quest_subtitle: "Build a Forester’s Hut"
 	quest.79D725164DDAB40D.title: "Chop Chop"
 	quest.7AC03F8E630F3BCB.quest_desc: [
 		"People live here. They farm, fish, cook, stand guard and store what they make, and there are dragons sleeping at the edge of it all."
@@ -923,7 +1089,9 @@
 	]
 	quest.7AC03F8E630F3BCB.quest_subtitle: "This is home"
 	quest.7AC03F8E630F3BCB.title: "Founding a Village"
-	quest.7C181B3049FDC3D0.quest_desc: ["Citizens who study become better at their jobs."]
+	quest.7C181B3049FDC3D0.quest_desc: [
+		"Citizens who study become better at their jobs."
+	]
 	quest.7C181B3049FDC3D0.quest_subtitle: "Build a Library"
 	quest.7C181B3049FDC3D0.title: "Higher Learning"
 	chapter.3505F601C57FB632.chapter_subtitle: ["Every dragon, a full Book and a thriving village."]
@@ -1041,12 +1209,6 @@
 	]
 	quest.7CAA69180AC1ADE6.quest_subtitle: "Enter any three great strongholds"
 	quest.7CAA69180AC1ADE6.title: "Into the Deep End"
-	quest.1974CC9F9AF0597B.quest_desc: ["No Viking village is complete without something to drink. A keg ferments drinks and cheeses over time, and some recipes want it kept warm or cold."]
-	quest.1974CC9F9AF0597B.quest_subtitle: "Place a keg"
-	quest.1974CC9F9AF0597B.title: "The Mead Hall"
-	quest.290BC7CC6FC13E05.quest_desc: ["Ferment honey into mead and raise a tankard to the village."]
-	quest.290BC7CC6FC13E05.quest_subtitle: "Brew mead"
-	quest.290BC7CC6FC13E05.title: "Skol"
 	chapter.0ECD4EEBC2DCA50C.chapter_subtitle: ["Cooking, fishing, storage and the comforts of home."]
 	chapter.0ECD4EEBC2DCA50C.title: "Hearth"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
