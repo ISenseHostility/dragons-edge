@@ -2159,45 +2159,254 @@
 	quest.7DDA59A6BAC18B1C.title: "Long and Quick"
 	chapter.63D413ED862156DD.chapter_subtitle: ["Armour and weapons, enchanting, and trade."]
 	chapter.63D413ED862156DD.title: "Craft"
-	chapter_group.0D578979369BB77C.title: "Side Quests"
-	quest.000A0B32FA2005DD.quest_desc: ["Build an enchanting table and put your levels to use. Quest rewards add up."]
+	quest.000A0B32FA2005DD.quest_desc: [
+		"Build an enchanting table and put your levels to use. Quest rewards add up."
+	]
 	quest.000A0B32FA2005DD.quest_subtitle: "Enchant an item"
 	quest.000A0B32FA2005DD.title: "Enchanter"
-	quest.04E2076BEC87E85D.quest_desc: ["Anvils here are kinder than you remember: repairs and renames cost less, and items stay on the anvil."]
+	quest.04E2076BEC87E85D.quest_desc: [
+		"Anvils here are kinder than you remember: repairs and renames cost less, and items stay on the anvil."
+	]
 	quest.04E2076BEC87E85D.quest_subtitle: "Craft an anvil"
 	quest.04E2076BEC87E85D.title: "Hammer and Anvil"
-	quest.14E41C2968747B0D.quest_desc: ["Chainmail can be made at home now, along with a whole armoury of helmets, plate and padded armour."]
+	quest.10D5A3DD319DB7DA.quest_desc: [
+		"Use certain items on a spawner to change how fast, how far and how many. JEI lists which item does what."
+	]
+	quest.10D5A3DD319DB7DA.quest_subtitle: "Change a spawner with a modifier item"
+	quest.10D5A3DD319DB7DA.title: "Just a Few Tweaks"
+	quest.111E9B9B469D64E0.quest_desc: [
+		"Reroll or improve a single affix and leave the others alone."
+	]
+	quest.111E9B9B469D64E0.quest_subtitle: "Craft an augmenting table"
+	quest.111E9B9B469D64E0.title: "Fine Tuning"
+	quest.127AB18075A06F13.quest_desc: [
+		"Draws slower than a bow and hits harder. Good from dragonback, if the dragon holds still."
+	]
+	quest.127AB18075A06F13.quest_subtitle: "Craft a longbow"
+	quest.127AB18075A06F13.title: "Longbow"
+	quest.14E41C2968747B0D.quest_desc: [
+		"Eight sheets of chainmail make a chestplate. Chainmail can be made at home now, along with a whole armoury of helmets, plate and padded armour."
+	]
 	quest.14E41C2968747B0D.quest_subtitle: "Craft a chainmail chestplate"
 	quest.14E41C2968747B0D.title: "Ring by Ring"
-	quest.1858BE9BAA01F431.quest_desc: ["A trading post lets you trade with every villager nearby from one place."]
+	quest.158B2014B59FE29A.quest_desc: [
+		"One of many helmets. This one leaves a slot to see through and not much else."
+	]
+	quest.158B2014B59FE29A.quest_subtitle: "Craft a barbute"
+	quest.158B2014B59FE29A.title: "Keep Your Head"
+	quest.1858BE9BAA01F431.quest_desc: [
+		"A trading post lets you trade with every villager nearby from one place."
+	]
 	quest.1858BE9BAA01F431.quest_subtitle: "Craft a trading post"
 	quest.1858BE9BAA01F431.title: "Trading Post"
-	quest.383CD2EE5C4352F2.quest_desc: ["Dragons are not the only thing out there. Start with a piece of iron armour."]
+	quest.1AC6C99215051814.quest_desc: [
+		"Use it on an anvil with an enchanted item. The item is destroyed and one of its enchantments is saved to the book."
+	]
+	quest.1AC6C99215051814.quest_subtitle: "Craft a scrap tome"
+	quest.1AC6C99215051814.title: "Scrap Tome"
+	quest.1C911036B802EDD4.quest_desc: [
+		"Slow to load, and it does not need to fire twice."
+	]
+	quest.1C911036B802EDD4.quest_subtitle: "Craft a heavy crossbow"
+	quest.1C911036B802EDD4.title: "Heavy Crossbow"
+	quest.1CF4A1A8649B26B8.quest_desc: [
+		"Chainmail with steel over the shoulders. Heavier, and worth it."
+	]
+	quest.1CF4A1A8649B26B8.quest_subtitle: "Craft a platemail chestplate"
+	quest.1CF4A1A8649B26B8.title: "Plate over Mail"
+	quest.1E1636A48B33E521.quest_desc: [
+		"A gem needs a socket. A sigil of socketing adds one to an item at a smithing table."
+	]
+	quest.1E1636A48B33E521.quest_subtitle: "Craft a sigil of socketing"
+	quest.1E1636A48B33E521.title: "Room for One More"
+	quest.1E3A5155B6B50AD6.quest_desc: [
+		"Enchanting goes much further here than fifteen bookshelves. Level 30 is where it starts. The table shows three numbers for the shelves around it: Eterna, Quanta and Arcana."
+	]
+	quest.1E3A5155B6B50AD6.quest_subtitle: "Enchant an item at level 30"
+	quest.1E3A5155B6B50AD6.title: "The Basics"
+	quest.21912AF0A27B8DFD.quest_desc: [
+		"The kite shield covers you from chin to knee."
+	]
+	quest.21912AF0A27B8DFD.quest_subtitle: "Craft a steel kite shield"
+	quest.21912AF0A27B8DFD.title: "A Bigger Shield"
+	quest.23644668398E8FDB.quest_desc: [
+		"The shortsword is the starting point for most of the larger blades."
+	]
+	quest.23644668398E8FDB.quest_subtitle: "Craft a steel shortsword"
+	quest.23644668398E8FDB.title: "Short and Sharp"
+	quest.2854E8F39F85374E.quest_desc: [
+		"Every chest with the same three colours on its lid shares one inventory, wherever it stands. Put one at home and one at the trading post."
+	]
+	quest.2854E8F39F85374E.quest_subtitle: "Craft an Ender Storage chest"
+	quest.2854E8F39F85374E.title: "Same Chest, Two Places"
+	quest.285E12C58DC70610.quest_desc: [
+		"Two goat horns make a pair for your helmet. Add them to a helmet in the crafting grid. No Viking should be without."
+	]
+	quest.285E12C58DC70610.quest_subtitle: "Craft Viking horns"
+	quest.285E12C58DC70610.title: "Horns"
+	quest.2D106C44B2746794.quest_desc: [
+		"Shelves built from what the ocean gives. They raise the level like hellshelves and steady the result."
+	]
+	quest.2D106C44B2746794.quest_subtitle: "Obtain a seashelf"
+	quest.2D106C44B2746794.title: "The Purity of the Seas"
+	quest.2F4DBE93AFB32DE6.quest_desc: [
+		"Rings linked together make a sheet of chainmail. Sheets make armour."
+	]
+	quest.2F4DBE93AFB32DE6.quest_subtitle: "Craft a piece of steel chainmail"
+	quest.2F4DBE93AFB32DE6.title: "Link by Link"
+	quest.3025E8321D3244C8.quest_desc: [
+		"Past 60 the shelves come from the deep dark. This is for the dedicated."
+	]
+	quest.3025E8321D3244C8.quest_subtitle: "Enchant an item at level 80"
+	quest.3025E8321D3244C8.title: "From the Depths"
+	quest.383CD2EE5C4352F2.quest_desc: [
+		"Dragons are not the only thing out there. Start with a piece of iron armour."
+		""
+		"This chapter has four rows: the forge, the enchanter, gems and affixes, and trade. The larger quests on the forge, enchanter and trade rows are the ones the last quest asks for."
+	]
 	quest.383CD2EE5C4352F2.quest_subtitle: "Put on iron armour"
 	quest.383CD2EE5C4352F2.title: "Suit Up"
-	quest.4627261010DE4515.quest_desc: ["What you cannot make, you can usually buy."]
+	quest.393E55C2C1C34A22.quest_desc: [
+		"Break down gear you do not want into the materials that reforging needs."
+	]
+	quest.393E55C2C1C34A22.quest_subtitle: "Craft a salvaging table"
+	quest.393E55C2C1C34A22.title: "Nothing Wasted"
+	quest.3AAB3F2432FF835F.quest_desc: [
+		"A charm holds a potion effect and keeps it running while you carry it, wearing down as it goes."
+	]
+	quest.3AAB3F2432FF835F.quest_subtitle: "Craft a potion charm"
+	quest.3AAB3F2432FF835F.title: "Potion Charm"
+	quest.3B1E8E8EAE81201F.quest_desc: [
+		"Storage for gems, sorted so you can find the one you want."
+	]
+	quest.3B1E8E8EAE81201F.quest_subtitle: "Craft a gem case"
+	quest.3B1E8E8EAE81201F.title: "Gem Case"
+	quest.3C65B8703AA26BAD.quest_desc: [
+		"Wear a full set of affix gear and the next world tier opens: stronger monsters and better loot. Switching tier is your choice. Press Ctrl+T to see the tiers."
+	]
+	quest.3C65B8703AA26BAD.quest_subtitle: "Unlock the Frontier world tier"
+	quest.3C65B8703AA26BAD.title: "Leaving Haven"
+	quest.406F962FDBE5BFCB.quest_desc: [
+		"See off a raid and the villagers remember it. For a while, everything they sell is cheaper."
+	]
+	quest.406F962FDBE5BFCB.quest_subtitle: "Defend a village from a raid"
+	quest.406F962FDBE5BFCB.title: "Hero of the Village"
+	quest.44051B4F52257955.quest_desc: [
+		"A library stores enchanted books as points and gives them back as any level you can afford. The end of chests full of books."
+	]
+	quest.44051B4F52257955.quest_subtitle: "Craft an enchantment library"
+	quest.44051B4F52257955.title: "The Library"
+	quest.4627261010DE4515.quest_desc: [
+		"What you cannot make, you can usually buy."
+	]
 	quest.4627261010DE4515.quest_subtitle: "Trade with a villager"
 	quest.4627261010DE4515.title: "What a Deal"
-	quest.578888694DFFA8F6.quest_desc: ["Goblin traders turn up in caves with odd wares. Look straight at one for a moment and it is recorded."]
+	quest.47210B52CF49100B.quest_desc: [
+		"Break a steel ingot into nuggets and bend four of them into rings. You will need a great many."
+	]
+	quest.47210B52CF49100B.quest_subtitle: "Craft 8 steel rings"
+	quest.47210B52CF49100B.title: "Eight Small Rings"
+	quest.52AEED58D69E1166.quest_desc: [
+		"The full reforging table reaches the rarities the simple one cannot."
+	]
+	quest.52AEED58D69E1166.quest_subtitle: "Craft a reforging table"
+	quest.52AEED58D69E1166.title: "The Better Table"
+	quest.5607B90CA86226CA.quest_desc: [
+		"A pouch opens the chest with the matching colours from anywhere. Use it on a chest to link it."
+	]
+	quest.5607B90CA86226CA.quest_subtitle: "Craft an ender pouch"
+	quest.5607B90CA86226CA.title: "In Your Pocket"
+	quest.578888694DFFA8F6.quest_desc: [
+		"Goblin traders turn up in caves with odd wares. Look straight at one for a moment and it is recorded."
+	]
 	quest.578888694DFFA8F6.quest_subtitle: "Spot a goblin trader"
 	quest.578888694DFFA8F6.title: "Underground Market"
-	quest.59D1D7FC9005B201.quest_desc: ["His cousin trades in the Nether. Look straight at one for a moment and it is recorded."]
+	quest.595C6D2CB83128C8.quest_desc: [
+		"Weaken a zombie villager and feed it a golden apple. A cured villager gives its saviour the best prices it has."
+	]
+	quest.595C6D2CB83128C8.quest_subtitle: "Cure a zombie villager"
+	quest.595C6D2CB83128C8.title: "Zombie Doctor"
+	quest.59D1D7FC9005B201.quest_desc: [
+		"His cousin trades in the Nether. Look straight at one for a moment and it is recorded."
+	]
 	quest.59D1D7FC9005B201.quest_subtitle: "Spot a vein goblin trader"
 	quest.59D1D7FC9005B201.title: "The Other Goblin"
-	quest.63D4DA1191139715.quest_desc: ["Pull an enchantment off one item and onto a book, ready for something better."]
+	quest.5C5C072DE4A7D7EE.quest_desc: [
+		"Shelves built from Nether materials push the table past level 30."
+	]
+	quest.5C5C072DE4A7D7EE.quest_subtitle: "Obtain a hellshelf"
+	quest.5C5C072DE4A7D7EE.title: "The Chaos of Hell"
+	quest.5DAA3F1116FC6624.quest_desc: [
+		"Gems drop from monsters and turn up in chests. Combine matching gems at the cutting table to raise their quality."
+	]
+	quest.5DAA3F1116FC6624.quest_subtitle: "Craft a gem cutting table"
+	quest.5DAA3F1116FC6624.title: "A Finer Cut"
+	quest.61F9A06F80545ED8.quest_desc: [
+		"Put an iron ingot through a blast furnace and it comes out as steel. Nearly everything in the armoury starts with it."
+	]
+	quest.61F9A06F80545ED8.quest_subtitle: "Make a steel ingot"
+	quest.61F9A06F80545ED8.title: "Steel"
+	quest.62E4E61A7AE9B4B8.quest_desc: [
+		"Add steel to a shortsword and it becomes a claymore. It hits hard and swings slowly."
+	]
+	quest.62E4E61A7AE9B4B8.quest_subtitle: "Craft a steel claymore"
+	quest.62E4E61A7AE9B4B8.title: "Two Hands"
+	quest.63D4DA1191139715.quest_desc: [
+		"Pull an enchantment off one item and onto a book, ready for something better."
+	]
 	quest.63D4DA1191139715.quest_subtitle: "Craft a dis-enchanting table"
 	quest.63D4DA1191139715.title: "Take It Back"
-	quest.64A9065985BD2E3F.quest_desc: ["The round shield is the Viking's first defence. Shields in this world come in many shapes and metals."]
+	quest.64A9065985BD2E3F.quest_desc: [
+		"The round shield is the Viking’s first defence. Shields in this world come in many shapes and metals."
+	]
 	quest.64A9065985BD2E3F.quest_subtitle: "Craft an iron round shield"
 	quest.64A9065985BD2E3F.title: "Shield Wall"
-	quest.6A9123062F0A3089.quest_desc: ["For the chief who plans to go looking for trouble."]
+	quest.66515F1469E84115.quest_desc: [
+		"Reforging rolls new affixes onto an item, at a rarity you choose and pay for."
+	]
+	quest.66515F1469E84115.quest_subtitle: "Craft a simple reforging table"
+	quest.66515F1469E84115.title: "Reforged"
+	quest.687B7EA558866292.quest_desc: [
+		"With Nether and ocean shelves around the table, enchant at level 60."
+	]
+	quest.687B7EA558866292.quest_subtitle: "Enchant an item at level 60"
+	quest.687B7EA558866292.title: "Hell and Sea"
+	quest.6A9123062F0A3089.quest_desc: [
+		"For the chief who plans to go looking for trouble."
+	]
 	quest.6A9123062F0A3089.quest_subtitle: "Obtain diamond armour"
 	quest.6A9123062F0A3089.title: "Cover Me in Diamonds"
 	quest.72B5703795BEF30E.quest_desc: [
 		"You can make your own gear, improve it and trade for the rest."
 		""
-		"Tick this quest off when you are ready."
+		"This needs Ring by Ring, Take It Back and Trading Post. Tick it off when you are ready."
 	]
 	quest.72B5703795BEF30E.quest_subtitle: "Armed, enchanted and well supplied"
 	quest.72B5703795BEF30E.title: "Craft"
+	quest.7657A450EFD57D3F.quest_desc: [
+		"Some gear out in the world carries affixes: extra powers on top of its enchantments, in rarities from common upward. Look in chests and on the tougher monsters."
+	]
+	quest.7657A450EFD57D3F.quest_subtitle: "Find an item with an affix"
+	quest.7657A450EFD57D3F.title: "Something Extra"
+	quest.7A5757D5BFD88EC1.quest_desc: [
+		"Eterna is the level. Quanta is how wild the result is. Arcana brings rarer enchantments and more of them."
+	]
+	quest.7A5757D5BFD88EC1.quest_subtitle: "Enchant with at least 10 of each stat"
+	quest.7A5757D5BFD88EC1.title: "Eterna, Quanta, Arcana"
+	quest.7D7F212A00F01CF4.quest_desc: [
+		"A stick wrapped in a strip of leather. Every blade and bow in the armoury needs one."
+	]
+	quest.7D7F212A00F01CF4.quest_subtitle: "Craft a hilt"
+	quest.7D7F212A00F01CF4.title: "Get a Grip"
+	quest.7DB3E22D955EB9D3.quest_desc: [
+		"Spawners can be moved here. Mine one with Silk Touch and it comes away whole."
+	]
+	quest.7DB3E22D955EB9D3.quest_subtitle: "Collect a monster spawner with Silk Touch"
+	quest.7DB3E22D955EB9D3.title: "Take It With You"
+	quest.7F66910CA9EB4402.quest_desc: [
+		"Two steel ingots hammer out into plates. Helmets and the heavier armours are built from them."
+	]
+	quest.7F66910CA9EB4402.quest_subtitle: "Craft a steel plate"
+	quest.7F66910CA9EB4402.title: "Beaten Flat"
+	chapter_group.0D578979369BB77C.title: "Side Quests"
 }
