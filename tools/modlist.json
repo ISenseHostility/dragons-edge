@@ -49,7 +49,7 @@
     {
       "key": "packs",
       "title": "Resource Packs & Shaders",
-      "intro": "Complementary Reimagined with Euphoria Patches is on from the start, and so are the resource packs, except the two marked off by default. Change either under Options → Shader Packs and Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack."
+      "intro": "Complementary Reimagined with Euphoria Patches and all the resource packs are on from the start. Euphoria Patcher builds the patched shader pack the first time the game starts. Change them under Options → Video Settings → Shader Packs and Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack."
     },
     {
       "key": "qol",
@@ -1035,22 +1035,6 @@
       "url": "https://www.curseforge.com/minecraft/texture-packs/icon-xaeros",
       "category": "packs",
       "note": "Mob icons for Xaero's Minimap and World Map, modded mobs included."
-    },
-    {
-      "projectID": 478165,
-      "name": "xali's Enchanted Books",
-      "author": "xalixilax",
-      "url": "https://www.curseforge.com/minecraft/texture-packs/xalis-enchanted-books",
-      "category": "packs",
-      "note": "A different cover for each enchanted book. Off by default: it needs OptiFine-style custom item textures, which no mod in the pack provides on 1.21.1."
-    },
-    {
-      "projectID": 1277995,
-      "name": "Enchantment Glows",
-      "author": "Sinnelar",
-      "url": "https://www.curseforge.com/minecraft/texture-packs/enchantment-glows",
-      "category": "packs",
-      "note": "A glow for enchanted tools. Off by default: it needs OptiFine-style custom item textures, which no mod in the pack provides on 1.21.1."
     },
     {
       "projectID": 322713,

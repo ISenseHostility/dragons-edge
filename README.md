@@ -143,7 +143,7 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `overrides/config/ftbquests/quests/` | Quest chapters, their text and reward tables |
 | `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, unified duplicates and extra structure loot |
 | `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
-| `overrides/shaderpacks/` | Bundled shader pack and its settings |
+| `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/options.txt` | Default game options |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
 | `tools/` | Mod list data and the script that builds `MODS.md` from it |
@@ -159,6 +159,6 @@ Mod jars are not stored here. Worlds, logs, caches and other per-machine files a
 
 <img src="branding/header-8-credits.png" alt="Credits" width="100%">
 
-Every mod belongs to its author; the full list, with what each one does and who made it, is in the [mod list](MODS.md). Special thanks to MrMagister for Book of Dragons.
+Every mod belongs to its author; the full list, with what each one does and who made it, is in the [mod list](MODS.md). Special thanks to MrMagister for Book of Dragons. The default shader is [Complementary Reimagined](https://www.complementary.dev) by EminGT, with [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) by SpacEagle17.
 
 <sub><em>How to Train Your Dragon</em> is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.</sub>
