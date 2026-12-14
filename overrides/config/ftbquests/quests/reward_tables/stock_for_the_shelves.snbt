@@ -1,0 +1,11 @@
+{
+	id: "69D0F8985573AE2D"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{ id: "24F6A3CE3EC3068C", item: { count: 16, id: "minecraft:iron_ingot" }, type: "item" }
+		{ id: "7304EE5D6FAFC520", item: { count: 32, id: "minecraft:coal" }, type: "item" }
+		{ id: "4055069898FC4743", item: { count: 64, id: "minecraft:oak_log" }, type: "item" }
+		{ id: "10D81B3711E374EE", item: { count: 16, id: "minecraft:leather" }, type: "item" }
+	]
+}

@@ -1,0 +1,12 @@
+{
+	id: "32433ED90D67B366"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ id: "726D29BE1651DDAE", item: { count: 64, id: "minecraft:spruce_planks" }, type: "item" }
+		{ id: "321E6F796840FF07", item: { count: 64, id: "minecraft:stone_bricks" }, type: "item" }
+		{ id: "7B54154A1B923E0A", item: { count: 64, id: "minecraft:bricks" }, type: "item" }
+		{ id: "7FFA4A47E6B4F832", item: { count: 32, id: "minecraft:glass" }, type: "item" }
+		{ id: "4087256A09C47055", item: { count: 32, id: "minecraft:white_wool" }, type: "item" }
+	]
+}
