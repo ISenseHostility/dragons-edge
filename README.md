@@ -8,7 +8,7 @@ A *How to Train Your Dragon* modpack built around [Book of Dragons](https://www.
 | **Mod loader** | NeoForge 21.1.268 |
 | **Mods** | 211 |
 | **Recommended RAM** | 8 GB |
-| **Pack version** | 1.1.0 |
+| **Pack version** | 1.2.0 |
 
 ## The goal
 
@@ -41,7 +41,7 @@ The full list is in [`modlist.html`](modlist.html).
 
 ## Questlines
 
-The quest book has 402 quests in eight chapters. It guides players without forcing an order. Each chapter is laid out in stages or rows, and the larger hexagon quests are the gates that the chapter's last quest asks for. Most other quests are optional. The quests are built in FTB Quests and live in `overrides/config/ftbquests/quests/`.
+The quest book has 402 quests in eight chapters. It guides players without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you pick a reward from a small set. Each chapter is laid out in stages or rows, and the larger hexagon quests are the gates that the chapter's last quest asks for. Most other quests are optional. The quests are built in FTB Quests and live in `overrides/config/ftbquests/quests/`.
 
 | # | Questline | Quests | What it covers |
 |---|---|---|---|
@@ -60,6 +60,12 @@ Three optional chapters sit in their own group in the quest book and can be done
 | **Hearth** | 73 | Five rows: the garden (compost, rich soil, crops), the kitchen (cutting board to feast), the cellar (kegs, cheese and brews), the fishing shed (tackle, fillets, neptunium) and the home (storage, backpacks, furniture, decoration and a row of Macaw's roofs, windows, doors, fences, paths, bridges, lights and stairs). |
 | **Wilds** | 71 | Spotting animals in four rings by habitat, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifact shards, temples, dungeons, odd places and the Nether fortress). |
 | **Craft** | 33 | The forge (steel, chainmail, plate and weapons from Epic Knights), the enchanter (enchanting table, anvil, dis-enchanting table), spawners (moving and modifying them with Apothic Spawners) and trade (trading post, goblin traders, raids and cured villagers). |
+
+## Playing together
+
+The pack is built for small groups. One FTB Teams party shares a quest book and, through Open Parties and Claims, its land; add the same people as officers of your MineColonies colony and the village quests count for everyone. Simple Voice Chat gives proximity voice.
+
+A server pack is built with `server/build_server_pack.py`. It leaves out the 47 client-only mods and ships server settings, including Distant Horizons generating distant terrain on the server within a limit. See [`SERVER.md`](SERVER.md).
 
 ## Installing
 
@@ -82,7 +88,7 @@ A CurseForge pack can set the memory amount but not other Java arguments, so the
 | `manifest.json` | CurseForge manifest: Minecraft version, NeoForge version, mod file IDs |
 | `modlist.html` | Human-readable mod list |
 | `overrides/config/` | Mod configuration |
-| `overrides/config/ftbquests/quests/` | Quest chapters and their text |
+| `overrides/config/ftbquests/quests/` | Quest chapters, their text and reward tables |
 | `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, unified duplicates and extra structure loot |
 | `overrides/shaderpacks/` | Bundled shader pack and its settings |
 | `overrides/options.txt` | Default game options |
@@ -90,6 +96,9 @@ A CurseForge pack can set the memory amount but not other Java arguments, so the
 | `branding/` | Icon, banner, section headers and main menu art, with the pages they are rendered from |
 | `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
 | `CURSEFORGE.md` | Description for the CurseForge project page |
+| `server/` | Server pack builder, the list of client-only mods and server-only settings |
+| `SERVER.md` | How to build and run a server, and how teams, claims and colonies fit together |
+| `CHANGELOG.md` | What changed in each version |
 
 Mod jars are not stored here. Worlds, logs, caches and other per-machine files are ignored via `.gitignore`.
 
