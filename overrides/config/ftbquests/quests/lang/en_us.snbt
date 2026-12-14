@@ -1763,97 +1763,427 @@
 	quest.7F730F1D357108A4.title: "The Last Rod"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
 	chapter.336D65E59A5AD073.title: "Wilds"
+	quest.013F8BFF7194142E.quest_desc: [
+		"Walk up to a hippo with a melon block in your hand. It will open wide."
+	]
+	quest.013F8BFF7194142E.quest_subtitle: "Feed a hippo a whole melon"
+	quest.013F8BFF7194142E.title: "Hungry Hungry Hippo"
+	quest.044A285A882EDB12.quest_desc: [
+		"You have watched the animals, crossed the water and dug up what was buried."
+		""
+		"This needs Field Naturalist, The Drowned Halls and Pieces of the Past. Tick it off when you are ready."
+	]
+	quest.044A285A882EDB12.quest_subtitle: "Beast, sea and ruin"
+	quest.044A285A882EDB12.title: "Wilds"
+	quest.04892B281A4C6D1D.quest_desc: [
+		"Rivers, coasts and the frozen north."
+		""
+		"Spot any three of the six animals around this quest, then tick it off."
+	]
+	quest.04892B281A4C6D1D.quest_subtitle: "Spot any three animals of the water and the cold"
+	quest.04892B281A4C6D1D.title: "Coast and Cold"
+	quest.048C744EF5D953D9.quest_desc: [
+		"Capybaras sit by warm water and worry about nothing. Look straight at one for a moment and it is recorded."
+	]
+	quest.048C744EF5D953D9.quest_subtitle: "Spot a capybara"
+	quest.048C744EF5D953D9.title: "Unbothered"
+	quest.04FA978ED3679A37.quest_desc: [
+		"A bear with a mouthful of honeycomb is a bear with other things on its mind."
+	]
+	quest.04FA978ED3679A37.quest_subtitle: "Feed a bear honeycomb"
+	quest.04FA978ED3679A37.title: "A Sticky Truce"
+	quest.0690CD7A53CA084C.quest_desc: [
+		"Enough shards make an artifact nobody can name yet. Identifying it is the next job."
+	]
+	quest.0690CD7A53CA084C.quest_subtitle: "Craft an unidentified artifact"
+	quest.0690CD7A53CA084C.title: "It’s All Coming Together"
+	quest.06C01EB09B368506.quest_desc: [
+		"Otters live along rivers. Look straight at one for a moment and it is recorded."
+	]
+	quest.06C01EB09B368506.quest_subtitle: "Spot an otter"
+	quest.06C01EB09B368506.title: "River Folk"
+	quest.0A528475C613409F.quest_desc: [
+		"You will hear an elephant before you see it. Look straight at one for a moment and it is recorded."
+	]
+	quest.0A528475C613409F.quest_subtitle: "Spot an elephant"
+	quest.0A528475C613409F.title: "The Largest on Land"
+	quest.0B0E1E789CFC9E95.quest_desc: [
+		"Crabs scuttle along beaches. Look straight at one for a moment and it is recorded."
+	]
+	quest.0B0E1E789CFC9E95.quest_subtitle: "Spot a crab"
+	quest.0B0E1E789CFC9E95.title: "Sideways"
+	quest.0CC64D2C5733E7C8.quest_desc: [
+		"A tiny white bird of the snowy forests. Look straight at one for a moment and it is recorded."
+	]
+	quest.0CC64D2C5733E7C8.quest_subtitle: "Spot a shima enaga"
+	quest.0CC64D2C5733E7C8.title: "Snowball with Wings"
+	quest.113486FE70C9F3F6.quest_desc: [
+		"The oldest halls in the world lie far underground."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.113486FE70C9F3F6.quest_subtitle: "Enter a stronghold"
+	quest.113486FE70C9F3F6.title: "The Deepest Hall"
+	quest.11B35B802AD24669.quest_desc: [
+		"A fin in open ocean. Look straight at one for a moment and it is recorded. From the boat, if you can."
+	]
+	quest.11B35B802AD24669.quest_subtitle: "Spot a great white shark"
+	quest.11B35B802AD24669.title: "Fin"
+	quest.128EE299F3023D64.quest_desc: [
+		"Something very large hunts the deep ocean. This one is not a friend."
+	]
+	quest.128EE299F3023D64.quest_subtitle: "Kill a Great Thrasher"
+	quest.128EE299F3023D64.title: "The Great Thrasher"
+	quest.1832E0F3868E2781.quest_desc: [
+		"A vast temple under the sea, and its guardians are still on duty."
+	]
+	quest.1832E0F3868E2781.quest_subtitle: "Enter an ocean monument"
+	quest.1832E0F3868E2781.title: "The Drowned Halls"
+	quest.1E78A0507B9BB4A9.quest_desc: [
+		"The temple you can see is the smallest part of it."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.1E78A0507B9BB4A9.quest_subtitle: "Enter a desert temple"
+	quest.1E78A0507B9BB4A9.title: "Beneath the Sand"
+	quest.2207ADFF6C121142.quest_desc: [
+		"Wild boar root about in the forests. They are not pigs, and they will remind you. Look straight at one for a moment and it is recorded."
+	]
+	quest.2207ADFF6C121142.quest_subtitle: "Spot a boar"
+	quest.2207ADFF6C121142.title: "Tusks"
+	quest.2337959E9DAAC1F7.quest_desc: [
+		"Nautiluses drift in warm seas. Look straight at one for a moment and it is recorded."
+	]
+	quest.2337959E9DAAC1F7.quest_subtitle: "Spot a nautilus"
+	quest.2337959E9DAAC1F7.title: "Living Shell"
+	quest.27274792B644D3BB.quest_desc: [
+		"A dragon by name only. It has no wings and no fire, and it still bites. Look straight at one for a moment and it is recorded."
+	]
+	quest.27274792B644D3BB.quest_subtitle: "Spot a komodo dragon"
+	quest.27274792B644D3BB.title: "Not That Kind of Dragon"
+	quest.28B51F9925EEBE9C.quest_desc: [
+		"There are several kinds of dungeon under the world, each built around a different monster. Set foot in all of them."
+	]
+	quest.28B51F9925EEBE9C.quest_subtitle: "Explore every kind of dungeon"
+	quest.28B51F9925EEBE9C.title: "Professional Dungeoneer"
+	quest.29B3FD4916529055.quest_desc: [
+		"For the waters where a sail is not enough."
+	]
+	quest.29B3FD4916529055.quest_subtitle: "Craft a ship’s cannon"
+	quest.29B3FD4916529055.title: "Broadside"
+	quest.2B2BC6C988F1A32B.quest_desc: [
+		"Lions hunt the savanna. Look straight at one for a moment and it is recorded."
+	]
+	quest.2B2BC6C988F1A32B.quest_subtitle: "Spot a lion"
+	quest.2B2BC6C988F1A32B.title: "Big Cats"
+	quest.2C8D1E8C4C60F801.quest_desc: [
+		"Overgrown, trapped and very old."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.2C8D1E8C4C60F801.quest_subtitle: "Enter a jungle temple"
+	quest.2C8D1E8C4C60F801.title: "Under the Canopy"
+	quest.3212EDA2C9DAE44C.quest_desc: [
+		"The ground is full of things people left behind. A brush gets them out in one piece."
+	]
+	quest.3212EDA2C9DAE44C.quest_subtitle: "Craft a brush"
+	quest.3212EDA2C9DAE44C.title: "Dust It Off"
+	quest.3400DFECA029A17C.quest_desc: [
+		"A rare temple that someone took great care over."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.3400DFECA029A17C.quest_subtitle: "Find the temple of light"
+	quest.3400DFECA029A17C.title: "Temple of Light"
+	quest.3631B3E160A1A8A7.quest_desc: [
+		"Some of what is buried was never built by anyone. Brush fossiliferous dirt to see what is in it."
+	]
+	quest.3631B3E160A1A8A7.quest_subtitle: "Find a fossil"
+	quest.3631B3E160A1A8A7.title: "Old Bones"
+	quest.3794D44EF33832D6.quest_desc: [
+		"Head for the cold coasts. Look straight at one for a moment and it is recorded."
+	]
+	quest.3794D44EF33832D6.quest_subtitle: "Spot a penguin"
+	quest.3794D44EF33832D6.title: "Waddle"
+	quest.37A0DDB0457C446D.quest_desc: [
+		"Dig sites and ruins hide shards of old artifacts."
+	]
+	quest.37A0DDB0457C446D.quest_subtitle: "Find artifact shards"
+	quest.37A0DDB0457C446D.title: "Pieces of the Past"
+	quest.3CB083C99BCAAE8F.quest_desc: [
+		"Glares live in lush caves and dislike the dark as much as you do. Glow berries win them over."
+	]
+	quest.3CB083C99BCAAE8F.quest_subtitle: "Tame a glare"
+	quest.3CB083C99BCAAE8F.title: "A Friend in the Dark"
+	quest.3CD08D715F954CAD.quest_desc: [
+		"Upgrade Aquatic adds a bedroll. It works where a bed will not."
+	]
+	quest.3CD08D715F954CAD.quest_subtitle: "Use a bedroll underwater"
+	quest.3CD08D715F954CAD.title: "Sleeping with the Fishes"
+	quest.3D52CD0D018EC2C0.quest_desc: [
+		"A tiger in the jungle is hard to see until it moves. Look straight at one for a moment and it is recorded."
+	]
+	quest.3D52CD0D018EC2C0.quest_subtitle: "Spot a tiger"
+	quest.3D52CD0D018EC2C0.title: "Burning Bright"
+	quest.3E310A67D09BA683.quest_desc: [
+		"Forests, plains and farmland close to home."
+		""
+		"Spot any three of the six animals around this quest, then tick it off."
+	]
+	quest.3E310A67D09BA683.quest_subtitle: "Spot any three woodland animals"
+	quest.3E310A67D09BA683.title: "Woodland Watcher"
+	quest.41BB6738B7FBEAC1.quest_desc: [
+		"Snakes turn up in warm, wild country. Watch where you step. Look straight at one for a moment and it is recorded."
+	]
+	quest.41BB6738B7FBEAC1.quest_subtitle: "Spot a snake"
+	quest.41BB6738B7FBEAC1.title: "In the Grass"
+	quest.4595130F19235E25.quest_desc: [
+		"It waits in deep water and pulls swimmers down to it."
+	]
+	quest.4595130F19235E25.quest_subtitle: "Kill a barnacle"
+	quest.4595130F19235E25.title: "The Monster of the Depths"
+	quest.45D85C8FE07E3352.quest_desc: [
+		"Turkeys wander the woods and plains in small flocks. Look straight at one for a moment and it is recorded."
+	]
+	quest.45D85C8FE07E3352.quest_subtitle: "Spot a turkey"
+	quest.45D85C8FE07E3352.title: "Gobble"
+	quest.486E2087A59C0ACC.quest_desc: [
+		"Low stone huts on the sea bed, long drowned. Bring the brush from the row below."
+	]
+	quest.486E2087A59C0ACC.quest_subtitle: "Find an ocean ruin"
+	quest.486E2087A59C0ACC.title: "Sunken Stones"
+	quest.4C8BEDAD45618D56.quest_desc: [
+		"A rhino does not like to be approached. Use the spyglass. Look straight at one for a moment and it is recorded."
+	]
+	quest.4C8BEDAD45618D56.quest_subtitle: "Spot a rhino"
+	quest.4C8BEDAD45618D56.title: "Mind the Horn"
+	quest.4E0A7FCE228A82AD.quest_desc: [
+		"Bears are best admired from further away than you think. They keep to forests and taiga. Look straight at one for a moment and it is recorded."
+	]
+	quest.4E0A7FCE228A82AD.quest_subtitle: "Spot a bear"
+	quest.4E0A7FCE228A82AD.title: "Keep Your Distance"
+	quest.502B31C16E9512CC.quest_desc: [
+		"Someone dug here long before you, and left in a hurry."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.502B31C16E9512CC.quest_subtitle: "Enter a mineshaft"
+	quest.502B31C16E9512CC.title: "Abandoned Works"
+	quest.5052A066A2172220.quest_desc: [
+		"Temples and halls built by people long gone."
+		""
+		"Visit any three of the six places around this quest, then tick it off."
+	]
+	quest.5052A066A2172220.quest_subtitle: "Enter any three great ruins"
+	quest.5052A066A2172220.title: "Old Stones"
+	quest.50D56EE5E3F5EA28.quest_desc: [
+		"A cow that grows flowers. Shear it gently."
+	]
+	quest.50D56EE5E3F5EA28.quest_subtitle: "Shear a moobloom"
+	quest.50D56EE5E3F5EA28.title: "Buttercup"
+	quest.529823D78A6B5FFB.quest_desc: [
+		"Zebras graze the savanna in herds. Look straight at one for a moment and it is recorded."
+	]
+	quest.529823D78A6B5FFB.quest_subtitle: "Spot a zebra"
+	quest.529823D78A6B5FFB.title: "Stripes"
+	quest.53C5B4795A948752.quest_desc: [
+		"Thrashers hunt in cold, deep water. They grab what they catch and shake it. The teeth they leave behind are worth having."
+	]
+	quest.53C5B4795A948752.quest_subtitle: "Collect a thrasher tooth"
+	quest.53C5B4795A948752.title: "Tooth Fairy"
+	quest.5522B1BAE0DE7E47.quest_desc: [
+		"The tallest thing on the savanna that is not a tree. Look straight at one for a moment and it is recorded."
+	]
+	quest.5522B1BAE0DE7E47.quest_subtitle: "Spot a giraffe"
+	quest.5522B1BAE0DE7E47.title: "Head in the Clouds"
+	quest.5573E66EB897E4D2.quest_desc: [
+		"A ring of standing stones in open country. Nobody remembers who raised them."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.5573E66EB897E4D2.quest_subtitle: "Find a stone circle"
+	quest.5573E66EB897E4D2.title: "Standing Stones"
+	quest.5734EDAE169B7C96.quest_desc: [
+		"Rascals live in mineshafts and like a game. Catch sight of one and it hides again. Find it three times and it pays up."
+	]
+	quest.5734EDAE169B7C96.quest_subtitle: "Find a rascal three times"
+	quest.5734EDAE169B7C96.title: "Hide and Seek"
+	quest.5AE1D41B3A36128F.quest_desc: [
+		"Alligators lie still in swamp water. Count the logs twice. Look straight at one for a moment and it is recorded."
+	]
+	quest.5AE1D41B3A36128F.quest_subtitle: "Spot an alligator"
+	quest.5AE1D41B3A36128F.title: "Log with Teeth"
+	quest.5B8C12E076BA0B41.quest_desc: [
+		"Where there is still water, there are ducks. Look straight at one for a moment and it is recorded."
+	]
+	quest.5B8C12E076BA0B41.quest_subtitle: "Spot a duck"
+	quest.5B8C12E076BA0B41.title: "Pond Life"
+	quest.5D96F22770191595.quest_desc: [
+		"The largest animal in the sea, short of the ones in your Book. Look straight at one for a moment and it is recorded."
+	]
+	quest.5D96F22770191595.quest_subtitle: "Spot a whale"
+	quest.5D96F22770191595.title: "Leviathan"
+	quest.5E61830D1911C3D1.quest_desc: [
+		"Hippos keep to the rivers of warm country, and guard them. Look straight at one for a moment and it is recorded."
+	]
+	quest.5E61830D1911C3D1.quest_subtitle: "Spot a hippo"
+	quest.5E61830D1911C3D1.title: "River Horse"
+	quest.626B04654F68F8F7.quest_desc: [
+		"The view from up there is the next best thing to dragonback."
+	]
+	quest.626B04654F68F8F7.quest_subtitle: "Hold a map while riding a giraffe"
+	quest.626B04654F68F8F7.title: "A Whole New World"
+	quest.6283F89EDBD2FC3D.quest_desc: [
+		"Somebody else's voyage ended here. See what they left behind."
+	]
+	quest.6283F89EDBD2FC3D.quest_subtitle: "Find a shipwreck"
+	quest.6283F89EDBD2FC3D.title: "Lost at Sea"
+	quest.6417727B50408445.quest_desc: [
+		"The old mossy rooms underground have been rebuilt. They are still not friendly."
+	]
+	quest.6417727B50408445.quest_subtitle: "Find a monster room"
+	quest.6417727B50408445.title: "Quite the Renovation"
+	quest.64E9A01057B25040.quest_desc: [
+		"Jungle, bamboo and swamp."
+		""
+		"Spot any three of the six animals around this quest, then tick it off."
+	]
+	quest.64E9A01057B25040.quest_subtitle: "Spot any three jungle and swamp animals"
+	quest.64E9A01057B25040.title: "Under the Canopy’s Eyes"
+	quest.664700AD8E607B26.quest_desc: [
+		"A copper golem is built, not found. It wanders about pressing copper buttons until it weathers stiff."
+	]
+	quest.664700AD8E607B26.quest_subtitle: "Build a copper golem"
+	quest.664700AD8E607B26.title: "Off You Go"
+	quest.69430AF91ADC4248.quest_desc: [
+		"Look in warm, shallow sea, on the sand and the reefs. Look straight at one for a moment and it is recorded."
+	]
+	quest.69430AF91ADC4248.quest_subtitle: "Spot a starfish"
+	quest.69430AF91ADC4248.title: "Five Arms"
+	quest.69ECEA0635B28E41.quest_desc: [
+		"A shack in the woods whose owner is in several places at once."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.69ECEA0635B28E41.quest_subtitle: "Find an illusioner’s shack"
+	quest.69ECEA0635B28E41.title: "Smoke and Mirrors"
+	quest.6A5B68F53AA3046E.quest_desc: [
+		"Savanna and the dry country beyond it."
+		""
+		"Spot any three of the six animals around this quest, then tick it off."
+	]
+	quest.6A5B68F53AA3046E.quest_subtitle: "Spot any three animals of the hot lands"
+	quest.6A5B68F53AA3046E.title: "On Safari"
+	quest.6B2C4234D85446E9.quest_desc: [
+		"Small, spiny and mostly out after dark. Look in the undergrowth. Look straight at one for a moment and it is recorded."
+	]
+	quest.6B2C4234D85446E9.quest_subtitle: "Spot a hedgehog"
+	quest.6B2C4234D85446E9.title: "Prickles"
+	quest.6D8E06086919080B.quest_desc: [
+		"Not everything out here has wings. Deer keep to the forests. Look straight at one for a moment and it is recorded."
+		""
+		"This chapter has three parts. The animals are above, in four rings by the kind of country they live in. The sea is the first row below, and the ruins are under that."
+		""
+		"A spyglass helps with all of it."
+	]
+	quest.6D8E06086919080B.quest_subtitle: "Spot a deer"
+	quest.6D8E06086919080B.title: "Something in the Trees"
+	quest.6DA00A0133DF5AAF.quest_desc: [
+		"A single carved stone standing in the sand, with something buried at its foot."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.6DA00A0133DF5AAF.quest_subtitle: "Find a desert obelisk"
+	quest.6DA00A0133DF5AAF.title: "The Obelisk"
+	quest.6EF0687781C5A267.quest_desc: [
+		"Not every ruin is empty."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.6EF0687781C5A267.quest_subtitle: "Enter the catacombs"
+	quest.6EF0687781C5A267.title: "Catacombs"
+	quest.6FF9F93F39A9A3D9.quest_desc: [
+		"A crooked hut in the swamp. Its owner is usually home."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.6FF9F93F39A9A3D9.quest_subtitle: "Find a witch hut"
+	quest.6FF9F93F39A9A3D9.title: "Something Brewing"
+	quest.71764DEE87D4CC82.quest_desc: [
+		"Every chest out in the world holds its own loot for each player, so nobody arrives too late."
+	]
+	quest.71764DEE87D4CC82.quest_subtitle: "Open 25 loot containers"
+	quest.71764DEE87D4CC82.title: "Finders Keepers"
+	quest.71F46B9E9A096A06.quest_desc: [
+		"Woodland, hot lands, jungle and swamp, coast and cold. Finish any two of the four rings below and tick this off."
+		""
+		"The last quest of the chapter asks for this one."
+	]
+	quest.71F46B9E9A096A06.quest_subtitle: "Complete any two animal rings"
+	quest.71F46B9E9A096A06.title: "Field Naturalist"
+	quest.7414F478CD40C984.quest_desc: [
+		"Every head and body of every buried creature. A museum’s worth."
+	]
+	quest.7414F478CD40C984.quest_subtitle: "Collect every fossil part"
+	quest.7414F478CD40C984.title: "Paleontologist’s Pride"
+	quest.76573DF0F95903BE.quest_desc: [
+		"Red pandas live among bamboo and in the jungle. Look straight at one for a moment and it is recorded."
+	]
+	quest.76573DF0F95903BE.quest_subtitle: "Spot a red panda"
+	quest.76573DF0F95903BE.title: "Red and Small"
+	quest.788749BF3839220F.quest_desc: [
+		"Smaller places that are easy to walk past."
+		""
+		"Visit any three of the six places around this quest, then tick it off."
+	]
+	quest.788749BF3839220F.quest_subtitle: "Find any three strange places"
+	quest.788749BF3839220F.title: "Odd Corners"
+	quest.7B3683A9A0665550.quest_desc: [
+		"A lonely cabin in the high snow. The one who lives there throws ice."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.7B3683A9A0665550.quest_subtitle: "Find an iceologer’s cabin"
+	quest.7B3683A9A0665550.title: "Cabin in the Snow"
+	quest.7CD50180A4E6F930.quest_desc: [
+		"A grassy mound that is not a hill. Somebody is buried under it, and their things with them."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.7CD50180A4E6F930.quest_subtitle: "Find a burial mound"
+	quest.7CD50180A4E6F930.title: "The Barrow"
+	quest.7DDA59A6BAC18B1C.quest_desc: [
+		"Ferrets are quick, curious and gone before you turn around. Look straight at one for a moment and it is recorded."
+	]
+	quest.7DDA59A6BAC18B1C.quest_subtitle: "Spot a ferret"
+	quest.7DDA59A6BAC18B1C.title: "Long and Quick"
 	chapter.63D413ED862156DD.chapter_subtitle: ["Armour and weapons, enchanting, and trade."]
 	chapter.63D413ED862156DD.title: "Craft"
 	chapter_group.0D578979369BB77C.title: "Side Quests"
 	quest.000A0B32FA2005DD.quest_desc: ["Build an enchanting table and put your levels to use. Quest rewards add up."]
 	quest.000A0B32FA2005DD.quest_subtitle: "Enchant an item"
 	quest.000A0B32FA2005DD.title: "Enchanter"
-	quest.044A285A882EDB12.quest_desc: [
-		"You have watched the animals, crossed the water and dug up what was buried."
-		""
-		"Tick this quest off when you are ready."
-	]
-	quest.044A285A882EDB12.quest_subtitle: "Beast, sea and ruin"
-	quest.044A285A882EDB12.title: "Wilds"
 	quest.04E2076BEC87E85D.quest_desc: ["Anvils here are kinder than you remember: repairs and renames cost less, and items stay on the anvil."]
 	quest.04E2076BEC87E85D.quest_subtitle: "Craft an anvil"
 	quest.04E2076BEC87E85D.title: "Hammer and Anvil"
-	quest.04FA978ED3679A37.quest_desc: ["A bear with a mouthful of honeycomb is a bear with other things on its mind."]
-	quest.04FA978ED3679A37.quest_subtitle: "Feed a bear honeycomb"
-	quest.04FA978ED3679A37.title: "A Sticky Truce"
-	quest.06C01EB09B368506.quest_desc: ["Otters live along rivers. Look straight at one for a moment and it is recorded."]
-	quest.06C01EB09B368506.quest_subtitle: "Spot an otter"
-	quest.06C01EB09B368506.title: "River Folk"
-	quest.0A528475C613409F.quest_desc: ["Look straight at one for a moment and it is recorded."]
-	quest.0A528475C613409F.quest_subtitle: "Spot an elephant"
-	quest.0A528475C613409F.title: "The Largest on Land"
-	quest.113486FE70C9F3F6.quest_desc: ["The oldest halls in the world lie far underground."]
-	quest.113486FE70C9F3F6.quest_subtitle: "Enter a stronghold"
-	quest.113486FE70C9F3F6.title: "The Deepest Hall"
-	quest.128EE299F3023D64.quest_desc: ["Something very large hunts the deep ocean. This one is not a friend."]
-	quest.128EE299F3023D64.quest_subtitle: "Kill a Great Thrasher"
-	quest.128EE299F3023D64.title: "The Great Thrasher"
 	quest.14E41C2968747B0D.quest_desc: ["Chainmail can be made at home now, along with a whole armoury of helmets, plate and padded armour."]
 	quest.14E41C2968747B0D.quest_subtitle: "Craft a chainmail chestplate"
 	quest.14E41C2968747B0D.title: "Ring by Ring"
-	quest.1832E0F3868E2781.quest_desc: ["A vast temple under the sea, and its guardians are still on duty."]
-	quest.1832E0F3868E2781.quest_subtitle: "Enter an ocean monument"
-	quest.1832E0F3868E2781.title: "The Drowned Halls"
 	quest.1858BE9BAA01F431.quest_desc: ["A trading post lets you trade with every villager nearby from one place."]
 	quest.1858BE9BAA01F431.quest_subtitle: "Craft a trading post"
 	quest.1858BE9BAA01F431.title: "Trading Post"
-	quest.1E78A0507B9BB4A9.quest_desc: ["The temple you can see is the smallest part of it."]
-	quest.1E78A0507B9BB4A9.quest_subtitle: "Enter a desert temple"
-	quest.1E78A0507B9BB4A9.title: "Beneath the Sand"
-	quest.29B3FD4916529055.quest_desc: ["For the waters where a sail is not enough."]
-	quest.29B3FD4916529055.quest_subtitle: "Craft a ship's cannon"
-	quest.29B3FD4916529055.title: "Broadside"
-	quest.2B2BC6C988F1A32B.quest_desc: ["Lions hunt the savanna. Look straight at one for a moment and it is recorded."]
-	quest.2B2BC6C988F1A32B.quest_subtitle: "Spot a lion"
-	quest.2B2BC6C988F1A32B.title: "Big Cats"
-	quest.2C8D1E8C4C60F801.quest_desc: ["Overgrown, trapped and very old."]
-	quest.2C8D1E8C4C60F801.quest_subtitle: "Enter a jungle temple"
-	quest.2C8D1E8C4C60F801.title: "Under the Canopy"
-	quest.3212EDA2C9DAE44C.quest_desc: ["The ground is full of things people left behind. A brush gets them out in one piece."]
-	quest.3212EDA2C9DAE44C.quest_subtitle: "Craft a brush"
-	quest.3212EDA2C9DAE44C.title: "Dust It Off"
-	quest.3631B3E160A1A8A7.quest_desc: ["Some of what is buried was never built by anyone."]
-	quest.3631B3E160A1A8A7.quest_subtitle: "Find a fossil"
-	quest.3631B3E160A1A8A7.title: "Old Bones"
-	quest.3794D44EF33832D6.quest_desc: ["Head for the cold coasts. Look straight at one for a moment and it is recorded."]
-	quest.3794D44EF33832D6.quest_subtitle: "Spot a penguin"
-	quest.3794D44EF33832D6.title: "Waddle"
-	quest.37A0DDB0457C446D.quest_desc: ["Dig sites and ruins hide shards of old artifacts."]
-	quest.37A0DDB0457C446D.quest_subtitle: "Find artifact shards"
-	quest.37A0DDB0457C446D.title: "Pieces of the Past"
 	quest.383CD2EE5C4352F2.quest_desc: ["Dragons are not the only thing out there. Start with a piece of iron armour."]
 	quest.383CD2EE5C4352F2.quest_subtitle: "Put on iron armour"
 	quest.383CD2EE5C4352F2.title: "Suit Up"
-	quest.3CB083C99BCAAE8F.quest_desc: ["Glares live in lush caves and dislike the dark as much as you do."]
-	quest.3CB083C99BCAAE8F.quest_subtitle: "Tame a glare"
-	quest.3CB083C99BCAAE8F.title: "A Friend in the Dark"
 	quest.4627261010DE4515.quest_desc: ["What you cannot make, you can usually buy."]
 	quest.4627261010DE4515.quest_subtitle: "Trade with a villager"
 	quest.4627261010DE4515.title: "What a Deal"
-	quest.4E0A7FCE228A82AD.quest_desc: ["Bears are best admired from further away than you think. Look straight at one for a moment and it is recorded."]
-	quest.4E0A7FCE228A82AD.quest_subtitle: "Spot a bear"
-	quest.4E0A7FCE228A82AD.title: "Keep Your Distance"
-	quest.50D56EE5E3F5EA28.quest_desc: ["A cow that grows flowers. Shear it gently."]
-	quest.50D56EE5E3F5EA28.quest_subtitle: "Shear a moobloom"
-	quest.50D56EE5E3F5EA28.title: "Buttercup"
 	quest.578888694DFFA8F6.quest_desc: ["Goblin traders turn up in caves with odd wares. Look straight at one for a moment and it is recorded."]
 	quest.578888694DFFA8F6.quest_subtitle: "Spot a goblin trader"
 	quest.578888694DFFA8F6.title: "Underground Market"
 	quest.59D1D7FC9005B201.quest_desc: ["His cousin trades in the Nether. Look straight at one for a moment and it is recorded."]
 	quest.59D1D7FC9005B201.quest_subtitle: "Spot a vein goblin trader"
 	quest.59D1D7FC9005B201.title: "The Other Goblin"
-	quest.5D96F22770191595.quest_desc: ["The largest animal in the sea, short of the ones in your Book. Look straight at one for a moment and it is recorded."]
-	quest.5D96F22770191595.quest_subtitle: "Spot a whale"
-	quest.5D96F22770191595.title: "Leviathan"
-	quest.6283F89EDBD2FC3D.quest_desc: ["Somebody else's voyage ended here. See what they left behind."]
-	quest.6283F89EDBD2FC3D.quest_subtitle: "Find a shipwreck"
-	quest.6283F89EDBD2FC3D.title: "Lost at Sea"
 	quest.63D4DA1191139715.quest_desc: ["Pull an enchantment off one item and onto a book, ready for something better."]
 	quest.63D4DA1191139715.quest_subtitle: "Craft a dis-enchanting table"
 	quest.63D4DA1191139715.title: "Take It Back"
@@ -1863,15 +2193,6 @@
 	quest.6A9123062F0A3089.quest_desc: ["For the chief who plans to go looking for trouble."]
 	quest.6A9123062F0A3089.quest_subtitle: "Obtain diamond armour"
 	quest.6A9123062F0A3089.title: "Cover Me in Diamonds"
-	quest.6D8E06086919080B.quest_desc: ["Not everything out here has wings. Deer keep to the forests. Look straight at one for a moment and it is recorded."]
-	quest.6D8E06086919080B.quest_subtitle: "Spot a deer"
-	quest.6D8E06086919080B.title: "Something in the Trees"
-	quest.6EF0687781C5A267.quest_desc: ["Not every ruin is empty."]
-	quest.6EF0687781C5A267.quest_subtitle: "Enter the catacombs"
-	quest.6EF0687781C5A267.title: "Catacombs"
-	quest.71764DEE87D4CC82.quest_desc: ["Every chest out in the world holds its own loot for each player, so nobody arrives too late."]
-	quest.71764DEE87D4CC82.quest_subtitle: "Open 25 loot containers"
-	quest.71764DEE87D4CC82.title: "Finders Keepers"
 	quest.72B5703795BEF30E.quest_desc: [
 		"You can make your own gear, improve it and trade for the rest."
 		""
@@ -1879,7 +2200,4 @@
 	]
 	quest.72B5703795BEF30E.quest_subtitle: "Armed, enchanted and well supplied"
 	quest.72B5703795BEF30E.title: "Craft"
-	quest.76573DF0F95903BE.quest_desc: ["Look straight at one for a moment and it is recorded."]
-	quest.76573DF0F95903BE.quest_subtitle: "Spot a red panda"
-	quest.76573DF0F95903BE.title: "Red and Small"
 }
