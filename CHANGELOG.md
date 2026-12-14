@@ -12,6 +12,7 @@
 **Documentation**
 - New [mod list](MODS.md): every mod grouped by what it does, with a note and author for each, and client-only mods marked.
 - Reworked README and server guide.
+- Added an MIT licence for the repository's own work.
 
 ## 1.2.0
 
