@@ -463,17 +463,53 @@
 	quest.79C27C03E1C937C9.title: "Reading a Dragon"
 	chapter.2D16D7A5EC6D0C9A.chapter_subtitle: ["Chart the world: towers, roosts, landmarks and a village in the clouds."]
 	chapter.2D16D7A5EC6D0C9A.title: "Cartographer"
-	quest.043A79C96BF95F2B.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.008CBC1CDC1D4F66.quest_desc: [
+		"On some nights the sky itself puts on a show. Travel to cold country, wait for dark and look up."
+		""
+		"Nothing can check this for you. Tick it off once you have seen one, ideally from the back of a dragon."
+	]
+	quest.008CBC1CDC1D4F66.quest_subtitle: "See an aurora"
+	quest.008CBC1CDC1D4F66.title: "Northern Lights"
+	quest.01710C661B286B6D.quest_desc: [
+		"Maps are made on foot. This one fills in by itself as you travel: ten kilometres of walking, wherever it takes you."
+	]
+	quest.01710C661B286B6D.quest_subtitle: "Walk ten thousand blocks"
+	quest.01710C661B286B6D.title: "Worn Boots"
+	quest.043A79C96BF95F2B.quest_desc: [
+		"Different dragons favour different roosts. Hooligans sell a map for each kind."
+		""
+		"These open once you have entered your first roost in The Book of Dragons."
+	]
 	quest.043A79C96BF95F2B.quest_subtitle: "Enter this kind of roost"
 	quest.043A79C96BF95F2B.title: "Cliff Roost"
+	quest.04AEDE4FB404AD77.quest_desc: [
+		"Some country has no sky. Find a lush cave, a dripstone cavern or somewhere deeper and darker."
+	]
+	quest.04AEDE4FB404AD77.quest_subtitle: "Stand in a cave biome"
+	quest.04AEDE4FB404AD77.title: "Under the World"
 	quest.09F005A0CAA33B4B.quest_desc: [
 		"You are not alone out here. Find a village and walk its streets."
 		""
 		"Villages come in many styles depending on where they were built. Remember where this one is: villagers will matter when you found a settlement of your own."
+		""
+		"From here the map opens up. Each ring of places above and below can be done in any order: the hexagon in the middle of a ring completes once you have found enough of them."
+		""
+		"To finish the chapter you need one tower, two great landmarks, five kinds of country and the sky village."
 	]
 	quest.09F005A0CAA33B4B.quest_subtitle: "Visit a village"
 	quest.09F005A0CAA33B4B.title: "Neighbours"
-	quest.0EA5761DCDEDBFBA.quest_desc: ["Place a waystone at home before you leave. Waystones you find or place out in the world let you travel between them."]
+	quest.0C1C97B82EB9A729.quest_desc: [
+		"Slow water, thick air and things that only come out at night."
+		""
+		"A Nature's Compass will point you to the nearest one."
+	]
+	quest.0C1C97B82EB9A729.quest_subtitle: "Stand in a swamp"
+	quest.0C1C97B82EB9A729.title: "Black Water"
+	quest.0EA5761DCDEDBFBA.quest_desc: [
+		"Place a waystone at home before you leave. Waystones you find or place out in the world let you travel between them."
+		""
+		"A warp scroll takes you to any waystone you have activated, once."
+	]
 	quest.0EA5761DCDEDBFBA.quest_subtitle: "Craft a waystone"
 	quest.0EA5761DCDEDBFBA.title: "A Way Back"
 	quest.15F91F7C3FCE0E7C.quest_desc: [
@@ -481,8 +517,15 @@
 		""
 		"Every place this chapter asks you to visit can be searched for by name with it."
 	]
-	quest.15F91F7C3FCE0E7C.quest_subtitle: "Craft an Explorer's Compass"
+	quest.15F91F7C3FCE0E7C.quest_subtitle: "Craft an Explorer’s Compass"
 	quest.15F91F7C3FCE0E7C.title: "Places Worth Finding"
+	quest.164D1763D05392EE.quest_desc: [
+		"A hut on stilts over the water."
+		""
+		"Small places like this are scattered along the way. Not every one is as friendly as it looks."
+	]
+	quest.164D1763D05392EE.quest_subtitle: "Find this stop"
+	quest.164D1763D05392EE.title: "Fishing Hut"
 	quest.17154CFE44667A0B.quest_desc: [
 		"A light on the coast, built by someone long gone."
 		""
@@ -497,16 +540,39 @@
 	]
 	quest.18DA53A187C1D878.quest_subtitle: "Reach this tower"
 	quest.18DA53A187C1D878.title: "Derelict Tower"
+	quest.1B59D3FFCA92D7EB.quest_desc: [
+		"A sanctuary hidden among the trees."
+		""
+		"Places like this are guarded. Go prepared, or just look from a safe distance on dragonback and come back later."
+	]
+	quest.1B59D3FFCA92D7EB.quest_subtitle: "Find this landmark"
+	quest.1B59D3FFCA92D7EB.title: "Kisegi Sanctuary"
 	quest.1D6A0F63C6898DA5.quest_desc: [
 		"The world beyond your camp is large and strange. A Nature's Compass points you to any biome you name."
 		""
 		"Your minimap and world map fill in as you travel. Open the world map to see how much is still blank."
+		""
+		"This chapter has a short main path along the middle row. Above and below it are rings of places to find: towers, wayside stops, great landmarks, kinds of country and dragon roosts."
 	]
-	quest.1D6A0F63C6898DA5.quest_subtitle: "Craft a Nature's Compass"
+	quest.1D6A0F63C6898DA5.quest_subtitle: "Craft a Nature’s Compass"
 	quest.1D6A0F63C6898DA5.title: "Which Way Is Up"
-	quest.1DB1AA29960DA564.quest_desc: ["One tower is a landmark. Five is a hobby. Reach five different kinds, then tick this off."]
+	quest.1DB1AA29960DA564.quest_desc: [
+		"One tower is a landmark. Five is a hobby. Reach five different kinds, then tick this off."
+	]
 	quest.1DB1AA29960DA564.quest_subtitle: "Reach five different kinds of tower"
 	quest.1DB1AA29960DA564.title: "Tower Collector"
+	quest.292897318A38C3DC.quest_desc: [
+		"Between the towers and the great ruins are smaller places: a pub, a camp, a well. Find any two of the five, then tick this off."
+	]
+	quest.292897318A38C3DC.quest_subtitle: "Find any two wayside stops"
+	quest.292897318A38C3DC.title: "Wayside Stops"
+	quest.2D9976139E8A9DDF.quest_desc: [
+		"Leave the shore behind. Any ocean counts, warm or frozen."
+		""
+		"A Nature's Compass will point you to the nearest one."
+	]
+	quest.2D9976139E8A9DDF.quest_subtitle: "Stand in an ocean"
+	quest.2D9976139E8A9DDF.title: "Open Water"
 	quest.376F9F33F740E03A.quest_desc: [
 		"This kind of tower stands in deep lukewarm ocean."
 		""
@@ -514,6 +580,20 @@
 	]
 	quest.376F9F33F740E03A.quest_subtitle: "Reach this tower"
 	quest.376F9F33F740E03A.title: "Warm Ocean Tower"
+	quest.38556525F98EE483.quest_desc: [
+		"A trader's camp set up beside the road."
+		""
+		"Small places like this are scattered along the way. Not every one is as friendly as it looks."
+	]
+	quest.38556525F98EE483.quest_subtitle: "Find this stop"
+	quest.38556525F98EE483.title: "Merchant Campsite"
+	quest.38B66E88484FFC58.quest_desc: [
+		"An old well in the middle of nowhere. Someone still believes in it."
+		""
+		"Small places like this are scattered along the way. Not every one is as friendly as it looks."
+	]
+	quest.38B66E88484FFC58.quest_subtitle: "Find this stop"
+	quest.38B66E88484FFC58.title: "Wishing Well"
 	quest.38E4A2244F0D2871.quest_desc: [
 		"A ship that should have sunk long ago. Its crew did not get the message."
 		""
@@ -521,10 +601,16 @@
 	]
 	quest.38E4A2244F0D2871.quest_subtitle: "Find this landmark"
 	quest.38E4A2244F0D2871.title: "Ghost Ship"
-	quest.393849EF77BB6377.quest_desc: ["The world holds structures far larger and stranger than towers. Find any two of the landmarks above, then tick this off."]
+	quest.393849EF77BB6377.quest_desc: [
+		"The world holds structures far larger and stranger than towers. Find any two of the eight landmarks, then tick this off."
+	]
 	quest.393849EF77BB6377.quest_subtitle: "Find any two great landmarks"
 	quest.393849EF77BB6377.title: "Landmarks"
-	quest.3C36B5D1BECA7AA9.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.3C36B5D1BECA7AA9.quest_desc: [
+		"Different dragons favour different roosts. Hooligans sell a map for each kind."
+		""
+		"These open once you have entered your first roost in The Book of Dragons."
+	]
 	quest.3C36B5D1BECA7AA9.quest_subtitle: "Enter this kind of roost"
 	quest.3C36B5D1BECA7AA9.title: "Wetland Roost"
 	quest.3C7D64C633EEAD37.quest_desc: [
@@ -532,11 +618,29 @@
 		""
 		"You know the world now. Somewhere out there you passed the perfect spot for a village of your own."
 		""
-		"Tick this quest off when you are ready."
+		"This needs one tower, two great landmarks, five kinds of country, a waystone and the sky village. Tick it off when you are ready."
 	]
 	quest.3C7D64C633EEAD37.quest_subtitle: "The map is no longer blank"
 	quest.3C7D64C633EEAD37.title: "Cartographer"
-	quest.3F96C52377A7AE7D.quest_desc: ["Somewhere up there is a village that never touches the ground. You have a dragon now. Go and find it."]
+	quest.3D262D923831D63F.quest_desc: [
+		"Warm water and tiled floors, a long way from anywhere."
+		""
+		"Small places like this are scattered along the way. Not every one is as friendly as it looks."
+	]
+	quest.3D262D923831D63F.quest_subtitle: "Find this stop"
+	quest.3D262D923831D63F.title: "Bathhouse"
+	quest.3D6308815D42EE75.quest_desc: [
+		"Dry grassland under flat-topped trees."
+		""
+		"A Nature's Compass will point you to the nearest one."
+	]
+	quest.3D6308815D42EE75.quest_subtitle: "Stand in a savanna"
+	quest.3D6308815D42EE75.title: "Tall Grass"
+	quest.3F96C52377A7AE7D.quest_desc: [
+		"Somewhere up there is a village that never touches the ground. You need a dragon that can carry you: this opens once you have taken off in The Book of Dragons."
+		""
+		"Go and find it."
+	]
 	quest.3F96C52377A7AE7D.quest_subtitle: "Set foot in a sky village"
 	quest.3F96C52377A7AE7D.title: "Above the Clouds"
 	quest.4AF6B760114919AF.quest_desc: [
@@ -546,6 +650,27 @@
 	]
 	quest.4AF6B760114919AF.quest_subtitle: "Reach this tower"
 	quest.4AF6B760114919AF.title: "Ocean Tower"
+	quest.4D018243ACBE252C.quest_desc: [
+		"A house built into the crown of a giant jungle tree."
+		""
+		"Places like this are guarded. Go prepared, or just look from a safe distance on dragonback and come back later."
+	]
+	quest.4D018243ACBE252C.quest_subtitle: "Find this landmark"
+	quest.4D018243ACBE252C.title: "Tree House"
+	quest.4F53F791D9663CEE.quest_desc: [
+		"Hot, wet and loud. Bring an axe."
+		""
+		"A Nature's Compass will point you to the nearest one."
+	]
+	quest.4F53F791D9663CEE.quest_subtitle: "Stand in a jungle"
+	quest.4F53F791D9663CEE.title: "Green Hell"
+	quest.4FC343223296281B.quest_desc: [
+		"A small airship, drifting high above the ground."
+		""
+		"Places like this are guarded. Go prepared, or just look from a safe distance on dragonback and come back later."
+	]
+	quest.4FC343223296281B.quest_subtitle: "Find this landmark"
+	quest.4FC343223296281B.title: "Airship"
 	quest.53C08AD4B66A26CA.quest_desc: [
 		"This kind of tower stands in deserts."
 		""
@@ -560,7 +685,11 @@
 	]
 	quest.5553D08BA9EB8F0D.quest_subtitle: "Reach this tower"
 	quest.5553D08BA9EB8F0D.title: "Badlands Tower"
-	quest.56A077177BEECE84.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.56A077177BEECE84.quest_desc: [
+		"Different dragons favour different roosts. Hooligans sell a map for each kind."
+		""
+		"These open once you have entered your first roost in The Book of Dragons."
+	]
 	quest.56A077177BEECE84.quest_subtitle: "Enter this kind of roost"
 	quest.56A077177BEECE84.title: "Cave Roost"
 	quest.58F630143C28CCF5.quest_desc: [
@@ -570,6 +699,13 @@
 	]
 	quest.58F630143C28CCF5.quest_subtitle: "Reach this tower"
 	quest.58F630143C28CCF5.title: "Overgrown Tower"
+	quest.5E240735FF603D86.quest_desc: [
+		"A tavern tucked away in the woods."
+		""
+		"Small places like this are scattered along the way. Not every one is as friendly as it looks."
+	]
+	quest.5E240735FF603D86.quest_subtitle: "Find this stop"
+	quest.5E240735FF603D86.title: "Greenwood Pub"
 	quest.627D8AD10A4CAAF3.quest_desc: [
 		"This kind of tower stands in snowy and frozen country."
 		""
@@ -577,6 +713,13 @@
 	]
 	quest.627D8AD10A4CAAF3.quest_subtitle: "Reach this tower"
 	quest.627D8AD10A4CAAF3.title: "Ice Tower"
+	quest.63F4F76422E4A0DD.quest_desc: [
+		"Nothing but dunes and whatever is buried under them."
+		""
+		"A Nature's Compass will point you to the nearest one."
+	]
+	quest.63F4F76422E4A0DD.quest_subtitle: "Stand in a desert"
+	quest.63F4F76422E4A0DD.title: "Sea of Sand"
 	quest.6614387DAF8F59ED.quest_desc: [
 		"A quiet place, high up and far away."
 		""
@@ -584,10 +727,18 @@
 	]
 	quest.6614387DAF8F59ED.quest_subtitle: "Find this landmark"
 	quest.6614387DAF8F59ED.title: "Monastery"
-	quest.6668614DD684CC16.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.6668614DD684CC16.quest_desc: [
+		"Different dragons favour different roosts. Hooligans sell a map for each kind."
+		""
+		"These open once you have entered your first roost in The Book of Dragons."
+	]
 	quest.6668614DD684CC16.quest_subtitle: "Enter this kind of roost"
 	quest.6668614DD684CC16.title: "Barrens Roost"
-	quest.69CBC75A54FA0F21.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
+	quest.69CBC75A54FA0F21.quest_desc: [
+		"Different dragons favour different roosts. Hooligans sell a map for each kind."
+		""
+		"These open once you have entered your first roost in The Book of Dragons."
+	]
 	quest.69CBC75A54FA0F21.quest_subtitle: "Enter this kind of roost"
 	quest.69CBC75A54FA0F21.title: "Glade Roost"
 	quest.6BA6EAC1C5BD7DAE.quest_desc: [
@@ -604,19 +755,44 @@
 	]
 	quest.6E4CA56334951ACC.quest_subtitle: "Find this landmark"
 	quest.6E4CA56334951ACC.title: "Aviary"
-	quest.74FA2D0434E1346E.quest_desc: ["A cartographer who has only seen one coastline is not much of a cartographer. Visit an ocean, a mountain, a jungle, the badlands and somewhere snowy."]
+	quest.6F699C64BF87A99D.quest_desc: [
+		"Banded cliffs in every shade of red. Hard to miss from the air."
+		""
+		"A Nature's Compass will point you to the nearest one."
+	]
+	quest.6F699C64BF87A99D.quest_subtitle: "Stand in the badlands"
+	quest.6F699C64BF87A99D.title: "Painted Rock"
+	quest.74FA2D0434E1346E.quest_desc: [
+		"A cartographer who has only seen one coastline is not much of a cartographer. Visit any five of the eight kinds of country, then tick this off."
+	]
 	quest.74FA2D0434E1346E.quest_subtitle: "Stand in five kinds of country"
 	quest.74FA2D0434E1346E.title: "Lay of the Land"
 	quest.7504BFE0297E80BF.quest_desc: [
-		"Tall stone towers dot the wild. Reach any one of the tower types above, then tick this off."
+		"Tall stone towers dot the wild. Reach any one of the nine tower types, then tick this off."
 		""
 		"Towers are easy to spot from the air and make good landmarks."
 	]
 	quest.7504BFE0297E80BF.quest_subtitle: "Reach any one tower"
 	quest.7504BFE0297E80BF.title: "Tower Climber"
-	quest.76DFD7A5BE259BB6.quest_desc: ["Visit a cliff, cave, glade, wetland and barrens roost, then tick this off. By then you will know where every kind of dragon makes its home."]
+	quest.75C5349B1A886F10.quest_desc: [
+		"Tundra, frozen peaks or an icy shore. Watch your step on powder snow."
+		""
+		"A Nature's Compass will point you to the nearest one."
+	]
+	quest.75C5349B1A886F10.quest_subtitle: "Stand somewhere snowy"
+	quest.75C5349B1A886F10.title: "The White"
+	quest.76DFD7A5BE259BB6.quest_desc: [
+		"Visit a cliff, cave, glade, wetland and barrens roost, then tick this off. By then you will know where every kind of dragon makes its home."
+	]
 	quest.76DFD7A5BE259BB6.quest_subtitle: "Visit all five kinds of roost"
 	quest.76DFD7A5BE259BB6.title: "Every Roost"
+	quest.7A98450750E42214.quest_desc: [
+		"Climb until the trees give up. The peaks here are far taller than you are used to."
+		""
+		"A Nature's Compass will point you to the nearest one."
+	]
+	quest.7A98450750E42214.quest_subtitle: "Stand on a mountain"
+	quest.7A98450750E42214.title: "High Ground"
 	quest.7BC459E36C49EFF0.quest_desc: [
 		"A fortress in the sky. You will need wings to reach it, and it will not welcome you."
 		""
@@ -631,6 +807,11 @@
 	]
 	quest.7ED70F35FEA83FD1.quest_subtitle: "Reach this tower"
 	quest.7ED70F35FEA83FD1.title: "Jungle Tower"
+	quest.7F46EC5EEE14BD44.quest_desc: [
+		"Two copper ingots and an amethyst shard. A spyglass lets you study a tower, a roost or a dragon from a distance where none of them can study you back."
+	]
+	quest.7F46EC5EEE14BD44.quest_subtitle: "Craft a spyglass"
+	quest.7F46EC5EEE14BD44.title: "A Closer Look"
 	chapter.3E75DF048785092F.chapter_subtitle: ["Turn empty ground into a living village, with room for dragons."]
 	chapter.3E75DF048785092F.title: "Founding a Village"
 	quest.030A89F614F49B76.quest_desc: ["With couriers running, crafters become useful. The Sawmill is the first of them."]
@@ -860,13 +1041,6 @@
 	]
 	quest.7CAA69180AC1ADE6.quest_subtitle: "Enter any three great strongholds"
 	quest.7CAA69180AC1ADE6.title: "Into the Deep End"
-	quest.008CBC1CDC1D4F66.quest_desc: [
-		"On some nights the sky itself puts on a show. Travel to cold country, wait for dark and look up."
-		""
-		"Nothing can check this for you. Tick it off once you have seen one, ideally from the back of a dragon."
-	]
-	quest.008CBC1CDC1D4F66.quest_subtitle: "See an aurora"
-	quest.008CBC1CDC1D4F66.title: "Northern Lights"
 	quest.1974CC9F9AF0597B.quest_desc: ["No Viking village is complete without something to drink. A keg ferments drinks and cheeses over time, and some recipes want it kept warm or cold."]
 	quest.1974CC9F9AF0597B.quest_subtitle: "Place a keg"
 	quest.1974CC9F9AF0597B.title: "The Mead Hall"
