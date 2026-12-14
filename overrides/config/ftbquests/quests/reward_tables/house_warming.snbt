@@ -1,0 +1,11 @@
+{
+	id: "138F6D576DDCDEE1"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{ id: "5B91E2FCE46CF003", item: { count: 1, id: "supplementaries:hourglass" }, type: "item" }
+		{ id: "6B0AEDC3A3CC7AED", item: { count: 1, id: "minecraft:jukebox" }, type: "item" }
+		{ id: "691088E9C4F36B53", item: { count: 8, id: "minecraft:painting" }, type: "item" }
+		{ count: 4, id: "7D3ADC112D9E1339", item: { count: 1, id: "supplementaries:pedestal" }, type: "item" }
+	]
+}

@@ -1,0 +1,11 @@
+{
+	id: "6599ADEB81214B1C"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{ count: 2, id: "455A45A3D3CA3B52", item: { count: 1, id: "brewinandchewin:beer" }, type: "item" }
+		{ count: 2, id: "1CD12226A2C0AE73", item: { count: 1, id: "brewinandchewin:rice_wine" }, type: "item" }
+		{ count: 2, id: "30F637E9C05D6BCB", item: { count: 1, id: "brewinandchewin:kombucha" }, type: "item" }
+		{ count: 2, id: "242FE5104B299237", item: { count: 1, id: "brewinandchewin:egg_grog" }, type: "item" }
+	]
+}
