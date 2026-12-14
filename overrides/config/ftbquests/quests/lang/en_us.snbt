@@ -1437,6 +1437,330 @@
 	quest.7F5EC86898F15BB8.title: "Dyer’s Hut"
 	chapter.0ECD4EEBC2DCA50C.chapter_subtitle: ["Cooking, fishing, storage and the comforts of home."]
 	chapter.0ECD4EEBC2DCA50C.title: "Hearth"
+	quest.0210F90A62784408.quest_desc: [
+		"A doormat you can write on. Welcome, or keep out."
+	]
+	quest.0210F90A62784408.quest_subtitle: "Craft a doormat"
+	quest.0210F90A62784408.title: "Wipe Your Feet"
+	quest.028CE84B71FAA3BD.quest_desc: [
+		"Organic compost turns into rich soil over time. Crops grow faster in it, and some things grow nowhere else."
+	]
+	quest.028CE84B71FAA3BD.quest_subtitle: "Get rich soil"
+	quest.028CE84B71FAA3BD.title: "Rich Soil"
+	quest.06EFDE73AE60030F.quest_desc: [
+		"A compacting drawer holds one material in all its forms. Put in nuggets and take out blocks."
+	]
+	quest.06EFDE73AE60030F.quest_subtitle: "Craft a compacting drawer"
+	quest.06EFDE73AE60030F.title: "Nuggets, Ingots, Blocks"
+	quest.0CEE0151FE3504CC.quest_desc: [
+		"Some meals are too big for one bowl. Cook a feast and set it on the table for everyone."
+	]
+	quest.0CEE0151FE3504CC.quest_subtitle: "Place a feast"
+	quest.0CEE0151FE3504CC.title: "A Feast"
+	quest.107DEF4C0FED4B77.quest_desc: [
+		"The bigger meals from the cooking pot leave you nourished: for a while your hunger does not drop at all. Stews and plated dinners are the ones to try."
+	]
+	quest.107DEF4C0FED4B77.quest_subtitle: "Eat a meal that gives Nourishment"
+	quest.107DEF4C0FED4B77.title: "A Square Meal"
+	quest.11179876682E2EC9.quest_desc: [
+		"Put an ingredient on a cutting board and use a knife on it. Many meals start here."
+	]
+	quest.11179876682E2EC9.quest_subtitle: "Use a cutting board"
+	quest.11179876682E2EC9.title: "Chop Chop"
+	quest.1151DD4593D35711.quest_desc: [
+		"Every soup, stew, plate and feast Farmer’s Delight has. This takes every crop and most kinds of meat, so it is a long one."
+	]
+	quest.1151DD4593D35711.quest_subtitle: "Eat every meal in the book"
+	quest.1151DD4593D35711.title: "Master Chef"
+	quest.14A276F5ACD14614.quest_desc: [
+		"A keg takes its temperature from what is around it. A lit fire or stove warms it. Ice cools it."
+	]
+	quest.14A276F5ACD14614.quest_subtitle: "Put something hot or cold beside a keg"
+	quest.14A276F5ACD14614.title: "Warm and Cold"
+	quest.173375F24B533C31.quest_desc: [
+		"A keg ferments what you put in it, given time. Some recipes want it warm and some want it cold."
+	]
+	quest.173375F24B533C31.quest_subtitle: "Craft a keg"
+	quest.173375F24B533C31.title: "Down to the Cellar"
+	quest.1A71271C3068F072.quest_desc: [
+		"Kill a pig or a hoglin with a knife and now and then you come away with a whole ham."
+	]
+	quest.1A71271C3068F072.quest_subtitle: "Get a ham"
+	quest.1A71271C3068F072.title: "Whole Hog"
+	quest.1B3A85E2C5B9B613.quest_desc: [
+		"Dough, tomato sauce and cheese. Nobody on the Edge has a word for it yet."
+	]
+	quest.1B3A85E2C5B9B613.quest_subtitle: "Make a pizza"
+	quest.1B3A85E2C5B9B613.title: "Not Very Viking"
+	quest.1D36B3455BAF62C1.quest_desc: [
+		"Milk, a keg and patience. The wheel comes out unripe and has to sit for a while before it can be cut."
+	]
+	quest.1D36B3455BAF62C1.quest_subtitle: "Ferment a wheel of cheese"
+	quest.1D36B3455BAF62C1.title: "Cheese"
+	quest.1EF2FE056FEDF835.quest_desc: [
+		"Pin a note where everyone will see it."
+	]
+	quest.1EF2FE056FEDF835.quest_subtitle: "Craft a notice board"
+	quest.1EF2FE056FEDF835.title: "Village Notices"
+	quest.2547462CE65868CF.quest_desc: [
+		"A workbench that turns plain planks into dozens of decorative variants. There is one like it for stone, glass, wool and more."
+	]
+	quest.2547462CE65868CF.quest_subtitle: "Craft a carpenter’s table"
+	quest.2547462CE65868CF.title: "Shaping Wood"
+	quest.254DEE1D56D81F66.quest_desc: [
+		"Hooks go on a rod in the tackle box, and each kind does something different. The iron hook makes the rod last longer."
+	]
+	quest.254DEE1D56D81F66.quest_subtitle: "Craft an iron hook"
+	quest.254DEE1D56D81F66.title: "Hooked"
+	quest.264A6A21694B2643.quest_desc: [
+		"Everything pickled, cured, jellied and baked that Brewin’ and Chewin’ adds. Fifteen foods in all."
+	]
+	quest.264A6A21694B2643.quest_subtitle: "Eat every food from the cellar"
+	quest.264A6A21694B2643.title: "Chef of the Ages"
+	quest.2FE78DD015C5B055.quest_desc: [
+		"Handcrafted adds chairs, tables, couches, cupboards and beds. The hammer changes how a placed piece looks."
+	]
+	quest.2FE78DD015C5B055.quest_subtitle: "Craft a hammer"
+	quest.2FE78DD015C5B055.title: "Furniture Maker"
+	quest.330DCF57C132690C.quest_desc: [
+		"A whole pot of melted cheese with a kick, for the table."
+	]
+	quest.330DCF57C132690C.quest_subtitle: "Cook a pot of fiery fondue"
+	quest.330DCF57C132690C.title: "Fiery Fondue"
+	quest.33F38AC0E9172145.quest_desc: [
+		"The oven from Handcrafted is furniture, not a furnace. A kitchen should look like one."
+	]
+	quest.33F38AC0E9172145.quest_subtitle: "Craft an oven"
+	quest.33F38AC0E9172145.title: "Looks the Part"
+	quest.35872577D53D7DEF.quest_desc: [
+		"Not every tomato makes it to the pot. The bad ones can be thrown. Raiders deserve one."
+	]
+	quest.35872577D53D7DEF.quest_subtitle: "Hit a raider with a rotten tomato"
+	quest.35872577D53D7DEF.title: "Boo!"
+	quest.381269653BE92639.quest_desc: [
+		"Hang your best catch on the wall where visitors cannot miss it."
+	]
+	quest.381269653BE92639.quest_subtitle: "Craft an oak fish mount"
+	quest.381269653BE92639.title: "The One That Didn’t Get Away"
+	quest.393F34198C4E3B57.quest_desc: [
+		"Rice grows in a block of shallow water, not on farmland. Wild rice in swamps and jungles is where the first grains come from."
+	]
+	quest.393F34198C4E3B57.quest_subtitle: "Plant rice"
+	quest.393F34198C4E3B57.title: "Wet Feet"
+	quest.396BE49192D7E74E.quest_desc: [
+		"The house smells of cooking, the shelves are full and everything has a place."
+		""
+		"This needs A Feast, Rich Soil, Fillet Knife and A Place for Everything. Tick it off when you are ready."
+	]
+	quest.396BE49192D7E74E.quest_subtitle: "A kitchen, a garden, a larder and a home"
+	quest.396BE49192D7E74E.title: "Hearth"
+	quest.3A0A4371FB7E3BCF.quest_desc: [
+		"Hang rope above a tomato plant and it climbs. Harvest it from the rope once it has grown up there."
+	]
+	quest.3A0A4371FB7E3BCF.quest_subtitle: "Harvest a tomato vine growing on rope"
+	quest.3A0A4371FB7E3BCF.title: "Up the Rope"
+	quest.3AD0B51802D3A55E.quest_desc: [
+		"A cooking pot was the start. A knife cuts crops, meat and straw, and opens up the rest of the kitchen."
+		""
+		"This chapter has five rows: the garden, the kitchen, the cellar, the fishing shed and the home. Take them in any order. The larger quests are the ones the last quest asks for."
+	]
+	quest.3AD0B51802D3A55E.quest_subtitle: "Craft a knife"
+	quest.3AD0B51802D3A55E.title: "A Good Knife"
+	quest.3BF84D9928966217.quest_desc: [
+		"A planter is farmland in a pot. Crops grow in it without water beside them, so the herbs can live on the windowsill."
+	]
+	quest.3BF84D9928966217.quest_subtitle: "Craft a planter"
+	quest.3BF84D9928966217.title: "Potted"
+	quest.3D3215222FCBA61E.quest_desc: [
+		"Fourteen drinks, each fermented from the one before or from something simpler. Pace yourself."
+	]
+	quest.3D3215222FCBA61E.quest_subtitle: "Drink one of every brew"
+	quest.3D3215222FCBA61E.title: "The Whole Barrel"
+	quest.40BDA47B8D5E9001.quest_desc: [
+		"A skillet over a heat source fries food faster than a furnace."
+	]
+	quest.40BDA47B8D5E9001.quest_subtitle: "Place a skillet"
+	quest.40BDA47B8D5E9001.title: "Sizzle"
+	quest.41A21B3F24D3B5BD.quest_desc: [
+		"The rarest box in the sea, and where neptunium comes from."
+	]
+	quest.41A21B3F24D3B5BD.quest_subtitle: "Fish up Neptune’s Bounty"
+	quest.41A21B3F24D3B5BD.title: "Neptune’s Bounty"
+	quest.4284753926C390FB.quest_desc: [
+		"A controller links a whole wall of drawers into one storage you can use from a single block."
+	]
+	quest.4284753926C390FB.quest_subtitle: "Craft a drawer controller"
+	quest.4284753926C390FB.title: "Drawer Wall"
+	quest.447768F95A933522.quest_desc: [
+		"Three flowers side by side under a window. The village will look lived in."
+	]
+	quest.447768F95A933522.quest_subtitle: "Craft a flower box"
+	quest.447768F95A933522.title: "Window Dressing"
+	quest.454D50507AB3BB01.quest_desc: [
+		"Small storage for a small house. A sack holds a few stacks and looks the part."
+	]
+	quest.454D50507AB3BB01.quest_subtitle: "Craft a sack"
+	quest.454D50507AB3BB01.title: "Sacks and Jars"
+	quest.4C536844A8A0E4F7.quest_desc: [
+		"Cut tall grass or harvest wheat and rice with a knife, and some of it comes away as straw. Straw goes into compost, rope and thatch."
+	]
+	quest.4C536844A8A0E4F7.quest_subtitle: "Cut straw with a knife"
+	quest.4C536844A8A0E4F7.title: "Making Hay"
+	quest.4EF3C7756F417163.quest_desc: [
+		"Someone, somewhere, threw this into the sea. Open it and read it."
+	]
+	quest.4EF3C7756F417163.quest_subtitle: "Fish up a message in a bottle"
+	quest.4EF3C7756F417163.title: "Message in a Bottle"
+	quest.4FE61CBE43A36BA6.quest_desc: [
+		"Plant a mushroom on rich soil in a dim place and it grows into a colony. Cut it with shears to take the whole thing, or with a knife for mushrooms."
+	]
+	quest.4FE61CBE43A36BA6.quest_subtitle: "Get a mushroom colony"
+	quest.4FE61CBE43A36BA6.title: "A Colony of Your Own"
+	quest.50E4707E9C78326D.quest_desc: [
+		"A chest only its owner can open."
+	]
+	quest.50E4707E9C78326D.quest_subtitle: "Craft a safe"
+	quest.50E4707E9C78326D.title: "Under Lock"
+	quest.517E1BC51D487FA8.quest_desc: [
+		"A proper bed with a frame. Add a sheet and a cushion for colour."
+	]
+	quest.517E1BC51D487FA8.quest_subtitle: "Craft an oak fancy bed"
+	quest.517E1BC51D487FA8.title: "A Bed Fit for a Chief"
+	quest.524D4321500BB49A.quest_desc: [
+		"Use it on a drawer and the drawer holds several times as much. Better metals hold more again."
+	]
+	quest.524D4321500BB49A.quest_subtitle: "Craft an iron storage upgrade"
+	quest.524D4321500BB49A.title: "Deeper Drawers"
+	quest.5290F05528BE2976.quest_desc: [
+		"Plates, cups and bowls for the table. They do nothing, and a table looks wrong without them."
+	]
+	quest.5290F05528BE2976.quest_subtitle: "Craft a wooden plate"
+	quest.5290F05528BE2976.title: "Set the Table"
+	quest.54DEC1B7440BA668.quest_desc: [
+		"Jars hold food, liquids and the odd firefly. Line a shelf with them."
+	]
+	quest.54DEC1B7440BA668.quest_subtitle: "Craft a jar"
+	quest.54DEC1B7440BA668.title: "On the Shelf"
+	quest.56097F11DA46D892.quest_desc: [
+		"Not everything on the line is a fish. Boxes, lockboxes and treasure chests come up too, and the chests are the ones worth opening."
+	]
+	quest.56097F11DA46D892.quest_subtitle: "Fish up a treasure chest"
+	quest.56097F11DA46D892.title: "Sunken Treasure"
+	quest.56CC6F4598AD6B9F.quest_desc: [
+		"More rows again, and more slots for upgrades."
+	]
+	quest.56CC6F4598AD6B9F.quest_subtitle: "Upgrade to a gold backpack"
+	quest.56CC6F4598AD6B9F.title: "Bigger Still"
+	quest.59FF648EC9D53E52.quest_desc: [
+		"Storage drawers show what they hold on the front. Upgrade templates are the first step to making them hold far more."
+	]
+	quest.59FF648EC9D53E52.quest_subtitle: "Craft a drawer upgrade template"
+	quest.59FF648EC9D53E52.title: "A Place for Everything"
+	quest.5D67ED6DD0F95BCD.quest_desc: [
+		"Fillets and potatoes, fried. Aquaculture Delight has a dish for nearly every fish in the sea."
+	]
+	quest.5D67ED6DD0F95BCD.quest_subtitle: "Make fish and chips"
+	quest.5D67ED6DD0F95BCD.title: "Fish and Chips"
+	quest.5DE37539C72BC4C0.quest_desc: [
+		"For the roof. It spins faster when the weather turns."
+	]
+	quest.5DE37539C72BC4C0.quest_subtitle: "Craft a wind vane"
+	quest.5DE37539C72BC4C0.title: "Which Way the Wind Blows"
+	quest.60238EC011564631.quest_desc: [
+		"Cabbage, tomato, onion and rice. Find the seeds and plant them all."
+	]
+	quest.60238EC011564631.quest_subtitle: "Plant every Farmer’s Delight crop"
+	quest.60238EC011564631.title: "Green Fingers"
+	quest.6100D979B52D9387.quest_desc: [
+		"Fillet your catch for more food from every fish."
+	]
+	quest.6100D979B52D9387.quest_subtitle: "Craft an iron fillet knife"
+	quest.6100D979B52D9387.title: "Fillet Knife"
+	quest.6317210D0CEEF7F1.quest_desc: [
+		"A clock for the wall, so you know whether it is dark out before you open the door."
+	]
+	quest.6317210D0CEEF7F1.quest_subtitle: "Craft a clock block"
+	quest.6317210D0CEEF7F1.title: "What Time Is It"
+	quest.651626A7C49339BD.quest_desc: [
+		"A basket picks up whatever lands in it. Put one under a cutting board or at the end of a row of crops."
+	]
+	quest.651626A7C49339BD.quest_subtitle: "Craft a basket"
+	quest.651626A7C49339BD.title: "Catch All"
+	quest.6521084206FF8EA6.quest_desc: [
+		"Dirt, straw, bone meal and rotten flesh make organic compost. Put the block down somewhere it has water or mushrooms beside it, and leave it alone."
+	]
+	quest.6521084206FF8EA6.quest_subtitle: "Place organic compost"
+	quest.6521084206FF8EA6.title: "Let It Rot"
+	quest.6AD5B80C8D87BFBA.quest_desc: [
+		"A small shelf that shows one item. Good for the things you want to look at."
+	]
+	quest.6AD5B80C8D87BFBA.quest_subtitle: "Craft an item shelf"
+	quest.6AD5B80C8D87BFBA.title: "On Display"
+	quest.6C067A438E550CA1.quest_desc: [
+		"Rope and nail hangs a hammock between two posts. You have earned it."
+	]
+	quest.6C067A438E550CA1.quest_subtitle: "Craft rope and nail"
+	quest.6C067A438E550CA1.title: "Afternoon Off"
+	quest.6D34D37BABCCB69F.quest_desc: [
+		"The rarest thing the sea gives up. It does not come from ore."
+	]
+	quest.6D34D37BABCCB69F.quest_subtitle: "Obtain a neptunium ingot"
+	quest.6D34D37BABCCB69F.title: "Neptune’s Metal"
+	quest.6D86EFFD899F725F.quest_desc: [
+		"A proper heat source for pots and skillets, with no campfire smoke in the house."
+	]
+	quest.6D86EFFD899F725F.quest_subtitle: "Craft a stove"
+	quest.6D86EFFD899F725F.title: "The Stove"
+	quest.6E935AEDCC7824DB.quest_desc: [
+		"More rows for longer trips."
+	]
+	quest.6E935AEDCC7824DB.quest_subtitle: "Upgrade to an iron backpack"
+	quest.6E935AEDCC7824DB.title: "A Bigger Pack"
+	quest.6F50796EB34273BB.quest_desc: [
+		"Bait improves your catch. A worm farm keeps it coming."
+	]
+	quest.6F50796EB34273BB.quest_subtitle: "Craft a worm farm"
+	quest.6F50796EB34273BB.title: "Worm Farm"
+	quest.70311D1CA28FB747.quest_desc: [
+		"A tackle box lets you fit rods with hooks, bait, line and bobbers."
+	]
+	quest.70311D1CA28FB747.quest_subtitle: "Craft a tackle box"
+	quest.70311D1CA28FB747.title: "Tackle Box"
+	quest.713F8CFAB80565CC.quest_desc: [
+		"A hood over the stove, to finish the corner."
+	]
+	quest.713F8CFAB80565CC.quest_subtitle: "Craft a kitchen hood"
+	quest.713F8CFAB80565CC.title: "Up the Chimney"
+	quest.7425D3468D90F107.quest_desc: [
+		"What you pick up goes into the pack and not your pockets. Set a filter so it only takes what you want."
+	]
+	quest.7425D3468D90F107.quest_subtitle: "Craft a pickup upgrade"
+	quest.7425D3468D90F107.title: "Straight in the Bag"
+	quest.743ED8B4AB87B8EF.quest_desc: [
+		"A lunch basket holds a few meals and lets you eat straight from it. Good for a long day in the saddle."
+	]
+	quest.743ED8B4AB87B8EF.quest_subtitle: "Craft a lunch basket"
+	quest.743ED8B4AB87B8EF.title: "Packed Lunch"
+	quest.76294DEC37E23F1A.quest_desc: [
+		"A kitchen cupboard that opens like a barrel and looks like furniture. This quest asks for the oak one. They come in every wood."
+	]
+	quest.76294DEC37E23F1A.quest_subtitle: "Craft an oak cabinet"
+	quest.76294DEC37E23F1A.title: "Cabinets"
+	quest.7B84442C315DA80D.quest_desc: [
+		"A feeding upgrade feeds you from the pack when you are hungry. Useful when both hands are on the saddle."
+	]
+	quest.7B84442C315DA80D.quest_subtitle: "Craft a feeding upgrade"
+	quest.7B84442C315DA80D.title: "Eat on the Wing"
+	quest.7BD638979A23ACC6.quest_desc: [
+		"Ferment a drink in a keg and pour it into a tankard."
+	]
+	quest.7BD638979A23ACC6.quest_subtitle: "Brew a drink"
+	quest.7BD638979A23ACC6.title: "Something Stronger"
+	quest.7F730F1D357108A4.quest_desc: [
+		"The best rod there is, made from the metal the sea gave you."
+	]
+	quest.7F730F1D357108A4.quest_subtitle: "Craft a neptunium fishing rod"
+	quest.7F730F1D357108A4.title: "The Last Rod"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
 	chapter.336D65E59A5AD073.title: "Wilds"
 	chapter.63D413ED862156DD.chapter_subtitle: ["Armour and weapons, enchanting, and trade."]
@@ -1445,9 +1769,6 @@
 	quest.000A0B32FA2005DD.quest_desc: ["Build an enchanting table and put your levels to use. Quest rewards add up."]
 	quest.000A0B32FA2005DD.quest_subtitle: "Enchant an item"
 	quest.000A0B32FA2005DD.title: "Enchanter"
-	quest.028CE84B71FAA3BD.quest_desc: ["Organic compost turns into rich soil over time. Crops grow faster in it, and some things grow nowhere else."]
-	quest.028CE84B71FAA3BD.quest_subtitle: "Get rich soil"
-	quest.028CE84B71FAA3BD.title: "Rich Soil"
 	quest.044A285A882EDB12.quest_desc: [
 		"You have watched the animals, crossed the water and dug up what was buried."
 		""
@@ -1467,12 +1788,6 @@
 	quest.0A528475C613409F.quest_desc: ["Look straight at one for a moment and it is recorded."]
 	quest.0A528475C613409F.quest_subtitle: "Spot an elephant"
 	quest.0A528475C613409F.title: "The Largest on Land"
-	quest.0CEE0151FE3504CC.quest_desc: ["Some meals are too big for one bowl. Cook a feast and set it on the table for everyone."]
-	quest.0CEE0151FE3504CC.quest_subtitle: "Place a feast"
-	quest.0CEE0151FE3504CC.title: "A Feast"
-	quest.11179876682E2EC9.quest_desc: ["Put an ingredient on a cutting board and use a knife on it. Many meals start here."]
-	quest.11179876682E2EC9.quest_subtitle: "Use a cutting board"
-	quest.11179876682E2EC9.title: "Chop Chop"
 	quest.113486FE70C9F3F6.quest_desc: ["The oldest halls in the world lie far underground."]
 	quest.113486FE70C9F3F6.quest_subtitle: "Enter a stronghold"
 	quest.113486FE70C9F3F6.title: "The Deepest Hall"
@@ -1488,18 +1803,9 @@
 	quest.1858BE9BAA01F431.quest_desc: ["A trading post lets you trade with every villager nearby from one place."]
 	quest.1858BE9BAA01F431.quest_subtitle: "Craft a trading post"
 	quest.1858BE9BAA01F431.title: "Trading Post"
-	quest.1D36B3455BAF62C1.quest_desc: ["Milk, a keg and patience."]
-	quest.1D36B3455BAF62C1.quest_subtitle: "Ferment a wheel of cheese"
-	quest.1D36B3455BAF62C1.title: "Cheese"
 	quest.1E78A0507B9BB4A9.quest_desc: ["The temple you can see is the smallest part of it."]
 	quest.1E78A0507B9BB4A9.quest_subtitle: "Enter a desert temple"
 	quest.1E78A0507B9BB4A9.title: "Beneath the Sand"
-	quest.1EF2FE056FEDF835.quest_desc: ["Pin a note where everyone will see it."]
-	quest.1EF2FE056FEDF835.quest_subtitle: "Craft a notice board"
-	quest.1EF2FE056FEDF835.title: "Village Notices"
-	quest.2547462CE65868CF.quest_desc: ["A workbench that turns plain planks into dozens of decorative variants. There is one like it for stone, glass, wool and more."]
-	quest.2547462CE65868CF.quest_subtitle: "Craft a carpenter's table"
-	quest.2547462CE65868CF.title: "Shaping Wood"
 	quest.29B3FD4916529055.quest_desc: ["For the waters where a sail is not enough."]
 	quest.29B3FD4916529055.quest_subtitle: "Craft a ship's cannon"
 	quest.29B3FD4916529055.title: "Broadside"
@@ -1524,28 +1830,9 @@
 	quest.383CD2EE5C4352F2.quest_desc: ["Dragons are not the only thing out there. Start with a piece of iron armour."]
 	quest.383CD2EE5C4352F2.quest_subtitle: "Put on iron armour"
 	quest.383CD2EE5C4352F2.title: "Suit Up"
-	quest.396BE49192D7E74E.quest_desc: [
-		"The house smells of cooking, the shelves are full and everything has a place."
-		""
-		"Tick this quest off when you are ready."
-	]
-	quest.396BE49192D7E74E.quest_subtitle: "A kitchen, a larder and a home"
-	quest.396BE49192D7E74E.title: "Hearth"
-	quest.3AD0B51802D3A55E.quest_desc: ["A cooking pot was the start. A knife cuts crops, meat and straw, and opens up the rest of the kitchen."]
-	quest.3AD0B51802D3A55E.quest_subtitle: "Craft a knife"
-	quest.3AD0B51802D3A55E.title: "A Good Knife"
 	quest.3CB083C99BCAAE8F.quest_desc: ["Glares live in lush caves and dislike the dark as much as you do."]
 	quest.3CB083C99BCAAE8F.quest_subtitle: "Tame a glare"
 	quest.3CB083C99BCAAE8F.title: "A Friend in the Dark"
-	quest.40BDA47B8D5E9001.quest_desc: ["A skillet over a heat source fries food faster than a furnace."]
-	quest.40BDA47B8D5E9001.quest_subtitle: "Place a skillet"
-	quest.40BDA47B8D5E9001.title: "Sizzle"
-	quest.4284753926C390FB.quest_desc: ["A controller links a whole wall of drawers into one storage you can use from a single block."]
-	quest.4284753926C390FB.quest_subtitle: "Craft a drawer controller"
-	quest.4284753926C390FB.title: "Drawer Wall"
-	quest.454D50507AB3BB01.quest_desc: ["Small storage for a small house. A sack holds a few stacks and looks the part."]
-	quest.454D50507AB3BB01.quest_subtitle: "Craft a sack"
-	quest.454D50507AB3BB01.title: "Sacks and Jars"
 	quest.4627261010DE4515.quest_desc: ["What you cannot make, you can usually buy."]
 	quest.4627261010DE4515.quest_subtitle: "Trade with a villager"
 	quest.4627261010DE4515.title: "What a Deal"
@@ -1555,30 +1842,15 @@
 	quest.50D56EE5E3F5EA28.quest_desc: ["A cow that grows flowers. Shear it gently."]
 	quest.50D56EE5E3F5EA28.quest_subtitle: "Shear a moobloom"
 	quest.50D56EE5E3F5EA28.title: "Buttercup"
-	quest.50E4707E9C78326D.quest_desc: ["A chest only its owner can open."]
-	quest.50E4707E9C78326D.quest_subtitle: "Craft a safe"
-	quest.50E4707E9C78326D.title: "Under Lock"
-	quest.54DEC1B7440BA668.quest_desc: ["Jars hold food, liquids and the odd firefly. Line a shelf with them."]
-	quest.54DEC1B7440BA668.quest_subtitle: "Craft a jar"
-	quest.54DEC1B7440BA668.title: "On the Shelf"
 	quest.578888694DFFA8F6.quest_desc: ["Goblin traders turn up in caves with odd wares. Look straight at one for a moment and it is recorded."]
 	quest.578888694DFFA8F6.quest_subtitle: "Spot a goblin trader"
 	quest.578888694DFFA8F6.title: "Underground Market"
 	quest.59D1D7FC9005B201.quest_desc: ["His cousin trades in the Nether. Look straight at one for a moment and it is recorded."]
 	quest.59D1D7FC9005B201.quest_subtitle: "Spot a vein goblin trader"
 	quest.59D1D7FC9005B201.title: "The Other Goblin"
-	quest.59FF648EC9D53E52.quest_desc: ["Storage drawers show what they hold on the front. Upgrade templates are the first step to making them hold far more."]
-	quest.59FF648EC9D53E52.quest_subtitle: "Craft a drawer upgrade template"
-	quest.59FF648EC9D53E52.title: "A Place for Everything"
 	quest.5D96F22770191595.quest_desc: ["The largest animal in the sea, short of the ones in your Book. Look straight at one for a moment and it is recorded."]
 	quest.5D96F22770191595.quest_subtitle: "Spot a whale"
 	quest.5D96F22770191595.title: "Leviathan"
-	quest.60238EC011564631.quest_desc: ["Cabbage, tomato, onion and rice. Find the seeds and plant them all."]
-	quest.60238EC011564631.quest_subtitle: "Plant every Farmer's Delight crop"
-	quest.60238EC011564631.title: "Green Fingers"
-	quest.6100D979B52D9387.quest_desc: ["Fillet your catch for more food from every fish."]
-	quest.6100D979B52D9387.quest_subtitle: "Craft a fillet knife"
-	quest.6100D979B52D9387.title: "Fillet Knife"
 	quest.6283F89EDBD2FC3D.quest_desc: ["Somebody else's voyage ended here. See what they left behind."]
 	quest.6283F89EDBD2FC3D.quest_subtitle: "Find a shipwreck"
 	quest.6283F89EDBD2FC3D.title: "Lost at Sea"
@@ -1591,30 +1863,12 @@
 	quest.6A9123062F0A3089.quest_desc: ["For the chief who plans to go looking for trouble."]
 	quest.6A9123062F0A3089.quest_subtitle: "Obtain diamond armour"
 	quest.6A9123062F0A3089.title: "Cover Me in Diamonds"
-	quest.6C067A438E550CA1.quest_desc: ["Rope and nail hangs a hammock between two posts. You have earned it."]
-	quest.6C067A438E550CA1.quest_subtitle: "Craft rope and nail"
-	quest.6C067A438E550CA1.title: "Afternoon Off"
-	quest.6D34D37BABCCB69F.quest_desc: ["The rarest thing the sea gives up. It does not come from ore."]
-	quest.6D34D37BABCCB69F.quest_subtitle: "Obtain a neptunium ingot"
-	quest.6D34D37BABCCB69F.title: "Neptune's Metal"
-	quest.6D86EFFD899F725F.quest_desc: ["A proper heat source for pots and skillets, with no campfire smoke in the house."]
-	quest.6D86EFFD899F725F.quest_subtitle: "Craft a stove"
-	quest.6D86EFFD899F725F.title: "The Stove"
 	quest.6D8E06086919080B.quest_desc: ["Not everything out here has wings. Deer keep to the forests. Look straight at one for a moment and it is recorded."]
 	quest.6D8E06086919080B.quest_subtitle: "Spot a deer"
 	quest.6D8E06086919080B.title: "Something in the Trees"
-	quest.6E935AEDCC7824DB.quest_desc: ["More rows for longer trips."]
-	quest.6E935AEDCC7824DB.quest_subtitle: "Upgrade to an iron backpack"
-	quest.6E935AEDCC7824DB.title: "A Bigger Pack"
 	quest.6EF0687781C5A267.quest_desc: ["Not every ruin is empty."]
 	quest.6EF0687781C5A267.quest_subtitle: "Enter the catacombs"
 	quest.6EF0687781C5A267.title: "Catacombs"
-	quest.6F50796EB34273BB.quest_desc: ["Bait improves your catch. A worm farm keeps it coming."]
-	quest.6F50796EB34273BB.quest_subtitle: "Craft a worm farm"
-	quest.6F50796EB34273BB.title: "Worm Farm"
-	quest.70311D1CA28FB747.quest_desc: ["A tackle box lets you fit rods with hooks, bait, line and bobbers."]
-	quest.70311D1CA28FB747.quest_subtitle: "Craft a tackle box"
-	quest.70311D1CA28FB747.title: "Tackle Box"
 	quest.71764DEE87D4CC82.quest_desc: ["Every chest out in the world holds its own loot for each player, so nobody arrives too late."]
 	quest.71764DEE87D4CC82.quest_subtitle: "Open 25 loot containers"
 	quest.71764DEE87D4CC82.title: "Finders Keepers"
@@ -1628,7 +1882,4 @@
 	quest.76573DF0F95903BE.quest_desc: ["Look straight at one for a moment and it is recorded."]
 	quest.76573DF0F95903BE.quest_subtitle: "Spot a red panda"
 	quest.76573DF0F95903BE.title: "Red and Small"
-	quest.7BD638979A23ACC6.quest_desc: ["Ferment a drink in a keg and pour it into a tankard."]
-	quest.7BD638979A23ACC6.quest_subtitle: "Brew a drink"
-	quest.7BD638979A23ACC6.title: "Something Stronger"
 }
