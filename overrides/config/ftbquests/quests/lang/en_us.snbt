@@ -1096,24 +1096,65 @@
 	quest.7C181B3049FDC3D0.title: "Higher Learning"
 	chapter.3505F601C57FB632.chapter_subtitle: ["Every dragon, a full Book and a thriving village."]
 	chapter.3505F601C57FB632.title: "Chief"
-	quest.0B736E8FBF4DD982.quest_desc: ["Every species earns trust in its own way. Learn them all, and tame one of each."]
+	quest.06E3CE6A5DD14780.quest_desc: [
+		"Somewhere for your archers to train between raids, so they are better when it counts."
+	]
+	quest.06E3CE6A5DD14780.quest_subtitle: "Build an Archery"
+	quest.06E3CE6A5DD14780.title: "Bullseye"
+	quest.0B736E8FBF4DD982.quest_desc: [
+		"Every species earns trust in its own way. Learn them all, and tame one of each."
+	]
 	quest.0B736E8FBF4DD982.quest_subtitle: "Tame a dragon of every species"
 	quest.0B736E8FBF4DD982.title: "The Soul of a Dragon"
 	quest.0C31305C1A3E6023.quest_desc: [
 		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
 		""
-		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. What you do after that is up to you and your dragon."
 	]
 	quest.0C31305C1A3E6023.quest_subtitle: "Enter this stronghold"
 	quest.0C31305C1A3E6023.title: "Coliseum"
+	quest.10A879131BC7A610.quest_desc: [
+		"At level 5 it cannot do any better. Neither could you."
+	]
+	quest.10A879131BC7A610.quest_subtitle: "Upgrade a Smeltery to level 5"
+	quest.10A879131BC7A610.title: "That’s Oresome"
+	quest.12CCA20C0FB4EFB3.quest_desc: [
+		"Upgrade the Mine and its Miner goes deeper. Keep going until there is nowhere left to go."
+	]
+	quest.12CCA20C0FB4EFB3.quest_subtitle: "Have a Miner dig down to bedrock"
+	quest.12CCA20C0FB4EFB3.title: "Rock Bottom"
+	quest.1429B99D4806E265.quest_desc: [
+		"A village that makes everything it needs. Craft any four of the six specialist huts, then tick this off."
+	]
+	quest.1429B99D4806E265.quest_subtitle: "Craft any four specialist huts"
+	quest.1429B99D4806E265.title: "Master Crafters"
+	quest.16EAA376CB24EB1F.quest_desc: [
+		"A Barracks has room for four towers. Build them all."
+	]
+	quest.16EAA376CB24EB1F.quest_subtitle: "Build every Barracks Tower"
+	quest.16EAA376CB24EB1F.title: "Four Corners"
+	quest.1C1EDEB2E188AA26.quest_desc: [
+		"Glass and everything made of it, for windows worth looking through."
+		""
+		"This counts when you craft the hut block. Have your Builder put it up."
+	]
+	quest.1C1EDEB2E188AA26.quest_subtitle: "Craft this hut"
+	quest.1C1EDEB2E188AA26.title: "Glassblower’s Hut"
 	quest.1D1A473C13E0D135.quest_desc: [
 		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
 		""
-		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. What you do after that is up to you and your dragon."
 	]
 	quest.1D1A473C13E0D135.quest_subtitle: "Enter this stronghold"
 	quest.1D1A473C13E0D135.title: "Heavenly Challenger"
-	quest.23FFA813AA7EEE5A.quest_desc: ["The Book has a page for every species. Fill most of each one."]
+	quest.1F56BFACCD56FBE4.quest_desc: [
+		"An army of eighty is not a small obstacle. This is for the chief who wants a fortress more than a village."
+	]
+	quest.1F56BFACCD56FBE4.quest_subtitle: "Have 80 guards"
+	quest.1F56BFACCD56FBE4.title: "Centurion"
+	quest.23FFA813AA7EEE5A.quest_desc: [
+		"The Book has a page for every species. Fill most of each one."
+	]
 	quest.23FFA813AA7EEE5A.quest_subtitle: "Learn most of what there is to know about every species"
 	quest.23FFA813AA7EEE5A.title: "Every Dragon We Know Of"
 	quest.24CDACC94C7DE313.quest_desc: [
@@ -1121,65 +1162,197 @@
 		""
 		"There is nothing left this book can teach you. The Edge is yours."
 		""
-		"Tick this off. Then go flying."
+		"This needs The Soul of a Dragon, Dragon Master, Village and The Masterpiece. Tick it off. Then go flying."
 	]
 	quest.24CDACC94C7DE313.quest_subtitle: "You have done it all"
 	quest.24CDACC94C7DE313.title: "Chief of the Edge"
+	quest.266B94757C4B24A7.quest_desc: [
+		"It rides thunderstorms high above the ground, and circles frozen peaks in any weather. There are never more than a few in the whole world."
+		""
+		"Seeing one is enough for this quest. Use a spyglass and keep your distance."
+	]
+	quest.266B94757C4B24A7.quest_subtitle: "Look at a Skrill"
+	quest.266B94757C4B24A7.title: "Field Notes: Skrill"
 	quest.27F46741F23582EF.quest_desc: [
 		"You ride a dragon and people live in a village you founded. Most would stop here."
 		""
 		"This chapter is for those who will not. There is no enemy to beat at the end of it. A chief is measured by the village they keep and the dragons that trust them."
 		""
+		"Dragons are above the middle row and the village is below it. To finish you need a dragon of every species, a complete Book, fifty citizens and a level 5 Town Hall. Everything else is there for those who want it."
+		""
 		"Tick this off to begin."
 	]
 	quest.27F46741F23582EF.quest_subtitle: "You have a dragon and a village"
-	quest.27F46741F23582EF.title: "A Chief's Work"
+	quest.27F46741F23582EF.title: "A Chief’s Work"
 	quest.28839D14143B0DD6.quest_desc: [
 		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
 		""
-		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. What you do after that is up to you and your dragon."
 	]
 	quest.28839D14143B0DD6.quest_subtitle: "Enter this stronghold"
 	quest.28839D14143B0DD6.title: "Shiraz Palace"
-	quest.28BBC82B8475A7E4.quest_desc: ["Fifty citizens is enough for one of every worker, and then some."]
+	quest.28BBC82B8475A7E4.quest_desc: [
+		"Fifty citizens is enough for one of every worker, and then some."
+	]
 	quest.28BBC82B8475A7E4.quest_subtitle: "Reach 50 citizens"
 	quest.28BBC82B8475A7E4.title: "Village"
-	quest.2A09D9DF00979D08.quest_desc: ["Dragons shed. Collect a scale from every species."]
+	quest.2A09D9DF00979D08.quest_desc: [
+		"Dragons shed. Collect a scale from every species."
+	]
 	quest.2A09D9DF00979D08.quest_subtitle: "Pick up a scale of every species"
 	quest.2A09D9DF00979D08.title: "Scale Collector"
+	quest.2DC4D69B14B7D8C0.quest_desc: [
+		"Towers lashed together above the trees, and not by anyone friendly."
+		""
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. Expect a fight if you stay."
+	]
+	quest.2DC4D69B14B7D8C0.quest_subtitle: "Find this raider hold"
+	quest.2DC4D69B14B7D8C0.title: "Bandit Towers"
+	quest.31FAC7406D31A4E1.quest_desc: [
+		"A level 3 Smeltery gets more ingots out of every block of ore."
+	]
+	quest.31FAC7406D31A4E1.quest_subtitle: "Upgrade a Smeltery to level 3"
+	quest.31FAC7406D31A4E1.title: "Double Trouble"
 	quest.3220D7E2760F3077.quest_desc: [
 		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
 		""
-		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. What you do after that is up to you and your dragon."
 	]
 	quest.3220D7E2760F3077.quest_subtitle: "Enter this stronghold"
 	quest.3220D7E2760F3077.title: "Foundry"
+	quest.323E739C0162EA3F.quest_desc: [
+		"Rails, redstone parts and the fiddly things nobody else wants to make."
+		""
+		"This counts when you craft the hut block. Have your Builder put it up."
+	]
+	quest.323E739C0162EA3F.quest_subtitle: "Craft this hut"
+	quest.323E739C0162EA3F.title: "Mechanic’s Hut"
+	quest.34CBB90532A49BB5.quest_desc: [
+		"Take it all the way. People will sail for days to look at it."
+	]
+	quest.34CBB90532A49BB5.quest_subtitle: "Upgrade the Mystical Site to level 5"
+	quest.34CBB90532A49BB5.title: "A Wonder of the Edge"
+	quest.38908F1596800AD5.quest_desc: [
+		"The rarest of all. It flies by night, high over cold lands, and rests on the tallest peaks and on cold sea cliffs. It fears people and loves salmon."
+		""
+		"Seeing one is enough for this quest. Use a spyglass and keep your distance."
+	]
+	quest.38908F1596800AD5.quest_subtitle: "Look at a Night Fury"
+	quest.38908F1596800AD5.title: "Field Notes: Night Fury"
 	quest.392D3D6D091671C9.quest_desc: [
 		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
 		""
-		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. What you do after that is up to you and your dragon."
 	]
 	quest.392D3D6D091671C9.quest_subtitle: "Enter this stronghold"
 	quest.392D3D6D091671C9.title: "Keep Kayra"
-	quest.3D642E599624E86F.quest_desc: ["Any Viking will tell you these are bad luck. See one anyway."]
+	quest.396F889B896F131C.quest_desc: [
+		"A raider ship at anchor. They came from somewhere."
+		""
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. Expect a fight if you stay."
+	]
+	quest.396F889B896F131C.quest_subtitle: "Find this raider hold"
+	quest.396F889B896F131C.title: "Illager Corsair"
+	quest.3B80DD12018C8C7F.quest_desc: [
+		"A war galley, crewed and waiting."
+		""
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. Expect a fight if you stay."
+	]
+	quest.3B80DD12018C8C7F.quest_subtitle: "Find this raider hold"
+	quest.3B80DD12018C8C7F.title: "Illager Galley"
+	quest.3D642E599624E86F.quest_desc: [
+		"Any Viking will tell you these are bad luck. They turn up in grassland and open woods, and are drawn to fields of crops. See one anyway."
+	]
 	quest.3D642E599624E86F.quest_subtitle: "See a Hobgobbler"
 	quest.3D642E599624E86F.title: "Bad Omen"
-	quest.43BACD90E04CB939.quest_desc: ["For the chief who has everything."]
+	quest.4044102197F11264.quest_desc: [
+		"The towers inside a Barracks are where its guards live. Each one holds more guards with every level, up to the level of the Barracks itself."
+	]
+	quest.4044102197F11264.quest_subtitle: "Build a Barracks Tower"
+	quest.4044102197F11264.title: "Rudimentary Regiment"
+	quest.43BACD90E04CB939.quest_desc: [
+		"For the chief who has everything."
+	]
 	quest.43BACD90E04CB939.quest_subtitle: "Collect every dragon plush"
 	quest.43BACD90E04CB939.title: "Dragon Plush Hoarder"
-	quest.456654905229BD4A.quest_desc: ["Every dragon carries its own colours and markings. Most coats are common. Some you will remember."]
+	quest.456654905229BD4A.quest_desc: [
+		"Every dragon carries its own colours and markings. Most coats are common. Some you will remember."
+	]
 	quest.456654905229BD4A.quest_subtitle: "See a dragon unlike the rest of its kind"
 	quest.456654905229BD4A.title: "Hide and Pray"
-	quest.46CFBDA4F80E638E.quest_desc: ["Every fact, about every dragon. When this is done, the Book is no longer something you were sold. It is something you wrote."]
+	quest.46CFBDA4F80E638E.quest_desc: [
+		"Every fact, about every dragon. When this is done, the Book is no longer something you were sold. It is something you wrote."
+	]
 	quest.46CFBDA4F80E638E.quest_subtitle: "Fill every entry in the Book of Dragons"
 	quest.46CFBDA4F80E638E.title: "Dragon Master"
-	quest.4BA028039D8DF029.quest_desc: ["You settled. You survived. You thrived."]
+	quest.4968D67CB9E24E9F.quest_desc: [
+		"It runs in packs through taigas, snowy plains and dark forests, only at night and only where no torch reaches. It cannot fly. Its sting leaves you unable to move, so do not meet a pack on foot."
+		""
+		"Seeing one is enough for this quest. Use a spyglass and keep your distance."
+	]
+	quest.4968D67CB9E24E9F.quest_subtitle: "Look at a Speed Stinger"
+	quest.4968D67CB9E24E9F.title: "Field Notes: Speed Stinger"
+	quest.4BA028039D8DF029.quest_desc: [
+		"You settled. You survived. You thrived."
+	]
 	quest.4BA028039D8DF029.quest_subtitle: "Reach 75 citizens"
 	quest.4BA028039D8DF029.title: "Town"
-	quest.55B7C4201CCBA39D.quest_desc: ["Eight guards is a small army, but an army has to start somewhere."]
+	quest.55B7C4201CCBA39D.quest_desc: [
+		"Eight guards is a small army, but an army has to start somewhere."
+	]
 	quest.55B7C4201CCBA39D.quest_subtitle: "Have 8 guards"
 	quest.55B7C4201CCBA39D.title: "Standing Guard"
-	quest.6BD1978CE48D05BF.quest_desc: ["It does nothing but make your citizens proud. Research it and build one."]
+	quest.564B3508A61AE49F.quest_desc: [
+		"Knights learn here without the risk of learning it on the wall."
+	]
+	quest.564B3508A61AE49F.quest_subtitle: "Build a Combat Academy"
+	quest.564B3508A61AE49F.title: "Chivalry’s Not Dead"
+	quest.58067F274D90AD42.quest_desc: [
+		"Thirty soldiers. Raiders will think twice."
+	]
+	quest.58067F274D90AD42.quest_subtitle: "Have 30 guards"
+	quest.58067F274D90AD42.title: "Lieutenant"
+	quest.5A938A7147C8006A.quest_desc: [
+		"A Farm can tend more fields as it levels up. Fill every slot for a single Farmer."
+	]
+	quest.5A938A7147C8006A.quest_subtitle: "Give one Farmer as many fields as they can work"
+	quest.5A938A7147C8006A.title: "Green Thumbs"
+	quest.5F14687158BA44AC.quest_desc: [
+		"The Enchanter draws experience from your other workers and turns ancient tomes into enchanted books."
+	]
+	quest.5F14687158BA44AC.quest_subtitle: "Build an Enchanter’s Tower"
+	quest.5F14687158BA44AC.title: "Enchanting Experience"
+	quest.60D9D3EB66ABBA36.quest_desc: [
+		"The old Book says the same thing about each of them: extremely dangerous, kill on sight. You have now looked all five in the eye and are still here."
+		""
+		"Each of them can be tamed, by someone patient enough. Tick this off and start with the hardest."
+	]
+	quest.60D9D3EB66ABBA36.quest_subtitle: "Find all five of the feared dragons"
+	quest.60D9D3EB66ABBA36.title: "Kill on Sight No More"
+	quest.61F724A02FF7D60D.quest_desc: [
+		"Your village is not the only thing that has grown on the Edge. Bandits and Illagers hold towers, forts and ships of their own."
+		""
+		"Find any three of the six, then tick this off."
+	]
+	quest.61F724A02FF7D60D.quest_subtitle: "Find any three raider holds"
+	quest.61F724A02FF7D60D.title: "Raiders’ Bane"
+	quest.62779E3DA54FC4F3.quest_desc: [
+		"It lives far underground in the largest, darkest caverns beneath mountains and badlands, and in dripstone caves. It does not appear in a young world. Bring a brush: it is the only way to its good side."
+		""
+		"Seeing one is enough for this quest. Use a spyglass and keep your distance."
+	]
+	quest.62779E3DA54FC4F3.quest_subtitle: "Look at a Whispering Death"
+	quest.62779E3DA54FC4F3.title: "Field Notes: Whispering Death"
+	quest.6A8F47C0F0021500.quest_desc: [
+		"Look for it by day in hot, dry lands and around lava pools, and in the air near barrens roosts. It hunts alone, sets itself alight when angered and eats beef."
+		""
+		"Seeing one is enough for this quest. Use a spyglass and keep your distance."
+	]
+	quest.6A8F47C0F0021500.quest_subtitle: "Look at a Monstrous Nightmare"
+	quest.6A8F47C0F0021500.title: "Field Notes: Monstrous Nightmare"
+	quest.6BD1978CE48D05BF.quest_desc: [
+		"It does nothing but make your citizens proud. Research it and build one."
+	]
 	quest.6BD1978CE48D05BF.quest_subtitle: "Build a Mystical Site"
 	quest.6BD1978CE48D05BF.title: "Candy for Your Eyes"
 	quest.6EEB923D51253255.quest_desc: [
@@ -1189,26 +1362,79 @@
 	]
 	quest.6EEB923D51253255.quest_subtitle: "Tame a Night Fury"
 	quest.6EEB923D51253255.title: "Offspring of Lightning and Death"
-	quest.718CFA5B1D52B31E.quest_desc: ["Take the Town Hall all the way to level 5. Your Builder's Hut will have to get there first."]
+	quest.718CFA5B1D52B31E.quest_desc: [
+		"Take the Town Hall all the way to level 5. Your Builder's Hut will have to get there first."
+	]
 	quest.718CFA5B1D52B31E.quest_subtitle: "Upgrade the Town Hall to level 5"
 	quest.718CFA5B1D52B31E.title: "The Masterpiece"
 	quest.730E8F13E15EC553.quest_desc: [
 		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
 		""
-		"This counts as soon as you set foot inside. What you do after that is up to you and your dragon."
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. What you do after that is up to you and your dragon."
 	]
 	quest.730E8F13E15EC553.quest_subtitle: "Enter this stronghold"
 	quest.730E8F13E15EC553.title: "Heavenly Conqueror"
-	quest.77D915975939342D.quest_desc: ["A Barracks houses many guards in a small space, for a village with something worth defending."]
+	quest.77D915975939342D.quest_desc: [
+		"A Barracks houses many guards in a small space, for a village with something worth defending."
+	]
 	quest.77D915975939342D.quest_subtitle: "Build a Barracks"
 	quest.77D915975939342D.title: "Take Arms"
-	quest.7CAA69180AC1ADE6.quest_desc: [
-		"Not every chief goes looking for trouble. This branch is for the ones who do."
+	quest.786949D6459EC9A9.quest_desc: [
+		"A whole settlement of people who would rather take than build."
 		""
-		"Enter any three of the strongholds, then tick this off."
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. Expect a fight if you stay."
+	]
+	quest.786949D6459EC9A9.quest_subtitle: "Find this raider hold"
+	quest.786949D6459EC9A9.title: "Bandit Village"
+	quest.7A47ADEF86A7DE93.quest_desc: [
+		"Potions and stranger ingredients, brewed in the village."
+		""
+		"This counts when you craft the hut block. Have your Builder put it up."
+	]
+	quest.7A47ADEF86A7DE93.quest_subtitle: "Craft this hut"
+	quest.7A47ADEF86A7DE93.title: "Alchemist Tower"
+	quest.7AD3F2C3063E73DB.quest_desc: [
+		"Concrete in every colour, for the builds that come after the last quest."
+		""
+		"This counts when you craft the hut block. Have your Builder put it up."
+	]
+	quest.7AD3F2C3063E73DB.quest_subtitle: "Craft this hut"
+	quest.7AD3F2C3063E73DB.title: "Concrete Mixer"
+	quest.7B06CB9EBD15D132.quest_desc: [
+		"Arrows for your archers and leather gear for everyone else."
+		""
+		"This counts when you craft the hut block. Have your Builder put it up."
+	]
+	quest.7B06CB9EBD15D132.quest_subtitle: "Craft this hut"
+	quest.7B06CB9EBD15D132.title: "Fletcher’s Hut"
+	quest.7B312BF423F2A38B.quest_desc: [
+		"A walled camp flying the raiders' banner."
+		""
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. Expect a fight if you stay."
+	]
+	quest.7B312BF423F2A38B.quest_subtitle: "Find this raider hold"
+	quest.7B312BF423F2A38B.title: "Illager Fort"
+	quest.7CAA69180AC1ADE6.quest_desc: [
+		"Not every chief goes looking for trouble. This ring is for the ones who do."
+		""
+		"Enter any three of the six strongholds, then tick this off."
 	]
 	quest.7CAA69180AC1ADE6.quest_subtitle: "Enter any three great strongholds"
 	quest.7CAA69180AC1ADE6.title: "Into the Deep End"
+	quest.7E2908ADF5E91182.quest_desc: [
+		"A windmill that grinds more than grain."
+		""
+		"This opens once you have finished Cartographer, and counts as soon as you set foot inside. Expect a fight if you stay."
+	]
+	quest.7E2908ADF5E91182.quest_subtitle: "Find this raider hold"
+	quest.7E2908ADF5E91182.title: "Illager Windmill"
+	quest.7F5EC86898F15BB8.quest_desc: [
+		"Dyes, and dyed wool and glass, for a village with some colour."
+		""
+		"This counts when you craft the hut block. Have your Builder put it up."
+	]
+	quest.7F5EC86898F15BB8.quest_subtitle: "Craft this hut"
+	quest.7F5EC86898F15BB8.title: "Dyer’s Hut"
 	chapter.0ECD4EEBC2DCA50C.chapter_subtitle: ["Cooking, fishing, storage and the comforts of home."]
 	chapter.0ECD4EEBC2DCA50C.title: "Hearth"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
