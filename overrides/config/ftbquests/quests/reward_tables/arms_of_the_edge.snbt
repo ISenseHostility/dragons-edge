@@ -1,0 +1,11 @@
+{
+	id: "2AB7875F50E8B822"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{ id: "41A218BA244CCF4F", item: { count: 1, id: "magistuarmory:steel_roundshield" }, type: "item" }
+		{ id: "726990E830F438EA", item: { count: 1, id: "magistuarmory:steel_bastardsword" }, type: "item" }
+		{ id: "63131BA0DD2DAE97", item: { count: 1, id: "magistuarmory:steel_heavywarhammer" }, type: "item" }
+		{ id: "54D2544B5B3F425E", item: { count: 1, id: "magistuarmory:steel_lochaberaxe" }, type: "item" }
+	]
+}

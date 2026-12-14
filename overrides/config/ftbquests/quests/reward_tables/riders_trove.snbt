@@ -1,0 +1,10 @@
+{
+	id: "388C18390816409D"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{ count: 2, id: "42DF9C9F2A5C93A3", item: { count: 1, id: "minecraft:saddle" }, type: "item" }
+		{ id: "37D16E55F7D1E109", item: { count: 8, id: "minecraft:name_tag" }, type: "item" }
+		{ id: "45E81016D0C667C5", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+	]
+}

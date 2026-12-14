@@ -1,0 +1,11 @@
+{
+	id: "709D074F4B9B803C"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{ id: "25C84E21660E75EF", item: { count: 1, id: "minecraft:beacon" }, type: "item" }
+		{ id: "4A2686721B264C62", item: { count: 2, id: "minecraft:netherite_ingot" }, type: "item" }
+		{ id: "6A672619E66E1842", item: { count: 3, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+		{ id: "5D75D8428357DB00", item: { count: 1, id: "minecraft:trident" }, type: "item" }
+	]
+}

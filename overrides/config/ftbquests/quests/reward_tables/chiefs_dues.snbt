@@ -1,0 +1,11 @@
+{
+	id: "5582D6490591BC54"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{ count: 6, id: "5EF197D0794CCA0E", item: { count: 1, id: "minecolonies:ancienttome" }, type: "item" }
+		{ count: 4, id: "12480A076CF26C8D", item: { count: 1, id: "minecolonies:scroll_area_tp" }, type: "item" }
+		{ count: 4, id: "2BF67E333AAD4EA7", item: { count: 1, id: "minecolonies:scroll_buff" }, type: "item" }
+		{ id: "439AB35819EFB4BA", item: { count: 8, id: "minecraft:iron_block" }, type: "item" }
+	]
+}

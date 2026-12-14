@@ -1,0 +1,11 @@
+{
+	id: "338F3629F5F5BA41"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{ id: "10BBFB6E8C5A75DD", item: { count: 6, id: "minecraft:blaze_rod" }, type: "item" }
+		{ id: "1796C086F72A5C49", item: { count: 4, id: "minecraft:lightning_rod" }, type: "item" }
+		{ id: "33C55BDE6A8B5D22", item: { count: 32, id: "minecraft:bone" }, type: "item" }
+		{ id: "3E9CE509C99BEDE1", item: { count: 16, id: "minecraft:amethyst_shard" }, type: "item" }
+	]
+}
