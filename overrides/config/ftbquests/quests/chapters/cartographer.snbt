@@ -102,7 +102,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["15F91F7C3FCE0E7C"]
+			dependencies: ["09F005A0CAA33B4B"]
 			icon: { id: "waystones:waystone" }
 			id: "0EA5761DCDEDBFBA"
 			rewards: [
@@ -124,11 +124,11 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
+			x: 4.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["0EA5761DCDEDBFBA"]
+			dependencies: ["15F91F7C3FCE0E7C"]
 			icon: { id: "minecraft:bell" }
 			id: "09F005A0CAA33B4B"
 			rewards: [
@@ -152,7 +152,7 @@
 					type: "structure"
 				}
 			]
-			x: 4.5d
+			x: 3.0d
 			y: 0.0d
 		}
 		{
@@ -1274,6 +1274,28 @@
 			]
 			x: 24.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["15F91F7C3FCE0E7C"]
+			icon: { id: "comforts:sleeping_bag_white" }
+			id: "19A21752910331D5"
+			optional: true
+			rewards: [
+				{
+					id: "153501663AE65919"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "66A556C384BB16A5"
+					item: { count: 1, id: "comforts:sleeping_bag_white" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
 		}
 	]
 }

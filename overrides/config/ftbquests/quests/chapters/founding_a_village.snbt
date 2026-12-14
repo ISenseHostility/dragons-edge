@@ -1284,5 +1284,49 @@
 			x: 18.5d
 			y: 0.0d
 		}
+		{
+			dependencies: ["222DB932F21B1C32"]
+			icon: { id: "domum_ornamentum:architectscutter" }
+			id: "5250AB88C7972B88"
+			optional: true
+			rewards: [
+				{
+					id: "7CE898BCD3AB8D55"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3605776F7665DFA8"
+					item: { count: 1, id: "domum_ornamentum:architectscutter" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["419A5D1DA0D3780E"]
+			icon: { id: "magnumtorch:diamond_magnum_torch" }
+			id: "4CD5F3ED7199C558"
+			optional: true
+			rewards: [
+				{
+					id: "46E1F0D330F24BBB"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "22EAAFC15DC57374"
+					item: { count: 1, id: "magnumtorch:diamond_magnum_torch" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
 	]
 }

@@ -870,7 +870,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["6100D979B52D9387"]
+			dependencies: ["41A21B3F24D3B5BD"]
 			icon: { id: "aquaculture:neptunium_ingot" }
 			id: "6D34D37BABCCB69F"
 			optional: true
@@ -893,8 +893,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: 4.0d
+			x: 9.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["6D34D37BABCCB69F"]
@@ -915,8 +915,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 4.0d
+			x: 10.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["70311D1CA28FB747"]
@@ -1482,6 +1482,212 @@
 			]
 			x: 15.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["028CE84B71FAA3BD"]
+			icon: { id: "snad:snad" }
+			id: "5D290B22424858DB"
+			optional: true
+			rewards: [
+				{
+					id: "0ED6A92399C589F7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "077216F2BCE4BE73"
+					item: { count: 1, id: "snad:snad" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["54DEC1B7440BA668"]
+			hide_dependency_lines: true
+			icon: { id: "mcwroofs:oak_planks_roof" }
+			id: "05E8263DBFAF6012"
+			optional: true
+			rewards: [
+				{
+					id: "5919EAB507B45DB0"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "43B4242E2CA3C8A4"
+					item: { count: 1, id: "mcwroofs:oak_planks_roof" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["54DEC1B7440BA668"]
+			hide_dependency_lines: true
+			icon: { id: "mcwwindows:oak_window" }
+			id: "46B94DE828EE4B73"
+			optional: true
+			rewards: [
+				{
+					id: "2370D12C9D4E54F3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "15DA3ECF1B69FC3A"
+					item: { count: 1, id: "mcwwindows:oak_window" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["54DEC1B7440BA668"]
+			hide_dependency_lines: true
+			icon: { id: "mcwdoors:oak_barn_door" }
+			id: "526D368382FB8B89"
+			optional: true
+			rewards: [
+				{
+					id: "26852095B266BAFA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "30D1658EA7FA8670"
+					item: { count: 1, id: "mcwdoors:oak_barn_door" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["54DEC1B7440BA668"]
+			hide_dependency_lines: true
+			icon: { id: "mcwfences:oak_picket_fence" }
+			id: "3137AB20CF874E7B"
+			optional: true
+			rewards: [
+				{
+					id: "32D2B058095308EE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1F5A17B4A9B0B2D5"
+					item: { count: 1, id: "mcwfences:oak_picket_fence" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["54DEC1B7440BA668"]
+			hide_dependency_lines: true
+			icon: { id: "mcwpaths:cobblestone_basket_weave_paving" }
+			id: "051201860906907B"
+			optional: true
+			rewards: [
+				{
+					id: "3EE536D5E80863E6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "257C0D8276E8DAB1"
+					item: { count: 1, id: "mcwpaths:cobblestone_basket_weave_paving" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["54DEC1B7440BA668"]
+			hide_dependency_lines: true
+			icon: { id: "mcwbridges:rope_oak_bridge" }
+			id: "79034EBF232FC476"
+			optional: true
+			rewards: [
+				{
+					id: "64F8FFD6C43F06CB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "132AE7B0EAB5A9C3"
+					item: { count: 1, id: "mcwbridges:rope_oak_bridge" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["54DEC1B7440BA668"]
+			hide_dependency_lines: true
+			icon: { id: "mcwlights:tavern_lantern" }
+			id: "71CF56A53FC5EC0B"
+			optional: true
+			rewards: [
+				{
+					id: "10CC22666F2D2C96"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "75A2256FBBAF9044"
+					item: { count: 1, id: "mcwlights:tavern_lantern" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["54DEC1B7440BA668"]
+			hide_dependency_lines: true
+			icon: { id: "mcwstairs:oak_loft_stairs" }
+			id: "78F213157150DEC2"
+			optional: true
+			rewards: [
+				{
+					id: "458CC4EA97DB15E1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "390871D8F62A70A8"
+					item: { count: 1, id: "mcwstairs:oak_loft_stairs" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 12.5d
 		}
 	]
 }
