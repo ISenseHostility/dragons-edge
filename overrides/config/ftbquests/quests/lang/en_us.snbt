@@ -3,28 +3,73 @@
 	chapter.5E01E224C9CEADF5.title: "Landfall"
 	file.0000000000000001.title: "Dragon's Edge"
 	quest.018CB4908321DA61.quest_desc: [
-		"Craft a fishing rod and catch something. The waters here hold far more than cod and salmon."
+		"Craft a fishing rod and catch something. The waters here hold far more than cod and salmon, and what bites depends on where you fish."
 	]
 	quest.018CB4908321DA61.quest_subtitle: "Catch a fish"
 	quest.018CB4908321DA61.title: "Cast a Line"
 	quest.04A1A82FA8813F15.quest_desc: [
-		"Dig down, find iron and smelt your first ingot."
+		"Feed the ore to your furnace and smelt your first ingot."
 		""
 		"Word travels fast on the Edge. Once you have iron to your name, a certain travelling merchant starts to take an interest in you."
 	]
 	quest.04A1A82FA8813F15.quest_subtitle: "Smelt an iron ingot"
 	quest.04A1A82FA8813F15.title: "Acquire Hardware"
-	quest.2944C2DE0A2BA6B3.quest_desc: [
-		"Punch a tree, build a crafting table and work your way up to a stone pickaxe."
-		""
-		"Trees here fall as a whole once you cut through the trunk, so stand clear."
+	quest.0E72BAC9F27AF4B2.quest_desc: [
+		"Two tools you will reach for constantly. A bucket carries water for farms, milk for the kitchen and lava for fuel. Shears take wool without harming the sheep."
 	]
-	quest.2944C2DE0A2BA6B3.quest_subtitle: "Make your first tools"
+	quest.0E72BAC9F27AF4B2.quest_subtitle: "Craft a bucket and shears"
+	quest.0E72BAC9F27AF4B2.title: "Bucket and Shears"
+	quest.10BA7ACBEE88B4E6.quest_desc: [
+		"A fish trap set in water catches fish on its own while you get on with other things. Bait it and check back later."
+	]
+	quest.10BA7ACBEE88B4E6.quest_subtitle: "Craft a fish trap"
+	quest.10BA7ACBEE88B4E6.title: "Let the Sea Work"
+	quest.18A74ABF0D43B694.quest_desc: [
+		"Night is coming and you will not be alone in it. A pickaxe to dig, an axe for the trees and a sword for whatever finds you after dark."
+	]
+	quest.18A74ABF0D43B694.quest_subtitle: "Craft a stone pickaxe, axe and sword"
+	quest.18A74ABF0D43B694.title: "Sharp Enough"
+	quest.20752EC81B42CCE3.quest_desc: [
+		"Hold the Excavate key (the key left of 1 by default) while you break a block and every matching block connected to it breaks with it. It works on ore veins and is a great time-saver underground."
+		""
+		"You can change the key under Controls, in the Ore Excavation section. It costs hunger and tool durability for every block."
+		""
+		"Tick this off once you have tried it."
+	]
+	quest.20752EC81B42CCE3.quest_subtitle: "Mine a whole ore vein at once"
+	quest.20752EC81B42CCE3.title: "Follow the Vein"
+	quest.22165667BB9F03E0.quest_desc: [
+		"Bread alone makes a dull table. Onions, tomatoes, cabbages and rice grow wild across the Edge: look in plains, on beaches, in dry lands and in swamps."
+		""
+		"Break the wild plant and replant what it drops. Rice has to be planted in shallow water."
+	]
+	quest.22165667BB9F03E0.quest_subtitle: "Find a wild onion, tomato, cabbage or rice"
+	quest.22165667BB9F03E0.title: "Wild Pickings"
+	quest.23D159C46ADA9D71.quest_desc: [
+		"Waystones link places together. Activate one and you can travel to it from any other waystone you have found."
+		""
+		"Villages and ruins often have one. Building your own takes a warp stone, which needs ender pearls, amethyst and an emerald, so this is one to come back to."
+	]
+	quest.23D159C46ADA9D71.quest_subtitle: "Craft a waystone"
+	quest.23D159C46ADA9D71.title: "One Step from Home"
+	quest.2944C2DE0A2BA6B3.quest_desc: [
+		"Make a wooden pickaxe, find exposed stone and dig out enough cobblestone for a proper set of tools."
+	]
+	quest.2944C2DE0A2BA6B3.quest_subtitle: "Mine stone with a wooden pickaxe"
 	quest.2944C2DE0A2BA6B3.title: "Stone and Timber"
-	quest.37122F71B25FEEA9.quest_desc: ["A calendar tells you the current season and how long it has left. Handy for planning harvests."]
+	quest.37122F71B25FEEA9.quest_desc: [
+		"A calendar tells you the current season and how long it has left. Handy for planning harvests."
+	]
 	quest.37122F71B25FEEA9.quest_subtitle: "Craft a calendar"
 	quest.37122F71B25FEEA9.title: "Know the Seasons"
-	quest.467AB40371BF3014.quest_desc: ["You will be travelling a lot. A backpack lets you carry the trip home with you."]
+	quest.428E6DB7BEFF5561.quest_desc: [
+		"Your pockets are already full. A chest keeps your things safe at camp and a furnace turns ore into metal and raw food into dinner."
+	]
+	quest.428E6DB7BEFF5561.quest_subtitle: "Craft a chest and a furnace"
+	quest.428E6DB7BEFF5561.title: "Somewhere to Put It"
+	quest.467AB40371BF3014.quest_desc: [
+		"You will be travelling a lot. A backpack lets you carry the trip home with you, and your herd supplies the leather."
+	]
 	quest.467AB40371BF3014.quest_subtitle: "Craft a backpack"
 	quest.467AB40371BF3014.title: "Pack for the Road"
 	quest.48619F07F25AD5C5.quest_desc: [
@@ -34,6 +79,27 @@
 	]
 	quest.48619F07F25AD5C5.quest_subtitle: "Plant your first seeds"
 	quest.48619F07F25AD5C5.title: "Break Ground"
+	quest.4F67BC97F5562DE9.quest_desc: [
+		"One full turn of the sun on the Edge, and you are still here. You have tools, light, a bed and a place for your things."
+		""
+		"Two paths open from here. Up: food, so you never go hungry. Down: iron, so you can make real tools. Do them in any order."
+	]
+	quest.4F67BC97F5562DE9.quest_subtitle: "Survive a full day and night"
+	quest.4F67BC97F5562DE9.title: "Still Standing"
+	quest.511A540A1A1F912C.quest_desc: [
+		"Trees on the Edge are whole, living things. Chop through the base of the trunk and the entire tree comes down at once, so stand clear."
+		""
+		"Thicker trunks take longer to cut. Branches and leaves drop sticks and seeds; plant a seed on dirt and a new tree grows where you put it."
+		""
+		"Turn your first logs into planks and sticks."
+	]
+	quest.511A540A1A1F912C.quest_subtitle: "Fell a tree and make sticks"
+	quest.511A540A1A1F912C.title: "Timber!"
+	quest.525FBBE6D7B6F2A8.quest_desc: [
+		"Everything starts at a crafting table. Not sure how to make something? Look it up in the item list on the right of your inventory: click an item for its recipe, right-click for its uses."
+	]
+	quest.525FBBE6D7B6F2A8.quest_subtitle: "Craft a crafting table"
+	quest.525FBBE6D7B6F2A8.title: "Workbench"
 	quest.5EA172608C89F956.quest_desc: [
 		"Nights on the Edge are not kind. Find wool, build a bed and put four walls around it."
 		""
@@ -46,15 +112,76 @@
 		""
 		"This book will guide you, but it will never rush you. Follow the lines, or wander off and come back later."
 		""
+		"Landfall is split into five stages: your first day, your first night, food, iron and the road beyond the beach. The large hexagons mark the end of a stage."
+		""
 		"Tick this quest off to begin."
 	]
 	quest.63B1FD332C0919EA.quest_subtitle: "Welcome to the Edge"
 	quest.63B1FD332C0919EA.title: "Washed Ashore"
-	quest.6D249FD25377118B.quest_desc: ["Until you can fly, the sea is your road. A dockyard lets you build proper ships, from a small cog up to a longship."]
-	quest.6D249FD25377118B.quest_subtitle: "Build a dockyard"
+	quest.6406EB7DCBB91FF9.quest_desc: [
+		"Open the dockyard, pick a ship and a wood, and supply the materials it asks for. The ship is built straight onto the water beside it."
+		""
+		"Ships carry cargo and crew and are much faster than a rowing boat with the wind behind them. Bring a ship back to a dockyard to repair or upgrade it."
+		""
+		"Tick this off after your first voyage."
+	]
+	quest.6406EB7DCBB91FF9.quest_subtitle: "Build your first ship and set sail"
+	quest.6406EB7DCBB91FF9.title: "Launch Day"
+	quest.67C69D5779AD4064.quest_desc: [
+		"Stone tools wear out fast. Find a cave or dig into a hillside, bring torches and look for the pale, speckled ore."
+		""
+		"Iron is common in mountains and anywhere below sea level. You need a stone pickaxe or better to mine it."
+	]
+	quest.67C69D5779AD4064.quest_subtitle: "Mine 3 raw iron"
+	quest.67C69D5779AD4064.title: "Into the Dark"
+	quest.6CC77E7097B52A7C.quest_desc: [
+		"Fence in a pair of cows, sheep, pigs or chickens and feed them their favourite food. A small herd means meat, leather, wool and eggs without the hunt."
+		""
+		"The item list shows what each animal eats."
+	]
+	quest.6CC77E7097B52A7C.quest_subtitle: "Breed two animals"
+	quest.6CC77E7097B52A7C.title: "Livestock"
+	quest.6D249FD25377118B.quest_desc: [
+		"Until you can fly, the sea is your road. A dockyard lets you build proper ships, from a small cog up to a longship."
+		""
+		"Place it on the shore next to deep, open water."
+	]
+	quest.6D249FD25377118B.quest_subtitle: "Craft a dockyard"
 	quest.6D249FD25377118B.title: "Seaworthy"
+	quest.7524AB9F5DC99356.quest_desc: [
+		"Three ingots and two sticks. An iron pickaxe digs faster, lasts far longer and can mine gold, redstone and diamonds."
+		""
+		"Armour, shields and weapons have their own chapter: see Craft in the side quests."
+	]
+	quest.7524AB9F5DC99356.quest_subtitle: "Craft an iron pickaxe"
+	quest.7524AB9F5DC99356.title: "Iron in Hand"
+	quest.769A2503094C01B8.quest_desc: [
+		"The minimap in the corner fills in as you explore. Press M for the full world map."
+		""
+		"Press B to drop a waypoint where you stand. Mark your beach now, so you can always find your way back."
+		""
+		"Tick this off once you have set your first waypoint."
+	]
+	quest.769A2503094C01B8.quest_subtitle: "Open the world map and mark your beach"
+	quest.769A2503094C01B8.title: "Know Where You Are"
+	quest.78A98894AA802A66.quest_desc: [
+		"When you die, your body stays where you fell and holds everything you were carrying. Walk back to it and right-click to take your things."
+		""
+		"Your items do not despawn, so there is no need to panic. A waypoint on the spot helps."
+		""
+		"Tick this off once you have read it."
+	]
+	quest.78A98894AA802A66.quest_subtitle: "What happens when you die"
+	quest.78A98894AA802A66.title: "If the Worst Happens"
+	quest.793D09A5D0A01EDA.quest_desc: [
+		"Monsters appear wherever it is dark. Ring your camp with torches and keep a stack on you for caves."
+		""
+		"Coal shows up in most cliff faces. Charcoal works just as well."
+	]
+	quest.793D09A5D0A01EDA.quest_subtitle: "Have 16 torches"
+	quest.793D09A5D0A01EDA.title: "Light the Dark"
 	quest.7ADFAC844E51E9E6.quest_desc: [
-		"You have a bed, a fire, a field, a kitchen and iron in your chest. This is no longer a wreck on a beach. It is a camp."
+		"You have a bed, a fire, a field, a kitchen and iron in your hand. This is no longer a wreck on a beach. It is a camp."
 		""
 		"Keep an eye out for a travelling Hooligan merchant. He sells a book you will want."
 		""
@@ -62,12 +189,27 @@
 	]
 	quest.7ADFAC844E51E9E6.quest_subtitle: "Your camp stands"
 	quest.7ADFAC844E51E9E6.title: "Landfall"
-	quest.7B98CC4834A466BC.quest_desc: ["Raw fish and bread only get you so far. A cooking pot over a heat source turns your harvest into real meals."]
+	quest.7B98CC4834A466BC.quest_desc: [
+		"You have a field, a fishing spot and animals in a pen. Raw fish and bread only get you so far: a cooking pot over a campfire or other heat source turns your harvest into real meals."
+		""
+		"Cooked meals fill you up for far longer. The Hearth chapter picks up from here."
+	]
 	quest.7B98CC4834A466BC.quest_subtitle: "Craft a cooking pot"
 	quest.7B98CC4834A466BC.title: "A Proper Kitchen"
-	quest.7DB8432D545D9191.quest_desc: ["A camp is not a camp without a fire. A campfire cooks food without fuel and keeps the dark back."]
-	quest.7DB8432D545D9191.quest_subtitle: "Light a campfire"
+	quest.7DB8432D545D9191.quest_desc: [
+		"A camp is not a camp without a fire. A campfire cooks food without fuel and keeps the dark back."
+		""
+		"No coal yet? Smelt logs in a furnace for charcoal."
+	]
+	quest.7DB8432D545D9191.quest_subtitle: "Craft a campfire"
 	quest.7DB8432D545D9191.title: "Campfire"
+	quest.7E319D69A61EC6E3.quest_desc: [
+		"Wait for the wheat to turn gold, then bring it in. Three wheat in a row makes a loaf of bread."
+		""
+		"Keep the seeds going back into the ground and your field will feed you for good."
+	]
+	quest.7E319D69A61EC6E3.quest_subtitle: "Harvest 6 wheat"
+	quest.7E319D69A61EC6E3.title: "First Harvest"
 	chapter.50B3B54E7EED063F.chapter_subtitle: ["Find, study and befriend your first dragon."]
 	chapter.50B3B54E7EED063F.title: "The Book of Dragons"
 	quest.17534C3E10C9D304.quest_desc: [
@@ -573,9 +715,6 @@
 	]
 	quest.008CBC1CDC1D4F66.quest_subtitle: "See an aurora"
 	quest.008CBC1CDC1D4F66.title: "Northern Lights"
-	quest.10BA7ACBEE88B4E6.quest_desc: ["A fish trap set in water catches fish on its own while you get on with other things. Bait it and check back later."]
-	quest.10BA7ACBEE88B4E6.quest_subtitle: "Craft a fish trap"
-	quest.10BA7ACBEE88B4E6.title: "Let the Sea Work"
 	quest.1974CC9F9AF0597B.quest_desc: ["No Viking village is complete without something to drink. A keg ferments drinks and cheeses over time, and some recipes want it kept warm or cold."]
 	quest.1974CC9F9AF0597B.quest_subtitle: "Place a keg"
 	quest.1974CC9F9AF0597B.title: "The Mead Hall"
