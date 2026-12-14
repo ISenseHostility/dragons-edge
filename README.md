@@ -29,7 +29,7 @@ There is no tech tree, no gear grind and no rush. Progress is measured by how fa
 
 **Farming and fishing** — Farmer's Delight, Brewin' and Chewin', Fisherman's Trap, Fancy Crops, Serene Seasons, Aquaculture 2 (with Aquaculture Delight), Upgrade Aquatic, RightClickHarvest, Snad, Just Enough Breeding.
 
-**Gear and quests** — FTB Quests for the questlines, Epic Knights for Viking-age armour and weapons, Easy Anvils, Dis-Enchanting Table, Apothic Enchanting for enchanting past level 30, Apotheosis for gems, affix gear and reforging, Apothic Spawners, and Ender Storage for linked chests and pouches.
+**Gear and quests** — FTB Quests for the questlines, Epic Knights for Viking-age armour and weapons, Easy Anvils, Dis-Enchanting Table, Apothic Spawners.
 
 **Atmosphere** — Dynamic Trees, Falling Leaves, Snow! Real Magic!, AmbientSounds, Sound Physics Remastered, Auroras, dynamic lights, Distant Horizons, Iris with Complementary Reimagined + Euphoria Patches.
 
@@ -39,7 +39,7 @@ The full list is in [`modlist.html`](modlist.html).
 
 ## Questlines
 
-The quest book has 405 quests in eight chapters. It guides players without forcing an order. Each chapter is laid out in stages or rows, and the larger hexagon quests are the gates that the chapter's last quest asks for. Most other quests are optional. The quests are built in FTB Quests and live in `overrides/config/ftbquests/quests/`.
+The quest book has 389 quests in eight chapters. It guides players without forcing an order. Each chapter is laid out in stages or rows, and the larger hexagon quests are the gates that the chapter's last quest asks for. Most other quests are optional. The quests are built in FTB Quests and live in `overrides/config/ftbquests/quests/`.
 
 | # | Questline | Quests | What it covers |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Three optional chapters sit in their own group in the quest book and can be done
 |---|---|---|
 | **Hearth** | 64 | Five rows: the garden (compost, rich soil, crops), the kitchen (cutting board to feast), the cellar (kegs, cheese and brews), the fishing shed (tackle, fillets, neptunium) and the home (storage, backpacks, furniture and decoration). |
 | **Wilds** | 70 | Spotting animals in four rings by habitat, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifact shards, temples, dungeons and odd places). |
-| **Craft** | 49 | The forge (steel, chainmail, plate and weapons from Epic Knights), the enchanter (anvil, dis-enchanting, Apothic Enchanting), gems and affixes from Apotheosis, and trade (trading post, goblin traders, Ender Storage). |
+| **Craft** | 33 | The forge (steel, chainmail, plate and weapons from Epic Knights), the enchanter (enchanting table, anvil, dis-enchanting table), spawners (moving and modifying them with Apothic Spawners) and trade (trading post, goblin traders, raids and cured villagers). |
 
 ## Installing
 

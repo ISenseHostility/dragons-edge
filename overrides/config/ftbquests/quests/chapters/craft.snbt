@@ -459,434 +459,73 @@
 		{
 			dependencies: ["000A0B32FA2005DD"]
 			icon: { id: "minecraft:bookshelf" }
-			id: "1E3A5155B6B50AD6"
+			id: "14E4AA2AB896D83A"
 			optional: true
 			rewards: [
 				{
-					id: "60D5F5590B86C783"
+					id: "4D3BC52BE350243F"
 					type: "xp"
-					xp: 100
+					xp: 150
 				}
 			]
 			tasks: [
 				{
-					advancement: "apothic_enchanting:30ench"
-					criterion: ""
-					id: "65260A4AF655652B"
-					type: "advancement"
+					id: "2973F7D075268596"
+					item: { count: 15, id: "minecraft:bookshelf" }
+					type: "item"
 				}
 			]
 			x: 6.0d
 			y: -3.5d
-		}
-		{
-			dependencies: ["1E3A5155B6B50AD6"]
-			icon: { id: "apothic_enchanting:hellshelf" }
-			id: "5C5C072DE4A7D7EE"
-			optional: true
-			rewards: [
-				{
-					id: "0D6389C70D19FD4D"
-					type: "xp"
-					xp: 100
-				}
-			]
-			tasks: [
-				{
-					advancement: "apothic_enchanting:hellshelf"
-					criterion: ""
-					id: "3A380E6B94F94487"
-					type: "advancement"
-				}
-			]
-			x: 7.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["1E3A5155B6B50AD6"]
-			icon: { id: "apothic_enchanting:seashelf" }
-			id: "2D106C44B2746794"
-			optional: true
-			rewards: [
-				{
-					id: "37EC89B0ABCD4149"
-					type: "xp"
-					xp: 100
-				}
-			]
-			tasks: [
-				{
-					advancement: "apothic_enchanting:seashelf"
-					criterion: ""
-					id: "59994175B4DC1D20"
-					type: "advancement"
-				}
-			]
-			x: 9.0d
-			y: -3.5d
-		}
-		{
-			dependencies: [
-				"5C5C072DE4A7D7EE"
-				"2D106C44B2746794"
-			]
-			icon: { id: "minecraft:experience_bottle" }
-			id: "687B7EA558866292"
-			optional: true
-			rewards: [
-				{
-					id: "3B90DA5F07A7D268"
-					type: "xp"
-					xp: 300
-				}
-				{
-					id: "1CB5A754BE71797F"
-					item: { count: 16, id: "minecraft:lapis_lazuli" }
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					advancement: "apothic_enchanting:60ench"
-					criterion: ""
-					id: "6623334292181CA8"
-					type: "advancement"
-				}
-			]
-			x: 10.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["1E3A5155B6B50AD6"]
-			icon: { id: "apothic_enchanting:library" }
-			id: "44051B4F52257955"
-			optional: true
-			rewards: [
-				{
-					id: "7062AE868C13F4E2"
-					type: "xp"
-					xp: 200
-				}
-			]
-			tasks: [
-				{
-					id: "6E1C4DB19CBFA314"
-					item: { count: 1, id: "apothic_enchanting:library" }
-					type: "item"
-				}
-			]
-			x: 12.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["1E3A5155B6B50AD6"]
-			icon: { id: "minecraft:amethyst_shard" }
-			id: "7A5757D5BFD88EC1"
-			optional: true
-			rewards: [
-				{
-					id: "28C077ADABEDBB4E"
-					type: "xp"
-					xp: 100
-				}
-			]
-			tasks: [
-				{
-					advancement: "apothic_enchanting:enchanting_stats"
-					criterion: ""
-					id: "412AD397E55F65B8"
-					type: "advancement"
-				}
-			]
-			x: 6.0d
-			y: -2.0d
 		}
 		{
 			dependencies: ["04E2076BEC87E85D"]
-			icon: { id: "apothic_enchanting:scrap_tome" }
-			id: "1AC6C99215051814"
-			hide_dependency_lines: true
+			icon: { id: "minecraft:grindstone" }
+			id: "724666ACA45E14D4"
 			optional: true
 			rewards: [
 				{
-					id: "4F5B4F806E869773"
+					id: "24C0AAE043F074D8"
 					type: "xp"
-					xp: 60
+					xp: 40
 				}
 			]
 			tasks: [
 				{
-					id: "5A1DD6747223A3DF"
-					item: { count: 1, id: "apothic_enchanting:scrap_tome" }
+					id: "3EA9E0334B4C5C15"
+					item: { count: 1, id: "minecraft:grindstone" }
 					type: "item"
 				}
 			]
 			x: 7.5d
-			y: -2.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["687B7EA558866292"]
-			icon: { id: "minecraft:sculk" }
-			id: "3025E8321D3244C8"
+			dependencies: ["04E2076BEC87E85D"]
+			icon: { id: "minecraft:smithing_table" }
+			id: "4271C9F7245044E0"
 			optional: true
 			rewards: [
 				{
-					id: "5A72D66BE884D7D9"
+					id: "1CC09244DEB37922"
 					type: "xp"
-					xp: 600
-				}
-				{
-					id: "3A867E485E49D4D0"
-					item: { count: 4, id: "minecraft:diamond" }
-					type: "item"
+					xp: 40
 				}
 			]
 			tasks: [
 				{
-					advancement: "apothic_enchanting:80ench"
-					criterion: ""
-					id: "1D1D333B32824FF1"
-					type: "advancement"
-				}
-			]
-			x: 10.5d
-			y: -2.0d
-		}
-		{
-			dependencies: ["383CD2EE5C4352F2"]
-			icon: { id: "minecraft:golden_sword" }
-			id: "7657A450EFD57D3F"
-			optional: true
-			rewards: [
-				{
-					id: "40446CB32E8F3E1E"
-					type: "xp"
-					xp: 80
-				}
-			]
-			tasks: [
-				{
-					advancement: "apotheosis:progression/haven"
-					criterion: ""
-					id: "39BB52149F64C610"
-					type: "advancement"
-				}
-			]
-			x: 1.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["7657A450EFD57D3F"]
-			icon: { id: "apotheosis:salvaging_table" }
-			id: "393E55C2C1C34A22"
-			optional: true
-			rewards: [
-				{
-					id: "673DBE87F41A3BF5"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "3DCD6F75EFD45AC9"
-					item: { count: 1, id: "apotheosis:salvaging_table" }
-					type: "item"
-				}
-			]
-			x: 3.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["393E55C2C1C34A22"]
-			icon: { id: "apotheosis:simple_reforging_table" }
-			id: "66515F1469E84115"
-			optional: true
-			rewards: [
-				{
-					id: "4F1476B366576DF3"
-					type: "xp"
-					xp: 150
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					id: "4C5BC1DE65BAE230"
-					item: { count: 1, id: "apotheosis:simple_reforging_table" }
-					type: "item"
-				}
-			]
-			x: 4.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["7657A450EFD57D3F"]
-			icon: { id: "apotheosis:gem_cutting_table" }
-			id: "5DAA3F1116FC6624"
-			optional: true
-			rewards: [
-				{
-					id: "3C815DE13C2FFD37"
-					type: "xp"
-					xp: 80
-				}
-			]
-			tasks: [
-				{
-					id: "5E65D7CFC6AABA87"
-					item: { count: 1, id: "apotheosis:gem_cutting_table" }
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["5DAA3F1116FC6624"]
-			icon: { id: "apotheosis:sigil_of_socketing" }
-			id: "1E1636A48B33E521"
-			optional: true
-			rewards: [
-				{
-					id: "6D56DD3FC87CFF26"
-					type: "xp"
-					xp: 100
-				}
-			]
-			tasks: [
-				{
-					id: "35FAE212DF63DEC6"
-					item: { count: 1, id: "apotheosis:sigil_of_socketing" }
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["66515F1469E84115"]
-			icon: { id: "apotheosis:augmenting_table" }
-			id: "111E9B9B469D64E0"
-			optional: true
-			rewards: [
-				{
-					id: "25770DE2515B7FA6"
-					type: "xp"
-					xp: 150
-				}
-			]
-			tasks: [
-				{
-					id: "790AE7ED0949FAFC"
-					item: { count: 1, id: "apotheosis:augmenting_table" }
+					id: "37A389918A775777"
+					item: { count: 1, id: "minecraft:smithing_table" }
 					type: "item"
 				}
 			]
 			x: 9.0d
-			y: 2.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["66515F1469E84115"]
-			icon: { id: "apotheosis:reforging_table" }
-			id: "52AEED58D69E1166"
-			optional: true
-			rewards: [
-				{
-					id: "6985F2FB9A3CC090"
-					type: "xp"
-					xp: 200
-				}
-			]
-			tasks: [
-				{
-					id: "0BCC4AA612F5F70F"
-					item: { count: 1, id: "apotheosis:reforging_table" }
-					type: "item"
-				}
-			]
-			x: 10.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["7657A450EFD57D3F"]
-			icon: { id: "minecraft:iron_sword" }
-			id: "3C65B8703AA26BAD"
-			optional: true
-			rewards: [
-				{
-					id: "669857F5FF0F0729"
-					type: "xp"
-					xp: 300
-				}
-				{
-					id: "60C279AF773A625C"
-					item: { count: 2, id: "minecraft:diamond" }
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					advancement: "apotheosis:progression/frontier"
-					criterion: ""
-					id: "34D2CB15DF09F306"
-					type: "advancement"
-				}
-			]
-			x: 12.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["5DAA3F1116FC6624"]
-			icon: { id: "apotheosis:gem_case" }
-			id: "3B1E8E8EAE81201F"
-			optional: true
-			rewards: [
-				{
-					id: "7849CF4FF9903A93"
-					type: "xp"
-					xp: 60
-				}
-			]
-			tasks: [
-				{
-					id: "57A9169D71729BF0"
-					item: { count: 1, id: "apotheosis:gem_case" }
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["7657A450EFD57D3F"]
-			icon: { id: "apotheosis:potion_charm" }
-			id: "3AAB3F2432FF835F"
-			hide_dependency_lines: true
-			optional: true
-			rewards: [
-				{
-					id: "1B153B651DE96029"
-					type: "xp"
-					xp: 100
-				}
-			]
-			tasks: [
-				{
-					id: "1F9E55D85771EF55"
-					item: { count: 1, id: "apotheosis:potion_charm" }
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["7657A450EFD57D3F"]
+			dependencies: ["383CD2EE5C4352F2"]
 			icon: { id: "minecraft:spawner" }
 			id: "7DB3E22D955EB9D3"
-			hide_dependency_lines: true
 			optional: true
 			rewards: [
 				{
@@ -903,8 +542,8 @@
 					type: "advancement"
 				}
 			]
-			x: 9.0d
-			y: 3.5d
+			x: 1.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7DB3E22D955EB9D3"]
@@ -926,8 +565,31 @@
 					type: "advancement"
 				}
 			]
-			x: 10.5d
-			y: 3.5d
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7DB3E22D955EB9D3"]
+			icon: { id: "minecraft:egg" }
+			id: "3AAD69902319BB98"
+			optional: true
+			rewards: [
+				{
+					id: "7F1FF59492C0FC06"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "apothic_spawners:capturing"
+					criterion: ""
+					id: "126D583C63B2461F"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["383CD2EE5C4352F2"]
@@ -1020,50 +682,6 @@
 				}
 			]
 			x: 6.0d
-			y: 6.5d
-		}
-		{
-			dependencies: ["1858BE9BAA01F431"]
-			icon: { id: "enderstorage:ender_chest" }
-			id: "2854E8F39F85374E"
-			optional: true
-			rewards: [
-				{
-					id: "66BE8B16C7D625E5"
-					type: "xp"
-					xp: 150
-				}
-			]
-			tasks: [
-				{
-					id: "59DC84AF73121A89"
-					item: { count: 1, id: "enderstorage:ender_chest" }
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 6.5d
-		}
-		{
-			dependencies: ["2854E8F39F85374E"]
-			icon: { id: "enderstorage:ender_pouch" }
-			id: "5607B90CA86226CA"
-			optional: true
-			rewards: [
-				{
-					id: "3EF92E1E285B9B0F"
-					type: "xp"
-					xp: 100
-				}
-			]
-			tasks: [
-				{
-					id: "4363DF98A9F0A0DD"
-					item: { count: 1, id: "enderstorage:ender_pouch" }
-					type: "item"
-				}
-			]
-			x: 9.0d
 			y: 6.5d
 		}
 		{
