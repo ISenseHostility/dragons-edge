@@ -1,0 +1,11 @@
+{
+	id: "2D05294A687ADEF7"
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{ id: "665E75DF4C97F28B", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:mending": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, type: "item" }
+		{ id: "7F4582D7AAFF97FF", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:unbreaking": 3 } } }, count: 1, id: "minecraft:enchanted_book" }, type: "item" }
+		{ id: "40D10B464F603713", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:silk_touch": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, type: "item" }
+		{ id: "17F58AE0F38D41A7", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:feather_falling": 4 } } }, count: 1, id: "minecraft:enchanted_book" }, type: "item" }
+	]
+}

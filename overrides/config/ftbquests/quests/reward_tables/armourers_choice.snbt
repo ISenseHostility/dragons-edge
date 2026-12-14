@@ -1,0 +1,11 @@
+{
+	id: "5A4DB8189FB81994"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{ id: "7947F44F9065A872", item: { count: 1, id: "magistuarmory:kettlehat" }, type: "item" }
+		{ id: "13043BDF191B316D", item: { count: 1, id: "magistuarmory:norman_helmet" }, type: "item" }
+		{ id: "3254B47407A3577D", item: { count: 1, id: "magistuarmory:sallet" }, type: "item" }
+		{ id: "29FCD553F0AC05F8", item: { count: 1, id: "magistuarmory:bascinet" }, type: "item" }
+	]
+}

@@ -1,0 +1,11 @@
+{
+	id: "359D9737500E6E46"
+	loot_size: 1
+	order_index: 34
+	rewards: [
+		{ id: "54573D96F5FC90B7", item: { count: 48, id: "minecraft:paper" }, type: "item" }
+		{ id: "79FDFD7DB4BF8610", item: { count: 32, id: "minecraft:coal" }, type: "item" }
+		{ id: "4066EAC2EC285FFE", item: { count: 28, id: "minecraft:string" }, type: "item" }
+		{ id: "773484711B857100", item: { count: 40, id: "minecraft:rotten_flesh" }, type: "item" }
+	]
+}

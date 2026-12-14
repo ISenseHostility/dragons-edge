@@ -1,0 +1,11 @@
+{
+	id: "6E1B6D7F170356F4"
+	loot_size: 1
+	order_index: 35
+	rewards: [
+		{ id: "3F6765899795A6BA", item: { count: 1, id: "minecraft:coast_armor_trim_smithing_template" }, type: "item" }
+		{ id: "3CBF7158F9E32BA9", item: { count: 1, id: "minecraft:sentry_armor_trim_smithing_template" }, type: "item" }
+		{ id: "4C8FBA25058A99ED", item: { count: 1, id: "minecraft:wayfinder_armor_trim_smithing_template" }, type: "item" }
+		{ id: "26A6AFCEF3717393", item: { count: 1, id: "minecraft:raiser_armor_trim_smithing_template" }, type: "item" }
+	]
+}
