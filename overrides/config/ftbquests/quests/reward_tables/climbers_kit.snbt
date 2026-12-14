@@ -1,0 +1,10 @@
+{
+	id: "2B45A1D7829092BF"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{ id: "7F9B401898D4DDDC", item: { count: 16, id: "minecraft:scaffolding" }, type: "item" }
+		{ id: "191602C4EE168DC4", item: { count: 32, id: "minecraft:ladder" }, type: "item" }
+		{ id: "3EEB2286BAD018BF", item: { components: { "minecraft:potion_contents": { potion: "minecraft:slow_falling" } }, count: 1, id: "minecraft:potion" }, type: "item" }
+	]
+}

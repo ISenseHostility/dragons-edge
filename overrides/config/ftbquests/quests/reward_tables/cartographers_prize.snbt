@@ -1,0 +1,11 @@
+{
+	id: "197D032978A53115"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ id: "775F652A631C3765", item: { count: 1, id: "supplementaries:globe" }, type: "item" }
+		{ id: "1F4B504BF935E75D", item: { count: 1, id: "waystones:warp_stone" }, type: "item" }
+		{ id: "61DE0DF98585E071", item: { count: 1, id: "minecraft:recovery_compass" }, type: "item" }
+		{ id: "5F423DE6739637AC", item: { count: 1, id: "minecraft:lodestone" }, type: "item" }
+	]
+}

@@ -1,0 +1,11 @@
+{
+	id: "2C2FAE48C2D1D78B"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ id: "65A51C87D5E64A0D", item: { count: 2, id: "minecraft:diamond" }, type: "item" }
+		{ id: "2483C8A597B1A3AA", item: { count: 2, id: "minecraft:golden_apple" }, type: "item" }
+		{ id: "36D541C11B235996", item: { count: 1, id: "minecraft:crossbow" }, type: "item" }
+		{ id: "6BB3F255733C92E4", item: { count: 4, id: "minecraft:ender_pearl" }, type: "item" }
+	]
+}
