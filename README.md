@@ -29,7 +29,7 @@ There is no tech tree, no gear grind and no rush. Progress is measured by how fa
 
 **Farming and fishing** — Farmer's Delight, Brewin' and Chewin', Fisherman's Trap, Fancy Crops, Serene Seasons, Aquaculture 2 (with Aquaculture Delight), Upgrade Aquatic, RightClickHarvest, Snad, Just Enough Breeding.
 
-**Gear and quests** — FTB Quests for the questlines, Epic Knights for Viking-age armour and weapons, Easy Anvils, Dis-Enchanting Table, Apothic Spawners.
+**Gear and quests** — FTB Quests for the questlines, Epic Knights for Viking-age armour and weapons, Easy Anvils, Dis-Enchanting Table, Apothic Enchanting for enchanting past level 30, Apotheosis for gems, affix gear and reforging, Apothic Spawners, and Ender Storage for linked chests and pouches.
 
 **Atmosphere** — Dynamic Trees, Falling Leaves, Snow! Real Magic!, AmbientSounds, Sound Physics Remastered, Auroras, dynamic lights, Distant Horizons, Iris with Complementary Reimagined + Euphoria Patches.
 
