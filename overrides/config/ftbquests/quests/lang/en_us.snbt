@@ -30,7 +30,7 @@
 	quest.18A74ABF0D43B694.quest_subtitle: "Craft a stone pickaxe, axe and sword"
 	quest.18A74ABF0D43B694.title: "Sharp Enough"
 	quest.20752EC81B42CCE3.quest_desc: [
-		"Hold the Excavate key (R by default) while you break a block and every matching block connected to it breaks with it. It works on ore veins and is a great time-saver underground."
+		"Hold the Excavate key (` by default, the key left of 1) while you break a block and every matching block connected to it breaks with it. It works on ore veins and is a great time-saver underground."
 		""
 		"You can change the key under Controls, in the Ore Excavation section. It costs hunger and tool durability for every block."
 		""
