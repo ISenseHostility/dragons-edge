@@ -8,11 +8,11 @@
   <img src="https://img.shields.io/badge/Mods-204-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="204 mods">
   <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
   <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/badge/Pack-1.2.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Pack version 1.2.1"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/badge/Pack-1.3.0-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Pack version 1.3.0"></a>
 </p>
 
 <p align="center">
-  All 204 mods, resource packs and shaders in Dragon's Edge 1.2.1, grouped by what they do in the pack.<br>
+  All 204 mods, resource packs and shaders in Dragon's Edge 1.3.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 

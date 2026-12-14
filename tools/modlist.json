@@ -1,5 +1,5 @@
 {
-  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing.",
+  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing. Entries with a file block are switched on by file name (resource packs in overrides/options.txt, the default shader in overrides/config/iris.properties): when the manifest's fileID for one changes, put the new file's id and name here and the script says what else to update.",
   "categories": [
     {
       "key": "dragons",
@@ -994,7 +994,12 @@
       "author": "EminGT",
       "url": "https://www.curseforge.com/minecraft/shaders/complementary-reimagined",
       "category": "packs",
-      "note": "The shader pack the game starts with."
+      "note": "The shader pack the game starts with.",
+      "file": {
+        "id": 10018745,
+        "name": "ComplementaryReimagined_r5.10.1.zip",
+        "use": "shader"
+      }
     },
     {
       "projectID": 915902,
@@ -1002,7 +1007,12 @@
       "author": "SpacEagle17",
       "url": "https://www.curseforge.com/minecraft/mc-mods/euphoria-patches",
       "category": "packs",
-      "note": "Extra effects and options for Complementary Reimagined."
+      "note": "Extra effects and options for Complementary Reimagined.",
+      "file": {
+        "id": 10204692,
+        "name": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+        "use": "shader patch"
+      }
     },
     {
       "projectID": 1113130,
@@ -1018,7 +1028,12 @@
       "author": "bebebea_loste",
       "url": "https://www.curseforge.com/minecraft/texture-packs/fancy-crops",
       "category": "packs",
-      "note": "Nicer crop textures, Farmer's Delight crops included."
+      "note": "Nicer crop textures, Farmer's Delight crops included.",
+      "file": {
+        "id": 7094029,
+        "name": "Fancy Crops v1.3.zip",
+        "use": "resource pack"
+      }
     },
     {
       "projectID": 860903,
@@ -1026,7 +1041,12 @@
       "author": "zozozrob",
       "url": "https://www.curseforge.com/minecraft/texture-packs/fresh-waystones-texture",
       "category": "packs",
-      "note": "New textures for waystones and their menus."
+      "note": "New textures for waystones and their menus.",
+      "file": {
+        "id": 9667393,
+        "name": "waystones_update_7.zip",
+        "use": "resource pack"
+      }
     },
     {
       "projectID": 888795,
@@ -1034,7 +1054,12 @@
       "author": "godkyo98",
       "url": "https://www.curseforge.com/minecraft/texture-packs/icon-xaeros",
       "category": "packs",
-      "note": "Mob icons for Xaero's Minimap and World Map, modded mobs included."
+      "note": "Mob icons for Xaero's Minimap and World Map, modded mobs included.",
+      "file": {
+        "id": 10020189,
+        "name": "Icon-Xaero-s-1.23.zip",
+        "use": "resource pack"
+      }
     },
     {
       "projectID": 322713,
@@ -1042,7 +1067,12 @@
       "author": "Futureazoo",
       "url": "https://www.curseforge.com/minecraft/texture-packs/blinking-ender-eyes",
       "category": "packs",
-      "note": "Animated, blinking eyes of ender."
+      "note": "Animated, blinking eyes of ender.",
+      "file": {
+        "id": 9040025,
+        "name": "EnderEyes_26.3_v3.1.zip",
+        "use": "resource pack"
+      }
     },
     {
       "projectID": 580036,
@@ -1050,7 +1080,12 @@
       "author": "Nakuring",
       "url": "https://www.curseforge.com/minecraft/texture-packs/enhanced-boss-bars",
       "category": "packs",
-      "note": "Better-looking boss bars."
+      "note": "Better-looking boss bars.",
+      "file": {
+        "id": 8240430,
+        "name": "[1.6] Enhanced Boss Bars.zip",
+        "use": "resource pack"
+      }
     },
     {
       "projectID": 580683,
@@ -1058,7 +1093,12 @@
       "author": "Haikis",
       "url": "https://www.curseforge.com/minecraft/texture-packs/low-on-fire",
       "category": "packs",
-      "note": "A lower fire overlay, so burning does not block your view."
+      "note": "A lower fire overlay, so burning does not block your view.",
+      "file": {
+        "id": 5944547,
+        "name": "LowOnFire 1.21.3.zip",
+        "use": "resource pack"
+      }
     },
     {
       "projectID": 580181,
@@ -1066,7 +1106,12 @@
       "author": "Lat",
       "url": "https://www.curseforge.com/minecraft/texture-packs/slightly-improved-font",
       "category": "packs",
-      "note": "A cleaner version of the Minecraft font."
+      "note": "A cleaner version of the Minecraft font.",
+      "file": {
+        "id": 9425753,
+        "name": "slightly-improved-font-1.1.6.zip",
+        "use": "resource pack"
+      }
     },
     {
       "projectID": 858484,
@@ -1074,7 +1119,12 @@
       "author": "paoleks",
       "url": "https://www.curseforge.com/minecraft/texture-packs/alternative-rain-sounds",
       "category": "packs",
-      "note": "New sounds for rain and thunder."
+      "note": "New sounds for rain and thunder.",
+      "file": {
+        "id": 6515919,
+        "name": "[Compressed] Alternative Rain Sounds 1.21-1.21.1.zip",
+        "use": "resource pack"
+      }
     },
     {
       "projectID": 238222,

@@ -41,6 +41,10 @@
 | **Memory** | 8 GB for the server for a small group; more for larger ones |
 | **Ports** | TCP 25565 (game), UDP 24454 (Simple Voice Chat) |
 
+### Getting the server pack
+
+From 1.3.0, every release comes with a ready-made server pack: on [CurseForge](https://www.curseforge.com/minecraft/modpacks/dragons-edge-riders-of-berk) among the version's files, and attached to the [GitHub release](https://github.com/ISenseHostility/dragons-edge/releases/latest). Build it yourself only for a version that is not released yet.
+
 ### Building the server pack
 
 Mod jars are not stored in this repository, so the server pack is assembled by a script. It takes the mod list, leaves out the client-only mods listed in [`server/client-only-mods.json`](server/client-only-mods.json), and adds the pack's configuration and the server defaults from `server/overrides/`.
@@ -83,6 +87,8 @@ Memory is set in `user_jvm_args.txt` (8 GB by default).
 | `view-distance` | `8` | Distant Horizons draws everything beyond this, so a short view distance costs nothing visually. |
 | `simulation-distance` | `6` | Keeps tick cost down. |
 | `spawn-protection` | `0` | Players wash ashore at spawn and need to build there. |
+| `difficulty` | `normal` | Matches singleplayer. A vanilla server starts on easy. |
+| `max-tick-time` | `-1` | Turns off the watchdog that stops the server when one tick takes over a minute, which can happen while new terrain generates. A server that really hangs then has to be restarted by hand. |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 

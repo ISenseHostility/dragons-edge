@@ -7,12 +7,12 @@
         "primary": true
       }
     ],
-    "recommendedRam": 8128
+    "recommendedRam": 8192
   },
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Dragon's Edge",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "author": "ISenseHostility",
   "overrides": "overrides",
   "files": [

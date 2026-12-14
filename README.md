@@ -6,6 +6,7 @@
   <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
   <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
   <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/github/v/release/ISenseHostility/dragons-edge?style=for-the-badge&amp;label=Release&amp;labelColor=0c1b33&amp;color=f3b867" alt="Latest release"></a>
+  <a href="https://www.curseforge.com/minecraft/modpacks/dragons-edge-riders-of-berk"><img src="https://img.shields.io/badge/CurseForge-Install-f3b867?style=for-the-badge&amp;labelColor=0c1b33&amp;logo=curseforge&amp;logoColor=f3b867" alt="Install from CurseForge"></a>
   <a href="MODS.md"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FISenseHostility%2Fdragons-edge%2Fmain%2Fmanifest.json&amp;query=%24.files.length&amp;label=Mods&amp;style=for-the-badge&amp;labelColor=0c1b33&amp;color=f3b867" alt="Mod count"></a>
   <a href="#questlines"><img src="https://img.shields.io/badge/Quests-402-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="402 quests"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="MIT licence"></a>
@@ -18,6 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><b>Download</b></a> ·
+  <a href="https://www.curseforge.com/minecraft/modpacks/dragons-edge-riders-of-berk">CurseForge</a> ·
   <a href="#installing">Install</a> ·
   <a href="SERVER.md">Run a server</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
@@ -92,13 +94,17 @@ Three side chapters can be done at any time:
 
 The pack is built for small groups. One FTB Teams party shares a quest book and, through Open Parties and Claims, its land. Make the same players officers of your MineColonies colony and the village quests count for everyone. Simple Voice Chat adds proximity voice.
 
-A server pack without the client-only mods can be built with one command. [`SERVER.md`](SERVER.md) covers building it, the settings it ships, Distant Horizons on a server, and how teams, claims and colonies fit together.
+Each release comes with a ready-made server pack without the client-only mods, and it can also be built with one command. [`SERVER.md`](SERVER.md) covers getting it, the settings it ships, Distant Horizons on a server, and how teams, claims and colonies fit together.
 
 <img src="branding/header-7-start.png" alt="Getting Started" width="100%">
 
 ### Installing
 
 You need the [CurseForge app](https://www.curseforge.com/download/app) and 8 GB of RAM for the game.
+
+**From CurseForge:** open the [pack's CurseForge page](https://www.curseforge.com/minecraft/modpacks/dragons-edge-riders-of-berk) and click **Install**. The app installs it and keeps it up to date.
+
+**From GitHub:**
 
 1. Download `DragonsEdge-<version>.zip` from the [latest release](https://github.com/ISenseHostility/dragons-edge/releases/latest).
 2. In the CurseForge app, choose **Create Custom Profile → Import** and select the zip.
@@ -147,7 +153,7 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/options.txt` | Default game options |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
-| `tools/` | Mod list data and the script that builds `MODS.md` from it |
+| `tools/` | Mod list data, and the script that builds `MODS.md` from it and checks the settings that name pack files or the version |
 | `branding/` | Icon, banner, section headers and main menu art, with the pages they are rendered from |
 | `profileImage/` | Pack icon |
 | `SERVER.md` | Building and running a server |

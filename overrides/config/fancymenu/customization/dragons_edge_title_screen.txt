@@ -194,3 +194,21 @@ vanilla_button {
   backgroundhovered = [source:local]/config/fancymenu/assets/dragons_edge/button_square_hover.png
 }
 
+element {
+  element_type = text_v2
+  instance_identifier = dragons_edge_version
+  anchor_point = mid-left
+  x = 52
+  y = 86
+  width = 132
+  height = 10
+  stay_on_screen = false
+  source = %#FFD58F%Dragon's Edge 1.3.0%#%
+  source_mode = direct
+  case_mode = normal
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  interactable = false
+  user_scrolling = false
+}
+

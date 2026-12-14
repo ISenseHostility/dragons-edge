@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.1
+## 1.3.0
 
 **Pack**
 - Resource packs are on from the start: Fancy Crops, Fresh Waystones Texture, Blinking Ender Eyes, Low On Fire, Icon Xaero's, Enhanced Boss Bars, Slightly Improved Font and Alternative Rain Sounds.
@@ -8,11 +8,23 @@
 - Removed UnionLib, which no mod in the pack uses.
 - Removed a leftover entry for the Fabric API resource pack from the default options.
 - The patched Complementary Reimagined shader pack is no longer shipped inside the pack, which its licence and the Euphoria Patches licence do not allow. Complementary still installs from CurseForge, and Euphoria Patcher builds the patched copy on first launch, with the same name and settings.
+- New default options: full volume, windowed, 70 field of view, automatic GUI scale and a simulation distance of 8. Music stays off.
+- The main menu shows the pack version.
+- Chat mention sounds now trigger on each player's own name. The pack had shipped a config with one fixed name.
+- Recommended memory corrected to 8192 MB.
+- Removed Euphoria Patcher's machine-specific data file.
+
+**Multiplayer**
+- The server starts on normal difficulty, as singleplayer does.
+- The server watchdog is off (`max-tick-time=-1`), so one slow tick while terrain generates no longer stops the server.
+- Each release comes with a ready-made server pack.
 
 **Documentation**
 - New [mod list](MODS.md): every mod grouped by what it does, with a note and author for each, and client-only mods marked.
 - Reworked README and server guide.
 - Added an MIT licence for the repository's own work.
+- Links to the CurseForge page in the README, and to the GitHub repository, server guide, mod list and changelog in the CurseForge description.
+- `tools/build_modlist.py --check` also fails when a resource pack, the default shader or the main menu's version no longer matches the manifest.
 
 ## 1.2.0
 
