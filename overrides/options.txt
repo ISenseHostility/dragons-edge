@@ -6,7 +6,7 @@ entityDistanceScaling:1.0
 entityShadows:true
 forceUnicodeFont:false
 japaneseGlyphVariants:false
-fov:0.0
+fov:0.5
 fovEffectScale:1.0
 darknessEffectScale:1.0
 glintSpeed:0.5
@@ -239,8 +239,8 @@ key_key.voice_chat_group:key.keyboard.unknown
 key_key.mute_microphone:key.keyboard.comma
 key_key.disable_voice_chat:key.keyboard.n
 key_key.hide_icons:key.keyboard.unknown
-soundCategory_master:1.0
-soundCategory_music:0.0
+soundCategory_master:0.3
+soundCategory_music:0.5
 soundCategory_record:1.0
 soundCategory_weather:0.3
 soundCategory_block:1.0

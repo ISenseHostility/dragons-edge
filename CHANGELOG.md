@@ -8,7 +8,7 @@
 - Removed UnionLib, which no mod in the pack uses.
 - Removed a leftover entry for the Fabric API resource pack from the default options.
 - The patched Complementary Reimagined shader pack is no longer shipped inside the pack, which its licence and the Euphoria Patches licence do not allow. Complementary still installs from CurseForge, and Euphoria Patcher builds the patched copy on first launch, with the same name and settings.
-- New default options: full volume, windowed, 70 field of view, automatic GUI scale and a simulation distance of 8. Music stays off.
+- New default options: windowed, automatic GUI scale, a simulation distance of 8, and music on at 50%.
 - The main menu shows the pack version.
 - Chat mention sounds now trigger on each player's own name. The pack had shipped a config with one fixed name.
 - Recommended memory corrected to 8192 MB.
