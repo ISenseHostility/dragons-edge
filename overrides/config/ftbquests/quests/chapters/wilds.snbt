@@ -1800,5 +1800,28 @@
 			x: 19.5d
 			y: 2.0d
 		}
+		{
+			dependencies: ["3212EDA2C9DAE44C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:nether_bricks" }
+			id: "0837C33FA2795C4E"
+			optional: true
+			rewards: [
+				{
+					id: "1C2247384E7F80B2"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "6CC5CA477BABC3D9"
+					structure: "betterfortresses:fortress"
+					type: "structure"
+				}
+			]
+			x: 11.25d
+			y: 10.0d
+		}
 	]
 }

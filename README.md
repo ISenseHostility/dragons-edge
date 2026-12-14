@@ -39,14 +39,14 @@ The full list is in [`modlist.html`](modlist.html).
 
 ## Questlines
 
-The quest book has 389 quests in eight chapters. It guides players without forcing an order. Each chapter is laid out in stages or rows, and the larger hexagon quests are the gates that the chapter's last quest asks for. Most other quests are optional. The quests are built in FTB Quests and live in `overrides/config/ftbquests/quests/`.
+The quest book has 402 quests in eight chapters. It guides players without forcing an order. Each chapter is laid out in stages or rows, and the larger hexagon quests are the gates that the chapter's last quest asks for. Most other quests are optional. The quests are built in FTB Quests and live in `overrides/config/ftbquests/quests/`.
 
 | # | Questline | Quests | What it covers |
 |---|---|---|---|
 | 1 | **Landfall** | 30 | The first day and night, then food, then iron: tools, shelter, a campfire, a farm, fishing, livestock and a kitchen. Optional quests cover seasons, backpacks, waystones and a first ship. Getting iron is what brings the travelling Hooligan merchant who sells the Book of Dragons. |
 | 2 | **The Book of Dragons** | 34 | Five stages: meet the Hooligans, study dragons (with field notes for the common species), earn trust and tame your first dragon, keep and command it, then saddle up, fly and find a roost. Unlocks once you have iron. |
-| 3 | **Cartographer** | 51 | Compasses, a waystone and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country and dragon roosts. Each set needs only some of its places. Ends above the clouds at a sky village. |
-| 4 | **Founding a Village** | 52 | Found a MineColonies colony and raise the first buildings, then grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons, which is a manual checkmark because nothing can detect it. Optional crafters, herders, a school, a tavern and a Hooligan trader. |
+| 3 | **Cartographer** | 52 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country and dragon roosts. Each set needs only some of its places. Ends above the clouds at a sky village, with a waystone of your own asked for only by the last quest. |
+| 4 | **Founding a Village** | 54 | Found a MineColonies colony and raise the first buildings, then grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons, which is a manual checkmark because nothing can detect it. Optional crafters, herders, a school, a tavern, an Architect's Cutter, a Magnum Torch and a Hooligan trader. |
 | 5 | **Chief** | 55 | Mastery, with no final boss: find the five feared dragons, tame a Night Fury and one of every species, complete the Book, reach 50 citizens and a level 5 Town Hall. Optional branches for colony production, a standing guard, specialist huts, the great strongholds and raider holds. |
 
 ### Side quests
@@ -55,8 +55,8 @@ Three optional chapters sit in their own group in the quest book and can be done
 
 | Chapter | Quests | What it covers |
 |---|---|---|
-| **Hearth** | 64 | Five rows: the garden (compost, rich soil, crops), the kitchen (cutting board to feast), the cellar (kegs, cheese and brews), the fishing shed (tackle, fillets, neptunium) and the home (storage, backpacks, furniture and decoration). |
-| **Wilds** | 70 | Spotting animals in four rings by habitat, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifact shards, temples, dungeons and odd places). |
+| **Hearth** | 73 | Five rows: the garden (compost, rich soil, crops), the kitchen (cutting board to feast), the cellar (kegs, cheese and brews), the fishing shed (tackle, fillets, neptunium) and the home (storage, backpacks, furniture, decoration and a row of Macaw's roofs, windows, doors, fences, paths, bridges, lights and stairs). |
+| **Wilds** | 71 | Spotting animals in four rings by habitat, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifact shards, temples, dungeons, odd places and the Nether fortress). |
 | **Craft** | 33 | The forge (steel, chainmail, plate and weapons from Epic Knights), the enchanter (enchanting table, anvil, dis-enchanting table), spawners (moving and modifying them with Apothic Spawners) and trade (trading post, goblin traders, raids and cured villagers). |
 
 ## Installing

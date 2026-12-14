@@ -30,7 +30,7 @@
 	quest.18A74ABF0D43B694.quest_subtitle: "Craft a stone pickaxe, axe and sword"
 	quest.18A74ABF0D43B694.title: "Sharp Enough"
 	quest.20752EC81B42CCE3.quest_desc: [
-		"Hold the Excavate key (the key left of 1 by default) while you break a block and every matching block connected to it breaks with it. It works on ore veins and is a great time-saver underground."
+		"Hold the Excavate key (` by default, the key left of 1) while you break a block and every matching block connected to it breaks with it. It works on ore veins and is a great time-saver underground."
 		""
 		"You can change the key under Controls, in the Ore Excavation section. It costs hunger and tool durability for every block."
 		""
@@ -494,7 +494,7 @@
 		""
 		"From here the map opens up. Each ring of places above and below can be done in any order: the hexagon in the middle of a ring completes once you have found enough of them."
 		""
-		"To finish the chapter you need one tower, two great landmarks, five kinds of country and the sky village."
+		"To finish the chapter you need one tower, two great landmarks, five kinds of country, a waystone of your own and the sky village."
 	]
 	quest.09F005A0CAA33B4B.quest_subtitle: "Visit a village"
 	quest.09F005A0CAA33B4B.title: "Neighbours"
@@ -506,9 +506,11 @@
 	quest.0C1C97B82EB9A729.quest_subtitle: "Stand in a swamp"
 	quest.0C1C97B82EB9A729.title: "Black Water"
 	quest.0EA5761DCDEDBFBA.quest_desc: [
-		"Place a waystone at home before you leave. Waystones you find or place out in the world let you travel between them."
+		"Villages often have a waystone standing in them. Activate any you find, and you can travel between all the ones you know."
 		""
-		"A warp scroll takes you to any waystone you have activated, once."
+		"Building your own takes a warp stone, made from ender pearls, amethyst shards and an emerald, set on stone bricks and obsidian. Put it at home and you always have a way back."
+		""
+		"Nothing else in this chapter waits on this quest except the last one, so explore first and craft it once you have the pearls. A warp scroll takes you to any waystone you have activated, once."
 	]
 	quest.0EA5761DCDEDBFBA.quest_subtitle: "Craft a waystone"
 	quest.0EA5761DCDEDBFBA.title: "A Way Back"
@@ -540,6 +542,13 @@
 	]
 	quest.18DA53A187C1D878.quest_subtitle: "Reach this tower"
 	quest.18DA53A187C1D878.title: "Derelict Tower"
+	quest.19A21752910331D5.quest_desc: [
+		"Three wool in a column make a sleeping bag. It lets you sleep through the night wherever you stop, and your spawn point stays at home."
+		""
+		"This asks for the white one. They come in every colour."
+	]
+	quest.19A21752910331D5.quest_subtitle: "Craft a sleeping bag"
+	quest.19A21752910331D5.title: "Sleep Anywhere"
 	quest.1B59D3FFCA92D7EB.quest_desc: [
 		"A sanctuary hidden among the trees."
 		""
@@ -992,6 +1001,13 @@
 	]
 	quest.4AF0E21FD1FDF043.quest_subtitle: "Build a Stonemason’s Hut"
 	quest.4AF0E21FD1FDF043.title: "A Clean Slate"
+	quest.4CD5F3ED7199C558.quest_desc: [
+		"Guards deal with what turns up. A Diamond Magnum Torch stops monsters from spawning in the first place, for four chunks in every direction."
+		""
+		"Stand one in the middle of the village. It will not stop a raid, which arrives from outside."
+	]
+	quest.4CD5F3ED7199C558.quest_subtitle: "Craft a Diamond Magnum Torch"
+	quest.4CD5F3ED7199C558.title: "Keep the Dark Out"
 	quest.4DAE41D01DA65CB5.quest_desc: [
 		"Keep your Builder fed and supplied until the hut is finished. From here on, everything in your village is built by them."
 		""
@@ -1009,6 +1025,13 @@
 	]
 	quest.50DCA2A8F94C1E63.quest_subtitle: "Craft a Rack"
 	quest.50DCA2A8F94C1E63.title: "Racks"
+	quest.5250AB88C7972B88.quest_desc: [
+		"Many building styles use framed, shingled and panelled blocks that only come out of an Architect's Cutter. When your Builder asks for one, put the materials it names into the cutter and pick the shape."
+		""
+		"Later on a Sawmill and a Stonemason can make these blocks for you."
+	]
+	quest.5250AB88C7972B88.quest_subtitle: "Craft an Architect’s Cutter"
+	quest.5250AB88C7972B88.title: "Cut to Fit"
 	quest.53A38E961E833CE4.quest_desc: [
 		"Right-click a Builder's Hut with a Resource Scroll and it lists everything the current build still needs. Take it with you when you go gathering."
 	]
@@ -1028,6 +1051,8 @@
 		"Time to stop camping and start founding. Pick your spot with care: flat ground, water nearby, room to grow, and somewhere your dragons can land."
 		""
 		"Craft a Supply Camp, or a Supply Ship if you are settling on the coast, and right-click it on the ground. Inside you will find the Town Hall and a Build Tool."
+		""
+		"On a shared world, press ' to open Open Parties and Claims and claim the chunks around your spot, so nobody else can build or break there."
 		""
 		"This chapter runs along the middle row: claim, first builder, shelter, then a living village. Food branches off above and industry below, and both have to be in place before the village counts as a hometown."
 	]
@@ -1447,6 +1472,18 @@
 	]
 	quest.028CE84B71FAA3BD.quest_subtitle: "Get rich soil"
 	quest.028CE84B71FAA3BD.title: "Rich Soil"
+	quest.051201860906907B.quest_desc: [
+		"Put cobblestone in a stonecutter and Macaw's Paths offers a dozen paving patterns. Lay them between your buildings and the village starts to look like one."
+	]
+	quest.051201860906907B.quest_subtitle: "Cut cobblestone basket weave paving"
+	quest.051201860906907B.title: "Underfoot"
+	quest.05E8263DBFAF6012.quest_desc: [
+		"Two planks and a stick make sloped roof blocks. Macaw's Roofs has a full set of slopes, corners and gutters in every wood and stone, so a hall can have a real pitched roof."
+		""
+		"This asks for the oak planks one."
+	]
+	quest.05E8263DBFAF6012.quest_subtitle: "Craft an oak planks roof"
+	quest.05E8263DBFAF6012.title: "Raise the Roof"
 	quest.06EFDE73AE60030F.quest_desc: [
 		"A compacting drawer holds one material in all its forms. Put in nuggets and take out blocks."
 	]
@@ -1522,6 +1559,11 @@
 	]
 	quest.2FE78DD015C5B055.quest_subtitle: "Craft a hammer"
 	quest.2FE78DD015C5B055.title: "Furniture Maker"
+	quest.3137AB20CF874E7B.quest_desc: [
+		"Picket, stockade and horse fences, hedges and stone walls with railings. Macaw's Fences is for pens that look built and not just placed."
+	]
+	quest.3137AB20CF874E7B.quest_subtitle: "Craft an oak picket fence"
+	quest.3137AB20CF874E7B.title: "Good Fences"
 	quest.330DCF57C132690C.quest_desc: [
 		"A whole pot of melted cheese with a kick, for the table."
 	]
@@ -1601,6 +1643,11 @@
 	]
 	quest.454D50507AB3BB01.quest_subtitle: "Craft a sack"
 	quest.454D50507AB3BB01.title: "Sacks and Jars"
+	quest.46B94DE828EE4B73.quest_desc: [
+		"Sticks around a block of glass make a window base, and four bases around an oak log make a framed window. Macaw's Windows also has shutters, blinds and curtain rods."
+	]
+	quest.46B94DE828EE4B73.quest_subtitle: "Craft an oak window"
+	quest.46B94DE828EE4B73.title: "Let the Light In"
 	quest.4C536844A8A0E4F7.quest_desc: [
 		"Cut tall grass or harvest wheat and rice with a knife, and some of it comes away as straw. Straw goes into compost, rope and thatch."
 	]
@@ -1631,6 +1678,13 @@
 	]
 	quest.524D4321500BB49A.quest_subtitle: "Craft an iron storage upgrade"
 	quest.524D4321500BB49A.title: "Deeper Drawers"
+	quest.526D368382FB8B89.quest_desc: [
+		"Macaw's Doors and Macaw's Trapdoors add dozens of styles in every wood: barn, stable, cottage, glass and more. A barn door suits a dragon stable."
+		""
+		"This asks for the oak barn door."
+	]
+	quest.526D368382FB8B89.quest_subtitle: "Craft an oak barn door"
+	quest.526D368382FB8B89.title: "Barn Door"
 	quest.5290F05528BE2976.quest_desc: [
 		"Plates, cups and bowls for the table. They do nothing, and a table looks wrong without them."
 	]
@@ -1656,6 +1710,11 @@
 	]
 	quest.59FF648EC9D53E52.quest_subtitle: "Craft a drawer upgrade template"
 	quest.59FF648EC9D53E52.title: "A Place for Everything"
+	quest.5D290B22424858DB.quest_desc: [
+		"Two sand make a block of snad. Sugar cane and cactus planted on it grow twice as fast, which keeps the paper and sugar coming."
+	]
+	quest.5D290B22424858DB.quest_subtitle: "Craft a block of snad"
+	quest.5D290B22424858DB.title: "Cane on Sand"
 	quest.5D67ED6DD0F95BCD.quest_desc: [
 		"Fillets and potatoes, fried. Aquaculture Delight has a dish for nearly every fish in the sea."
 	]
@@ -1667,9 +1726,11 @@
 	quest.5DE37539C72BC4C0.quest_subtitle: "Craft a wind vane"
 	quest.5DE37539C72BC4C0.title: "Which Way the Wind Blows"
 	quest.60238EC011564631.quest_desc: [
-		"Cabbage, tomato, onion and rice. Find the seeds and plant them all."
+		"This counts nineteen plants, not only the four wild crops: wheat, beetroot, carrot, potato, melon, pumpkin, sweet berries, glow berries, sugar cane, kelp, cocoa, both mushrooms, nether wart and chorus flower as well as cabbage, tomato, onion and rice."
+		""
+		"Nether wart and chorus flower mean a trip to the Nether and the End, so this is one for much later."
 	]
-	quest.60238EC011564631.quest_subtitle: "Plant every Farmer’s Delight crop"
+	quest.60238EC011564631.quest_subtitle: "Plant every crop there is"
 	quest.60238EC011564631.title: "Green Fingers"
 	quest.6100D979B52D9387.quest_desc: [
 		"Fillet your catch for more food from every fish."
@@ -1702,7 +1763,7 @@
 	quest.6C067A438E550CA1.quest_subtitle: "Craft rope and nail"
 	quest.6C067A438E550CA1.title: "Afternoon Off"
 	quest.6D34D37BABCCB69F.quest_desc: [
-		"The rarest thing the sea gives up. It does not come from ore."
+		"The rarest thing the sea gives up. It does not come from ore: open a Neptune's Bounty and it is inside, as ingots or as gear you can melt down in a blast furnace."
 	]
 	quest.6D34D37BABCCB69F.quest_subtitle: "Obtain a neptunium ingot"
 	quest.6D34D37BABCCB69F.title: "Neptune’s Metal"
@@ -1712,7 +1773,7 @@
 	quest.6D86EFFD899F725F.quest_subtitle: "Craft a stove"
 	quest.6D86EFFD899F725F.title: "The Stove"
 	quest.6E935AEDCC7824DB.quest_desc: [
-		"More rows for longer trips."
+		"Wrap the leather backpack from Landfall in iron ingots. More rows for longer trips."
 	]
 	quest.6E935AEDCC7824DB.quest_subtitle: "Upgrade to an iron backpack"
 	quest.6E935AEDCC7824DB.title: "A Bigger Pack"
@@ -1731,6 +1792,11 @@
 	]
 	quest.713F8CFAB80565CC.quest_subtitle: "Craft a kitchen hood"
 	quest.713F8CFAB80565CC.title: "Up the Chimney"
+	quest.71CF56A53FC5EC0B.quest_desc: [
+		"Iron nuggets around a torch make a tavern lantern. Macaw's Lights also has street lamps, chandeliers and tiki torches, and lit streets keep monsters out."
+	]
+	quest.71CF56A53FC5EC0B.quest_subtitle: "Craft a tavern lantern"
+	quest.71CF56A53FC5EC0B.title: "Street Lamps"
 	quest.7425D3468D90F107.quest_desc: [
 		"What you pick up goes into the pack and not your pockets. Set a filter so it only takes what you want."
 	]
@@ -1746,6 +1812,16 @@
 	]
 	quest.76294DEC37E23F1A.quest_subtitle: "Craft an oak cabinet"
 	quest.76294DEC37E23F1A.title: "Cabinets"
+	quest.78F213157150DEC2.quest_desc: [
+		"Three stripped oak logs on a diagonal make loft stairs. Macaw's Stairs adds open staircases, railings, balconies and platforms for halls with more than one floor."
+	]
+	quest.78F213157150DEC2.quest_subtitle: "Craft oak loft stairs"
+	quest.78F213157150DEC2.title: "Up and Over"
+	quest.79034EBF232FC476.quest_desc: [
+		"String and oak slabs make a length of rope bridge. Place them end to end across a river or between two cliffs. Macaw's Bridges has log, stone and iron ones too."
+	]
+	quest.79034EBF232FC476.quest_subtitle: "Craft an oak rope bridge"
+	quest.79034EBF232FC476.title: "Over the Water"
 	quest.7B84442C315DA80D.quest_desc: [
 		"A feeding upgrade feeds you from the pack when you are hungry. Useful when both hands are on the saddle."
 	]
@@ -1802,6 +1878,13 @@
 	]
 	quest.06C01EB09B368506.quest_subtitle: "Spot an otter"
 	quest.06C01EB09B368506.title: "River Folk"
+	quest.0837C33FA2795C4E.quest_desc: [
+		"The Nether has ruins of its own. The fortresses there have been rebuilt on a far larger scale, and they are still where blaze rods and nether wart come from."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.0837C33FA2795C4E.quest_subtitle: "Enter a Nether fortress"
+	quest.0837C33FA2795C4E.title: "Fire and Brick"
 	quest.0A528475C613409F.quest_desc: [
 		"You will hear an elephant before you see it. Look straight at one for a moment and it is recorded."
 	]
@@ -1825,7 +1908,7 @@
 	quest.113486FE70C9F3F6.quest_subtitle: "Enter a stronghold"
 	quest.113486FE70C9F3F6.title: "The Deepest Hall"
 	quest.11B35B802AD24669.quest_desc: [
-		"A fin in open ocean. Look straight at one for a moment and it is recorded. From the boat, if you can."
+		"A fin in warm, open ocean. Look straight at one for a moment and it is recorded. From the boat, if you can."
 	]
 	quest.11B35B802AD24669.quest_subtitle: "Spot a great white shark"
 	quest.11B35B802AD24669.title: "Fin"
@@ -1933,7 +2016,7 @@
 	quest.3E310A67D09BA683.quest_subtitle: "Spot any three woodland animals"
 	quest.3E310A67D09BA683.title: "Woodland Watcher"
 	quest.41BB6738B7FBEAC1.quest_desc: [
-		"Snakes turn up in warm, wild country. Watch where you step. Look straight at one for a moment and it is recorded."
+		"Snakes turn up in swamps, forests and open plains. Watch where you step. Look straight at one for a moment and it is recorded."
 	]
 	quest.41BB6738B7FBEAC1.quest_subtitle: "Spot a snake"
 	quest.41BB6738B7FBEAC1.title: "In the Grass"
@@ -2221,6 +2304,8 @@
 	quest.23644668398E8FDB.title: "Short and Sharp"
 	quest.285E12C58DC70610.quest_desc: [
 		"Two goat horns make a pair for your helmet. Add them to a helmet in the crafting grid. No Viking should be without."
+		""
+		"The cosmetic armour button in your inventory opens a second set of armour slots that only change how you look, so you can keep the horns on show over whatever is keeping you alive."
 	]
 	quest.285E12C58DC70610.quest_subtitle: "Craft Viking horns"
 	quest.285E12C58DC70610.title: "Horns"
@@ -2253,6 +2338,8 @@
 	quest.4271C9F7245044E0.title: "Smithing Table"
 	quest.4627261010DE4515.quest_desc: [
 		"What you cannot make, you can usually buy."
+		""
+		"If a villager's offers are no use to you, the cycle button in the trade screen rerolls them. It stops working once you have traded with that villager."
 	]
 	quest.4627261010DE4515.quest_subtitle: "Trade with a villager"
 	quest.4627261010DE4515.title: "What a Deal"
@@ -2314,7 +2401,7 @@
 	quest.72B5703795BEF30E.quest_subtitle: "Armed, enchanted and well supplied"
 	quest.72B5703795BEF30E.title: "Craft"
 	quest.7D7F212A00F01CF4.quest_desc: [
-		"A stick wrapped in a strip of leather. Every blade and bow in the armoury needs one."
+		"A stick wrapped in a strip of leather. Swords and longbows in the armoury are built on one."
 	]
 	quest.7D7F212A00F01CF4.quest_subtitle: "Craft a hilt"
 	quest.7D7F212A00F01CF4.title: "Get a Grip"
