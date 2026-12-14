@@ -11,7 +11,7 @@ Dragon's Edge
 ## Summary
 
 ```
-Befriend and ride dragons, chart a wild world, and build a Viking village. A How to Train Your Dragon pack built on Book of Dragons, with 194 quests to guide you.
+Befriend and ride dragons, chart a wild world, and build a Viking village. A How to Train Your Dragon pack built on Book of Dragons, with 209 quests to guide you.
 ```
 
 ## Description
@@ -27,7 +27,7 @@ while the repository is public. If it is private, upload the files from
 <p><strong>Explore a wild world, befriend dragons, and build a village worth coming home to.</strong></p>
 <p>Dragon's Edge is a <em>How to Train Your Dragon</em> modpack built around <a href="https://www.curseforge.com/minecraft/mc-mods/book-of-dragons">Book of Dragons</a>. You wash ashore with nothing. By the end you ride a dragon whose trust you earned, over a village you founded.</p>
 <p>There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.</p>
-<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>210 mods</strong>, <strong>194 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
+<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>210 mods</strong>, <strong>209 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-1-dragons.png" alt="Befriend Dragons" width="800"></p>
 <p>Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.</p>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-2-explore.png" alt="Explore" width="800"></p>
@@ -37,7 +37,7 @@ while the repository is public. If it is private, upload the files from
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-4-food.png" alt="Farm, Fish and Feast" width="800"></p>
 <p>Farmer's Delight cooking, kegs for mead and cheese, deep fishing with Aquaculture, and seasons that change what grows.</p>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-5-quests.png" alt="Guided by Quests" width="800"></p>
-<p>A quest book with <strong>194 quests</strong> leads you through the pack without forcing an order.</p>
+<p>A quest book with <strong>209 quests</strong> leads you through the pack without forcing an order.</p>
 <p><strong>Five main questlines</strong></p>
 <ol><li><strong>Landfall</strong> &ndash; survive the first nights and turn a beach into a camp.</li><li><strong>The Book of Dragons</strong> &ndash; meet the Hooligans, study dragons, tame your first and take off.</li><li><strong>Cartographer</strong> &ndash; chart the world: towers, roosts, landmarks and the sky village.</li><li><strong>Founding a Village</strong> &ndash; grow the camp into a colony with room for dragons.</li><li><strong>Chief</strong> &ndash; every dragon species, a complete Book and a thriving town. There is no final boss.</li></ol>
 <p><strong>Three side chapters</strong></p>

@@ -15,22 +15,24 @@
 			id: "2B5A34415F0B2943"
 			rewards: [
 				{
-					id: "2EA9635F16415BBD"
+					id: "2C8B42F7446F7768"
 					type: "xp"
 					xp: 30
 				}
 				{
-					id: "07720BC79BFAD147"
+					id: "3FA764ACD49404F9"
 					item: { count: 6, id: "minecraft:emerald" }
 					type: "item"
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:meet_hooligan"
-				criterion: ""
-				id: "2F30B8D96171AA93"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "bookofdragons:meet_hooligan"
+					criterion: ""
+					id: "2F30B8D96171AA93"
+					type: "advancement"
+				}
+			]
 			x: 0.0d
 			y: 0.0d
 		}
@@ -40,18 +42,20 @@
 			id: "31C707D752B8468A"
 			rewards: [
 				{
-					id: "1721D69AA431448A"
+					id: "58A3C099867299F4"
 					type: "xp"
 					xp: 50
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:root"
-				criterion: ""
-				id: "5A354892D12D6B9D"
-				type: "advancement"
-			}]
-			x: 2.0d
+			tasks: [
+				{
+					advancement: "bookofdragons:root"
+					criterion: ""
+					id: "5A354892D12D6B9D"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
 			y: 0.0d
 		}
 		{
@@ -61,18 +65,20 @@
 			optional: true
 			rewards: [
 				{
-					id: "72318720DEA95FC9"
+					id: "2DA3BE7897567566"
 					type: "xp"
 					xp: 30
 				}
 			]
-			tasks: [{
-				id: "0943D169B3612EE7"
-				item: { count: 1, id: "bookofdragons:viking_anvil" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: -2.0d
+			tasks: [
+				{
+					id: "0943D169B3612EE7"
+					item: { count: 1, id: "bookofdragons:viking_anvil" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2B5A34415F0B2943"]
@@ -81,19 +87,42 @@
 			optional: true
 			rewards: [
 				{
-					id: "7D3E3B9D44069B7F"
+					id: "5B3D9759CA61BC65"
 					type: "xp"
 					xp: 10
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:first_plush"
-				criterion: ""
-				id: "4A0D54233A435243"
-				type: "advancement"
-			}]
-			x: 2.0d
-			y: 2.0d
+			tasks: [
+				{
+					advancement: "bookofdragons:first_plush"
+					criterion: ""
+					id: "4A0D54233A435243"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["31C707D752B8468A"]
+			icon: { id: "minecraft:writable_book" }
+			id: "780BFF1A84DAEBE1"
+			optional: true
+			rewards: [
+				{
+					id: "234C2FC084F8AF43"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "515F30B9FAC9D19E"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["31C707D752B8468A"]
@@ -101,19 +130,158 @@
 			id: "17534C3E10C9D304"
 			rewards: [
 				{
-					id: "2FCC661E81F2B3C4"
+					id: "5239682295857EA3"
 					type: "xp"
 					xp: 30
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:we_have_dragons"
-				criterion: ""
-				id: "25B23B204F341D1C"
-				type: "advancement"
-			}]
-			x: 4.0d
+			tasks: [
+				{
+					advancement: "bookofdragons:we_have_dragons"
+					criterion: ""
+					id: "25B23B204F341D1C"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["17534C3E10C9D304"]
+			icon: { id: "minecraft:cod" }
+			id: "289E5EC7CB74945C"
+			optional: true
+			rewards: [
+				{
+					id: "0BB069D517238AF2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "43D1A1C1B827D45D"
+					item: { count: 4, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "27105615B6620E0E"
+					observe_type: 5
+					timer: 20L
+					to_observe: "bookofdragons:terrible_terror"
+					type: "observation"
+				}
+			]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["17534C3E10C9D304"]
+			icon: { id: "minecraft:chicken" }
+			id: "0AEFCEBF7EF8AE0A"
+			optional: true
+			rewards: [
+				{
+					id: "2B4F61E39A06E65D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "47F95974A91F5F41"
+					item: { count: 4, id: "minecraft:chicken" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1EC0403F68A42121"
+					observe_type: 5
+					timer: 20L
+					to_observe: "bookofdragons:deadlynadder"
+					type: "observation"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["17534C3E10C9D304"]
+			icon: { id: "minecraft:mutton" }
+			id: "3F61D1522B185EDF"
+			optional: true
+			rewards: [
+				{
+					id: "0B656DD5D9A3135E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4076806BD64121A5"
+					item: { count: 4, id: "minecraft:mutton" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1DEEF58689FC6A37"
+					observe_type: 5
+					timer: 20L
+					to_observe: "bookofdragons:gronckle"
+					type: "observation"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["17534C3E10C9D304"]
+			icon: { id: "minecraft:salmon" }
+			id: "159F0ACBBCF01FF0"
+			optional: true
+			rewards: [
+				{
+					id: "47541E1A671FC0DF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5BC9C06576A5078E"
+					item: { count: 4, id: "minecraft:salmon" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5BDFFEF62F28BE36"
+					observe_type: 5
+					timer: 20L
+					to_observe: "bookofdragons:hideous_zippleback"
+					type: "observation"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["17534C3E10C9D304"]
+			icon: { id: "minecraft:skeleton_skull" }
+			id: "3F010AC7F27A119A"
+			optional: true
+			rewards: [
+				{
+					id: "3A5BE2C23A99089A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "0BACCEF5C09B1E52"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["17534C3E10C9D304"]
@@ -121,147 +289,203 @@
 			id: "3766F5E64F49FAB8"
 			rewards: [
 				{
-					id: "0819E505823069C7"
+					id: "7DCCF4B2AE9B19CD"
 					type: "xp"
-					xp: 40
+					xp: 60
+				}
+				{
+					id: "70A2F671AB92C103"
+					item: { count: 1, id: "minecraft:spyglass" }
+					type: "item"
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:everything_we_know"
-				criterion: ""
-				id: "1677B9BD88C6A18B"
-				type: "advancement"
-			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:everything_we_know"
+					criterion: ""
+					id: "1677B9BD88C6A18B"
+					type: "advancement"
+				}
+			]
 			x: 6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["17534C3E10C9D304"]
+			dependencies: ["3766F5E64F49FAB8"]
 			icon: { id: "bookofdragons:book_of_dragons" }
 			id: "3D81E3FD963C9316"
 			optional: true
 			rewards: [
 				{
-					id: "64290EB016C6553B"
+					id: "66703966E2D63193"
 					type: "xp"
 					xp: 150
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:class_collector"
-				criterion: ""
-				id: "321D921ADBD6FF47"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "bookofdragons:class_collector"
+					criterion: ""
+					id: "321D921ADBD6FF47"
+					type: "advancement"
+				}
+			]
 			x: 6.0d
-			y: -2.0d
+			y: -1.5d
 		}
 		{
-			dependencies: ["3766F5E64F49FAB8"]
+			dependencies: ["3D81E3FD963C9316"]
 			icon: { id: "minecraft:bookshelf" }
 			id: "630435A4EAA4080C"
 			optional: true
 			rewards: [
 				{
-					id: "16C1CA06F1710BFB"
+					id: "1C0B747839C294FD"
 					type: "xp"
 					xp: 150
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:kill_on_sight"
-				criterion: ""
-				id: "4FC55CCE29A03B2E"
-				type: "advancement"
-			}]
-			x: 8.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["31C707D752B8468A"]
-			icon: { id: "bookofdragons:cliff_roost_map" }
-			id: "17C6F3EEFBC47F88"
-			rewards: [
+			tasks: [
 				{
-					id: "76B025C14B75A5F4"
-					type: "xp"
-					xp: 40
+					advancement: "bookofdragons:kill_on_sight"
+					criterion: ""
+					id: "4FC55CCE29A03B2E"
+					type: "advancement"
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:trail_tracker"
-				criterion: ""
-				id: "76A858D8C135BBA1"
-				type: "advancement"
-			}]
-			x: 4.0d
-			y: 2.0d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["17C6F3EEFBC47F88"]
-			icon: { id: "minecraft:spyglass" }
-			id: "1F73E74823A4F40F"
+			dependencies: ["3766F5E64F49FAB8"]
+			icon: { id: "bookofdragons:paintball" }
+			id: "2EC4F2FEDC895C6B"
+			optional: true
 			rewards: [
 				{
-					id: "4E05F7C580CEB5C4"
+					id: "79F6C1BD630AFC17"
 					type: "xp"
-					xp: 100
+					xp: 20
 				}
 				{
-					id: "13C41AAD06847D6E"
-					item: { count: 8, id: "minecraft:emerald" }
+					id: "1EA73A7D8EAC4017"
+					item: { count: 4, id: "minecraft:ink_sac" }
 					type: "item"
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:roost_discoverer"
-				criterion: ""
-				id: "34E76CDD9B699240"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					id: "4EE6181503521541"
+					item: { count: 1, id: "bookofdragons:paintball" }
+					type: "item"
+				}
+			]
 			x: 6.0d
-			y: 2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3766F5E64F49FAB8"]
 			icon: { id: "minecraft:cod" }
+			id: "3C748FDDC929B391"
+			rewards: [
+				{
+					id: "64D250B1E9541EF2"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "33FC3AE711CE2228"
+					item: { count: 4, id: "minecraft:salmon" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "756C312C674422AB"
+					item: { count: 4, id: "minecraft:chicken" }
+					type: "item"
+				}
+				{
+					id: "56DC78CE4CA6BCA0"
+					item: { count: 4, id: "minecraft:mutton" }
+					type: "item"
+				}
+				{
+					id: "79FEC10B666666AD"
+					item: { count: 4, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C748FDDC929B391"]
+			icon: { id: "minecraft:feather" }
+			id: "79C27C03E1C937C9"
+			optional: true
+			rewards: [
+				{
+					id: "071359219C9EA5FD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3A8BCA18459FA8EC"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3C748FDDC929B391"]
+			icon: { id: "minecraft:cod" }
 			id: "68AC0D32260123D9"
 			rewards: [
 				{
-					id: "04AEC9BD20111E13"
+					id: "1819A8545D6320ED"
 					type: "xp"
 					xp: 60
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:sworn_you_had_teeth"
-				criterion: ""
-				id: "4DB99D6198B28184"
-				type: "advancement"
-			}]
-			x: 8.0d
+			tasks: [
+				{
+					advancement: "bookofdragons:sworn_you_had_teeth"
+					criterion: ""
+					id: "4DB99D6198B28184"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["68AC0D32260123D9"]
-			icon: { id: "minecraft:saddle" }
+			icon: { id: "minecraft:lead" }
 			id: "5216E5CD256BB9E9"
 			optional: true
 			rewards: [
 				{
-					id: "0718AAD50B142DC0"
+					id: "6AAB4BA582F690C2"
 					type: "xp"
 					xp: 100
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:dragon_rider"
-				criterion: ""
-				id: "446C6F6C3B9C6F4E"
-				type: "advancement"
-			}]
-			x: 10.0d
-			y: -2.0d
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_rider"
+					criterion: ""
+					id: "446C6F6C3B9C6F4E"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["68AC0D32260123D9"]
@@ -269,70 +493,235 @@
 			id: "32A4066E0E2328A2"
 			rewards: [
 				{
-					id: "1178398034F2078A"
+					id: "4E3287C7447C65CD"
 					type: "xp"
 					xp: 250
 				}
 				{
-					id: "4A9409779D39DB67"
+					id: "490C42F5D8BDD093"
 					item: { count: 1, id: "minecraft:name_tag" }
 					type: "item"
 				}
 				{
-					id: "28B2F327FF1DB18D"
+					id: "4A6D229FA5DF7EB2"
 					item: { count: 10, id: "minecraft:emerald" }
 					type: "item"
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:dragon_tamer"
-				criterion: ""
-				id: "20BE0DF5C48DABC0"
-				type: "advancement"
-			}]
-			x: 10.0d
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_tamer"
+					criterion: ""
+					id: "20BE0DF5C48DABC0"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["32A4066E0E2328A2"]
-			icon: { id: "minecraft:phantom_membrane" }
-			id: "53819A1B4628BFB0"
+			icon: { id: "bookofdragons:dragon_whistle" }
+			id: "59AEE2568CF2BE26"
 			rewards: [
 				{
-					id: "3F66BA5B52F6C1F0"
+					id: "5E233F0498658878"
 					type: "xp"
-					xp: 150
+					xp: 30
+				}
+				{
+					id: "418E125FA686D16F"
+					item: { count: 4, id: "minecraft:bone" }
+					type: "item"
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:nice_and_slow"
-				criterion: ""
-				id: "4706077D546E25EF"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					id: "5D256FC6D226BCE4"
+					item: { count: 1, id: "bookofdragons:dragon_whistle" }
+					type: "item"
+				}
+			]
 			x: 12.0d
 			y: -2.0d
 		}
 		{
-			dependencies: ["53819A1B4628BFB0"]
-			icon: { id: "minecraft:feather" }
-			id: "2EB9B34739508C45"
+			dependencies: ["59AEE2568CF2BE26"]
+			icon: { id: "bookofdragons:dragon_whistle" }
+			id: "21FBEAE302E319C4"
+			rewards: [
+				{
+					id: "7C8EB72A10989C11"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:i_alone_control"
+					criterion: ""
+					id: "6BDE1E9DAEB14FDA"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["59AEE2568CF2BE26"]
+			icon: { id: "bookofdragons:rattlestaff" }
+			id: "5E45DB7065697DEB"
 			optional: true
 			rewards: [
 				{
-					id: "2461664AF7B4A691"
+					id: "55D3477FFD965C60"
 					type: "xp"
-					xp: 50
+					xp: 40
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:position_four"
-				criterion: ""
-				id: "172AB1B1F93A5993"
-				type: "advancement"
-			}]
-			x: 14.0d
-			y: -3.0d
+			tasks: [
+				{
+					id: "4011C158418551A7"
+					item: { count: 1, id: "bookofdragons:rattlestaff" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["21FBEAE302E319C4"]
+			icon: { id: "minecraft:golden_apple" }
+			id: "40FD7492AC0FF96F"
+			rewards: [
+				{
+					id: "490953CEE20DD665"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:true_bond"
+					criterion: ""
+					id: "738446C997A3F5BE"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			icon: { id: "bookofdragons:fireproof_scalemail" }
+			id: "030E2CA7CC4F3DCD"
+			optional: true
+			rewards: [
+				{
+					id: "1A8CAFD3A4B474BD"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "642B339C05AF9DDA"
+					item: { count: 1, id: "bookofdragons:fireproof_scalemail" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			icon: { id: "bookofdragons:gronckle_iron" }
+			id: "10B473145703A1A1"
+			optional: true
+			rewards: [
+				{
+					id: "625E4A02391CD508"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "7C52796BB69634A8"
+					item: { count: 1, id: "bookofdragons:gronckle_iron" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			icon: { id: "minecraft:saddle" }
+			id: "723C01B3CE421A08"
+			rewards: [
+				{
+					id: "678992DABB1CAC76"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5795C911C692A32E"
+					item: { count: 1, id: "minecraft:saddle" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["723C01B3CE421A08"]
+			icon: { id: "minecraft:feather" }
+			id: "3E52EBF7C6FE70C4"
+			optional: true
+			rewards: [
+				{
+					id: "6F58E1DEBFD5E645"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1C5AEB919AB50B5F"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["723C01B3CE421A08"]
+			icon: { id: "minecraft:phantom_membrane" }
+			id: "53819A1B4628BFB0"
+			rewards: [
+				{
+					id: "0BB1AD14C3A4BB36"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:nice_and_slow"
+					criterion: ""
+					id: "4706077D546E25EF"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["53819A1B4628BFB0"]
@@ -341,58 +730,92 @@
 			optional: true
 			rewards: [
 				{
-					id: "2FAE9A34D31FC934"
+					id: "15BBA327C3CC39DD"
 					type: "xp"
 					xp: 50
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:not_so_fireproof"
-				criterion: ""
-				id: "41299BCDA921341A"
-				type: "advancement"
-			}]
-			x: 14.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["32A4066E0E2328A2"]
-			icon: { id: "minecraft:golden_apple" }
-			id: "40FD7492AC0FF96F"
-			rewards: [
+			tasks: [
 				{
-					id: "6F6079B2DAD6FA6D"
-					type: "xp"
-					xp: 200
+					advancement: "bookofdragons:not_so_fireproof"
+					criterion: ""
+					id: "41299BCDA921341A"
+					type: "advancement"
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:true_bond"
-				criterion: ""
-				id: "738446C997A3F5BE"
-				type: "advancement"
-			}]
-			x: 12.0d
-			y: 0.0d
+			x: 13.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["32A4066E0E2328A2"]
-			icon: { id: "bookofdragons:dragon_whistle" }
-			id: "21FBEAE302E319C4"
+			dependencies: ["53819A1B4628BFB0"]
+			icon: { id: "minecraft:feather" }
+			id: "2EB9B34739508C45"
+			optional: true
 			rewards: [
 				{
-					id: "403A2B9DEC000248"
+					id: "3E2685BA4E1094C6"
 					type: "xp"
-					xp: 80
+					xp: 50
 				}
 			]
-			tasks: [{
-				advancement: "bookofdragons:i_alone_control"
-				criterion: ""
-				id: "6BDE1E9DAEB14FDA"
-				type: "advancement"
-			}]
-			x: 12.0d
+			tasks: [
+				{
+					advancement: "bookofdragons:position_four"
+					criterion: ""
+					id: "172AB1B1F93A5993"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["53819A1B4628BFB0"]
+			icon: { id: "bookofdragons:cliff_roost_map" }
+			id: "17C6F3EEFBC47F88"
+			rewards: [
+				{
+					id: "0B2A58E599687CF8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:trail_tracker"
+					criterion: ""
+					id: "76A858D8C135BBA1"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["17C6F3EEFBC47F88"]
+			icon: { id: "minecraft:spyglass" }
+			id: "1F73E74823A4F40F"
+			rewards: [
+				{
+					id: "7016B9B7EE179779"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "66F2359FEA31A45E"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:roost_discoverer"
+					criterion: ""
+					id: "34E76CDD9B699240"
+					type: "advancement"
+				}
+			]
+			x: 16.5d
 			y: 2.0d
 		}
 		{
@@ -406,21 +829,25 @@
 			id: "57666416C056CC65"
 			rewards: [
 				{
-					id: "430C3BFD0777F075"
+					id: "2263275508D3318E"
 					type: "xp"
 					xp: 400
 				}
 				{
-					id: "0F993AADCFC17EF8"
+					id: "643ECF856D2F92AD"
 					item: { count: 16, id: "minecraft:emerald" }
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "30C5512AEE02A1EF"
-				type: "checkmark"
-			}]
-			x: 16.0d
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "30C5512AEE02A1EF"
+					type: "checkmark"
+				}
+			]
+			x: 17.5d
 			y: 0.0d
 		}
 	]

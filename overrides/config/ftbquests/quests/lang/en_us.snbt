@@ -212,42 +212,94 @@
 	quest.7E319D69A61EC6E3.title: "First Harvest"
 	chapter.50B3B54E7EED063F.chapter_subtitle: ["Find, study and befriend your first dragon."]
 	chapter.50B3B54E7EED063F.title: "The Book of Dragons"
+	quest.030E2CA7CC4F3DCD.quest_desc: [
+		"Dragons shed scales, and a tamed one lets you collect them with shears."
+		""
+		"Eight scales around a slime ball make Fireproof Scalemail, a crafting material that fire and lava cannot destroy. Spare scales can also be placed as decoration."
+	]
+	quest.030E2CA7CC4F3DCD.quest_subtitle: "Craft Fireproof Scalemail"
+	quest.030E2CA7CC4F3DCD.title: "Fireproof"
+	quest.0AEFCEBF7EF8AE0A.quest_desc: [
+		"Proud, quick and fond of flowers. Look for Nadders by day in forests, jungles, cherry groves and flowering meadows."
+		""
+		"A Nadder is wary of people but can be won over, and its favourite food is raw chicken. A good first mount."
+	]
+	quest.0AEFCEBF7EF8AE0A.quest_subtitle: "Look at a Deadly Nadder"
+	quest.0AEFCEBF7EF8AE0A.title: "Field Notes: Deadly Nadder"
+	quest.10B473145703A1A1.quest_desc: [
+		"A tamed Gronckle can eat rock and cough up something better. Feed it blocks of raw iron, sandstone, dripstone and magma; it tells you how much of each it still needs."
+		""
+		"Once it has the full recipe it digests for a while, then produces Gronckle Iron."
+	]
+	quest.10B473145703A1A1.quest_subtitle: "Have a Gronckle make Gronckle Iron"
+	quest.10B473145703A1A1.title: "Gronckle Iron"
+	quest.159F0ACBBCF01FF0.quest_desc: [
+		"Two heads: one breathes gas, the other lights it. Zipplebacks come out at night in swamps and marshes, and along rivers when it rains."
+		""
+		"They keep their distance from people. Salmon is the way to both of their hearts."
+	]
+	quest.159F0ACBBCF01FF0.quest_subtitle: "Look at a Hideous Zippleback"
+	quest.159F0ACBBCF01FF0.title: "Field Notes: Hideous Zippleback"
 	quest.17534C3E10C9D304.quest_desc: [
 		"Go and find one. Dragons see, hear and remember, and each has its own temperament."
 		""
 		"Watch for a while before you walk up. You will learn a lot, and so will your Book."
+		""
+		"The four quests around this one point you at the gentler species and where they live."
 	]
 	quest.17534C3E10C9D304.quest_subtitle: "See a dragon"
 	quest.17534C3E10C9D304.title: "We Have Dragons"
 	quest.17C6F3EEFBC47F88.quest_desc: [
 		"Dragons gather at roosts. Hooligans sell maps that point to the nearest one."
 		""
-		"Right-click a roost map to locate the roost, then make your way there."
+		"Right-click a roost map to locate the roost, then make your way there. It is a far shorter trip by air."
 	]
 	quest.17C6F3EEFBC47F88.quest_subtitle: "Approach a dragon roost"
 	quest.17C6F3EEFBC47F88.title: "Trail Tracker"
-	quest.1F73E74823A4F40F.quest_desc: ["Go inside. Carefully."]
+	quest.1F73E74823A4F40F.quest_desc: [
+		"Go inside. Carefully."
+		""
+		"There are five kinds of roost, each home to different dragons. The Cartographer chapter tracks them all."
+	]
 	quest.1F73E74823A4F40F.quest_subtitle: "Find and enter a dragon roost"
 	quest.1F73E74823A4F40F.title: "Roost Discoverer"
 	quest.21FBEAE302E319C4.quest_desc: [
-		"A Dragon Whistle calls one dragon to you from anywhere, as long as you are outside in the Overworld. Right-click a tamed dragon with it to bind."
+		"Right-click your tamed dragon with the whistle to bind it. After that the whistle calls it from far away, as long as you are outside in the Overworld."
 		""
-		"A Rattle-Staff commands every dragon you own at once."
+		"The closer your bond, the farther away it hears you."
 	]
 	quest.21FBEAE302E319C4.quest_subtitle: "Bind a dragon to a Dragon Whistle or a Rattle-Staff"
 	quest.21FBEAE302E319C4.title: "Call and Command"
-	quest.2B5A34415F0B2943.quest_desc: [
-		"Now that you have iron to your name, a travelling Hooligan merchant will start turning up near you."
+	quest.289E5EC7CB74945C.quest_desc: [
+		"Small as a cat and never alone. Terrors gather in packs along beaches and stony shores, out over the sea, and in jungles near water. They are about by day."
 		""
-		"Hooligans are Vikings who know dragons. Trade with one to get started."
+		"They are shy rather than dangerous, love cod, and are too small to ride. A good first friend."
+	]
+	quest.289E5EC7CB74945C.quest_subtitle: "Look at a Terrible Terror"
+	quest.289E5EC7CB74945C.title: "Field Notes: Terrible Terror"
+	quest.2B5A34415F0B2943.quest_desc: [
+		"Now that you have iron to your name, a travelling Hooligan merchant will start turning up near you. A message tells you when one has arrived."
+		""
+		"Hooligans are Vikings who know dragons. They take iron ingots and mutton as well as emeralds, so bring something to trade."
+		""
+		"This chapter runs in five stages: the Hooligan, study, trust, keeping a dragon and flight."
 	]
 	quest.2B5A34415F0B2943.quest_subtitle: "Trade with a Hooligan"
 	quest.2B5A34415F0B2943.title: "A Stranger in Camp"
-	quest.2EB9B34739508C45.quest_desc: ["Flying straight is only half of it. Learn to dodge."]
+	quest.2EB9B34739508C45.quest_desc: [
+		"Flying straight is only half of it. Learn to dodge."
+	]
 	quest.2EB9B34739508C45.quest_subtitle: "Dodge in the air on a dragon"
 	quest.2EB9B34739508C45.title: "Position Four"
+	quest.2EC4F2FEDC895C6B.quest_desc: [
+		"An ink sac and any dye make four paintballs. Throw one at a dragon and the Book starts tracking it under Tracked Dragons, so you can find it again."
+		""
+		"Paint wears off with time and washes off in water. Glow paintballs are easier to spot in the dark."
+	]
+	quest.2EC4F2FEDC895C6B.quest_subtitle: "Craft a paintball"
+	quest.2EC4F2FEDC895C6B.title: "Marked"
 	quest.2FCD829FDC623F6D.quest_desc: [
-		"Craft a Viking Anvil or buy one from a Hooligan."
+		"Craft a Viking Anvil from a block of iron, an iron ingot and three logs, or buy one from a Hooligan."
 		""
 		"Placed in your village, it turns an unemployed villager into a Hooligan trader of your own."
 	]
@@ -263,29 +315,90 @@
 	quest.32A4066E0E2328A2.quest_desc: [
 		"Keep at it until the dragon is yours."
 		""
-		"Shift and right-click a tamed dragon with the Book to see its details. A tamed dragon that is badly hurt collapses and recovers instead of dying."
+		"Shift and right-click a tamed dragon with the Book to see its details: health, food, rest, temperament and how well it knows you. A tamed dragon that is badly hurt collapses and recovers instead of dying."
+		""
+		"Two paths open from here. Up: keeping your dragon. Down: riding it."
 	]
 	quest.32A4066E0E2328A2.quest_subtitle: "Tame your first dragon"
 	quest.32A4066E0E2328A2.title: "Dragon Tamer"
-	quest.3766F5E64F49FAB8.quest_desc: ["Keep observing until the Book records its first fact about a dragon."]
+	quest.3766F5E64F49FAB8.quest_desc: [
+		"Keep observing until the Book records its first fact about a dragon."
+		""
+		"Each species has pages for habitat, diet, temperament and taming. What you see goes in as fact; the rest starts as hunters' tales, which are not always right."
+		""
+		"Once you know what a dragon eats and how it behaves, you are ready to try making friends."
+	]
 	quest.3766F5E64F49FAB8.quest_subtitle: "Write a first fact in the Book"
 	quest.3766F5E64F49FAB8.title: "Everything We Know"
-	quest.3C022C516E753FC5.quest_desc: ["Not every dragon breathes fire. Some are stuffed with wool."]
+	quest.3C022C516E753FC5.quest_desc: [
+		"Not every dragon breathes fire. Some are stuffed with wool."
+		""
+		"Plushes are more than decoration: many dragons treat them as toys and will play with one."
+	]
 	quest.3C022C516E753FC5.quest_subtitle: "Pick up your first plush"
 	quest.3C022C516E753FC5.title: "A Friend to Hug"
-	quest.3D81E3FD963C9316.quest_desc: ["Dragons are sorted into classes. See at least one of each."]
+	quest.3C748FDDC929B391.quest_desc: [
+		"Every species has a favourite food, a treat and something it will not touch. The Book tells you which once you have watched one eat."
+		""
+		"Chicken for a Nadder, mutton for a Gronckle, cod for a Terror: with these three in your pack you are ready for any of the gentler dragons."
+	]
+	quest.3C748FDDC929B391.quest_subtitle: "Carry raw chicken, mutton and cod"
+	quest.3C748FDDC929B391.title: "A Peace Offering"
+	quest.3D81E3FD963C9316.quest_desc: [
+		"Dragons are sorted into classes: Stoker, Boulder, Tracker, Sharp, Mystery and Strike. See at least one of each."
+		""
+		"This one takes a lot of travelling. Come back to it."
+	]
 	quest.3D81E3FD963C9316.quest_subtitle: "See a dragon of every class"
 	quest.3D81E3FD963C9316.title: "Strike, Fear, Mystery"
-	quest.40FD7492AC0FF96F.quest_desc: ["Taming is the beginning. Spend time with your dragon until you truly bond."]
+	quest.3E52EBF7C6FE70C4.quest_desc: [
+		"Before you leave the ground, open the manual in the Book and read In the Air. Flying has its own keys for climbing, diving, braking and dodging, and hard flying tires your dragon."
+		""
+		"To land, fly low over open ground. Only the larger dragons can carry a rider."
+		""
+		"Tick this off once you have read it."
+	]
+	quest.3E52EBF7C6FE70C4.quest_subtitle: "Learn the flight controls"
+	quest.3E52EBF7C6FE70C4.title: "Flight School"
+	quest.3F010AC7F27A119A.quest_desc: [
+		"Some dragons do not wait to be introduced. These four attack people on sight:"
+		""
+		"Monstrous Nightmare: hot, dry lands and lava pools. Sets itself on fire."
+		"Speed Stinger: cold forests at night, in packs. Its sting paralyses."
+		"Skrill: thunderstorms and frozen peaks. Rides the lightning."
+		"Whispering Death: deep, dark caves. Bores through rock."
+		""
+		"All of them can be tamed, but not as a first dragon. Tick this off once you have read it."
+	]
+	quest.3F010AC7F27A119A.quest_subtitle: "Know which dragons attack first"
+	quest.3F010AC7F27A119A.title: "Kill on Sight"
+	quest.3F61D1522B185EDF.quest_desc: [
+		"Slow, stubborn and usually asleep. Gronckles nest by day in shallow caves under hills, mountains and stony shores, often near ore."
+		""
+		"They do not run from people, which makes them the easiest dragon to approach. They eat mutton and treasure gold ore. A good first mount."
+	]
+	quest.3F61D1522B185EDF.quest_subtitle: "Look at a Gronckle"
+	quest.3F61D1522B185EDF.title: "Field Notes: Gronckle"
+	quest.40FD7492AC0FF96F.quest_desc: [
+		"Taming is the beginning. Feed your dragon, travel with it and keep it company, and your bond grows level by level."
+		""
+		"A closer bond unlocks more: taking orders, a second ability, carrying a pack, and later catching you when you fall."
+	]
 	quest.40FD7492AC0FF96F.quest_subtitle: "Bond with a dragon"
 	quest.40FD7492AC0FF96F.title: "True Bond"
-	quest.4772F0105EA8C29A.quest_desc: ["Your dragon has a breath attack. Use it while riding."]
-	quest.4772F0105EA8C29A.quest_subtitle: "Fire a dragon's breath from its back"
+	quest.4772F0105EA8C29A.quest_desc: [
+		"Your dragon has a breath attack. Use it while riding."
+	]
+	quest.4772F0105EA8C29A.quest_subtitle: "Fire a dragon’s breath from its back"
 	quest.4772F0105EA8C29A.title: "Not So Fireproof"
-	quest.5216E5CD256BB9E9.quest_desc: ["Some dragons need to be shown you will not let go. Hold on."]
+	quest.5216E5CD256BB9E9.quest_desc: [
+		"The larger dragons finish by letting you climb on, and then try to throw you off. Hold on."
+	]
 	quest.5216E5CD256BB9E9.quest_subtitle: "Hold on until a wild dragon stops bucking"
 	quest.5216E5CD256BB9E9.title: "Dragon Rider"
-	quest.53819A1B4628BFB0.quest_desc: ["Climb on and leave the ground."]
+	quest.53819A1B4628BFB0.quest_desc: [
+		"Climb on with an empty hand and leave the ground."
+	]
 	quest.53819A1B4628BFB0.quest_subtitle: "Take off on a dragon"
 	quest.53819A1B4628BFB0.title: "Nice and Slow"
 	quest.57666416C056CC65.quest_desc: [
@@ -297,7 +410,21 @@
 	]
 	quest.57666416C056CC65.quest_subtitle: "You have a dragon"
 	quest.57666416C056CC65.title: "Rider of the Edge"
-	quest.630435A4EAA4080C.quest_desc: ["Pick a species and stick with it until the Book knows it well."]
+	quest.59AEE2568CF2BE26.quest_desc: [
+		"Two bones and an iron nugget, set in a diagonal line. A whistle is tied to one dragon and calls it to you."
+	]
+	quest.59AEE2568CF2BE26.quest_subtitle: "Craft a Dragon Whistle"
+	quest.59AEE2568CF2BE26.title: "Whistle"
+	quest.5E45DB7065697DEB.quest_desc: [
+		"Where a whistle calls one dragon, a Rattle-Staff commands all of them. Shift and right-click a dragon to bind it to the staff."
+		""
+		"Click to send your dragons somewhere, call them to follow or stand them down. Hold to make them sit, attack a target or go to roost. The manual in the Book has the details."
+	]
+	quest.5E45DB7065697DEB.quest_subtitle: "Craft a Rattle-Staff"
+	quest.5E45DB7065697DEB.title: "The Rattle-Staff"
+	quest.630435A4EAA4080C.quest_desc: [
+		"Pick a species and stick with it until the Book knows it well."
+	]
 	quest.630435A4EAA4080C.quest_subtitle: "Learn most of what there is to know about one species"
 	quest.630435A4EAA4080C.title: "Know Your Dragon"
 	quest.68AC0D32260123D9.quest_desc: [
@@ -309,6 +436,31 @@
 	]
 	quest.68AC0D32260123D9.quest_subtitle: "Give a wild dragon what it asks of you"
 	quest.68AC0D32260123D9.title: "Earning Trust"
+	quest.723C01B3CE421A08.quest_desc: [
+		"Saddles cannot be crafted. Look for one in village, dungeon and ruin chests, or fish one up as treasure."
+		""
+		"Your dragon's inventory holds its saddle and, once you are close enough, a pack for cargo. The manual in the Book shows how to open it."
+	]
+	quest.723C01B3CE421A08.quest_subtitle: "Get a saddle"
+	quest.723C01B3CE421A08.title: "Saddle Up"
+	quest.780BFF1A84DAEBE1.quest_desc: [
+		"Open the Book and turn to the Dragon Rider's Manual. It shows every control for taming, keeping, riding and fighting alongside a dragon, with the keys you have bound."
+		""
+		"The keys themselves are listed under Controls, in the Book of Dragons section."
+		""
+		"Tick this off once you have found it."
+	]
+	quest.780BFF1A84DAEBE1.quest_subtitle: "Read the manual inside the Book"
+	quest.780BFF1A84DAEBE1.title: "The Rider’s Manual"
+	quest.79C27C03E1C937C9.quest_desc: [
+		"A dragon tells you what it wants. Look at it and the Book notes what it is asking for."
+		""
+		"It may want you to approach slowly, stand still, hold out an empty hand, play tag, share a meal, keep it company, bring it something shiny or spar with it. Each species asks for its own things in its own order."
+		""
+		"Give it what it asks and it warms to you. Rush it and it does not. Tick this off once you have read it."
+	]
+	quest.79C27C03E1C937C9.quest_subtitle: "How taming works"
+	quest.79C27C03E1C937C9.title: "Reading a Dragon"
 	chapter.2D16D7A5EC6D0C9A.chapter_subtitle: ["Chart the world: towers, roosts, landmarks and a village in the clouds."]
 	chapter.2D16D7A5EC6D0C9A.title: "Cartographer"
 	quest.043A79C96BF95F2B.quest_desc: ["Different dragons favour different roosts. Hooligans sell a map for each kind."]
