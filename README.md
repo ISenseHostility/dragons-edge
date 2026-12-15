@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
-  <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/github/v/release/ISenseHostility/dragons-edge?style=for-the-badge&amp;label=Release&amp;labelColor=0c1b33&amp;color=f3b867" alt="Latest release"></a>
-  <a href="https://www.curseforge.com/minecraft/modpacks/dragons-edge-riders-of-berk"><img src="https://img.shields.io/badge/CurseForge-Install-f3b867?style=for-the-badge&amp;labelColor=0c1b33&amp;logo=curseforge&amp;logoColor=f3b867" alt="Install from CurseForge"></a>
-  <a href="MODS.md"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FISenseHostility%2Fdragons-edge%2Fmain%2Fmanifest.json&amp;query=%24.files.length&amp;label=Mods&amp;style=for-the-badge&amp;labelColor=0c1b33&amp;color=f3b867" alt="Mod count"></a>
-  <a href="#questlines"><img src="https://img.shields.io/badge/Quests-410-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="410 quests"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="MIT licence"></a>
+  <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
+  <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version" height="50"></a>
+  <a href="https://www.curseforge.com/minecraft/modpacks/dragons-edge-riders-of-berk"><img src="branding/badges/curseforge.png" alt="Install from CurseForge" height="50"></a>
+  <a href="MODS.md"><img src="branding/badges/mods.png" alt="Mod count" height="50"></a>
+  <a href="#questlines"><img src="branding/badges/quests.png" alt="Quest count" height="50"></a>
+  <a href="LICENSE"><img src="branding/badges/licence.png" alt="MIT licence" height="50"></a>
 </p>
 
 <p align="center">
@@ -154,8 +154,8 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/config/defaultoptions/` | Default game options and keybinds, applied by Default Options on first launch |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
-| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, and the script that builds the Book of Dragons species files |
-| `branding/` | Icon, banner, section headers and main menu art, with the pages they are rendered from |
+| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the script that builds the Book of Dragons species files, and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
+| `branding/` | Icon, banners, section headers, badges and the main menu preview. All of it is pixel art drawn by the code in `branding/src/`, which also draws the main menu images in `overrides/config/fancymenu/assets/`; the pixel fonts there are under the SIL Open Font Licence |
 | `profileImage/` | Pack icon |
 | `SERVER.md` | Building and running a server |
 | `CHANGELOG.md` | What changed in each version |

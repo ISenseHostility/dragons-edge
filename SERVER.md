@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
-  <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
-  <a href="https://adoptium.net"><img src="https://img.shields.io/badge/Java-21-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Java 21"></a>
-  <img src="https://img.shields.io/badge/Memory-8_GB-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="8 GB of memory">
+  <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
+  <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
+  <a href="https://adoptium.net"><img src="branding/badges/java.png" alt="Java 21" height="50"></a>
+  <img src="branding/badges/memory.png" alt="8 GB of memory" height="50">
 </p>
 
 <p align="center">

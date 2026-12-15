@@ -33,9 +33,9 @@ element {
   source = [source:local]/config/fancymenu/assets/dragons_edge/logo.png
   anchor_point = mid-left
   x = 20
-  y = -117
-  width = 200
-  height = 65
+  y = -100
+  width = 190
+  height = 46
   stay_on_screen = false
 }
 
