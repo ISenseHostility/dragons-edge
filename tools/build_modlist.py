@@ -18,6 +18,8 @@ stale without any error in the game:
   - the version shown on the main menu
   - the Book of Dragons species files in the pack datapack, which
     tools/dragon_diets.py builds from one Book of Dragons jar
+  - the version and counts drawn on the badges and banners, which
+    tools/build_branding.js records in branding/badges/values.json
 """
 import argparse
 import json
@@ -31,7 +33,8 @@ OPTIONS = ROOT / "overrides" / "config" / "defaultoptions" / "options.txt"
 IRIS = ROOT / "overrides" / "config" / "iris.properties"
 SHADERPACKS = ROOT / "overrides" / "shaderpacks"
 MENU = ROOT / "overrides" / "config" / "fancymenu" / "customization" / "dragons_edge_title_screen.txt"
-BADGE = "https://img.shields.io/badge/{label}-{value}-f3b867?style=for-the-badge&amp;labelColor=0c1b33"
+QUESTS = ROOT / "overrides" / "config" / "ftbquests" / "quests" / "chapters"
+DRAWN = ROOT / "branding" / "badges" / "values.json"
 
 
 def md(text):
@@ -41,9 +44,18 @@ def md(text):
     return text
 
 
-def badge(label, value, alt, href=None):
-    img = f'<img src="{BADGE.format(label=label, value=value.replace("-", "--").replace(" ", "%20"))}" alt="{alt}">'
+def badge(name, alt, href=None):
+    """One of the pixel badges in branding/badges/, drawn by tools/build_branding.js."""
+    img = f'<img src="branding/badges/{name}.png" alt="{alt}" height="50">'
     return f'<a href="{href}">{img}</a>' if href else img
+
+
+def count_quests():
+    total = 0
+    for f in sorted(QUESTS.glob("*.snbt")):
+        block = re.search(r"\n\tquests: \[(.*?)\n\t\]", f.read_text(encoding="utf-8"), re.S)
+        total += len(re.findall(r"\n\t\t\{", block.group(1))) if block else 0
+    return total
 
 
 def load():
@@ -122,6 +134,19 @@ def check_files(manifest, data):
     if not shown or shown.group(1) != manifest["version"]:
         problems.append(f"the main menu shows {shown.group(1) if shown else 'no version'}, but the pack is "
                         f"{manifest['version']}: change the text in {MENU.relative_to(ROOT)}")
+
+    # The badges, banners and menu preview have the version and counts drawn in.
+    drawn = json.loads(DRAWN.read_text(encoding="utf-8")) if DRAWN.exists() else {}
+    current = {
+        "version": manifest["version"],
+        "minecraft": manifest["minecraft"]["version"],
+        "neoforge": manifest["minecraft"]["modLoaders"][0]["id"].split("-", 1)[1],
+        "mods": len(manifest["files"]),
+        "quests": count_quests(),
+    }
+    stale = [f"{k} {drawn.get(k)} (now {v})" for k, v in current.items() if drawn.get(k) != v]
+    if stale:
+        problems.append("the art in branding/ shows " + ", ".join(stale) + ": run node tools/build_branding.js")
     return problems
 
 
@@ -141,10 +166,10 @@ def render(manifest, data, client_only):
         "</p>",
         "",
         '<p align="center">',
-        "  " + badge("Mods", str(total), f"{total} mods"),
-        "  " + badge("Minecraft", minecraft, f"Minecraft {minecraft}", "https://www.minecraft.net"),
-        "  " + badge("NeoForge", neoforge, f"NeoForge {neoforge}", "https://neoforged.net"),
-        "  " + badge("Pack", version, f"Pack version {version}",
+        "  " + badge("mods", f"{total} mods"),
+        "  " + badge("minecraft", f"Minecraft {minecraft}", "https://www.minecraft.net"),
+        "  " + badge("neoforge", f"NeoForge {neoforge}", "https://neoforged.net"),
+        "  " + badge("version", f"Pack version {version}",
                      "https://github.com/ISenseHostility/dragons-edge/releases/latest"),
         "</p>",
         "",

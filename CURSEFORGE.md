@@ -24,6 +24,7 @@ while the repository is public. If it is private, upload the files from
 
 ```html
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/banner.png" alt="Dragon's Edge" width="800"></p>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/mods.png" alt="Mod count" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/quests.png" alt="Quest count" height="50"> <a href="https://github.com/ISenseHostility/dragons-edge"><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/github.png" alt="Source on GitHub" height="50"></a></p>
 <p><strong>Explore a wild world, befriend dragons, and build a village worth coming home to.</strong></p>
 <p>Dragon's Edge is a <em>How to Train Your Dragon</em> modpack built around <a href="https://www.curseforge.com/minecraft/mc-mods/book-of-dragons">Book of Dragons</a>. You wash ashore with nothing. By the end you ride a dragon whose trust you earned, over a village you founded.</p>
 <p>There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.</p>

@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Mods-212-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="212 mods">
-  <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
-  <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/badge/Pack-1.5.0-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Pack version 1.5.0"></a>
+  <img src="branding/badges/mods.png" alt="212 mods" height="50">
+  <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
+  <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.5.0" height="50"></a>
 </p>
 
 <p align="center">
