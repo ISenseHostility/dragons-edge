@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "fishes": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "#minecraft:fishes"
+        }
+      }
+    },
+    "raw_fish": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "#c:foods/raw_fish"
+        }
+      }
+    },
+    "minnow": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "aquaculture:minnow"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "fishes",
+      "raw_fish",
+      "minnow"
+    ]
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing. Entries with a file block are switched on by file name (resource packs in overrides/options.txt, the default shader in overrides/config/iris.properties): when the manifest's fileID for one changes, put the new file's id and name here and the script says what else to update.",
+  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing. Entries with a file block are switched on by file name (resource packs in overrides/options.txt, the default shader in overrides/config/iris.properties): when the manifest's fileID for one changes, put the new file's id and name here and the script says what else to update. Book of Dragons' file block records the jar tools/dragon_diets.py built the pack's species files from; when its fileID changes, run that script.",
   "categories": [
     {
       "key": "dragons",
@@ -74,7 +74,12 @@
       "author": "MrMagister",
       "url": "https://www.curseforge.com/minecraft/mc-mods/book-of-dragons",
       "category": "dragons",
-      "note": "The heart of the pack: dragons to study, befriend, tame and ride, and the Book that records them."
+      "note": "The heart of the pack: dragons to study, befriend, tame and ride, and the Book that records them.",
+      "file": {
+        "id": 9692290,
+        "name": "bookofdragons-1.4.2-1.21.1.jar",
+        "use": "species data"
+      }
     },
     {
       "projectID": 1766276,

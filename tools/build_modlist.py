@@ -16,6 +16,8 @@ stale without any error in the game:
   - the default shader in overrides/config/iris.properties, and its settings
     file in overrides/shaderpacks/
   - the version shown on the main menu
+  - the Book of Dragons species files in the pack datapack, which
+    tools/dragon_diets.py builds from one Book of Dragons jar
 """
 import argparse
 import json
@@ -79,7 +81,11 @@ def check_files(manifest, data):
     named = [m for m in data["mods"] if "file" in m]
     for m in named:
         current = file_ids.get(m["projectID"])
-        if current is not None and current != m["file"]["id"]:
+        if current is not None and current != m["file"]["id"] and m["file"]["use"] == "species data":
+            problems.append(f"{m['name']} is now file {current} in manifest.json, but the species files in the pack "
+                            f"datapack were built from file {m['file']['id']} ({m['file']['name']}). Run python3 "
+                            f"tools/dragon_diets.py to rebuild them from the new file.")
+        elif current is not None and current != m["file"]["id"]:
             problems.append(f"{m['name']} is now file {current} in manifest.json, but tools/modlist.json records "
                             f"file {m['file']['id']} ({m['file']['name']}). Put the new file's id and name in "
                             f"tools/modlist.json; this check then says what else to rename.")

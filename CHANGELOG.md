@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4.0
+
+**Quests**
+- Landfall's fishing quest counts any fish caught with any rod, Aquaculture's included. It used the vanilla Fishy Business advancement, which only counts cod, salmon, tropical fish and pufferfish.
+
+**Dragons**
+- Wild dragons take Aquaculture's closest fish as they take cod and salmon. Atlantic cod and pollock count as cod; pink salmon, rainbow trout and brown trout count as salmon. Night Fury, Hideous Zippleback, Speed Stinger, Terrible Terror and Hobgobbler take them as favourite foods or treats, and each is one more food to discover in that species' Book entry.
+- Dragons eat Aquaculture's raw fish fillets.
+
+**Pack**
+- The version under the main menu buttons is no longer cut off at the bottom.
+
+**Documentation**
+- New `tools/dragon_diets.py` builds the pack's Book of Dragons species files. They replace the mod's own files, so `tools/build_modlist.py --check` fails after a Book of Dragons update until they are rebuilt.
+
 ## 1.3.0
 
 **Pack**
@@ -47,3 +62,44 @@
 - The server pack leaves out 46 client-only mods and ships its own settings, including `allow-flight` so dragon riders are not kicked.
 - The server runs Distant Horizons and generates distant terrain for players within 128 chunks, on two throttled threads.
 - Open Parties and Claims now uses FTB Teams parties, so one party shares quests and claims.
+
+## 1.1.0
+
+**Quests**
+- Every chapter is larger and laid out in stages, with gate quests between them: 402 quests, up from 177. Landfall 13 → 30, Book of Dragons 19 → 34, Cartographer 31 → 52, Founding a Village 32 → 54, Chief 23 → 55, Hearth 23 → 73, Wilds 24 → 71, Craft 12 → 33.
+- Cartographer lays out its sets as rings around their gate quests. Founding a Village gains food and industry branches.
+- Chief adds field notes for the five feared dragons, colony production and military branches, and rings of specialist huts and raider holds.
+- Hearth has five rows, each with a gate quest: the garden, the kitchen, the cellar, the fishing shed and the home, plus a row of decoration quests.
+- Wilds groups animals into four rings by habitat, with new sea quests and two rings of ruins and odd places.
+- Craft adds a steel and chainmail forge line, more trade quests, and vanilla enchanting and Apothic Spawners quests. Quests for Apotheosis, Apothic Enchanting and Ender Storage, which are not in the pack, are gone.
+- New quests for mods that had none: Comforts' sleeping bag, Domum Ornamentum's Architect's Cutter, the Diamond Magnum Torch, snad, eight Macaw's building quests and YUNG's Nether fortress.
+- Quest fixes: Cartographer opens with visiting a village, not placing a waystone. Neptune's Metal comes after Neptune's Bounty, its only source. Green Fingers lists the 19 crops it needs. The snake and great white shark quests name the right habitats. The hilt quest no longer says heavy crossbows need one.
+
+**Pack**
+- Custom main menu, made with FancyMenu (and Melody, which it needs): the Dragon's Edge background and logo, restyled buttons, and the Realms, language and accessibility buttons hidden.
+- Fixed a crash when loading a world: the MineColonies Tweaks and Compatibility addons are updated to builds that match MineColonies 1.1.1420.
+- Added Dynamic Trees Plus, which Dynamic Trees - Terralith requires.
+- Removed Chunky.
+- Lower Distant Horizons defaults: a 128-chunk radius (was 256), 4 threads at 75% (was 8 at 100%), and 4 DH Turbo workers.
+- No two controls share a key any more. Book of Dragons' second ability is on Left Alt, Ore Excavation on the backtick key with its shape toggle on `.`, Xaero's enlarge map on `-`, Supplementaries' quiver on H, Corpse's death history on `=`, Sophisticated Backpacks' inventory interaction on `\`, the Open Parties and Claims party screen on `;`, FirstPerson on F10 and the light overlay on F12. Simple Voice Chat talks on V, mutes on `,` and turns off on N.
+- Removed leftover Apotheosis keybinds and settings.
+
+**Documentation**
+- A CurseForge description and a new pack icon.
+- The README recommends Java arguments for smoother dragon flight (ZGC, which needs 12 GB or more) and lists the expanded questlines.
+
+## 1.0.0
+
+First release: a How to Train Your Dragon pack built around Book of Dragons, for Minecraft 1.21.1 on NeoForge 21.1.268, with 208 mods.
+
+**Quests**
+- 177 quests in FTB Quests, across five main questlines: Landfall (13), The Book of Dragons (19), Cartographer (31), Founding a Village (32) and Chief (23).
+- Landfall covers the first days: tools, a bed, a campfire, a farm, fishing, a cooking pot and the first iron. The Book of Dragons follows Book of Dragons' advancements, from meeting the Hooligans and getting the Book to taming, flying and bonding. Cartographer sends you to villages, biomes, towers, a sky village, the five roost types and landmarks. Founding a Village follows MineColonies from the supply camp to a ten-citizen colony. Chief asks for every species tamed, the Book completed, 50 citizens and a level 5 Town Hall.
+- Three optional side chapters in their own group: Hearth (23) for food and home, Wilds (24) for wildlife, the sea and ruins, and Craft (12) for gear, enchanting and trade.
+- XP rewards follow how much a quest asks, and item rewards are things the next step uses: building materials and food for the village, warp scrolls for travel, name tags for dragons.
+
+**Pack**
+- MineColonies for the village, with Stylecolonies and its Compatibility and Tweaks addons. Farmer's Delight, Brewin' and Chewin', Aquaculture and Serene Seasons for food and farming. Small Ships, Waystones and Xaero's maps for travel. Distant Horizons, Dynamic Trees, Tectonic and Terralith for the world.
+- Iris with Complementary Reimagined and Euphoria Patches as the default shader.
+- MineColonies raids are gentler: difficulty 3 instead of 5, every 20 nights on average instead of 14, and raiders no longer break blocks.
+- Toast Control hides recipe and tutorial pop-ups but keeps advancement pop-ups, so Book of Dragons and MineColonies milestones still show.
