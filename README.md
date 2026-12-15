@@ -148,12 +148,12 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `modlist.html` | Plain mod list in the CurseForge export format |
 | `overrides/config/` | Mod configuration |
 | `overrides/config/ftbquests/quests/` | Quest chapters, their text and reward tables |
-| `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, unified duplicates and extra structure loot |
+| `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, unified duplicates, extra structure loot and dragon diets |
 | `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
 | `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/options.txt` | Default game options |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
-| `tools/` | Mod list data, and the script that builds `MODS.md` from it and checks the settings that name pack files or the version |
+| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, and the script that builds the Book of Dragons species files |
 | `branding/` | Icon, banner, section headers and main menu art, with the pages they are rendered from |
 | `profileImage/` | Pack icon |
 | `SERVER.md` | Building and running a server |
@@ -169,6 +169,6 @@ Mod jars are not stored here. Worlds, logs, caches and other per-machine files a
 
 Every mod belongs to its author; the full list, with what each one does and who made it, is in the [mod list](MODS.md). Special thanks to MrMagister for Book of Dragons. The default shader is [Complementary Reimagined](https://www.complementary.dev) by EminGT, with [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) by SpacEagle17.
 
-The repository's own work (quests, configuration, the datapack, scripts and art) is under the [MIT licence](LICENSE). Mods, resource packs and shaders are downloaded from CurseForge and keep their own licences.
+The repository's own work (quests, configuration, the datapack, scripts and art) is under the [MIT licence](LICENSE). Mods, resource packs and shaders are downloaded from CurseForge and keep their own licences. The Book of Dragons species files in the datapack (`data/bookofdragons/fauna/species/`) are MrMagister's, with fish added by `tools/dragon_diets.py`, and are not covered by the MIT licence.
 
 <sub><em>How to Train Your Dragon</em> is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.</sub>

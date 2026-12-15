@@ -6,10 +6,14 @@
 - Landfall's fishing quest counts any fish caught with any rod, Aquaculture's included. It used the vanilla Fishy Business advancement, which only counts cod, salmon, tropical fish and pufferfish.
 
 **Dragons**
+- Wild dragons take Aquaculture's closest fish as they take cod and salmon. Atlantic cod and pollock count as cod; pink salmon, rainbow trout and brown trout count as salmon. Night Fury, Hideous Zippleback, Speed Stinger, Terrible Terror and Hobgobbler take them as favourite foods or treats, and each is one more food to discover in that species' Book entry.
 - Dragons eat Aquaculture's raw fish fillets.
 
 **Pack**
 - The version under the main menu buttons is no longer cut off at the bottom.
+
+**Documentation**
+- New `tools/dragon_diets.py` builds the pack's Book of Dragons species files. They replace the mod's own files, so `tools/build_modlist.py --check` fails after a Book of Dragons update until they are rebuilt.
 
 ## 1.3.0
 
