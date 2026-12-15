@@ -985,5 +985,69 @@
 			x: 17.5d
 			y: 0.0d
 		}
+		{
+			dependencies: [
+				"3766F5E64F49FAB8"
+				"561607D22A5D4016"
+			]
+			icon: { id: "exposure:camera" }
+			id: "4D8B1CE03C242D7C"
+			optional: true
+			rewards: [
+				{
+					id: "4BADA87A91053DC2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6BB524514E8DA3B3"
+					item: { count: 2, id: "exposure:black_and_white_film" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:photograph_dragon"
+					criterion: ""
+					icon: { id: "exposure:photograph" }
+					id: "22A0950EF9C94C0A"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5216E5CD256BB9E9"
+				"561607D22A5D4016"
+			]
+			icon: { id: "exposure:camera_stand" }
+			id: "77379E04C7A66A5C"
+			optional: true
+			rewards: [
+				{
+					id: "42A3892F0CC433DE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "66B70C0842CB174C"
+					item: { count: 1, id: "exposure:glass_photograph_frame" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:dragon_portrait"
+					criterion: ""
+					icon: { id: "exposure:camera_stand" }
+					id: "3954ADE1FD57A63B"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: -3.0d
+		}
 	]
 }

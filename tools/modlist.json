@@ -1,5 +1,5 @@
 {
-  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing. Entries with a file block are switched on by file name (resource packs in overrides/options.txt, the default shader in overrides/config/iris.properties): when the manifest's fileID for one changes, put the new file's id and name here and the script says what else to update. Book of Dragons' file block records the jar tools/dragon_diets.py built the pack's species files from; when its fileID changes, run that script.",
+  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing. Entries with a file block are switched on by file name (resource packs in overrides/config/defaultoptions/options.txt, the default shader in overrides/config/iris.properties): when the manifest's fileID for one changes, put the new file's id and name here and the script says what else to update. Book of Dragons' file block records the jar tools/dragon_diets.py built the pack's species files from; when its fileID changes, run that script.",
   "categories": [
     {
       "key": "dragons",
@@ -386,6 +386,14 @@
       "note": "Sleeping bags and hammocks for nights away from home."
     },
     {
+      "projectID": 871755,
+      "name": "Exposure",
+      "author": "mortuusars",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/exposure",
+      "category": "travel",
+      "note": "Cameras, film and a darkroom: photograph dragons, animals and places, then print, frame and collect the pictures."
+    },
+    {
       "projectID": 245506,
       "name": "MineColonies",
       "author": "Raycoms",
@@ -743,7 +751,7 @@
       "author": "FTB",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
       "category": "quests",
-      "note": "The quest book: 402 quests in eight chapters."
+      "note": "The quest book: 410 quests in eight chapters."
     },
     {
       "projectID": 272515,
@@ -1252,6 +1260,14 @@
       "note": "Your items stay in your corpse when you die."
     },
     {
+      "projectID": 583228,
+      "name": "Simple Backups",
+      "author": "MelanX",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/simple-backups",
+      "category": "qol",
+      "note": "Backs up the world every two hours and keeps the last six, in singleplayer and on servers. Distant Horizons' terrain cache is left out."
+    },
+    {
       "projectID": 250898,
       "name": "Ore Excavation",
       "author": "Funwayguy",
@@ -1332,6 +1348,14 @@
       "note": "Search key bindings and find conflicts."
     },
     {
+      "projectID": 232131,
+      "name": "Default Options",
+      "author": "BlayTheNinth",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/default-options",
+      "category": "qol",
+      "note": "Applies the pack's settings and keybinds on first launch, and gives new keys the pack's binding, without overwriting yours on update."
+    },
+    {
       "projectID": 459701,
       "name": "Catalogue",
       "author": "MrCrayfish",
@@ -1354,6 +1378,14 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/cherished-worlds",
       "category": "qol",
       "note": "Pin favourite worlds and servers to the top of the list."
+    },
+    {
+      "projectID": 1154099,
+      "name": "Crash Assistant",
+      "author": "KostromDan",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/crash-assistant",
+      "category": "qol",
+      "note": "If the game crashes, shows what went wrong and helps you share the logs in a GitHub issue."
     },
     {
       "projectID": 394468,
@@ -1442,6 +1474,22 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/lmft",
       "category": "perf",
       "note": "A broken tag entry no longer stops a world from loading."
+    },
+    {
+      "projectID": 361579,
+      "name": "spark",
+      "author": "lucko",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/spark",
+      "category": "perf",
+      "note": "Finds the cause of lag: run /spark profiler on a server or in singleplayer."
+    },
+    {
+      "projectID": 335493,
+      "name": "Dynamic FPS",
+      "author": "juliand665",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/dynamic-fps",
+      "category": "perf",
+      "note": "Lowers the frame rate and volume while the game is in the background or minimised."
     },
     {
       "projectID": 419699,

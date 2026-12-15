@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "in_frame": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "location_in_frame": {
+          "structures": "skyvillages:skyvillage"
+        }
+      }
+    },
+    "standing_in": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "player": {
+          "location": {
+            "structures": "skyvillages:skyvillage"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "in_frame",
+      "standing_in"
+    ]
+  ]
+}

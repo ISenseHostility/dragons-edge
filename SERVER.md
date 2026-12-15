@@ -90,6 +90,16 @@ Memory is set in `user_jvm_args.txt` (8 GB by default).
 | `difficulty` | `normal` | Matches singleplayer. A vanilla server starts on easy. |
 | `max-tick-time` | `-1` | Turns off the watchdog that stops the server when one tick takes over a minute, which can happen while new terrain generates. A server that really hangs then has to be restarted by hand. |
 
+### Backups
+
+Simple Backups saves the world as a zip every two hours while someone is online, in the `simplebackups` folder next to the world. It keeps the last six, up to 10 GB, and leaves out the Distant Horizons terrain database, which the server can generate again. An operator can make one at any time with `/simplebackups backup start`, or stop the schedule with `/simplebackups backup pause`. The settings are in `config/simplebackups-common.toml`.
+
+To restore, stop the server, move the world folder aside and unzip a backup in its place.
+
+### Finding lag
+
+spark is a profiler for when the server falls behind. As an operator, run `/spark profiler start`, play on for a few minutes, then run `/spark profiler stop`. spark answers with a link to a report that shows which mods and which parts of the world take the time. Attach that link when you report a lag problem. `/spark tps` and `/spark health` give a quick summary without a full profile.
+
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
 <a name="distant-horizons"></a>
@@ -170,7 +180,7 @@ So keep other parties' claims out of your colony's border, and found colonies at
 <a name="client-only"></a>
 <img src="branding/server/left.png" alt="Client-only mods" width="100%">
 
-46 of the pack's mods are not on the server. All are client-only: rendering and shaders (Sodium, Iris, Entity Culling, ImmediatelyFast and the entity texture mods), interface (FancyMenu, tooltips, Controlling, Catalogue, Configured), sound, and player animation mods. Shader packs and resource packs stay on the client too.
+49 of the pack's mods are not on the server. All are client-only: rendering and shaders (Sodium, Iris, Entity Culling, ImmediatelyFast, Dynamic FPS and the entity texture mods), interface (FancyMenu, tooltips, Controlling, Catalogue, Configured), client utilities (Default Options, Crash Assistant), sound, and player animation mods. Shader packs and resource packs stay on the client too.
 
 They are marked <sub><b>client only</b></sub> in the [mod list](MODS.md). The list the build script reads, with a reason for each mod, is [`server/client-only-mods.json`](server/client-only-mods.json).
 

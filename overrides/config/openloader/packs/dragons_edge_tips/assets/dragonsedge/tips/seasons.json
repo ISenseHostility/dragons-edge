@@ -1,0 +1,12 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "translate": "tip.dragonsedge.title",
+    "underlined": true,
+    "color": "gold",
+    "bold": true
+  },
+  "text": {
+    "translate": "tip.dragonsedge.seasons"
+  }
+}

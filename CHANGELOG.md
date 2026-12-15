@@ -4,16 +4,31 @@
 
 **Quests**
 - Landfall's fishing quest counts any fish caught with any rod, Aquaculture's included. It used the vanilla Fishy Business advancement, which only counts cod, salmon, tropical fish and pufferfish.
+- Eight new photography quests for Exposure: a first photograph, the darkroom, colour film and the nineteen-animal Wildlife Archivist in Wilds; a photograph of a dragon and a rider's portrait in the Book of Dragons; a photograph frame in Hearth; and a photograph of a sky village in Cartographer. 410 quests, up from 402.
+- Launch Day finishes when you go aboard any Small Ships ship, and Room for Dragons when you place a Dragon Roost. Both were checkmarks before.
+- Start Your Colony suggests MineColonies' Nordic Spruce style for a Viking village.
 
 **Dragons**
 - Wild dragons take Aquaculture's closest fish as they take cod and salmon. Atlantic cod and pollock count as cod; pink salmon, rainbow trout and brown trout count as salmon. Night Fury, Hideous Zippleback, Speed Stinger, Terrible Terror and Hobgobbler take them as favourite foods or treats, and each is one more food to discover in that species' Book entry.
 - Dragons eat Aquaculture's raw fish fillets.
+- Upgrade Aquatic's geese and Friends & Foes' mooblooms are dragon prey, and Upgrade Aquatic's pike, lionfish and perch join the fish dragons hunt.
+- A Gronckle takes deepslate gold ore as a treat, as well as gold ore.
 
 **Pack**
+- Added Exposure: cameras, film, a darkroom, photographs, frames and albums.
+- Added Default Options. The pack's settings and keybinds moved to `config/defaultoptions` and are applied on first launch only, so an update no longer overwrites your settings, and a new default keybind still reaches every key you have not changed yourself.
+- Added Simple Backups. Worlds are backed up every two hours, and the last six are kept, up to 10 GB per world. Distant Horizons' terrain database is left out.
+- Added spark, a profiler for tracking down lag.
+- Added Dynamic FPS: the game draws fewer frames and turns the sound down while it is in the background.
+- Added Crash Assistant. After a crash it shows what went wrong, and helps upload the log and report it on the pack's GitHub.
+- Updated Upgrade Aquatic to 7.0.3, Blueprint to 8.2.4, Friends & Foes to 5.0.8, Collective to 8.99, Turbo for Distant Horizons to 1.6.6, Sodium Dynamic Lights to 2.0.1 and Towers of the Wild Modded to 1.1.3.
+- Loading screens show 20 tips of the pack's own, on dragons, riding controls, travel and village life.
+- New waystones take Norse place names, such as Ravensholm and Skarvik, until the list runs out; after that their names are random again.
 - The version under the main menu buttons is no longer cut off at the bottom.
 
 **Documentation**
 - New `tools/dragon_diets.py` builds the pack's Book of Dragons species files. They replace the mod's own files, so `tools/build_modlist.py --check` fails after a Book of Dragons update until they are rebuilt.
+- The server guide covers backups and finding lag with spark.
 
 ## 1.3.0
 

@@ -1,0 +1,19 @@
+# Dragon's Edge settings for Crash Assistant. Every option left out here is
+# filled in with its default, and its description, the first time the game starts.
+
+[general]
+	help_link = "https://github.com/ISenseHostility/dragons-edge/issues"
+	formulation_type = "GITHUB"
+	wrap_link = "mclo.gs"
+	send_uploaded_logs_data_to_kostromdan_dev = false
+
+[text]
+	support_name = "Dragon's Edge GitHub repository"
+	modpack_name = "Dragon's Edge"
+
+[generated_message]
+	color_message = false
+	ansi_block_pattern = "$PREFIX$$HEADER$\n```\n$CONTENT$\n```"
+
+[modpack_modlist]
+	enabled = false

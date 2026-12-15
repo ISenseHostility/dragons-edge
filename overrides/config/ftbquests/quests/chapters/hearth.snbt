@@ -2158,5 +2158,35 @@
 			x: 12.0d
 			y: 12.5d
 		}
+		{
+			dependencies: [
+				"54DEC1B7440BA668"
+				"70717E208DD49416"
+			]
+			icon: { id: "exposure:photograph_frame" }
+			id: "5DF13015C30A35FE"
+			optional: true
+			rewards: [
+				{
+					id: "3F423BC34AD83B30"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "38ECEF5DCB62A880"
+					item: { count: 2, id: "minecraft:item_frame" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "59DA4E72CC62D519"
+					item: { count: 1, id: "exposure:photograph_frame" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 11.0d
+		}
 	]
 }

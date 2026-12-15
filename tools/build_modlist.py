@@ -12,7 +12,7 @@ disagree. Mods listed in server/client-only-mods.json are marked client only.
 
 It also checks the settings that name files or the pack version, which go
 stale without any error in the game:
-  - the resource packs switched on in overrides/options.txt
+  - the resource packs switched on in overrides/config/defaultoptions/options.txt
   - the default shader in overrides/config/iris.properties, and its settings
     file in overrides/shaderpacks/
   - the version shown on the main menu
@@ -27,7 +27,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "MODS.md"
-OPTIONS = ROOT / "overrides" / "options.txt"
+OPTIONS = ROOT / "overrides" / "config" / "defaultoptions" / "options.txt"
 IRIS = ROOT / "overrides" / "config" / "iris.properties"
 SHADERPACKS = ROOT / "overrides" / "shaderpacks"
 MENU = ROOT / "overrides" / "config" / "fancymenu" / "customization" / "dragons_edge_title_screen.txt"
@@ -95,10 +95,10 @@ def check_files(manifest, data):
     enabled = {p[5:] for p in json.loads(line.split(":", 1)[1]) if p.startswith("file/")}
     packs = {m["file"]["name"]: m for m in named if m["file"]["use"] == "resource pack"}
     for name in sorted(enabled - packs.keys()):
-        problems.append(f'overrides/options.txt switches on "file/{name}", which is not the file of any resource pack '
+        problems.append(f'{OPTIONS.relative_to(ROOT)} switches on "file/{name}", which is not the file of any resource pack '
                         f"in tools/modlist.json")
     for name in sorted(packs.keys() - enabled):
-        problems.append(f'{packs[name]["name"]} is off: add "file/{name}" to resourcePacks in overrides/options.txt')
+        problems.append(f'{packs[name]["name"]} is off: add "file/{name}" to resourcePacks in {OPTIONS.relative_to(ROOT)}')
 
     # Euphoria Patcher names the patched shader after both files' versions.
     shader = next((m for m in named if m["file"]["use"] == "shader"), None)

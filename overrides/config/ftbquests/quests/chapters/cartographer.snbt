@@ -1532,5 +1532,37 @@
 			x: 3.0d
 			y: -1.5d
 		}
+		{
+			dependencies: [
+				"3F96C52377A7AE7D"
+				"561607D22A5D4016"
+			]
+			icon: { id: "exposure:photograph" }
+			id: "54907D2495FAF1AA"
+			optional: true
+			rewards: [
+				{
+					id: "6C5371C18B2DC2EF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0E20BCA61BC2899B"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:photograph_sky_village"
+					criterion: ""
+					icon: { id: "exposure:camera" }
+					id: "236827C543BEBFBE"
+					type: "advancement"
+				}
+			]
+			x: 22.0d
+			y: 1.5d
+		}
 	]
 }

@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Mods-204-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="204 mods">
+  <img src="https://img.shields.io/badge/Mods-210-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="210 mods">
   <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
   <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
   <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/badge/Pack-1.4.0-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Pack version 1.4.0"></a>
 </p>
 
 <p align="center">
-  All 204 mods, resource packs and shaders in Dragon's Edge 1.4.0, grouped by what they do in the pack.<br>
+  All 210 mods, resource packs and shaders in Dragon's Edge 1.4.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -26,9 +26,9 @@
 <br>
 
 <p align="center">
-  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>8</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>10</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
+  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>8</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>11</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
   <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>8</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>7</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
-  <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>28</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>11</sub><br>
+  <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>13</sub><br>
   <a href="#libs">Libraries</a>&nbsp;<sub>39</sub>
 </p>
 
@@ -104,6 +104,7 @@ Finding your way, and getting there before you can fly.
 | [**Small Ships**](https://www.curseforge.com/minecraft/mc-mods/small-ships) | Ships to sail, from small cogs to Viking drakkars. | talhanation |
 | [**Jumpy Boats**](https://www.curseforge.com/minecraft/mc-mods/jumpy-boats) | Boats can jump over small obstacles. | LobsterJonn |
 | [**Comforts**](https://www.curseforge.com/minecraft/mc-mods/comforts) | Sleeping bags and hammocks for nights away from home. | TheIllusiveC4 |
+| [**Exposure**](https://www.curseforge.com/minecraft/mc-mods/exposure) | Cameras, film and a darkroom: photograph dragons, animals and places, then print, frame and collect the pictures. | mortuusars |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -196,7 +197,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 402 quests in eight chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 410 quests in eight chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |
@@ -302,6 +303,7 @@ Recipe lookup, inventory handling and tooltips.
 | [**Visual Workbench**](https://www.curseforge.com/minecraft/mc-mods/visual-workbench) | Items stay on the crafting table when you close it. | Fuzs |
 | [**Sophisticated Backpacks**](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | Upgradeable backpacks. | P3pp3rF1y |
 | [**Corpse**](https://www.curseforge.com/minecraft/mc-mods/corpse) | Your items stay in your corpse when you die. | henkelmax |
+| [**Simple Backups**](https://www.curseforge.com/minecraft/mc-mods/simple-backups) | Backs up the world every two hours and keeps the last six, in singleplayer and on servers. Distant Horizons' terrain cache is left out. | MelanX |
 | [**Ore Excavation**](https://www.curseforge.com/minecraft/mc-mods/ore-excavation) | Mine a whole vein of ore at once. | Funwayguy |
 | [**Clean Swing Through Grass**](https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass)<br><sub>client only</sub> | Hit mobs through grass and flowers. | Raycoms |
 | [**Legendary Tooltips**](https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips)<br><sub>client only</sub> | Framed, easier-to-read tooltips. | Grend\_G |
@@ -312,9 +314,11 @@ Recipe lookup, inventory handling and tooltips.
 | [**Just Zoom**](https://www.curseforge.com/minecraft/mc-mods/just-zoom)<br><sub>client only</sub> | Zoom in with a key. | Keksuccino |
 | [**Toast Control**](https://www.curseforge.com/minecraft/mc-mods/toast-control)<br><sub>client only</sub> | Control which pop-up notifications appear. | Shadows\_of\_Fire |
 | [**Controlling**](https://www.curseforge.com/minecraft/mc-mods/controlling)<br><sub>client only</sub> | Search key bindings and find conflicts. | Jaredlll08 |
+| [**Default Options**](https://www.curseforge.com/minecraft/mc-mods/default-options)<br><sub>client only</sub> | Applies the pack's settings and keybinds on first launch, and gives new keys the pack's binding, without overwriting yours on update. | BlayTheNinth |
 | [**Catalogue**](https://www.curseforge.com/minecraft/mc-mods/catalogue)<br><sub>client only</sub> | A better list of installed mods. | MrCrayfish |
 | [**Configured**](https://www.curseforge.com/minecraft/mc-mods/configured)<br><sub>client only</sub> | Change mod settings in game. | MrCrayfish |
 | [**Cherished Worlds**](https://www.curseforge.com/minecraft/mc-mods/cherished-worlds)<br><sub>client only</sub> | Pin favourite worlds and servers to the top of the list. | TheIllusiveC4 |
+| [**Crash Assistant**](https://www.curseforge.com/minecraft/mc-mods/crash-assistant)<br><sub>client only</sub> | If the game crashes, shows what went wrong and helps you share the logs in a GitHub issue. | KostromDan |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -338,6 +342,8 @@ Faster rendering, lighter game logic and less memory.
 | [**Clumps**](https://www.curseforge.com/minecraft/mc-mods/clumps) | Merges experience orbs to cut lag. | Jaredlll08 |
 | [**Fast Leaf Decay**](https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay) | Leaves disappear quickly after a tree is cut. | olafskiii |
 | [**Load My F\*\*\*ing Tags**](https://www.curseforge.com/minecraft/mc-mods/lmft) | A broken tag entry no longer stops a world from loading. | Blodhgarm |
+| [**spark**](https://www.curseforge.com/minecraft/mc-mods/spark) | Finds the cause of lag: run /spark profiler on a server or in singleplayer. | lucko |
+| [**Dynamic FPS**](https://www.curseforge.com/minecraft/mc-mods/dynamic-fps)<br><sub>client only</sub> | Lowers the frame rate and volume while the game is in the background or minimised. | juliand665 |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 

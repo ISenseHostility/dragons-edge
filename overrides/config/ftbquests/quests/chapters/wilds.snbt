@@ -2190,5 +2190,131 @@
 			x: 11.25d
 			y: 10.0d
 		}
+		{
+			dependencies: ["6D8E06086919080B"]
+			icon: { id: "exposure:camera" }
+			id: "561607D22A5D4016"
+			optional: true
+			rewards: [
+				{
+					id: "30E010E76C288A17"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "452AA2B19FE2883D"
+					item: { count: 2, id: "exposure:black_and_white_film" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3140D83A10E38C60"
+					item: { count: 1, id: "exposure:camera" }
+					type: "item"
+				}
+				{
+					advancement: "exposure:adventure/exposure"
+					criterion: ""
+					icon: { id: "exposure:black_and_white_film" }
+					id: "64F830FDA3EEA250"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["561607D22A5D4016"]
+			icon: { id: "exposure:photograph" }
+			id: "70717E208DD49416"
+			optional: true
+			rewards: [
+				{
+					id: "4171C5FD3D7A54B7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "01B2FCE197BE5274"
+					item: { count: 16, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "exposure:adventure/moment_in_time"
+					criterion: ""
+					icon: { id: "exposure:photograph" }
+					id: "29FBB83B68A8E35E"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["70717E208DD49416"]
+			icon: { id: "exposure:color_film" }
+			id: "28598704D84820AE"
+			optional: true
+			rewards: [
+				{
+					id: "04162B0C3B4B4DBA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0EA537EA3384DBD6"
+					item: { count: 1, id: "exposure:color_film" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:photograph_in_colour"
+					criterion: ""
+					icon: { id: "exposure:color_film" }
+					id: "3646A3B77B271E69"
+					type: "advancement"
+				}
+			]
+			x: -0.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["70717E208DD49416"]
+			icon: { id: "exposure:album" }
+			id: "2DD14C01D6A4AD11"
+			optional: true
+			rewards: [
+				{
+					id: "5222FDA8FDEECBC4"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1B01F0452438259C"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "0178E1EBAF0E18B0"
+					item: { count: 1, id: "exposure:album" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "exposure:adventure/wildlife_archivist"
+					criterion: ""
+					icon: { id: "exposure:album" }
+					id: "4E19B891B7E633C0"
+					type: "advancement"
+				}
+			]
+			x: 0.75d
+			y: -5.5d
+		}
 	]
 }
