@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.4.0
+
+**Quests**
+- Landfall's fishing quest counts any fish caught with any rod, Aquaculture's included. It used the vanilla Fishy Business advancement, which only counts cod, salmon, tropical fish and pufferfish.
+
+**Dragons**
+- Dragons eat Aquaculture's raw fish fillets.
+
+**Pack**
+- The version under the main menu buttons is no longer cut off at the bottom.
+
 ## 1.3.0
 
 **Pack**

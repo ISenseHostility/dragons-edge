@@ -495,8 +495,9 @@
 			]
 			tasks: [
 				{
-					advancement: "minecraft:husbandry/fishy_business"
+					advancement: "dragonsedge:catch_fish"
 					criterion: ""
+					icon: { id: "minecraft:cod" }
 					id: "2CA3877F8F7CDAAB"
 					type: "advancement"
 				}
