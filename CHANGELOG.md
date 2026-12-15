@@ -87,3 +87,19 @@
 **Documentation**
 - A CurseForge description and a new pack icon.
 - The README recommends Java arguments for smoother dragon flight (ZGC, which needs 12 GB or more) and lists the expanded questlines.
+
+## 1.0.0
+
+First release: a How to Train Your Dragon pack built around Book of Dragons, for Minecraft 1.21.1 on NeoForge 21.1.268, with 208 mods.
+
+**Quests**
+- 177 quests in FTB Quests, across five main questlines: Landfall (13), The Book of Dragons (19), Cartographer (31), Founding a Village (32) and Chief (23).
+- Landfall covers the first days: tools, a bed, a campfire, a farm, fishing, a cooking pot and the first iron. The Book of Dragons follows Book of Dragons' advancements, from meeting the Hooligans and getting the Book to taming, flying and bonding. Cartographer sends you to villages, biomes, towers, a sky village, the five roost types and landmarks. Founding a Village follows MineColonies from the supply camp to a ten-citizen colony. Chief asks for every species tamed, the Book completed, 50 citizens and a level 5 Town Hall.
+- Three optional side chapters in their own group: Hearth (23) for food and home, Wilds (24) for wildlife, the sea and ruins, and Craft (12) for gear, enchanting and trade.
+- XP rewards follow how much a quest asks, and item rewards are things the next step uses: building materials and food for the village, warp scrolls for travel, name tags for dragons.
+
+**Pack**
+- MineColonies for the village, with Stylecolonies and its Compatibility and Tweaks addons. Farmer's Delight, Brewin' and Chewin', Aquaculture and Serene Seasons for food and farming. Small Ships, Waystones and Xaero's maps for travel. Distant Horizons, Dynamic Trees, Tectonic and Terralith for the world.
+- Iris with Complementary Reimagined and Euphoria Patches as the default shader.
+- MineColonies raids are gentler: difficulty 3 instead of 5, every 20 nights on average instead of 14, and raiders no longer break blocks.
+- Toast Control hides recipe and tutorial pop-ups but keeps advancement pop-ups, so Book of Dragons and MineColonies milestones still show.
