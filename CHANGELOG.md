@@ -62,3 +62,28 @@
 - The server pack leaves out 46 client-only mods and ships its own settings, including `allow-flight` so dragon riders are not kicked.
 - The server runs Distant Horizons and generates distant terrain for players within 128 chunks, on two throttled threads.
 - Open Parties and Claims now uses FTB Teams parties, so one party shares quests and claims.
+
+## 1.1.0
+
+**Quests**
+- Every chapter is larger and laid out in stages, with gate quests between them: 402 quests, up from 177. Landfall 13 → 30, Book of Dragons 19 → 34, Cartographer 31 → 52, Founding a Village 32 → 54, Chief 23 → 55, Hearth 23 → 73, Wilds 24 → 71, Craft 12 → 33.
+- Cartographer lays out its sets as rings around their gate quests. Founding a Village gains food and industry branches.
+- Chief adds field notes for the five feared dragons, colony production and military branches, and rings of specialist huts and raider holds.
+- Hearth has five rows, each with a gate quest: the garden, the kitchen, the cellar, the fishing shed and the home, plus a row of decoration quests.
+- Wilds groups animals into four rings by habitat, with new sea quests and two rings of ruins and odd places.
+- Craft adds a steel and chainmail forge line, more trade quests, and vanilla enchanting and Apothic Spawners quests. Quests for Apotheosis, Apothic Enchanting and Ender Storage, which are not in the pack, are gone.
+- New quests for mods that had none: Comforts' sleeping bag, Domum Ornamentum's Architect's Cutter, the Diamond Magnum Torch, snad, eight Macaw's building quests and YUNG's Nether fortress.
+- Quest fixes: Cartographer opens with visiting a village, not placing a waystone. Neptune's Metal comes after Neptune's Bounty, its only source. Green Fingers lists the 19 crops it needs. The snake and great white shark quests name the right habitats. The hilt quest no longer says heavy crossbows need one.
+
+**Pack**
+- Custom main menu, made with FancyMenu (and Melody, which it needs): the Dragon's Edge background and logo, restyled buttons, and the Realms, language and accessibility buttons hidden.
+- Fixed a crash when loading a world: the MineColonies Tweaks and Compatibility addons are updated to builds that match MineColonies 1.1.1420.
+- Added Dynamic Trees Plus, which Dynamic Trees - Terralith requires.
+- Removed Chunky.
+- Lower Distant Horizons defaults: a 128-chunk radius (was 256), 4 threads at 75% (was 8 at 100%), and 4 DH Turbo workers.
+- No two controls share a key any more. Book of Dragons' second ability is on Left Alt, Ore Excavation on the backtick key with its shape toggle on `.`, Xaero's enlarge map on `-`, Supplementaries' quiver on H, Corpse's death history on `=`, Sophisticated Backpacks' inventory interaction on `\`, the Open Parties and Claims party screen on `;`, FirstPerson on F10 and the light overlay on F12. Simple Voice Chat talks on V, mutes on `,` and turns off on N.
+- Removed leftover Apotheosis keybinds and settings.
+
+**Documentation**
+- A CurseForge description and a new pack icon.
+- The README recommends Java arguments for smoother dragon flight (ZGC, which needs 12 GB or more) and lists the expanded questlines.
