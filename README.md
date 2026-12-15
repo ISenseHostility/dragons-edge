@@ -82,7 +82,7 @@ Three side chapters can be done at any time:
 
 - **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined and Euphoria Patches, Dynamic Trees, Falling Leaves, Snow! Real Magic!, Auroras, AmbientSounds, Sound Physics Remastered and a main menu of its own.
 - **Quality of life:** JEI, Jade, AppleSkin, Inventory Essentials, Crafting Tweaks, TrashSlot, Right Click Harvest, Ore Excavation, Corpse, Simple Backups for scheduled world backups, and Crash Assistant to explain crashes.
-- **Performance:** Sodium, Lithium, ModernFix, FerriteCore, ImmediatelyFast, Entity Culling and Dynamic FPS, with spark for tracking down lag.
+- **Performance:** Sodium, Lithium, ModernFix, FerriteCore, AllTheLeaks, ImmediatelyFast, Entity Culling, Structure Layout Optimizer and Dynamic FPS, with spark for tracking down lag. The shader starts on its Medium profile; choose a higher one in the shader's settings if your machine has room.
 - **Glue:** a small datapack ties the mods together. Duplicate fish and rope are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle.
 
 <p align="center">

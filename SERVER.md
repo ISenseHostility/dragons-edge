@@ -75,7 +75,7 @@ Either way the result is `build/DragonsEdge-Server-<version>.zip`.
 3. Start the server once with `run.sh` (or `run.bat` on Windows). It stops and asks you to accept the Minecraft EULA: set `eula=true` in `eula.txt`.
 4. Start it again. Players join with the same version of the client pack.
 
-Memory is set in `user_jvm_args.txt` (8 GB by default).
+Memory is set in `user_jvm_args.txt` (8 GB by default). The same file tunes the default garbage collector for shorter pauses.
 
 ### Settings the pack ships
 
@@ -128,7 +128,7 @@ Distant terrain is stored in the world folder next to the region files and grows
 | **Weak or shared** | Set `generatorPlan = "DISABLED"`. Players still receive distant terrain for areas that have been visited, and nothing is generated ahead of them. |
 | **No Distant Horizons at all** | Delete the Distant Horizons, Turbo for Distant Horizons and MapHorizons jars from `mods`. Clients keep working and build distant terrain only from chunks they load themselves. |
 
-Distant Horizons logs a suggestion to use ZGC. On a server with 12 GB or more, add `-XX:+UseZGC -XX:+ZGenerational` to `user_jvm_args.txt`; below that, keep the default collector.
+Distant Horizons logs a suggestion to use ZGC. On a server with 12 GB or more, replace the collector lines in `user_jvm_args.txt` (everything below the memory settings) with `-XX:+UseZGC -XX:+ZGenerational`; below that, keep the tuned default collector. Do not add `-XX:+DisableExplicitGC`, which many server guides suggest: Distant Horizons needs explicit collections to free the memory behind its buffers.
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
