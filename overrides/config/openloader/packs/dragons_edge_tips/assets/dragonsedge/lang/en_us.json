@@ -1,0 +1,23 @@
+{
+  "tip.dragonsedge.title": "Rider's Tip",
+  "tip.dragonsedge.riding_controls": "On a dragon, left-click uses its breath and Left Alt its second ability. Hold Left Control to fly faster.",
+  "tip.dragonsedge.riding_camera": "While riding, right-click frees the camera so you can look around, and Z toggles target lock.",
+  "tip.dragonsedge.dismount": "Press R twice to climb off your dragon. G opens its inventory.",
+  "tip.dragonsedge.first_foods": "Chicken for a Nadder, mutton for a Gronckle, cod for a Terror. The Book of Dragons records the rest once you have watched a dragon eat.",
+  "tip.dragonsedge.treats": "Every dragon has a treat: gold ore for a Gronckle, pufferfish for a Zippleback, tropical fish for a Nadder or a Night Fury.",
+  "tip.dragonsedge.gronckle_iron": "Magnum Torches keep monsters from spawning around your village, and they need Gronckle Iron. A tamed Gronckle makes it from rock.",
+  "tip.dragonsedge.roost_maps": "Towers, sky villages and old treasure rooms can hold roost maps. Right-click one to find its roost.",
+  "tip.dragonsedge.whistle": "A Dragon Whistle calls its dragon from far away, as long as you are outside in the Overworld.",
+  "tip.dragonsedge.plush": "Many dragons treat plushes as toys and will play with one.",
+  "tip.dragonsedge.fireproof": "Eight dragon scales around a slime ball make Fireproof Scalemail, which fire and lava cannot destroy.",
+  "tip.dragonsedge.sky_villages": "Some villages are built above the clouds. You will need a dragon to reach them.",
+  "tip.dragonsedge.ships": "Before you have a dragon, a ship is the fastest way to travel. Open a dockyard to build one.",
+  "tip.dragonsedge.waystones": "Activate every waystone you pass. A warp scroll takes you back to any of them.",
+  "tip.dragonsedge.corpse": "When you die, your things stay in your corpse. Press = to see where you died.",
+  "tip.dragonsedge.ore_excavation": "Hold the ` key while mining to dig out a whole vein of ore. Press . to change the shape.",
+  "tip.dragonsedge.party": "Make an FTB Teams party with your friends before you start questing: everyone in it shares one quest book.",
+  "tip.dragonsedge.lootr": "Structure chests hold loot for each player, so a tower someone else emptied still has something for you.",
+  "tip.dragonsedge.seasons": "Crops are fussy about the season, and their tooltips say which ones suit them. A glass roof over a field keeps it growing all year.",
+  "tip.dragonsedge.camera": "Use a camera while sneaking to put film in. Develop the film with a water bottle, then print it in a Lightroom.",
+  "tip.dragonsedge.backups": "Your worlds are backed up every two hours, into the simplebackups folder of the game folder."
+}

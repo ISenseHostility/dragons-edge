@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "colour": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "frame": {
+          "type": "color"
+        }
+      }
+    }
+  }
+}

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Let wild dragons take Aquaculture's cod and salmon as they take the vanilla fish.
+"""Let wild dragons take the pack's close relatives of the foods Book of Dragons names.
 
 Book of Dragons names each species' favourite food and treat by item id, in
 data/bookofdragons/fauna/species/<species>.json inside its jar. While a dragon
 is wild it takes only those; anything else in its diet it refuses. Where a
-species names vanilla cod or salmon, this script adds Aquaculture's closest
-fish (KIN below) to the same list and writes the whole species file into the
-pack datapack, where it replaces the mod's copy.
+species names an item in KIN below (vanilla cod, salmon or gold ore), this
+script adds its relatives (Aquaculture's closest fish, deepslate gold ore) to
+the same list and writes the whole species file into the pack datapack, where
+it replaces the mod's copy.
 
 Every food on those lists is also a fact to discover in the species' Book
 entry, so only close relatives are added, not every Aquaculture fish.
@@ -37,11 +38,12 @@ DOWNLOAD_URL = "https://www.curseforge.com/api/v1/mods/{project}/files/{file}/do
 SPECIES = "data/bookofdragons/fauna/species/"
 LISTS = ("favorite_food", "special_food")
 
-# A vanilla fish, and the Aquaculture fish that count the same wherever a dragon
-# names it as its favourite food or treat.
+# An item a dragon names as its favourite food or treat, and the items that
+# count the same wherever it does.
 KIN = {
     "minecraft:cod": ["aquaculture:atlantic_cod", "aquaculture:pollock"],
     "minecraft:salmon": ["aquaculture:pink_salmon", "aquaculture:rainbow_trout", "aquaculture:brown_trout"],
+    "minecraft:gold_ore": ["minecraft:deepslate_gold_ore"],
 }
 
 

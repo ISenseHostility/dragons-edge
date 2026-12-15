@@ -25,7 +25,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOWNLOAD_URL = "https://www.curseforge.com/api/v1/mods/{project}/files/{file}/download"
 # Client-only folders under overrides/config that a server never reads.
-SKIP_CONFIG = {"fancymenu", "justzoom", "konkrete", "euphoria_patcher", "sound_physics_remastered", "sounds"}
+SKIP_CONFIG = {"fancymenu", "justzoom", "konkrete", "euphoria_patcher", "sound_physics_remastered", "sounds",
+               "defaultoptions", "crash_assistant"}
 
 README = """Dragon's Edge {version} server pack
 Minecraft {minecraft}, NeoForge {neoforge}, Java 21

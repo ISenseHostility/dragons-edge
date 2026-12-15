@@ -80,6 +80,18 @@
       "reason": "Menus, tooltips and other interface"
     },
     {
+      "modId": "crash_assistant",
+      "projectID": 1154099,
+      "name": "Crash Assistant",
+      "reason": "Client utility"
+    },
+    {
+      "modId": "defaultoptions",
+      "projectID": 232131,
+      "name": "Default Options",
+      "reason": "Client utility"
+    },
+    {
       "modId": "ding",
       "projectID": 231275,
       "name": "Ding",
@@ -90,6 +102,12 @@
       "projectID": 511040,
       "name": "Durability Tooltip",
       "reason": "Menus, tooltips and other interface"
+    },
+    {
+      "modId": "dynamic_fps",
+      "projectID": 335493,
+      "name": "Dynamic FPS",
+      "reason": "Rendering and shaders"
     },
     {
       "modId": "entity_model_features",

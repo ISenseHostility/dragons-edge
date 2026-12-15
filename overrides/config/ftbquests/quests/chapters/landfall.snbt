@@ -833,7 +833,7 @@
 		}
 		{
 			dependencies: ["6D249FD25377118B"]
-			icon: { id: "minecraft:oak_boat" }
+			icon: { id: "smallships:oak_drakkar" }
 			id: "6406EB7DCBB91FF9"
 			optional: true
 			rewards: [
@@ -855,8 +855,11 @@
 			]
 			tasks: [
 				{
+					advancement: "dragonsedge:board_ship"
+					criterion: ""
+					icon: { id: "smallships:oak_drakkar" }
 					id: "6FB0764F09E7F516"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 24.0d

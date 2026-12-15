@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "portrait": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "minecraft:player"
+          },
+          {
+            "type": "#bookofdragons:dragons"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -45,7 +45,7 @@
 	#The template to use when generating new names. Supported placeholders are {Biome} (english biome name) and {MrPork} (the default name generator).
 	nameGenerationTemplate = "{MrPork}"
 	#These names will be used for the PRESET name generation mode. See the nameGenerationMode option for more info.
-	nameGenerationPresets = []
+	nameGenerationPresets = ["Ravensholm", "Skarvik", "Frostdal", "Hrafnfell", "Eldnes", "Ulfsund", "Stormheim", "Trollvik", "Jarnberg", "Hvitfjord", "Draugmyr", "Myrkdal", "Ormsund", "Bjornholm", "Askgard", "Vargby", "Nordhamar", "Ljosdal", "Kaldnes", "Skogheim", "Hafgard", "Brimstad", "Steinby", "Ulvberg", "Ravnfjord", "Myrvik", "Valdal", "Eldfjord", "Kolheim", "Gullvik", "Svartnes", "Hrimfell", "Selvik", "Tindholm", "Vindheim", "Ormnes", "Sigrby", "Ylvadal", "Ketilsey", "Hornvik"]
 	#Set to REGULAR to have waystones spawn in some villages. Set to FREQUENT to have waystones spawn in most villages. Set to DISABLED to disable waystone generation in villages. Waystones will only spawn in vanilla or supported villages.
 	#Allowed Values: DISABLED, REGULAR, FREQUENT
 	spawnInVillages = "REGULAR"

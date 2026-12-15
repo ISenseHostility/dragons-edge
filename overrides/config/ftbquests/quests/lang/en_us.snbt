@@ -123,9 +123,9 @@
 		""
 		"Ships carry cargo and crew and are much faster than a rowing boat with the wind behind them. Bring a ship back to a dockyard to repair or upgrade it."
 		""
-		"Tick this off after your first voyage."
+		"Go aboard your new ship to finish this quest."
 	]
-	quest.6406EB7DCBB91FF9.quest_subtitle: "Build your first ship and set sail"
+	quest.6406EB7DCBB91FF9.quest_subtitle: "Build your first ship and go aboard"
 	quest.6406EB7DCBB91FF9.title: "Launch Day"
 	quest.67C69D5779AD4064.quest_desc: [
 		"Stone tools wear out fast. Find a cave or dig into a hillside, bring torches and look for the pale, speckled ore."
@@ -393,6 +393,15 @@
 	]
 	quest.4772F0105EA8C29A.quest_subtitle: "Fire a dragon’s breath from its back"
 	quest.4772F0105EA8C29A.title: "Not So Fireproof"
+	quest.4D8B1CE03C242D7C.quest_desc: [
+		"Nobody believes a hunter’s tale. They believe a picture."
+		""
+		"Get a dragon in plain view and take the shot. Any dragon will do, wild or tame. Keep your distance from the ones that bite."
+		""
+		"This opens once you have taken your first photograph in the Wilds."
+	]
+	quest.4D8B1CE03C242D7C.quest_subtitle: "Photograph a dragon"
+	quest.4D8B1CE03C242D7C.title: "Proof for the Book"
 	quest.5216E5CD256BB9E9.quest_desc: [
 		"The larger dragons finish by letting you climb on, and then try to throw you off. Hold on."
 	]
@@ -445,6 +454,15 @@
 	]
 	quest.723C01B3CE421A08.quest_subtitle: "Get a saddle"
 	quest.723C01B3CE421A08.title: "Saddle Up"
+	quest.77379E04C7A66A5C.quest_desc: [
+		"Every rider needs a portrait. You cannot be in your own picture with the camera in your hand, so set it up."
+		""
+		"Put the camera on a Camera Stand, made from an iron ingot, sticks and smooth stone slabs. Set the self-timer and stand by your dragon. Or ask a friend to take it: any player and any dragon in the same frame counts."
+		""
+		"This opens once you have taken your first photograph in the Wilds."
+	]
+	quest.77379E04C7A66A5C.quest_subtitle: "Take a photograph of a rider with a dragon"
+	quest.77379E04C7A66A5C.title: "A Rider and Their Dragon"
 	quest.780BFF1A84DAEBE1.quest_desc: [
 		"Open the Book and turn to the Dragon Rider's Manual. It shows every control for taming, keeping, riding and fighting alongside a dragon, with the keys you have bound."
 		""
@@ -689,6 +707,15 @@
 	]
 	quest.53C08AD4B66A26CA.quest_subtitle: "Reach this tower"
 	quest.53C08AD4B66A26CA.title: "Desert Tower"
+	quest.54907D2495FAF1AA.quest_desc: [
+		"Nobody at home will believe there are houses in the clouds. Bring proof."
+		""
+		"Take a photograph with a sky village in it, from the air or from its own streets."
+		""
+		"This opens once you have taken your first photograph in the Wilds."
+	]
+	quest.54907D2495FAF1AA.quest_subtitle: "Photograph a sky village"
+	quest.54907D2495FAF1AA.title: "Wish You Were Here"
 	quest.5553D08BA9EB8F0D.quest_desc: [
 		"This kind of tower stands in the badlands."
 		""
@@ -923,7 +950,7 @@
 	quest.3182740DDD354CAF.quest_desc: [
 		"Use the Build Tool to place the Town Hall. You choose the building style and the exact position before anything is built."
 		""
-		"The style you pick sets the look of your whole village, so browse before you commit. There are many to choose from."
+		"The style you pick sets the look of your whole village, so browse before you commit. For a Viking village, Nordic Spruce is the closest match, but there are many to choose from."
 	]
 	quest.3182740DDD354CAF.quest_subtitle: "Place the Town Hall"
 	quest.3182740DDD354CAF.title: "Start Your Colony"
@@ -937,9 +964,11 @@
 	quest.32690CDAF504388A.quest_desc: [
 		"A village on the Edge is not finished until the dragons have somewhere to sleep. Build them a stable, a hall, a cave or a perch: open to the sky, big enough to land in, and yours to design. Proper roofs, fences, bridges and lamps are all there to build with."
 		""
-		"This opens once you have tamed a dragon. Nothing can check it for you: tick it off when you are proud of it."
+		"Mark the spot with a Dragon Roost, made from three hay bales over two sticks. Place one where your dragons should sleep to finish this quest."
+		""
+		"This opens once you have tamed a dragon."
 	]
-	quest.32690CDAF504388A.quest_subtitle: "Build a home for your dragons"
+	quest.32690CDAF504388A.quest_subtitle: "Place a Dragon Roost in your dragons' home"
 	quest.32690CDAF504388A.title: "Room for Dragons"
 	quest.35E32E927B5EEE93.quest_desc: [
 		"Now have the Builder construct the Town Hall itself. It is the heart of the colony."
@@ -1729,6 +1758,13 @@
 	]
 	quest.5DE37539C72BC4C0.quest_subtitle: "Craft a wind vane"
 	quest.5DE37539C72BC4C0.title: "Which Way the Wind Blows"
+	quest.5DF13015C30A35FE.quest_desc: [
+		"Prints look better on a wall than in a chest. A photograph frame is an item frame set in sticks and planks."
+		""
+		"Hang it up and put a photograph in it. This opens once you have printed your first photograph in the Wilds."
+	]
+	quest.5DF13015C30A35FE.quest_subtitle: "Craft a photograph frame"
+	quest.5DF13015C30A35FE.title: "Pictures on the Wall"
 	quest.60238EC011564631.quest_desc: [
 		"This counts nineteen plants, not only the four wild crops: wheat, beetroot, carrot, potato, melon, pumpkin, sweet berries, glow berries, sugar cane, kelp, cocoa, both mushrooms, nether wart and chorus flower as well as cabbage, tomato, onion and rice."
 		""
@@ -1948,6 +1984,13 @@
 	]
 	quest.27274792B644D3BB.quest_subtitle: "Spot a komodo dragon"
 	quest.27274792B644D3BB.title: "Not That Kind of Dragon"
+	quest.28598704D84820AE.quest_desc: [
+		"Black and white suits an old tale. For the real thing, you want colour."
+		""
+		"Colour film takes gold and lapis where black and white takes iron and bone meal. It is developed with an awkward, a thick and a mundane potion, and printed with cyan, magenta and yellow dye as well as black."
+	]
+	quest.28598704D84820AE.quest_subtitle: "Take a photograph on colour film"
+	quest.28598704D84820AE.title: "In Colour"
 	quest.28B51F9925EEBE9C.quest_desc: [
 		"There are several kinds of dungeon under the world, each built around a different monster. Set foot in all of them."
 	]
@@ -1970,6 +2013,15 @@
 	]
 	quest.2C8D1E8C4C60F801.quest_subtitle: "Enter a jungle temple"
 	quest.2C8D1E8C4C60F801.title: "Under the Canopy"
+	quest.2DD14C01D6A4AD11.quest_desc: [
+		"The Book is not the only record worth keeping. Photograph each of the familiar animals, from bees, bats and rabbits to pandas, camels and the sniffer."
+		""
+		"There are nineteen in all, and your advancements show which are left. The animal has to be in plain view, not behind a wall."
+		""
+		"An album, from a book and quill and a phantom membrane, keeps the prints together."
+	]
+	quest.2DD14C01D6A4AD11.quest_subtitle: "Photograph every wild animal"
+	quest.2DD14C01D6A4AD11.title: "Wildlife Archivist"
 	quest.3212EDA2C9DAE44C.quest_desc: [
 		"The ground is full of things people left behind. A brush gets them out in one piece."
 	]
@@ -2090,6 +2142,15 @@
 	]
 	quest.5573E66EB897E4D2.quest_subtitle: "Find a stone circle"
 	quest.5573E66EB897E4D2.title: "Standing Stones"
+	quest.561607D22A5D4016.quest_desc: [
+		"A sketch in the Book is good. A picture is better."
+		""
+		"Make a camera and a roll of black and white film. Use the camera while sneaking to put the film in, then use it to look through the viewfinder and use it again to take the shot."
+		""
+		"Animals hold still for no one. Be patient."
+	]
+	quest.561607D22A5D4016.quest_subtitle: "Take your first photograph"
+	quest.561607D22A5D4016.title: "Hold Still"
 	quest.5734EDAE169B7C96.quest_desc: [
 		"Rascals live in mineshafts and like a game. Catch sight of one and it hides again. Find it three times and it pays up."
 	]
@@ -2169,7 +2230,7 @@
 	quest.6D8E06086919080B.quest_desc: [
 		"Not everything out here has wings. Deer keep to the forests. Look straight at one for a moment and it is recorded."
 		""
-		"This chapter has three parts. The animals are above, in four rings by the kind of country they live in. The sea is the first row below, and the ruins are under that."
+		"This chapter has four parts. The animals are above, in four rings by the kind of country they live in, with photography in the column on the left. The sea is the first row below, and the ruins are under that."
 		""
 		"A spyglass helps with all of it."
 	]
@@ -2196,6 +2257,13 @@
 	]
 	quest.6FF9F93F39A9A3D9.quest_subtitle: "Find a witch hut"
 	quest.6FF9F93F39A9A3D9.title: "Something Brewing"
+	quest.70717E208DD49416.quest_desc: [
+		"Film shows nothing until it is developed. Craft the used roll with a water bottle."
+		""
+		"Then build a Lightroom from planks, an iron trapdoor and a redstone torch. Put in the developed film, some paper and black dye, and print."
+	]
+	quest.70717E208DD49416.quest_subtitle: "Develop your film and print a photograph"
+	quest.70717E208DD49416.title: "The Darkroom"
 	quest.71764DEE87D4CC82.quest_desc: [
 		"Every chest out in the world holds its own loot for each player, so nobody arrives too late."
 	]

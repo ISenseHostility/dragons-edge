@@ -1424,7 +1424,7 @@
 				"3992ACF4B5E9434A"
 				"32A4066E0E2328A2"
 			]
-			icon: { id: "minecraft:hay_block" }
+			icon: { id: "bookofdragons:roost_controller" }
 			id: "32690CDAF504388A"
 			rewards: [
 				{
@@ -1445,8 +1445,11 @@
 			]
 			tasks: [
 				{
+					advancement: "dragonsedge:place_dragon_roost"
+					criterion: ""
+					icon: { id: "bookofdragons:roost_controller" }
 					id: "34BF0084A6906CB9"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 16.5d
