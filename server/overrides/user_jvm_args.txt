@@ -1,3 +1,22 @@
 # Memory for the server. 8 GB suits a small group; raise both values together for more players.
 -Xms8G
 -Xmx8G
+# Garbage collector tuning for game servers (Aikar's G1 flags): shorter, more even pauses.
+# -XX:+DisableExplicitGC is left out on purpose: Distant Horizons relies on System.gc() to free
+# the native memory behind its buffers. To switch to ZGC (12 GB or more), delete the lines below.
+-XX:+UseG1GC
+-XX:+ParallelRefProcEnabled
+-XX:MaxGCPauseMillis=200
+-XX:+UnlockExperimentalVMOptions
+-XX:G1NewSizePercent=30
+-XX:G1MaxNewSizePercent=40
+-XX:G1HeapRegionSize=8M
+-XX:G1ReservePercent=20
+-XX:G1HeapWastePercent=5
+-XX:G1MixedGCCountTarget=4
+-XX:InitiatingHeapOccupancyPercent=15
+-XX:G1MixedGCLiveThresholdPercent=90
+-XX:G1RSetUpdatingPauseTimePercent=5
+-XX:SurvivorRatio=32
+-XX:+PerfDisableSharedMem
+-XX:MaxTenuringThreshold=1

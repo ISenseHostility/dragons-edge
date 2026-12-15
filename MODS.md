@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Mods-210-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="210 mods">
+  <img src="https://img.shields.io/badge/Mods-212-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="212 mods">
   <a href="https://www.minecraft.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Minecraft 1.21.1"></a>
   <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.268-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="NeoForge 21.1.268"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/badge/Pack-1.4.0-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Pack version 1.4.0"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="https://img.shields.io/badge/Pack-1.5.0-f3b867?style=for-the-badge&amp;labelColor=0c1b33" alt="Pack version 1.5.0"></a>
 </p>
 
 <p align="center">
-  All 210 mods, resource packs and shaders in Dragon's Edge 1.4.0, grouped by what they do in the pack.<br>
+  All 212 mods, resource packs and shaders in Dragon's Edge 1.5.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -28,7 +28,7 @@
 <p align="center">
   <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>8</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>11</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
   <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>8</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>7</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
-  <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>13</sub><br>
+  <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>15</sub><br>
   <a href="#libs">Libraries</a>&nbsp;<sub>39</sub>
 </p>
 
@@ -261,7 +261,7 @@ Distance, light, animation and sound.
 <a name="packs"></a>
 <img src="branding/mods/packs.png" alt="Resource Packs &amp; Shaders" width="100%">
 
-Complementary Reimagined with Euphoria Patches and all the resource packs are on from the start. Euphoria Patcher builds the patched shader pack the first time the game starts. Change them under Options → Video Settings → Shader Packs and Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack.
+Complementary Reimagined with Euphoria Patches and all the resource packs are on from the start. The shader starts on its Medium profile with glowing ores; if your machine has room, choose a higher profile at the top of the shader's settings. Euphoria Patcher builds the patched shader pack the first time the game starts. Change them under Options → Video Settings → Shader Packs and Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack.
 
 | Mod | What it does | By |
 |:--|:--|:--|
@@ -336,6 +336,8 @@ Faster rendering, lighter game logic and less memory.
 | [**Lithium**](https://www.curseforge.com/minecraft/mc-mods/lithium) | Faster game logic, without changing how it plays. | JellySquid |
 | [**ModernFix**](https://www.curseforge.com/minecraft/mc-mods/modernfix) | Faster loading and less memory use. | embeddedt |
 | [**FerriteCore**](https://www.curseforge.com/minecraft/mc-mods/ferritecore) | Less memory use. | malte0811 |
+| [**AllTheLeaks**](https://www.curseforge.com/minecraft/mc-mods/alltheleaks) | Fixes memory leaks in Minecraft, NeoForge and mods such as MineColonies, Lootr, FTB Quests and GeckoLib, so memory use stops creeping up over a long session. | Uncandango |
+| [**Structure Layout Optimizer**](https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer) | Lays out villages, towers and other jigsaw structures faster, so new terrain generates with less stutter while you fly. Structures still generate as they would without it. | TelepathicGrunt |
 | [**ImmediatelyFast**](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast)<br><sub>client only</sub> | Faster drawing of text, menus and entities. | RaphiMC |
 | [**Entity Culling**](https://www.curseforge.com/minecraft/mc-mods/entityculling)<br><sub>client only</sub> | Skips drawing mobs and blocks you cannot see. | tr7zw |
 | [**AI Improvements**](https://www.curseforge.com/minecraft/mc-mods/ai-improvements) | Lighter mob AI. | QueenOfMissiles |
@@ -388,7 +390,7 @@ Code that other mods need. Each says which mods require it.
 | [**Prickle**](https://www.curseforge.com/minecraft/mc-mods/prickle) | Required by Open Loader and Tips. | DarkhaxDev |
 | [**Prism**](https://www.curseforge.com/minecraft/mc-mods/prism-lib)<br><sub>client only</sub> | Required by Item Borders and Legendary Tooltips. | Grend\_G |
 | [**Puzzles Lib**](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) | Required by Easy Anvils, Magnum Torch, Trading Post and Visual Workbench. | Fuzs |
-| [**Resourceful Config**](https://www.curseforge.com/minecraft/mc-mods/resourceful-config) | Required by Better Archeology. | ThatGravyBoat |
+| [**Resourceful Config**](https://www.curseforge.com/minecraft/mc-mods/resourceful-config) | Required by Better Archeology and Structure Layout Optimizer. | ThatGravyBoat |
 | [**Resourceful Lib**](https://www.curseforge.com/minecraft/mc-mods/resourceful-lib) | Required by Chipped and Handcrafted. | ThatGravyBoat |
 | [**Searchables**](https://www.curseforge.com/minecraft/mc-mods/searchables)<br><sub>client only</sub> | Required by Controlling. | Jaredlll08 |
 | [**Sophisticated Core**](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | Required by Sophisticated Backpacks. | P3pp3rF1y |

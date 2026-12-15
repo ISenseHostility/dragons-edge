@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Dragon's Edge",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": "ISenseHostility",
   "overrides": "overrides",
   "files": [
@@ -1273,6 +1273,18 @@
     {
       "projectID": 871755,
       "fileID": 9529806,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1091339,
+      "fileID": 9498307,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1087831,
+      "fileID": 9619387,
       "required": true,
       "isLocked": false
     }

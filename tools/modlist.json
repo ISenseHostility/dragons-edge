@@ -49,7 +49,7 @@
     {
       "key": "packs",
       "title": "Resource Packs & Shaders",
-      "intro": "Complementary Reimagined with Euphoria Patches and all the resource packs are on from the start. Euphoria Patcher builds the patched shader pack the first time the game starts. Change them under Options → Video Settings → Shader Packs and Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack."
+      "intro": "Complementary Reimagined with Euphoria Patches and all the resource packs are on from the start. The shader starts on its Medium profile with glowing ores; if your machine has room, choose a higher profile at the top of the shader's settings. Euphoria Patcher builds the patched shader pack the first time the game starts. Change them under Options → Video Settings → Shader Packs and Options → Resource Packs. Shader and resource packs stay on the client and are never part of the server pack."
     },
     {
       "key": "qol",
@@ -1428,6 +1428,22 @@
       "note": "Less memory use."
     },
     {
+      "projectID": 1091339,
+      "name": "AllTheLeaks",
+      "author": "Uncandango",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks",
+      "category": "perf",
+      "note": "Fixes memory leaks in Minecraft, NeoForge and mods such as MineColonies, Lootr, FTB Quests and GeckoLib, so memory use stops creeping up over a long session."
+    },
+    {
+      "projectID": 1087831,
+      "name": "Structure Layout Optimizer",
+      "author": "TelepathicGrunt",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer",
+      "category": "perf",
+      "note": "Lays out villages, towers and other jigsaw structures faster, so new terrain generates with less stutter while you fly. Structures still generate as they would without it."
+    },
+    {
       "projectID": 686911,
       "name": "ImmediatelyFast",
       "author": "RaphiMC",
@@ -1753,7 +1769,7 @@
       "author": "ThatGravyBoat",
       "url": "https://www.curseforge.com/minecraft/mc-mods/resourceful-config",
       "category": "libs",
-      "note": "Required by Better Archeology."
+      "note": "Required by Better Archeology and Structure Layout Optimizer."
     },
     {
       "projectID": 570073,

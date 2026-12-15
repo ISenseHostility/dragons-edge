@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.0
+
+**Performance**
+- The shader starts on Complementary's Medium profile instead of Ultra. Medium turns off coloured lighting, world-space reflections, rain puddles, anisotropic filtering and shadows cast by mobs, draws shadows to 128 blocks instead of 224, and sets light shafts, block reflections, clouds and detail one step lower. Coloured lighting alone took about 160 MB of video memory and recalculated it every frame. If your machine has room, choose a higher profile at the top of the shader's settings. Updating puts an existing install on Medium too, so set your profile again if you had changed it.
+- Ores glow with the shader on, so veins are easy to spot in caves. Complementary only made them glow with its Unbound style before.
+- Added AllTheLeaks. It fixes memory leaks in Minecraft, NeoForge and mods in the pack such as MineColonies, Lootr, FTB Quests and GeckoLib, so memory use no longer creeps up over a long session.
+- Added Structure Layout Optimizer. It lays out villages, towers and other jigsaw structures faster, so new terrain generates with less stutter while you fly. Structures come out the same as without it.
+
+**Multiplayer**
+- The server pack tunes the garbage collector for shorter, more even pauses (Aikar's G1 flags in `user_jvm_args.txt`). It leaves out `-XX:+DisableExplicitGC`, because Distant Horizons needs explicit collections to free the memory behind its buffers.
+
 ## 1.4.0
 
 **Quests**
