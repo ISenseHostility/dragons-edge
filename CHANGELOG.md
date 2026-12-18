@@ -2,6 +2,10 @@
 
 ## 1.5.0
 
+**Quests**
+- Six new keeping quests in The Book of Dragons, for looking after a dragon once it is tamed: name it with a name tag, hand-feed it its favourite food, shear it for its scales, scrub it clean with a sponge and a water bucket, and tame a second species. Finish any four and tick off Dragon Keeper for emeralds and a Ball Plush. All six are optional. 416 quests, up from 410.
+- Each keeping quest counts a new advancement in the pack's datapack. `tools/dragon_diets.py` writes the favourite-food one from the species files, so it stays in step with each species' favourites, Aquaculture's fish included.
+
 **Performance**
 - The shader starts on Complementary's Medium profile instead of Ultra. Medium turns off coloured lighting, world-space reflections, rain puddles, anisotropic filtering and shadows cast by mobs, draws shadows to 128 blocks instead of 224, and sets light shafts, block reflections, clouds and detail one step lower. Coloured lighting alone took about 160 MB of video memory and recalculated it every frame. If your machine has room, choose a higher profile at the top of the shader's settings. Updating puts an existing install on Medium too, so set your profile again if you had changed it.
 - Ores glow with the shader on, so veins are easy to spot in caves. Complementary only made them glow with its Unbound style before.

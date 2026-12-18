@@ -332,6 +332,13 @@
 	]
 	quest.3766F5E64F49FAB8.quest_subtitle: "Write a first fact in the Book"
 	quest.3766F5E64F49FAB8.title: "Everything We Know"
+	quest.3B9366C59D1E71D6.quest_desc: [
+		"Hold your dragon's favourite food and right-click it. A dragon that has had enough turns food away, so try again later."
+		""
+		"The Book shows each species' favourite once you have watched one eat. Aquaculture's closest fish count as the cod or salmon a dragon asks for."
+	]
+	quest.3B9366C59D1E71D6.quest_subtitle: "Hand-feed a dragon its favourite food"
+	quest.3B9366C59D1E71D6.title: "Its Favourite"
 	quest.3C022C516E753FC5.quest_desc: [
 		"Not every dragon breathes fire. Some are stuffed with wool."
 		""
@@ -388,11 +395,27 @@
 	]
 	quest.40FD7492AC0FF96F.quest_subtitle: "Bond with a dragon"
 	quest.40FD7492AC0FF96F.title: "True Bond"
+	quest.437C28F630603CAC.quest_desc: [
+		"A dragon of your own deserves a name. Rename a name tag at an anvil, then right-click your dragon with it."
+		""
+		"A few names that Berk's riders made famous change how a dragon of the right species looks."
+	]
+	quest.437C28F630603CAC.quest_subtitle: "Name a dragon with a name tag"
+	quest.437C28F630603CAC.title: "A Name of Its Own"
 	quest.4772F0105EA8C29A.quest_desc: [
 		"Your dragon has a breath attack. Use it while riding."
 	]
 	quest.4772F0105EA8C29A.quest_subtitle: "Fire a dragon’s breath from its back"
 	quest.4772F0105EA8C29A.title: "Not So Fireproof"
+	quest.49E7621F17883635.quest_desc: [
+		"One dragon is a companion. Two make a stable. Tame a dragon of a different species from your first."
+		""
+		"Species are good at different things: only a Gronckle makes Gronckle Iron, and only the larger dragons carry a rider. Each dragon needs its own whistle."
+		""
+		"The Soul of a Dragon, in the Chief chapter, asks for all ten."
+	]
+	quest.49E7621F17883635.quest_subtitle: "Tame dragons of two different species"
+	quest.49E7621F17883635.title: "A Second Dragon"
 	quest.4D8B1CE03C242D7C.quest_desc: [
 		"Nobody believes a hunter’s tale. They believe a picture."
 		""
@@ -407,6 +430,13 @@
 	]
 	quest.5216E5CD256BB9E9.quest_subtitle: "Hold on until a wild dragon stops bucking"
 	quest.5216E5CD256BB9E9.title: "Dragon Rider"
+	quest.526097FA9F362733.quest_desc: [
+		"Paint from a paintball wears off in time, but you can scrub it off sooner. Hold a dry sponge in your main hand and a water bucket in your off hand, then right-click the dragon."
+		""
+		"Sponges come from ocean monuments. A wet one dries in a furnace."
+	]
+	quest.526097FA9F362733.quest_subtitle: "Wash a dragon with a sponge and water"
+	quest.526097FA9F362733.title: "Scrub Down"
 	quest.53819A1B4628BFB0.quest_desc: [
 		"Climb on with an empty hand and leave the ground."
 	]
@@ -438,6 +468,13 @@
 	]
 	quest.630435A4EAA4080C.quest_subtitle: "Learn most of what there is to know about one species"
 	quest.630435A4EAA4080C.title: "Know Your Dragon"
+	quest.66DE32F30BE14625.quest_desc: [
+		"Right-click your own tamed dragon with shears to take the scales it has shed. Once sheared, it needs a while before it has more."
+		""
+		"Each species sheds its own kind. Eight around a slime ball make Fireproof Scalemail, and spare scales can be placed as decoration."
+	]
+	quest.66DE32F30BE14625.quest_subtitle: "Shear your dragon for its scales"
+	quest.66DE32F30BE14625.title: "Shed Scales"
 	quest.68AC0D32260123D9.quest_desc: [
 		"Taming is a slow process of befriending a dragon."
 		""
@@ -481,6 +518,13 @@
 	]
 	quest.79C27C03E1C937C9.quest_subtitle: "How taming works"
 	quest.79C27C03E1C937C9.title: "Reading a Dragon"
+	quest.7F8F3459DEE6282E.quest_desc: [
+		"Named, fed, sheared, scrubbed and never alone. Your dragons are well kept."
+		""
+		"Finish any four of the five quests below this one, then tick it off."
+	]
+	quest.7F8F3459DEE6282E.quest_subtitle: "Finish any four keeping quests"
+	quest.7F8F3459DEE6282E.title: "Dragon Keeper"
 	chapter.2D16D7A5EC6D0C9A.chapter_subtitle: ["Chart the world: towers, roosts, landmarks and a village in the clouds."]
 	chapter.2D16D7A5EC6D0C9A.title: "Cartographer"
 	quest.008CBC1CDC1D4F66.quest_desc: [

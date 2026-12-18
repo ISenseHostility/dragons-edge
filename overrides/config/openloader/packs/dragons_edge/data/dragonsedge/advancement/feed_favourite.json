@@ -1,0 +1,159 @@
+{
+  "criteria": {
+    "deadly_nadder": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:chicken"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:deadlynadder"
+        }
+      }
+    },
+    "gronckle": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:mutton"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:gronckle"
+        }
+      }
+    },
+    "hideous_zippleback": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:salmon",
+            "aquaculture:pink_salmon",
+            "aquaculture:rainbow_trout",
+            "aquaculture:brown_trout"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:hideous_zippleback"
+        }
+      }
+    },
+    "hobgobbler": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cooked_chicken"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:hobgobbler"
+        }
+      }
+    },
+    "monstrous_nightmare": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:beef"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:monstrousnightmare"
+        }
+      }
+    },
+    "nightfury": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:salmon",
+            "aquaculture:pink_salmon",
+            "aquaculture:rainbow_trout",
+            "aquaculture:brown_trout"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:nightfury"
+        }
+      }
+    },
+    "skrill": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:mutton"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:skrill"
+        }
+      }
+    },
+    "speed_stinger": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:salmon",
+            "aquaculture:pink_salmon",
+            "aquaculture:rainbow_trout",
+            "aquaculture:brown_trout"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:speed_stinger"
+        }
+      }
+    },
+    "terrible_terror": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cod",
+            "aquaculture:atlantic_cod",
+            "aquaculture:pollock"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:terrible_terror"
+        }
+      }
+    },
+    "whispering_death": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:mutton"
+          ]
+        },
+        "entity": {
+          "type": "bookofdragons:whispering_death"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hideous_zippleback",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whispering_death"
+    ]
+  ]
+}

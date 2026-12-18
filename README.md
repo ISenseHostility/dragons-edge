@@ -60,12 +60,12 @@ Farmer's Delight cooking, kegs for mead and cheese from Brewin' and Chewin', dee
 
 ### Questlines
 
-A quest book with **410 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
+A quest book with **416 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
 
 | # | Questline | Quests | What it covers |
 |:-:|---|:-:|---|
 | 1 | **Landfall** | 30 | The first day and night, then food, then iron: tools, shelter, a campfire, a farm, fishing, livestock and a kitchen. Getting iron brings the travelling Hooligan merchant who sells the Book of Dragons. |
-| 2 | **The Book of Dragons** | 36 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. |
+| 2 | **The Book of Dragons** | 42 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. Optional keeping quests cover naming, feeding, shearing and washing a dragon, and taming a second species. |
 | 3 | **Cartographer** | 53 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country and dragon roosts. Ends above the clouds at a sky village. |
 | 4 | **Founding a Village** | 54 | Found a MineColonies colony and grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons. |
 | 5 | **Chief** | 55 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. |
@@ -154,7 +154,7 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/config/defaultoptions/` | Default game options and keybinds, applied by Default Options on first launch |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
-| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the script that builds the Book of Dragons species files, and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
+| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the script that builds the Book of Dragons species files and the favourite-food advancement, and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
 | `branding/` | Icon, banners, section headers, badges and the main menu preview. All of it is pixel art drawn by the code in `branding/src/`, which also draws the main menu images in `overrides/config/fancymenu/assets/`; the pixel fonts there are under the SIL Open Font Licence |
 | `profileImage/` | Pack icon |
 | `SERVER.md` | Building and running a server |

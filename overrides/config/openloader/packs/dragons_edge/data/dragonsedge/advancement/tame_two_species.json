@@ -1,0 +1,186 @@
+{
+  "criteria": {
+    "deadly_nadder": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "deadly_nadder"
+      }
+    },
+    "gronckle": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "gronckle"
+      }
+    },
+    "hideous_zippleback": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "hideous_zippleback"
+      }
+    },
+    "hobgobbler": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "hobgobbler"
+      }
+    },
+    "monstrous_nightmare": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "monstrous_nightmare"
+      }
+    },
+    "nightfury": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "nightfury"
+      }
+    },
+    "skrill": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "skrill"
+      }
+    },
+    "speed_stinger": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "speed_stinger"
+      }
+    },
+    "terrible_terror": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "terrible_terror"
+      }
+    },
+    "whispering_death": {
+      "trigger": "bookofdragons:dragon",
+      "conditions": {
+        "event": "tamed",
+        "dragon_type": "whispering_death"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hideous_zippleback",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hideous_zippleback",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "whispering_death"
+    ],
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hideous_zippleback",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "nightfury",
+      "skrill",
+      "terrible_terror",
+      "whispering_death"
+    ],
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hideous_zippleback",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror",
+      "whispering_death"
+    ],
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hideous_zippleback",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whispering_death"
+    ],
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hideous_zippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whispering_death"
+    ],
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hideous_zippleback",
+      "monstrous_nightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whispering_death"
+    ],
+    [
+      "deadly_nadder",
+      "gronckle",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whispering_death"
+    ],
+    [
+      "deadly_nadder",
+      "hideous_zippleback",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whispering_death"
+    ],
+    [
+      "gronckle",
+      "hideous_zippleback",
+      "hobgobbler",
+      "monstrous_nightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whispering_death"
+    ]
+  ]
+}
