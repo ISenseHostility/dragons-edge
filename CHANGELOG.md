@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.8.0
+
+**Fixes**
+- Quests that ask for several of an item now need all of them. Twelve quests, such as A Full Library (15 bookshelves), Light the Dark (16 torches) and Festive Lanterns (4 lanterns), finished with a single item, because FTB Quests reads the amount from the task and not from the item. Quests you have already finished stay finished.
+- Beyond the Bond's eggs have textures of their own. The mod ships plain placeholder squares; each species' egg now has its own colours and markings, such as a near-black Night Fury egg with blue flecks, a blue Nadder egg with yellow spots and a pale, ringed Whispering Death egg.
+- JEI hides Beyond the Bond's debug gender stick, a testing tool that was listed with the real items.
+- Two quests were called Chop Chop. The Hearth cutting board quest is now Board and Blade.
+- Seven new loading-screen tips: the dragon journal, where each species' eggs hatch, breeding, Draconic Roots, flying a kite, Living Wind's performance settings and the Viking ships.
+
+**Quests**
+- Knarr and Longship, in Landfall after Launch Day: build each Viking ship and go aboard. Optional.
+- Colours Flying, in Festivals before the Thawfest contests: craft four flags and a pinwheel, for three balloons. Optional. The Thawfest and Snoggletog gates now also give three balloons each, and the Thawfest race sixteen confetti.
+- Sails on the Hill, in Hearth after Weather Eye: craft a windmill. Optional.
+- Top of the Class and A Full Nest, in Chief: train one of a dragon's stats to rank A, and hatch eggs of three species. Both are checkmarks and optional.
+- 457 quests, up from 451.
+
+**Travel**
+- Added Small Ships Viking Addon, by Small Ships' author. The dockyard builds three Viking ships: the knarr, a small cargo ship that breaks through sea ice; the longship, a warship whose oars keep most of its speed in any wind, with room for twenty and up to fourteen shields; and the transport drakkar, for big loads. They sail fastest in cold water.
+
+**Updates**
+- Updated Entity Texture Features to 7.2.10, AmbientSounds to 6.4.0, Towers of the Wild Modded to 1.1.5, Collective to 9.2, Blueprint to 8.2.5, Snow! Real Magic! to 12.2.11, Sophisticated Core to 1.5.51, Supplementaries to 4.1.7, Upgrade Aquatic to 7.0.4, MapHorizons to 1.3.1, CreativeCore to 2.13.59 and Sodium Dynamic Lights to 2.0.2.
+
+**Not in this version**
+- Draggle-Tail Utils was planned for 1.8.0, with a chapter of its own, but the game does not start with it and Beyond the Bond together: both change the same line of Book of Dragons' flight code in a way only one mod can. It is held back until one of them changes how it does this.
+
 ## 1.7.0
 
 **Quests**

@@ -110,6 +110,7 @@
 			]
 			tasks: [
 				{
+					count: 8L
 					id: "6D744561FBCD9695"
 					item: { count: 8, id: "magistuarmory:steel_ring" }
 					type: "item"
@@ -583,6 +584,7 @@
 			]
 			tasks: [
 				{
+					count: 15L
 					id: "2973F7D075268596"
 					item: { count: 15, id: "minecraft:bookshelf" }
 					type: "item"

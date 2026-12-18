@@ -38,6 +38,15 @@
 	]
 	quest.20752EC81B42CCE3.quest_subtitle: "Mine a whole ore vein at once"
 	quest.20752EC81B42CCE3.title: "Follow the Vein"
+	quest.21E6763A9E5455E2.quest_desc: [
+		"Berk's own ships are in the dockyard too, in its Build tab. The knarr is the smallest and cheapest: one sail, room for cargo, and a bow that breaks through sea ice."
+		""
+		"Viking ships are built for the north and are fastest in cold water. Sail with the wind behind you."
+		""
+		"Go aboard your knarr to finish this quest."
+	]
+	quest.21E6763A9E5455E2.quest_subtitle: "Build a knarr and go aboard"
+	quest.21E6763A9E5455E2.title: "Knarr"
 	quest.22165667BB9F03E0.quest_desc: [
 		"Bread alone makes a dull table. Onions, tomatoes, cabbages and rice grow wild across the Edge: look in plains, on beaches, in dry lands and in swamps."
 		""
@@ -79,6 +88,15 @@
 	]
 	quest.48619F07F25AD5C5.quest_subtitle: "Plant your first seeds"
 	quest.48619F07F25AD5C5.title: "Break Ground"
+	quest.4BD73E071F3BCE9D.quest_desc: [
+		"The longship is a warship with a sail and oars, so it keeps most of its speed whichever way the wind blows. It carries twenty, and up to fourteen shields along its sides, each one making the hull harder to break."
+		""
+		"When you need to move a whole village's worth of goods, the dockyard also builds a transport drakkar."
+		""
+		"Go aboard your longship to finish this quest."
+	]
+	quest.4BD73E071F3BCE9D.quest_subtitle: "Build a longship and go aboard"
+	quest.4BD73E071F3BCE9D.title: "Longship"
 	quest.4F67BC97F5562DE9.quest_desc: [
 		"One full turn of the sun on the Edge, and you are still here. You have tools, light, a bed and a place for your things."
 		""
@@ -1458,6 +1476,13 @@
 	]
 	quest.2DC4D69B14B7D8C0.quest_subtitle: "Find this raider hold"
 	quest.2DC4D69B14B7D8C0.title: "Bandit Towers"
+	quest.31C563039031C2BD.quest_desc: [
+		"A dragon learns by doing. Start a stat on the Stat training page of its Book pages, then practise together: walking side by side, moving fast, making tight turns, fighting or breathing fire while you ride, or working hard and resting before it tires. The page shows how far each stat has come, up to rank A."
+		""
+		"Tick this off once one of your dragons has a stat at rank A."
+	]
+	quest.31C563039031C2BD.quest_subtitle: "Train one of a dragon's stats to rank A"
+	quest.31C563039031C2BD.title: "Top of the Class"
 	quest.31FAC7406D31A4E1.quest_desc: [
 		"A level 3 Smeltery gets more ingots out of every block of ore."
 	]
@@ -1612,6 +1637,13 @@
 	]
 	quest.6EEB923D51253255.quest_subtitle: "Tame a Night Fury"
 	quest.6EEB923D51253255.title: "Offspring of Lightning and Death"
+	quest.70E2658B6DBC8E36.quest_desc: [
+		"Breed pairs of three different species and raise their eggs where each one is comfortable: darkness for a Night Fury, bright light for a Nadder, shade beside water for a Zippleback, fire or lava for a Nightmare or a Skrill."
+		""
+		"Tick this off once eggs of three species have hatched."
+	]
+	quest.70E2658B6DBC8E36.quest_subtitle: "Hatch eggs of three species"
+	quest.70E2658B6DBC8E36.title: "A Full Nest"
 	quest.718CFA5B1D52B31E.quest_desc: [
 		"Take the Town Hall all the way to level 5. Your Builder's Hut will have to get there first."
 	]
@@ -1728,7 +1760,7 @@
 		"Put an ingredient on a cutting board and use a knife on it. Many meals start here."
 	]
 	quest.11179876682E2EC9.quest_subtitle: "Use a cutting board"
-	quest.11179876682E2EC9.title: "Chop Chop"
+	quest.11179876682E2EC9.title: "Board and Blade"
 	quest.1151DD4593D35711.quest_desc: [
 		"Every soup, stew, plate and feast Farmer’s Delight has. This takes every crop and most kinds of meat, so it is a long one."
 	]
@@ -1764,6 +1796,13 @@
 	]
 	quest.1EF2FE056FEDF835.quest_subtitle: "Craft a notice board"
 	quest.1EF2FE056FEDF835.title: "Village Notices"
+	quest.21E8D21B9E64AB6C.quest_desc: [
+		"Three planks, three iron ingots and iron bars make a windmill. Its sails spin with the wind, faster as it picks up."
+		""
+		"Put it on a hilltop or a roof, where the wind is strongest."
+	]
+	quest.21E8D21B9E64AB6C.quest_subtitle: "Craft a windmill"
+	quest.21E8D21B9E64AB6C.title: "Sails on the Hill"
 	quest.2547462CE65868CF.quest_desc: [
 		"A workbench that turns plain planks into dozens of decorative variants. There is one like it for stone, glass, wool and more."
 	]
@@ -2736,6 +2775,13 @@
 	]
 	quest.4250C0C4ACAE9EB0.quest_subtitle: "Lay out a glazed ham and mead"
 	quest.4250C0C4ACAE9EB0.title: "The Snoggletog Feast"
+	quest.430055FC6813CAF8.quest_desc: [
+		"Berk puts its colours out for Thawfest. Four wool of one colour make four flags, and four dyes, three paper, a copper ingot and a stick make a pinwheel. Both move with the wind."
+		""
+		"Hang them around the contest grounds. On a still day they droop, and in a gale they stream out flat."
+	]
+	quest.430055FC6813CAF8.quest_subtitle: "Make flags and a pinwheel for Thawfest"
+	quest.430055FC6813CAF8.title: "Colours Flying"
 	quest.44BF2A174CBA46DD.quest_desc: [
 		"Thawfest begins when the ice breaks up and the boats go out. Catch 25 fish, with any rod, anywhere. The fish you have caught before count too."
 		""

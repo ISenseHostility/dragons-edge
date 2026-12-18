@@ -1688,5 +1688,59 @@
 			x: 8.5d
 			y: 0.0d
 		}
+		{
+			dependencies: ["27F46741F23582EF"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:rattlestaff" }
+			id: "31C563039031C2BD"
+			optional: true
+			rewards: [
+				{
+					id: "4CEC884B4D2AFC2E"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "624868915C8800E4"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1F7A8598385DC0DF"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["27F46741F23582EF"]
+			hide_dependency_lines: true
+			icon: { id: "beyondthebond:nightfury_egg" }
+			id: "70E2658B6DBC8E36"
+			optional: true
+			rewards: [
+				{
+					id: "7EF418CCCD651A32"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "36E69261B3675B45"
+					item: { count: 1, id: "beyondthebond:netherine_dragon_root" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7B78C5163CBB3C19"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: -9.5d
+		}
 	]
 }

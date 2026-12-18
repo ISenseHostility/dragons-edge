@@ -453,16 +453,19 @@
 			]
 			tasks: [
 				{
+					count: 4L
 					id: "756C312C674422AB"
 					item: { count: 4, id: "minecraft:chicken" }
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "56DC78CE4CA6BCA0"
 					item: { count: 4, id: "minecraft:mutton" }
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "79FEC10B666666AD"
 					item: { count: 4, id: "minecraft:cod" }
 					type: "item"

@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "ship": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "#dragonsedge:knarr"
+          }
+        }
+      }
+    }
+  }
+}

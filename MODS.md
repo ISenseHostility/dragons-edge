@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="branding/badges/mods.png" alt="213 mods" height="50">
+  <img src="branding/badges/mods.png" alt="214 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.7.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.8.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 213 mods, resource packs and shaders in Dragon's Edge 1.7.0, grouped by what they do in the pack.<br>
+  All 214 mods, resource packs and shaders in Dragon's Edge 1.8.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>9</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>11</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
+  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>9</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
   <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>8</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>7</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
   <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>15</sub><br>
   <a href="#libs">Libraries</a>&nbsp;<sub>39</sub>
@@ -103,6 +103,7 @@ Finding your way, and getting there before you can fly.
 | [**Waystones**](https://www.curseforge.com/minecraft/mc-mods/waystones) | Travel between waystones you have found. | BlayTheNinth |
 | [**NetherPortalFix**](https://www.curseforge.com/minecraft/mc-mods/netherportalfix) | A Nether portal always leads back to the portal you came through. | BlayTheNinth |
 | [**Small Ships**](https://www.curseforge.com/minecraft/mc-mods/small-ships) | Ships to sail, from small cogs to Viking drakkars. | talhanation |
+| [**Small Ships Viking Addon**](https://www.curseforge.com/minecraft/mc-mods/small-ships-viking-addon) | Three Viking ships for the Small Ships dockyard: the knarr, the longship with oars and shields, and the transport drakkar. | talhanation |
 | [**Jumpy Boats**](https://www.curseforge.com/minecraft/mc-mods/jumpy-boats) | Boats can jump over small obstacles. | LobsterJonn |
 | [**Comforts**](https://www.curseforge.com/minecraft/mc-mods/comforts) | Sleeping bags and hammocks for nights away from home. | TheIllusiveC4 |
 | [**Exposure**](https://www.curseforge.com/minecraft/mc-mods/exposure) | Cameras, film and a darkroom: photograph dragons, animals and places, then print, frame and collect the pictures. | mortuusars |
@@ -198,7 +199,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 451 quests in nine chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 457 quests in nine chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |

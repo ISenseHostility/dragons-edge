@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "beyondthebond:debug_gender_stick", "required": false}
+  ]
+}

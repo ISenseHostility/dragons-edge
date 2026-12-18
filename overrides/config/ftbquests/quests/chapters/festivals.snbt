@@ -55,6 +55,7 @@
 			]
 			tasks: [
 				{
+					count: 4L
 					id: "206D7095227C5D3B"
 					item: { count: 4, id: "mcwlights:festive_lantern" }
 					type: "item"
@@ -174,6 +175,7 @@
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "122953DC95549838"
 					item: { count: 4, id: "brewinandchewin:mead" }
 					type: "item"
@@ -207,7 +209,7 @@
 					value: 25
 				}
 			]
-			x: 2.25d
+			x: 3.0d
 			y: 2.0d
 		}
 		{
@@ -235,7 +237,7 @@
 					type: "advancement"
 				}
 			]
-			x: 3.75d
+			x: 4.5d
 			y: 2.0d
 		}
 		{
@@ -254,6 +256,11 @@
 					item: { count: 6, id: "minecraft:emerald" }
 					type: "item"
 				}
+				{
+					id: "5FF7563EC286BA8D"
+					item: { components: { "minecraft:dyed_color": { rgb: 3949738, show_in_tooltip: 0b } }, count: 16, id: "livingwind:confetti" }
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -264,7 +271,7 @@
 					type: "advancement"
 				}
 			]
-			x: 6.75d
+			x: 7.5d
 			y: 2.0d
 		}
 		{
@@ -297,6 +304,11 @@
 					id: "64F2BF72227CB518"
 					table_id: 2788183171831966582L
 					type: "choice"
+				}
+				{
+					id: "7DD4C992A6E0BFEA"
+					item: { components: { "minecraft:dyed_color": { rgb: 6192150, show_in_tooltip: 0b } }, count: 3, id: "livingwind:balloon" }
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -333,6 +345,11 @@
 				{
 					id: "3A15D1B708D1D2F3"
 					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "53D3FF7C7959CD8B"
+					item: { components: { "minecraft:dyed_color": { rgb: 16701501, show_in_tooltip: 0b } }, count: 3, id: "livingwind:balloon" }
 					type: "item"
 				}
 			]
@@ -373,7 +390,41 @@
 					type: "advancement"
 				}
 			]
-			x: 5.25d
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "livingwind:flag" }
+			id: "430055FC6813CAF8"
+			optional: true
+			rewards: [
+				{
+					id: "228615FC1EB168BA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1DF221B0C8540518"
+					item: { components: { "minecraft:dyed_color": { rgb: 3949738, show_in_tooltip: 0b } }, count: 3, id: "livingwind:balloon" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6BE9EC330F572AFA"
+					item: { count: 4, id: "livingwind:flag" }
+					type: "item"
+				}
+				{
+					id: "338BE32407C9A5E0"
+					item: { count: 1, id: "livingwind:pinwheel" }
+					type: "item"
+				}
+			]
+			x: 1.5d
 			y: 2.0d
 		}
 	]

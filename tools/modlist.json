@@ -378,6 +378,14 @@
       "note": "Ships to sail, from small cogs to Viking drakkars."
     },
     {
+      "projectID": 1733216,
+      "name": "Small Ships Viking Addon",
+      "author": "talhanation",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/small-ships-viking-addon",
+      "category": "travel",
+      "note": "Three Viking ships for the Small Ships dockyard: the knarr, the longship with oars and shields, and the transport drakkar."
+    },
+    {
       "projectID": 542110,
       "name": "Jumpy Boats",
       "author": "LobsterJonn",
@@ -759,7 +767,7 @@
       "author": "FTB",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
       "category": "quests",
-      "note": "The quest book: 451 quests in nine chapters."
+      "note": "The quest book: 457 quests in nine chapters."
     },
     {
       "projectID": 272515,

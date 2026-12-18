@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "smallships_viking_addon:longship",
+      "required": false
+    }
+  ]
+}

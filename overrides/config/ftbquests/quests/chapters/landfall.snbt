@@ -51,6 +51,7 @@
 			]
 			tasks: [
 				{
+					count: 8L
 					id: "3A3F4178B297E2BA"
 					item: { count: 8, id: "minecraft:stick" }
 					type: "item"
@@ -223,6 +224,7 @@
 			]
 			tasks: [
 				{
+					count: 16L
 					id: "6E09D325F7945274"
 					item: { count: 16, id: "minecraft:torch" }
 					type: "item"
@@ -436,6 +438,7 @@
 			]
 			tasks: [
 				{
+					count: 6L
 					id: "5FC832ABE8F94832"
 					item: { count: 6, id: "minecraft:wheat" }
 					type: "item"
@@ -623,6 +626,7 @@
 			]
 			tasks: [
 				{
+					count: 3L
 					id: "039D547570F2353D"
 					item: { count: 3, id: "minecraft:raw_iron" }
 					type: "item"
@@ -900,6 +904,64 @@
 			]
 			x: 23.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["6406EB7DCBB91FF9"]
+			icon: { id: "smallships_viking_addon:spruce_knarr" }
+			id: "21E6763A9E5455E2"
+			optional: true
+			rewards: [
+				{
+					id: "398C83DE819515CC"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4CC092673F24E641"
+					item: { count: 2, id: "minecraft:map" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:board_knarr"
+					criterion: ""
+					icon: { id: "smallships_viking_addon:spruce_knarr" }
+					id: "11662F70096A9B94"
+					type: "advancement"
+				}
+			]
+			x: 25.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["21E6763A9E5455E2"]
+			icon: { id: "smallships_viking_addon:spruce_longship" }
+			id: "4BD73E071F3BCE9D"
+			optional: true
+			rewards: [
+				{
+					id: "18D01BA822773307"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "728211FB1C6D22AA"
+					item: { count: 4, id: "minecraft:shield" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:board_longship"
+					criterion: ""
+					icon: { id: "smallships_viking_addon:spruce_longship" }
+					id: "6D80FBAB2EBBA995"
+					type: "advancement"
+				}
+			]
+			x: 27.0d
+			y: 2.0d
 		}
 	]
 }

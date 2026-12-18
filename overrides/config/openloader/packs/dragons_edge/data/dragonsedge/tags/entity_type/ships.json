@@ -28,6 +28,18 @@
     {
       "id": "smallships:galleon",
       "required": false
+    },
+    {
+      "id": "smallships_viking_addon:knarr",
+      "required": false
+    },
+    {
+      "id": "smallships_viking_addon:longship",
+      "required": false
+    },
+    {
+      "id": "smallships_viking_addon:transport_drakkar",
+      "required": false
     }
   ]
 }

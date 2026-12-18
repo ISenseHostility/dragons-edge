@@ -19,5 +19,12 @@
   "tip.dragonsedge.lootr": "Structure chests hold loot for each player, so a tower someone else emptied still has something for you.",
   "tip.dragonsedge.seasons": "Crops are fussy about the season, and their tooltips say which ones suit them. A glass roof over a field keeps it growing all year.",
   "tip.dragonsedge.camera": "Use a camera while sneaking to put film in. Develop the film with a water bottle, then print it in a Lightroom.",
-  "tip.dragonsedge.backups": "Your worlds are backed up every two hours, into the simplebackups folder of the game folder."
+  "tip.dragonsedge.backups": "Your worlds are backed up every two hours, into the simplebackups folder of the game folder.",
+  "tip.dragonsedge.journal": "J opens the dragon journal: a dragon's personality, what it likes and dislikes, its partners and its training.",
+  "tip.dragonsedge.eggs": "An egg hatches only where its species is comfortable: a Night Fury egg in darkness, a Nadder egg in bright light, a Zippleback egg in shade beside water, Nightmare and Skrill eggs beside fire or lava. Right-click an egg to check on it.",
+  "tip.dragonsedge.breeding": "Two tamed dragons of the same species become partners over time. Allow breeding in the journal's Breeding tab, then hand-feed each one a food it likes.",
+  "tip.dragonsedge.roots": "Draconic Roots change a dragon's personality. Look for them in structure chests and at the wandering trader.",
+  "tip.dragonsedge.kite": "A kite needs wind to climb, or a run-up. Right-click to let it out and again to reel it in.",
+  "tip.dragonsedge.wind_settings": "If Living Wind's leaves and dust slow your game, lower Ambient Density Multiplier or turn off Ambient Particles in its settings under Mods.",
+  "tip.dragonsedge.viking_ships": "A dockyard also builds Viking ships: a knarr that breaks ice, a longship with oars, and a big transport drakkar. They sail best in cold water."
 }

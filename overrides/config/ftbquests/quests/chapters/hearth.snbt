@@ -2221,5 +2221,33 @@
 			x: 13.5d
 			y: 11.0d
 		}
+		{
+			dependencies: ["7CE7C399B6C912DD"]
+			hide_dependency_lines: true
+			icon: { id: "livingwind:windmill" }
+			id: "21E8D21B9E64AB6C"
+			optional: true
+			rewards: [
+				{
+					id: "5F0EE23AE368AD88"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5FEC8632C9F20DCE"
+					item: { count: 8, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "478D7C2D815E0800"
+					item: { count: 1, id: "livingwind:windmill" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 12.5d
+		}
 	]
 }
