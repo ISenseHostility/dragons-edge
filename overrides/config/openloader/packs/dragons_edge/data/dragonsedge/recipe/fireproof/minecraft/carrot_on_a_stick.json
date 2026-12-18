@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "type": "neoforge:difference",
+    "base": {
+      "item": "minecraft:carrot_on_a_stick"
+    },
+    "subtracted": {
+      "type": "neoforge:components",
+      "items": "minecraft:carrot_on_a_stick",
+      "components": {
+        "minecraft:fire_resistant": {}
+      }
+    }
+  },
+  "addition": {
+    "item": "bookofdragons:fireproof_scalemail"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:carrot_on_a_stick",
+    "components": {
+      "minecraft:fire_resistant": {},
+      "minecraft:lore": [
+        "{\"color\":\"gold\",\"italic\":false,\"text\":\"Fireproof\"}"
+      ]
+    }
+  }
+}

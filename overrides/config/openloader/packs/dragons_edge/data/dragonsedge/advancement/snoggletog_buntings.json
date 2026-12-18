@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "buntings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#supplementaries:buntings",
+            "count": {
+              "min": 6
+            }
+          }
+        ]
+      }
+    }
+  }
+}

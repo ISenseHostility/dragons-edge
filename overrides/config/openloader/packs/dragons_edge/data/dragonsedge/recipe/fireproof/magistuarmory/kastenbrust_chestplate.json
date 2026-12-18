@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "magistuarmory:kastenbrust_chestplate"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "type": "neoforge:difference",
+    "base": {
+      "item": "magistuarmory:kastenbrust_chestplate"
+    },
+    "subtracted": {
+      "type": "neoforge:components",
+      "items": "magistuarmory:kastenbrust_chestplate",
+      "components": {
+        "minecraft:fire_resistant": {}
+      }
+    }
+  },
+  "addition": {
+    "item": "bookofdragons:fireproof_scalemail"
+  },
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:kastenbrust_chestplate",
+    "components": {
+      "minecraft:fire_resistant": {},
+      "minecraft:lore": [
+        "{\"color\":\"gold\",\"italic\":false,\"text\":\"Fireproof\"}"
+      ]
+    }
+  }
+}

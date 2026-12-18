@@ -1049,5 +1049,576 @@
 			x: 9.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:name_tag" }
+			id: "437C28F630603CAC"
+			optional: true
+			rewards: [
+				{
+					id: "61AC126F138F1CF2"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "153E2ED53A8FF5E2"
+					item: { count: 1, id: "minecraft:name_tag" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:name_dragon"
+					criterion: ""
+					icon: { id: "minecraft:name_tag" }
+					id: "4B1E975EE5B5887A"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:salmon" }
+			id: "3B9366C59D1E71D6"
+			optional: true
+			rewards: [
+				{
+					id: "7858FBAEC1A29B09"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "68013062562225BB"
+					item: { count: 2, id: "minecraft:tropical_fish" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:feed_favourite"
+					criterion: ""
+					icon: { id: "minecraft:salmon" }
+					id: "586B1EE704A63ED2"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:gronckle_scales" }
+			id: "66DE32F30BE14625"
+			optional: true
+			rewards: [
+				{
+					id: "5CB41A023DA9D271"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "62CC3402840D3320"
+					item: { count: 1, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:shear_dragon"
+					criterion: ""
+					icon: { id: "minecraft:shears" }
+					id: "593CB635790AD86D"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:sponge" }
+			id: "526097FA9F362733"
+			optional: true
+			rewards: [
+				{
+					id: "443417222B0F7464"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "331AF6DE532CB511"
+					item: { count: 2, id: "minecraft:ink_sac" }
+					type: "item"
+				}
+				{
+					id: "632E8E99B46BC01A"
+					item: { count: 2, id: "minecraft:glow_ink_sac" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:wash_dragon"
+					criterion: ""
+					icon: { id: "minecraft:sponge" }
+					id: "2B3E0114AF200348"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:saddle" }
+			id: "49E7621F17883635"
+			optional: true
+			rewards: [
+				{
+					id: "50EED6D6B6BD580D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4EAF5F28F0C2B0D6"
+					item: { count: 1, id: "minecraft:saddle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:tame_two_species"
+					criterion: ""
+					icon: { id: "bookofdragons:dragon_whistle" }
+					id: "732E933C2A30D807"
+					type: "advancement"
+				}
+			]
+			x: 16.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"437C28F630603CAC"
+				"3B9366C59D1E71D6"
+				"66DE32F30BE14625"
+				"526097FA9F362733"
+				"49E7621F17883635"
+			]
+			icon: { id: "bookofdragons:roost_controller" }
+			id: "7F8F3459DEE6282E"
+			min_required_dependencies: 4
+			optional: true
+			rewards: [
+				{
+					id: "2B5DF4EB5C7A9370"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7C543CE989FEF470"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "64334E715BF1AFAF"
+					item: { count: 1, id: "bookofdragons:ball_plush" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "18F1AE5D9D89E96D"
+					type: "checkmark"
+				}
+			]
+			x: 13.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:terrible_terror_scales" }
+			id: "677F219F56CB83A1"
+			optional: true
+			rewards: [
+				{
+					id: "1528DE4678F2802A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7A55216006794C85"
+					item: { count: 8, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "terrible_terror_name_tag"
+					icon: { id: "minecraft:name_tag" }
+					id: "32B6D5F9F8AB724E"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:gronckle_scales" }
+			id: "7A8B4ACA290467B4"
+			optional: true
+			rewards: [
+				{
+					id: "2A7469DCA586DD13"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "11B29027EF93F230"
+					item: { count: 3, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "gronckle_lava"
+					icon: { id: "minecraft:lava_bucket" }
+					id: "6786336E75CDF038"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:deadlynadder_scales" }
+			id: "17F98AB2F1401EAD"
+			optional: true
+			rewards: [
+				{
+					id: "4D98A838E168DCE3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "633A2150D9AB8862"
+					item: { count: 8, id: "minecraft:feather" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "deadly_nadder_arrows"
+					icon: { id: "minecraft:arrow" }
+					id: "76EDBE50D7BC954D"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:hideouszippleback_scales" }
+			id: "7847251A82408AA0"
+			optional: true
+			rewards: [
+				{
+					id: "4A3D77F0680C934E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "185834547ABE58F3"
+					item: { count: 2, id: "minecraft:tnt" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "hideous_zippleback_gunpowder"
+					icon: { id: "minecraft:gunpowder" }
+					id: "4DED442A7E91937A"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:monstrousnightmare_scales" }
+			id: "1D8D0176FD924173"
+			optional: true
+			rewards: [
+				{
+					id: "79246B8A60C8BA31"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3F6E048992D4E6D9"
+					item: { count: 4, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "monstrous_nightmare_fire_charges"
+					icon: { id: "minecraft:fire_charge" }
+					id: "2096B9B636BCCF26"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:hobgobbler_scales" }
+			id: "120F35274F8D7875"
+			optional: true
+			rewards: [
+				{
+					id: "144E28417AFC79DD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7A76E095D1673384"
+					item: { count: 2, id: "minecraft:lead" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "hobgobbler_slime"
+					icon: { id: "minecraft:slime_ball" }
+					id: "44926BF495E842D2"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:speed_stinger_scales" }
+			id: "53CDFD1A18F1A682"
+			optional: true
+			rewards: [
+				{
+					id: "5D159AD38BCE77A7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "27767340A6AA05BC"
+					item: { count: 16, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "speed_stinger_arrows"
+					icon: { id: "minecraft:tipped_arrow" }
+					id: "433EFCBB9B74A704"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:whisperingdeath_scales" }
+			id: "3E5F221675929710"
+			optional: true
+			rewards: [
+				{
+					id: "6B70D881FDCE1D17"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7D97AEA36DAFB2E9"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "whispering_death_pick"
+					icon: { id: "minecraft:iron_pickaxe" }
+					id: "4DD96B87962DC2F8"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:skrill_scales" }
+			id: "674D4B16D2F06001"
+			optional: true
+			rewards: [
+				{
+					id: "276A80F7B7D9F997"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "724B1C56E2475C8D"
+					item: { count: 8, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "skrill_glowstone"
+					icon: { id: "minecraft:glowstone_dust" }
+					id: "6B0E0256FD3230F4"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:nightfury_scales" }
+			id: "3C485B5ECB30E7E6"
+			optional: true
+			rewards: [
+				{
+					id: "46FF0CDCCE629185"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1F9EEE09A5611BA6"
+					item: { count: 2, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:scale_crafts"
+					criterion: "night_fury_night_vision"
+					icon: { id: "minecraft:golden_carrot" }
+					id: "4C021AE0F0D69447"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"677F219F56CB83A1"
+				"7A8B4ACA290467B4"
+				"17F98AB2F1401EAD"
+				"7847251A82408AA0"
+				"1D8D0176FD924173"
+				"120F35274F8D7875"
+				"53CDFD1A18F1A682"
+				"3E5F221675929710"
+				"674D4B16D2F06001"
+				"3C485B5ECB30E7E6"
+			]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:fireproof_scalemail" }
+			id: "7B5CE66561A375CB"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					id: "364096016E112880"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "376733722A8D33FC"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "5FE83BA8A2BA8AAA"
+					item: { count: 1, id: "bookofdragons:fireproof_scalemail" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "58E4167F24E94C44"
+					type: "checkmark"
+				}
+			]
+			x: 16.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["030E2CA7CC4F3DCD"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:smithing_table" }
+			id: "2634F682A510425D"
+			optional: true
+			rewards: [
+				{
+					id: "21213FBB7C0DB501"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "437F2ACE22D96418"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:fireproof_gear"
+					criterion: ""
+					icon: { id: "bookofdragons:fireproof_scalemail" }
+					id: "45482315E63BB8C1"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 5.75d
+		}
 	]
 }

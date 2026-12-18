@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "farmersdelight:iron_knife"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "type": "neoforge:difference",
+    "base": {
+      "item": "farmersdelight:iron_knife"
+    },
+    "subtracted": {
+      "type": "neoforge:components",
+      "items": "farmersdelight:iron_knife",
+      "components": {
+        "minecraft:fire_resistant": {}
+      }
+    }
+  },
+  "addition": {
+    "item": "bookofdragons:fireproof_scalemail"
+  },
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:iron_knife",
+    "components": {
+      "minecraft:fire_resistant": {},
+      "minecraft:lore": [
+        "{\"color\":\"gold\",\"italic\":false,\"text\":\"Fireproof\"}"
+      ]
+    }
+  }
+}

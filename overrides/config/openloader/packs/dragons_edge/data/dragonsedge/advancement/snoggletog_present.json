@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "present": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#supplementaries:presents"
+          }
+        ]
+      }
+    }
+  }
+}

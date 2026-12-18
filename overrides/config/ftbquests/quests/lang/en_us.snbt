@@ -215,7 +215,7 @@
 	quest.030E2CA7CC4F3DCD.quest_desc: [
 		"Dragons shed scales, and a tamed one lets you collect them with shears."
 		""
-		"Eight scales around a slime ball make Fireproof Scalemail, a crafting material that fire and lava cannot destroy. Spare scales can also be placed as decoration."
+		"Eight scales around a slime ball make Fireproof Scalemail, a crafting material that fire and lava cannot destroy. At a smithing table it makes armour, weapons and tools fireproof too, as netherite is. Spare scales can also be placed as decoration."
 	]
 	quest.030E2CA7CC4F3DCD.quest_subtitle: "Craft Fireproof Scalemail"
 	quest.030E2CA7CC4F3DCD.title: "Fireproof"
@@ -235,6 +235,13 @@
 	]
 	quest.10B473145703A1A1.quest_subtitle: "Have a Gronckle make Gronckle Iron"
 	quest.10B473145703A1A1.title: "Gronckle Iron"
+	quest.120F35274F8D7875.quest_desc: [
+		"A Hobgobbler drools over anything, rotten scraps included. A Hobgobbler scale and four rotten flesh make four slime balls."
+		""
+		"A slime ball holds every Fireproof Scalemail together."
+	]
+	quest.120F35274F8D7875.quest_subtitle: "Make slime balls from Hobgobbler scales"
+	quest.120F35274F8D7875.title: "Drool"
 	quest.159F0ACBBCF01FF0.quest_desc: [
 		"Two heads: one breathes gas, the other lights it. Zipplebacks come out at night in swamps and marshes, and along rivers when it rains."
 		""
@@ -258,6 +265,18 @@
 	]
 	quest.17C6F3EEFBC47F88.quest_subtitle: "Approach a dragon roost"
 	quest.17C6F3EEFBC47F88.title: "Trail Tracker"
+	quest.17F98AB2F1401EAD.quest_desc: [
+		"A Nadder's tail bristles with spines, and its scales are nearly as sharp. A Deadly Nadder scale over a stick and a feather makes eight arrows."
+	]
+	quest.17F98AB2F1401EAD.quest_subtitle: "Fletch arrows with Deadly Nadder scales"
+	quest.17F98AB2F1401EAD.title: "Spines"
+	quest.1D8D0176FD924173.quest_desc: [
+		"A Monstrous Nightmare sets its own skin on fire. A Monstrous Nightmare scale, gunpowder and coal or charcoal make four fire charges, with no blaze powder needed."
+		""
+		"The Magnum Torches that stop monsters spawning around a village each take fire charges."
+	]
+	quest.1D8D0176FD924173.quest_subtitle: "Make fire charges from Monstrous Nightmare scales"
+	quest.1D8D0176FD924173.title: "Set Alight"
 	quest.1F73E74823A4F40F.quest_desc: [
 		"Go inside. Carefully."
 		""
@@ -272,6 +291,13 @@
 	]
 	quest.21FBEAE302E319C4.quest_subtitle: "Bind a dragon to a Dragon Whistle or a Rattle-Staff"
 	quest.21FBEAE302E319C4.title: "Call and Command"
+	quest.2634F682A510425D.quest_desc: [
+		"Fireproof Scalemail keeps out more than dragon fire. At a smithing table, put armour, a weapon or a tool in the middle slot and Fireproof Scalemail in the right-hand slot. Leave the template slot empty."
+		""
+		"The gear keeps its enchantments, damage and name. Like netherite, it no longer burns in fire or lava when dropped, and its tooltip says Fireproof."
+	]
+	quest.2634F682A510425D.quest_subtitle: "Fireproof a piece of gear with Fireproof Scalemail"
+	quest.2634F682A510425D.title: "Proof Against Fire"
 	quest.289E5EC7CB74945C.quest_desc: [
 		"Small as a cat and never alone. Terrors gather in packs along beaches and stony shores, out over the sea, and in jungles near water. They are about by day."
 		""
@@ -332,6 +358,13 @@
 	]
 	quest.3766F5E64F49FAB8.quest_subtitle: "Write a first fact in the Book"
 	quest.3766F5E64F49FAB8.title: "Everything We Know"
+	quest.3B9366C59D1E71D6.quest_desc: [
+		"Hold your dragon's favourite food and right-click it. A dragon that has had enough turns food away, so try again later."
+		""
+		"The Book shows each species' favourite once you have watched one eat. Aquaculture's closest fish count as the cod or salmon a dragon asks for."
+	]
+	quest.3B9366C59D1E71D6.quest_subtitle: "Hand-feed a dragon its favourite food"
+	quest.3B9366C59D1E71D6.title: "Its Favourite"
 	quest.3C022C516E753FC5.quest_desc: [
 		"Not every dragon breathes fire. Some are stuffed with wool."
 		""
@@ -339,6 +372,11 @@
 	]
 	quest.3C022C516E753FC5.quest_subtitle: "Pick up your first plush"
 	quest.3C022C516E753FC5.title: "A Friend to Hug"
+	quest.3C485B5ECB30E7E6.quest_desc: [
+		"A Night Fury hunts at night and sees in the dark. A Night Fury scale, a golden carrot and a glass bottle make a Potion of Night Vision that lasts eight minutes, with no brewing stand needed."
+	]
+	quest.3C485B5ECB30E7E6.quest_subtitle: "Brew night vision from Night Fury scales"
+	quest.3C485B5ECB30E7E6.title: "Eyes in the Dark"
 	quest.3C748FDDC929B391.quest_desc: [
 		"Every species has a favourite food, a treat and something it will not touch. The Book tells you which once you have watched one eat."
 		""
@@ -362,6 +400,11 @@
 	]
 	quest.3E52EBF7C6FE70C4.quest_subtitle: "Learn the flight controls"
 	quest.3E52EBF7C6FE70C4.title: "Flight School"
+	quest.3E5F221675929710.quest_desc: [
+		"A Whispering Death bores through solid rock. Three of its scales on two sticks make the Whispering Death Pick, an iron pickaxe with Efficiency III."
+	]
+	quest.3E5F221675929710.quest_subtitle: "Make a pickaxe from Whispering Death scales"
+	quest.3E5F221675929710.title: "Rows of Teeth"
 	quest.3F010AC7F27A119A.quest_desc: [
 		"Some dragons do not wait to be introduced. These four attack people on sight:"
 		""
@@ -388,11 +431,27 @@
 	]
 	quest.40FD7492AC0FF96F.quest_subtitle: "Bond with a dragon"
 	quest.40FD7492AC0FF96F.title: "True Bond"
+	quest.437C28F630603CAC.quest_desc: [
+		"A dragon of your own deserves a name. Rename a name tag at an anvil, then right-click your dragon with it."
+		""
+		"A few names that Berk's riders made famous change how a dragon of the right species looks."
+	]
+	quest.437C28F630603CAC.quest_subtitle: "Name a dragon with a name tag"
+	quest.437C28F630603CAC.title: "A Name of Its Own"
 	quest.4772F0105EA8C29A.quest_desc: [
 		"Your dragon has a breath attack. Use it while riding."
 	]
 	quest.4772F0105EA8C29A.quest_subtitle: "Fire a dragon’s breath from its back"
 	quest.4772F0105EA8C29A.title: "Not So Fireproof"
+	quest.49E7621F17883635.quest_desc: [
+		"One dragon is a companion. Two make a stable. Tame a dragon of a different species from your first."
+		""
+		"Species are good at different things: only a Gronckle makes Gronckle Iron, and only the larger dragons carry a rider. Each dragon needs its own whistle."
+		""
+		"The Soul of a Dragon, in the Chief chapter, asks for all ten."
+	]
+	quest.49E7621F17883635.quest_subtitle: "Tame dragons of two different species"
+	quest.49E7621F17883635.title: "A Second Dragon"
 	quest.4D8B1CE03C242D7C.quest_desc: [
 		"Nobody believes a hunter’s tale. They believe a picture."
 		""
@@ -407,11 +466,23 @@
 	]
 	quest.5216E5CD256BB9E9.quest_subtitle: "Hold on until a wild dragon stops bucking"
 	quest.5216E5CD256BB9E9.title: "Dragon Rider"
+	quest.526097FA9F362733.quest_desc: [
+		"Paint from a paintball wears off in time, but you can scrub it off sooner. Hold a dry sponge in your main hand and a water bucket in your off hand, then right-click the dragon."
+		""
+		"Sponges come from ocean monuments. A wet one dries in a furnace."
+	]
+	quest.526097FA9F362733.quest_subtitle: "Wash a dragon with a sponge and water"
+	quest.526097FA9F362733.title: "Scrub Down"
 	quest.53819A1B4628BFB0.quest_desc: [
 		"Climb on with an empty hand and leave the ground."
 	]
 	quest.53819A1B4628BFB0.quest_subtitle: "Take off on a dragon"
 	quest.53819A1B4628BFB0.title: "Nice and Slow"
+	quest.53CDFD1A18F1A682.quest_desc: [
+		"One sting leaves its prey paralysed. Eight arrows around a Speed Stinger scale become eight Arrows of Slowness that all but stop whatever they hit for a moment."
+	]
+	quest.53CDFD1A18F1A682.quest_subtitle: "Tip arrows with Speed Stinger scales"
+	quest.53CDFD1A18F1A682.title: "Sting"
 	quest.57666416C056CC65.quest_desc: [
 		"You have a dragon that trusts you, comes when you call and carries you into the sky."
 		""
@@ -438,6 +509,25 @@
 	]
 	quest.630435A4EAA4080C.quest_subtitle: "Learn most of what there is to know about one species"
 	quest.630435A4EAA4080C.title: "Know Your Dragon"
+	quest.66DE32F30BE14625.quest_desc: [
+		"Right-click your own tamed dragon with shears to take the scales it has shed. Once sheared, it needs a while before it has more."
+		""
+		"Each species sheds its own kind, and each kind crafts into something of its own; the scale quests in this chapter show how. Eight of any kind around a slime ball make Fireproof Scalemail, and spare scales can be placed as decoration."
+	]
+	quest.66DE32F30BE14625.quest_subtitle: "Shear your dragon for its scales"
+	quest.66DE32F30BE14625.title: "Shed Scales"
+	quest.674D4B16D2F06001.quest_desc: [
+		"A Skrill rides lightning, and its scales still crackle. A Skrill scale and redstone make four glowstone dust, without a trip to the Nether."
+	]
+	quest.674D4B16D2F06001.quest_subtitle: "Make glowstone dust from Skrill scales"
+	quest.674D4B16D2F06001.title: "Bottled Lightning"
+	quest.677F219F56CB83A1.quest_desc: [
+		"Berk sends its letters by Terrible Terror, and its scales make a good label. A Terrible Terror scale, paper and string make a name tag."
+		""
+		"Name tags have no other recipe, and a few famous names change how a dragon looks."
+	]
+	quest.677F219F56CB83A1.quest_subtitle: "Make a name tag from Terrible Terror scales"
+	quest.677F219F56CB83A1.title: "Terror Mail"
 	quest.68AC0D32260123D9.quest_desc: [
 		"Taming is a slow process of befriending a dragon."
 		""
@@ -472,6 +562,11 @@
 	]
 	quest.780BFF1A84DAEBE1.quest_subtitle: "Read the manual inside the Book"
 	quest.780BFF1A84DAEBE1.title: "The Rider’s Manual"
+	quest.7847251A82408AA0.quest_desc: [
+		"One head breathes gas and the other lights it. A Hideous Zippleback scale and a piece of coal or charcoal make four gunpowder."
+	]
+	quest.7847251A82408AA0.quest_subtitle: "Make gunpowder from Hideous Zippleback scales"
+	quest.7847251A82408AA0.title: "Gas and Spark"
 	quest.79C27C03E1C937C9.quest_desc: [
 		"A dragon tells you what it wants. Look at it and the Book notes what it is asking for."
 		""
@@ -481,6 +576,25 @@
 	]
 	quest.79C27C03E1C937C9.quest_subtitle: "How taming works"
 	quest.79C27C03E1C937C9.title: "Reading a Dragon"
+	quest.7A8B4ACA290467B4.quest_desc: [
+		"A Gronckle eats rocks and spits them back out as lava. A Gronckle scale, a bucket and four cobblestone make a bucket of lava."
+	]
+	quest.7A8B4ACA290467B4.quest_subtitle: "Melt stone into lava with a Gronckle scale"
+	quest.7A8B4ACA290467B4.title: "Lava Rocks"
+	quest.7B5CE66561A375CB.quest_desc: [
+		"Every species you befriend gives you something the others cannot."
+		""
+		"Finish any five of the ten scale quests to the left, then tick this off."
+	]
+	quest.7B5CE66561A375CB.quest_subtitle: "Craft with the scales of five species"
+	quest.7B5CE66561A375CB.title: "Scalesmith"
+	quest.7F8F3459DEE6282E.quest_desc: [
+		"Named, fed, sheared, scrubbed and never alone. Your dragons are well kept."
+		""
+		"Finish any four of the five quests below this one, then tick it off."
+	]
+	quest.7F8F3459DEE6282E.quest_subtitle: "Finish any four keeping quests"
+	quest.7F8F3459DEE6282E.title: "Dragon Keeper"
 	chapter.2D16D7A5EC6D0C9A.chapter_subtitle: ["Chart the world: towers, roosts, landmarks and a village in the clouds."]
 	chapter.2D16D7A5EC6D0C9A.title: "Cartographer"
 	quest.008CBC1CDC1D4F66.quest_desc: [
@@ -2487,6 +2601,79 @@
 	]
 	quest.7F66910CA9EB4402.quest_subtitle: "Craft a steel plate"
 	quest.7F66910CA9EB4402.title: "Beaten Flat"
+	chapter.75918141BCA1687A.chapter_subtitle: ["Snoggletog at midwinter and Thawfest in spring."]
+	chapter.75918141BCA1687A.title: "Festivals"
+	quest.139BC806CAB9B57C.quest_desc: [
+		"Lights hung, gifts wrapped and the hall full. Happy Snoggletog!"
+	]
+	quest.139BC806CAB9B57C.quest_subtitle: "Finish the five Snoggletog quests"
+	quest.139BC806CAB9B57C.title: "Snoggletog"
+	quest.163211E049DCDB9D.quest_desc: [
+		"Fish landed, bullseye hit and the race flown. Spring has come to Berk."
+	]
+	quest.163211E049DCDB9D.quest_subtitle: "Finish the three Thawfest contests"
+	quest.163211E049DCDB9D.title: "Thawfest"
+	quest.1CBB6E73CCD71372.quest_desc: [
+		"Snoggletog is for giving. Eight paper make a Present, and a dye colours the wrapping. Put a gift inside, write who it is for after To:, then pack it."
+		""
+		"Swap presents with your friends, or leave one by a villager's door."
+	]
+	quest.1CBB6E73CCD71372.quest_subtitle: "Wrap a present"
+	quest.1CBB6E73CCD71372.title: "Wrapped with Care"
+	quest.28E28CD06496DB2D.quest_desc: [
+		"A candle on an iron ingot makes a Supplementaries candle holder, and a coloured candle makes a coloured one. Four of a kind will light a long table."
+	]
+	quest.28E28CD06496DB2D.quest_subtitle: "Craft four candle holders of one kind"
+	quest.28E28CD06496DB2D.title: "Candlelight"
+	quest.2FA4B728EB149C26.quest_desc: [
+		"Hang the Great Hall with colour. Three string over four wool make six buntings, which hang from a rope stretched between two posts."
+		""
+		"Your Great Hall can be a MineColonies Town Hall or Tavern, or a longhouse of your own."
+	]
+	quest.2FA4B728EB149C26.quest_subtitle: "Make a string of buntings"
+	quest.2FA4B728EB149C26.title: "Deck the Hall"
+	quest.36FBB0012514D16D.quest_desc: [
+		"Snoggletog falls in the dark of midwinter, so Berk hangs out every light it has. Macaw's Festive Lantern is a torch in a frame of iron nuggets, and it comes in a wall version too."
+	]
+	quest.36FBB0012514D16D.quest_subtitle: "Craft four Festive Lanterns"
+	quest.36FBB0012514D16D.title: "Festive Lanterns"
+	quest.3E15D639BF0CA376.quest_desc: [
+		"The last event is the dragon race. Riding a dragon, fly into a village, close past a tower from Towers of the Wild, and over a dragon roost."
+		""
+		"Each one counts while you are riding inside the place itself, not high above it, so fly low through the village and close to the tower. Nobody keeps time: the race is against yourself."
+	]
+	quest.3E15D639BF0CA376.quest_subtitle: "Fly a dragon into a village, past a tower and over a roost"
+	quest.3E15D639BF0CA376.title: "The Thawfest Race"
+	quest.4250C0C4ACAE9EB0.quest_desc: [
+		"No Snoggletog without a feast. Make a Honey Glazed Ham to carve at the table, and ferment a keg of mead from honey: one keg fills four tankards."
+		""
+		"Egg Grog, fermented from milk, is the other Snoggletog drink."
+	]
+	quest.4250C0C4ACAE9EB0.quest_subtitle: "Lay out a glazed ham and mead"
+	quest.4250C0C4ACAE9EB0.title: "The Snoggletog Feast"
+	quest.44BF2A174CBA46DD.quest_desc: [
+		"Thawfest begins when the ice breaks up and the boats go out. Catch 25 fish, with any rod, anywhere. The fish you have caught before count too."
+		""
+		"Aquaculture's fish count. Junk and treasure do not."
+	]
+	quest.44BF2A174CBA46DD.quest_subtitle: "Catch 25 fish"
+	quest.44BF2A174CBA46DD.title: "The Fishing Contest"
+	quest.48156783E53016D5.quest_desc: [
+		"Berk keeps two great festivals. Snoggletog comes at midwinter, with lights, gifts and a feast. Thawfest comes in spring, when Vikings compete at fishing, archery and dragon racing."
+		""
+		"The quest book cannot tell the season, so both festivals are open all year. A Serene Seasons calendar shows when each one falls."
+		""
+		"Tick this off to begin."
+	]
+	quest.48156783E53016D5.quest_subtitle: "Snoggletog and Thawfest, open all year"
+	quest.48156783E53016D5.title: "Berk Celebrates"
+	quest.67969D174B5164DC.quest_desc: [
+		"Thawfest's archery contest is won at range. Hit the very centre of a target block from at least thirty blocks away."
+		""
+		"A target is four redstone around a hay bale."
+	]
+	quest.67969D174B5164DC.quest_subtitle: "Hit a bullseye from 30 blocks away"
+	quest.67969D174B5164DC.title: "On Target"
 	chapter_group.0D578979369BB77C.title: "Side Quests"
 	reward_table.2FBAD03F83D2F947.title: "Survivor's Kit"
 	reward_table.3856B139175B67B1.title: "Stock the Pot"

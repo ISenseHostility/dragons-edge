@@ -38,6 +38,8 @@ There is no tech tree, no gear grind and no rush. Progress is measured by how fa
 
 Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.
 
+A tamed dragon sheds scales you can shear, and each species' scales craft into something of their own, from Monstrous Nightmare fire charges to the Whispering Death Pick. Eight scales make Fireproof Scalemail, which makes armour, weapons and tools fireproof at a smithing table, as netherite is.
+
 Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Friends & Foes and Waddles fill out the rest of the wildlife, with duplicate animals between them switched off. Exposure's cameras let you photograph them, and a few quests ask for pictures.
 
 <img src="branding/header-2-explore.png" alt="Explore" width="100%">
@@ -60,30 +62,31 @@ Farmer's Delight cooking, kegs for mead and cheese from Brewin' and Chewin', dee
 
 ### Questlines
 
-A quest book with **410 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
+A quest book with **439 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
 
 | # | Questline | Quests | What it covers |
 |:-:|---|:-:|---|
 | 1 | **Landfall** | 30 | The first day and night, then food, then iron: tools, shelter, a campfire, a farm, fishing, livestock and a kitchen. Getting iron brings the travelling Hooligan merchant who sells the Book of Dragons. |
-| 2 | **The Book of Dragons** | 36 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. |
+| 2 | **The Book of Dragons** | 54 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. Optional keeping quests cover naming, feeding, shearing and washing a dragon, and taming a second species; optional scale quests craft each species' scales into something useful and fireproof your gear with Fireproof Scalemail. |
 | 3 | **Cartographer** | 53 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country and dragon roosts. Ends above the clouds at a sky village. |
 | 4 | **Founding a Village** | 54 | Found a MineColonies colony and grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons. |
 | 5 | **Chief** | 55 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. |
 
-Three side chapters can be done at any time:
+Four side chapters can be done at any time:
 
 | Chapter | Quests | What it covers |
 |---|:-:|---|
 | **Hearth** | 74 | The garden, the kitchen, the cellar (kegs, cheese and brews), the fishing shed and the home. |
 | **Wilds** | 75 | Spotting animals by habitat, photography, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples and the Nether fortress). |
 | **Craft** | 33 | The forge (Epic Knights steel, chainmail and plate), the enchanter, spawners and trade. |
+| **Festivals** | 11 | Snoggletog at midwinter (festive lanterns, candles, buntings for the Great Hall, a wrapped present and a feast with mead) and Thawfest in spring (a fishing contest, archery and a dragon race between a village, a tower and a roost). Both are open all year. |
 
 <img src="branding/header-6-more.png" alt="Also in the Pack" width="100%">
 
 - **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined and Euphoria Patches, Dynamic Trees, Falling Leaves, Snow! Real Magic!, Auroras, AmbientSounds, Sound Physics Remastered and a main menu of its own.
 - **Quality of life:** JEI, Jade, AppleSkin, Inventory Essentials, Crafting Tweaks, TrashSlot, Right Click Harvest, Ore Excavation, Corpse, Simple Backups for scheduled world backups, and Crash Assistant to explain crashes.
 - **Performance:** Sodium, Lithium, ModernFix, FerriteCore, AllTheLeaks, ImmediatelyFast, Entity Culling, Structure Layout Optimizer and Dynamic FPS, with spark for tracking down lag. The shader starts on its Medium profile; choose a higher one in the shader's settings if your machine has room.
-- **Glue:** a small datapack ties the mods together. Duplicate fish and rope are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle.
+- **Glue:** a small datapack ties the mods together. Duplicate fish and rope are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle. Dragon scales have recipes of their own, and Fireproof Scalemail fireproofs gear.
 
 <p align="center">
   <img src="branding/menu/preview.png" alt="The Dragon's Edge main menu" width="80%"><br>
@@ -148,13 +151,13 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `modlist.html` | Plain mod list in the CurseForge export format |
 | `overrides/config/` | Mod configuration |
 | `overrides/config/ftbquests/quests/` | Quest chapters, their text and reward tables |
-| `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, unified duplicates, extra structure loot, dragon diets and prey, and the advancements some quests check |
+| `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, scale recipes and fireproofing, unified duplicates, extra structure loot, dragon diets and prey, and the advancements some quests check |
 | `overrides/config/openloader/packs/dragons_edge_tips/` | Pack resource pack, loaded by Open Loader: the pack's loading-screen tips |
 | `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
 | `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/config/defaultoptions/` | Default game options and keybinds, applied by Default Options on first launch |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
-| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the script that builds the Book of Dragons species files, and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
+| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the script that builds the Book of Dragons species files and the favourite-food advancement, the script that writes the fireproofing recipes for every piece of gear in the pack, and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
 | `branding/` | Icon, banners, section headers, badges and the main menu preview. All of it is pixel art drawn by the code in `branding/src/`, which also draws the main menu images in `overrides/config/fancymenu/assets/`; the pixel fonts there are under the SIL Open Font Licence |
 | `profileImage/` | Pack icon |
 | `SERVER.md` | Building and running a server |

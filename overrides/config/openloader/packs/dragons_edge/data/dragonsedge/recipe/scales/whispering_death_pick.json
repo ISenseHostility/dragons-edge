@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "bookofdragons:whisperingdeath_scales"
+    },
+    "|": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "SSS",
+    " | ",
+    " | "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:iron_pickaxe",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "minecraft:efficiency": 3
+        }
+      },
+      "minecraft:item_name": "{\"text\": \"Whispering Death Pick\"}"
+    }
+  }
+}

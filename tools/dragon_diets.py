@@ -12,6 +12,10 @@ it replaces the mod's copy.
 Every food on those lists is also a fact to discover in the species' Book
 entry, so only close relatives are added, not every Aquaculture fish.
 
+It also writes the advancement dragonsedge:feed_favourite, which the quest
+Its Favourite in The Book of Dragons asks for: hand a dragon a food on its
+species' favourite list, relatives included.
+
 The pack's species files replace the mod's whole files, so rebuild them each
 time Book of Dragons is updated:
 
@@ -31,11 +35,14 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "overrides" / "config" / "openloader" / "packs" / "dragons_edge" / "data" / "bookofdragons" / "fauna" / "species"
+DATAPACK = ROOT / "overrides" / "config" / "openloader" / "packs" / "dragons_edge" / "data"
+OUT = DATAPACK / "bookofdragons" / "fauna" / "species"
+FAVOURITE = DATAPACK / "dragonsedge" / "advancement" / "feed_favourite.json"
 MODLIST = ROOT / "tools" / "modlist.json"
 PROJECT = 1413424  # Book of Dragons
 DOWNLOAD_URL = "https://www.curseforge.com/api/v1/mods/{project}/files/{file}/download"
 SPECIES = "data/bookofdragons/fauna/species/"
+DRAGONS = "data/bookofdragons/tags/entity_type/dragons.json"
 LISTS = ("favorite_food", "special_food")
 
 # An item a dragon names as its favourite food or treat, and the items that
@@ -57,11 +64,38 @@ def fetch(file_id, folder):
     return path
 
 
+def entity_of(species, dragons):
+    """The entity a species file describes: bookofdragons:<species>, or with the underscores dropped."""
+    for candidate in (f"bookofdragons:{species}", f"bookofdragons:{species.replace('_', '')}"):
+        if candidate in dragons:
+            return candidate
+    sys.exit(f"{species}: no entity in Book of Dragons' dragons tag matches this species file")
+
+
+def write_favourites(favourites, dragons):
+    """One criterion per species, any of which completes it: the species' entity, handed one of its favourites."""
+    criteria = {
+        species: {
+            "trigger": "minecraft:player_interacted_with_entity",
+            "conditions": {
+                "item": {"items": foods},
+                "entity": {"type": entity_of(species, dragons)},
+            },
+        }
+        for species, foods in sorted(favourites.items())
+    }
+    FAVOURITE.parent.mkdir(parents=True, exist_ok=True)
+    data = {"criteria": criteria, "requirements": [list(criteria)]}
+    FAVOURITE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def rebuild(jar):
-    """Write the species files that gain a fish; return {species: [added ids]}."""
+    """Write the species files that gain a fish and the favourite-food advancement; return {species: [added ids]}."""
     OUT.mkdir(parents=True, exist_ok=True)
     added = {}
+    favourites = {}
     with zipfile.ZipFile(jar) as z:
+        dragons = set(json.loads(z.read(DRAGONS).decode("utf-8"))["values"])
         for entry in sorted(z.namelist()):
             name = entry[len(SPECIES):]
             if not entry.startswith(SPECIES) or "/" in name or not name.endswith(".json") or name.startswith("_"):
@@ -80,9 +114,11 @@ def rebuild(jar):
             if new:
                 (OUT / name).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
                 added[name[:-5]] = new
+            favourites[name[:-5]] = identity.get("favorite_food", [])
     for stale in OUT.glob("*.json"):
         if stale.stem not in added:
             stale.unlink()
+    write_favourites(favourites, dragons)
     return added
 
 
@@ -111,6 +147,7 @@ def main():
     print(f"Built from {jar.name} (file {file_id}) into {OUT.relative_to(ROOT)}:")
     for species, ids in sorted(added.items()):
         print(f"  {species}: " + ", ".join(ids))
+    print(f"Wrote {FAVOURITE.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
