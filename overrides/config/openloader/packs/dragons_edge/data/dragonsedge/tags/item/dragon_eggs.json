@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "beyondthebond:nightfury_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:deadly_nadder_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:gronckle_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:hideous_zippleback_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:hobgobbler_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:monstrous_nightmare_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:skrill_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:speed_stinger_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:terrible_terror_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:whispering_death_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:deathgripper_egg",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:dragon_egg",
+      "required": false
+    }
+  ]
+}

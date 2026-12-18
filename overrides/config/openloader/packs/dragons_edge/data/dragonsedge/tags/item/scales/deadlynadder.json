@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:deadlynadder_scales",
+    {
+      "id": "beyondthebond:albino_deadlynadder_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_deadlynadder_scales",
+      "required": false
+    }
+  ]
+}

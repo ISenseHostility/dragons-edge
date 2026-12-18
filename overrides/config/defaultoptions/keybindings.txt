@@ -40,6 +40,8 @@ key_key.bookofdragons.free_camera:key.mouse.right
 key_key.bookofdragons.dismount:key.keyboard.r
 key_key.bookofdragons.grab:key.keyboard.x
 key_key.bookofdragons.target_lock:key.keyboard.z
+key_key.beyondthebond.journal:key.keyboard.j
+key_key.beyondthebond.alpha_call:key.keyboard.unknown
 key_key.modernfix.config:key.keyboard.unknown
 key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.k

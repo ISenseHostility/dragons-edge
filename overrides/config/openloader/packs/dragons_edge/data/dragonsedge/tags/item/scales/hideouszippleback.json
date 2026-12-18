@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:hideouszippleback_scales",
+    {
+      "id": "beyondthebond:albino_hideouszippleback_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_hideouszippleback_scales",
+      "required": false
+    }
+  ]
+}

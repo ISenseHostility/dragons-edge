@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "bookofdragons:gronckle_scales"
+      "tag": "dragonsedge:scales/gronckle"
     },
     {
       "item": "minecraft:bucket"

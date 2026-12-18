@@ -2188,5 +2188,38 @@
 			x: 12.0d
 			y: 11.0d
 		}
+		{
+			dependencies: ["5DE37539C72BC4C0"]
+			hide_dependency_lines: true
+			icon: { id: "livingwind:anemometer" }
+			id: "7CE7C399B6C912DD"
+			optional: true
+			rewards: [
+				{
+					id: "46E2B45A1072A709"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "403550D8B31A19E1"
+					item: { count: 1, id: "minecraft:spyglass" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4A73E1BD1E2FF312"
+					item: { count: 1, id: "livingwind:anemometer" }
+					type: "item"
+				}
+				{
+					id: "793ACBCBF71CB3F0"
+					item: { count: 1, id: "livingwind:wind_compass" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 11.0d
+		}
 	]
 }

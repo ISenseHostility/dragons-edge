@@ -6,7 +6,7 @@
       "item": "minecraft:feather"
     },
     "S": {
-      "item": "bookofdragons:deadlynadder_scales"
+      "tag": "dragonsedge:scales/deadlynadder"
     },
     "|": {
       "item": "minecraft:stick"

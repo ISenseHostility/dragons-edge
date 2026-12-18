@@ -6,7 +6,7 @@
       "item": "minecraft:arrow"
     },
     "S": {
-      "item": "bookofdragons:speed_stinger_scales"
+      "tag": "dragonsedge:scales/speed_stinger"
     }
   },
   "pattern": [

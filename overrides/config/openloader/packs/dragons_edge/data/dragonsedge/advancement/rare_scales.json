@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "scales": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#dragonsedge:rare_scales"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -203,7 +203,7 @@ element {
   width = 132
   height = 16
   stay_on_screen = false
-  source = %#FFD58F%Dragon's Edge 1.6.0%#%
+  source = %#FFD58F%Dragon's Edge 1.7.0%#%
   source_mode = direct
   case_mode = normal
   auto_line_wrapping = false

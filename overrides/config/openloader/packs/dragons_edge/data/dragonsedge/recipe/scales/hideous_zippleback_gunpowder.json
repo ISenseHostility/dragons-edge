@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "bookofdragons:hideouszippleback_scales"
+      "tag": "dragonsedge:scales/hideouszippleback"
     },
     {
       "tag": "minecraft:coals"
