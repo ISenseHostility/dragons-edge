@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.5.0
+## 1.6.0
 
 **Quests**
 - Six new keeping quests in The Book of Dragons, for looking after a dragon once it is tamed: name it with a name tag, hand-feed it its favourite food, shear it for its scales, scrub it clean with a sponge and a water bucket, and tame a second species. Finish any four and tick off Dragon Keeper for emeralds and a Ball Plush. All six are optional.
@@ -22,6 +22,11 @@
   - Terrible Terror: a name tag, with paper and string.
   - Hobgobbler: 4 slime balls, with 4 rotten flesh.
 - Fireproof Scalemail fireproofs gear, as netherite is. At a smithing table, put armour, a weapon or a tool in the middle slot and Fireproof Scalemail in the right-hand slot, and leave the template slot empty. The gear keeps its enchantments, damage and name, no longer burns in fire or lava when dropped, and says Fireproof in its tooltip. It works on all 370 pieces of gear in the pack that wear down, Epic Knights armour and weapons included; netherite gear and the Wildfire Crown are fireproof already. `tools/fireproof_gear.py` writes the recipes from the game's and the mods' own tags, so run it again after adding mods with gear.
+
+**Pack**
+- The main menu is redrawn as pixel art: a new background, logo and buttons.
+
+## 1.5.0
 
 **Performance**
 - The shader starts on Complementary's Medium profile instead of Ultra. Medium turns off coloured lighting, world-space reflections, rain puddles, anisotropic filtering and shadows cast by mobs, draws shadows to 128 blocks instead of 224, and sets light shafts, block reflections, clouds and detail one step lower. Coloured lighting alone took about 160 MB of video memory and recalculated it every frame. If your machine has room, choose a higher profile at the top of the shader's settings. Updating puts an existing install on Medium too, so set your profile again if you had changed it.
