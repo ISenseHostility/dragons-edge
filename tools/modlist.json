@@ -1,5 +1,5 @@
 {
-  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing. Entries with a file block are switched on by file name (resource packs in overrides/config/defaultoptions/options.txt, the default shader in overrides/config/iris.properties): when the manifest's fileID for one changes, put the new file's id and name here and the script says what else to update. Book of Dragons' file block records the jar tools/dragon_diets.py built the pack's species files from; when its fileID changes, run that script.",
+  "_comment": "Source for MODS.md. Every entry in manifest.json needs one entry here; run python3 tools/build_modlist.py after editing. Entries with a file block are switched on by file name (resource packs in overrides/config/defaultoptions/options.txt, the default shader in overrides/config/iris.properties): when the manifest's fileID for one changes, put the new file's id and name here and the script says what else to update. Book of Dragons' file block records the jar tools/dragon_diets.py built the pack's species files from; when its fileID changes, run that script. left_out lists mods that were tried and left out, with the reason; the script fails if one of them is in manifest.json.",
   "categories": [
     {
       "key": "dragons",
@@ -1834,6 +1834,16 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge",
       "category": "libs",
       "note": "Required by all eight YUNG's Better mods."
+    }
+  ],
+  "left_out": [
+    {
+      "projectID": 1661614,
+      "name": "Draggle-Tail Utils",
+      "author": "AliceTheKitsune",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils",
+      "since": "1.8.0",
+      "note": "The game does not start with it and Beyond the Bond together (tested with Draggle-Tail Utils 2.4.1 and Beyond the Bond 0.1.4). Both use a mixin redirect on the same call in Book of Dragons' flight code, isQteActive() in FaunaBase.travelTimed, and only one mod can redirect a call. Changing either mod's redirect to MixinExtras' ModifyExpressionValue fixes it: a locally patched copy of Beyond the Bond started fine with it. Neither mod has a public issue tracker to report this to. Its libraries, Curios, AzureLib, More Structure Control and Super Simple Racing Rings, were left out with it. It also has twelve loot tables that do not load on 1.21.1."
     }
   ]
 }

@@ -404,4 +404,18 @@ Code that other mods need. Each says which mods require it.
 
 <br>
 
+<a name="left-out"></a>
+
+### Left out
+
+Mods that were tried for the pack and left out, and why.
+
+| Mod | Why | Since |
+|:--|:--|:--|
+| [**Draggle-Tail Utils**](https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils)<br><sub>by AliceTheKitsune</sub> | The game does not start with it and Beyond the Bond together (tested with Draggle-Tail Utils 2.4.1 and Beyond the Bond 0.1.4). Both use a mixin redirect on the same call in Book of Dragons' flight code, isQteActive() in FaunaBase.travelTimed, and only one mod can redirect a call. Changing either mod's redirect to MixinExtras' ModifyExpressionValue fixes it: a locally patched copy of Beyond the Bond started fine with it. Neither mod has a public issue tracker to report this to. Its libraries, Curios, AzureLib, More Structure Control and Super Simple Racing Rings, were left out with it. It also has twelve loot tables that do not load on 1.21.1. | 1.8.0 |
+
+<p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
+
+<br>
+
 <sub>Every mod belongs to its author. <em>How to Train Your Dragon</em> is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.</sub>

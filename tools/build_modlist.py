@@ -9,6 +9,9 @@ entry in manifest.json. Run this after adding, removing or describing a mod:
 
 It stops with a list of what to fix if manifest.json and tools/modlist.json
 disagree. Mods listed in server/client-only-mods.json are marked client only.
+Mods under left_out in tools/modlist.json were tried and left out; they get a
+section of their own with the reason, and the script stops if one of them is
+in manifest.json.
 
 It also checks the settings that name files or the pack version, which go
 stale without any error in the game:
@@ -77,6 +80,12 @@ def load():
             problems.append(f"unknown category '{m['category']}' for {m['name']}")
         if not m.get("note"):
             problems.append(f"no description for {m['name']}")
+    for m in data.get("left_out", []):
+        if m["projectID"] in in_manifest:
+            problems.append(f"{m['name']} is in manifest.json, but tools/modlist.json lists it as left out in "
+                            f"{m['since']}: {m['note']} Move it from left_out to mods once that no longer applies.")
+        if not m.get("note"):
+            problems.append(f"no reason given for leaving out {m['name']}")
     for pid in sorted(in_manifest - seen):
         problems.append(f"in manifest.json but not in tools/modlist.json: project {pid} "
                         f"(https://www.curseforge.com/projects/{pid})")
@@ -212,6 +221,25 @@ def render(manifest, data, client_only):
             if m["projectID"] in client_only:
                 name += "<br><sub>client only</sub>"
             out.append(f'| {name} | {md(m["note"])} | {md(m["author"])} |')
+        out += ["", '<p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>', ""]
+
+    left_out = data.get("left_out", [])
+    if left_out:
+        out += [
+            "<br>",
+            "",
+            '<a name="left-out"></a>',
+            "",
+            "### Left out",
+            "",
+            "Mods that were tried for the pack and left out, and why.",
+            "",
+            "| Mod | Why | Since |",
+            "|:--|:--|:--|",
+        ]
+        for m in left_out:
+            name = f'[**{md(m["name"])}**]({m["url"]})<br><sub>by {md(m["author"])}</sub>'
+            out.append(f'| {name} | {md(m["note"])} | {md(m["since"])} |')
         out += ["", '<p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>', ""]
 
     out += [

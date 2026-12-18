@@ -23,7 +23,7 @@
 - Updated Entity Texture Features to 7.2.10, AmbientSounds to 6.4.0, Towers of the Wild Modded to 1.1.5, Collective to 9.2, Blueprint to 8.2.5, Snow! Real Magic! to 12.2.11, Sophisticated Core to 1.5.51, Supplementaries to 4.1.7, Upgrade Aquatic to 7.0.4, MapHorizons to 1.3.1, CreativeCore to 2.13.59 and Sodium Dynamic Lights to 2.0.2.
 
 **Not in this version**
-- Draggle-Tail Utils was planned for 1.8.0, with a chapter of its own, but the game does not start with it and Beyond the Bond together: both change the same line of Book of Dragons' flight code in a way only one mod can. It is held back until one of them changes how it does this.
+- Draggle-Tail Utils was planned for 1.8.0, with a chapter of its own, but it is left out. The game does not start with it and Beyond the Bond together: both change the same line of Book of Dragons' flight code in a way only one mod can. The details are under Left out at the end of MODS.md.
 
 ## 1.7.0
 
