@@ -3,7 +3,7 @@
   "category": "equipment",
   "key": {
     "S": {
-      "item": "bookofdragons:whisperingdeath_scales"
+      "tag": "dragonsedge:scales/whisperingdeath"
     },
     "|": {
       "item": "minecraft:stick"

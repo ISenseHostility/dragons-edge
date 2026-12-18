@@ -1620,5 +1620,300 @@
 			x: 7.5d
 			y: 5.75d
 		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:book_of_dragons" }
+			id: "2C289190C99322A5"
+			optional: true
+			rewards: [
+				{
+					id: "2CD27B1984838C44"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1F9C018A931A0370"
+					item: { count: 3, id: "minecraft:salmon" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "175E102A019B4421"
+					type: "checkmark"
+				}
+			]
+			x: 11.25d
+			y: -8.5d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:ball_plush" }
+			id: "68986057E8EFA937"
+			optional: true
+			rewards: [
+				{
+					id: "6FB56996D278E5B7"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "284F897975B881EA"
+					item: { count: 1, id: "bookofdragons:fish_plush" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7F6D82092D2F9DE8"
+					type: "checkmark"
+				}
+			]
+			x: 12.75d
+			y: -8.5d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "beyondthebond:curious_root" }
+			id: "28FD5E5B9629E3B0"
+			optional: true
+			rewards: [
+				{
+					id: "485F1BD676C95A7C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "55AB5CC82D6D1E8F"
+					item: { count: 2, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:personality_root"
+					criterion: ""
+					icon: { id: "beyondthebond:curious_root" }
+					id: "294ED3892C82ED58"
+					type: "advancement"
+				}
+			]
+			x: 14.25d
+			y: -8.5d
+		}
+		{
+			dependencies: ["28FD5E5B9629E3B0"]
+			icon: { id: "beyondthebond:gilded_dragon_root" }
+			id: "29B7EB363E02A61A"
+			optional: true
+			rewards: [
+				{
+					id: "629CE17C009B0A7D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "457501777159F58D"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5D2DBB9003AFB5EC"
+					item: { count: 1, id: "beyondthebond:gilded_dragon_root" }
+					type: "item"
+				}
+			]
+			x: 15.75d
+			y: -8.5d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:brewing_stand" }
+			id: "4A4D96B943F3537A"
+			optional: true
+			rewards: [
+				{
+					id: "5FF1379875B991D2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7225120C8B898B2F"
+					item: { count: 2, id: "minecraft:nether_wart" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4A30E8585ACADAE6"
+					item: { count: 1, id: "beyondthebond:draconic_bloodbrew" }
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: -10.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "beyondthebond:nightfury_egg" }
+			id: "1BEF5FBF1F221974"
+			optional: true
+			rewards: [
+				{
+					id: "1E9EC0E50981A4C7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6096250D87EC7C73"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:dragon_egg"
+					criterion: ""
+					icon: { id: "beyondthebond:nightfury_egg" }
+					id: "2A6D355D03CA8270"
+					type: "advancement"
+				}
+			]
+			x: 12.75d
+			y: -10.0d
+		}
+		{
+			dependencies: ["1BEF5FBF1F221974"]
+			icon: { id: "minecraft:turtle_egg" }
+			id: "64F02035CBD73D90"
+			optional: true
+			rewards: [
+				{
+					id: "2FF37FCB6555BF9F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5DA071D81105D210"
+					item: { count: 4, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "40AC785157D074DE"
+					type: "checkmark"
+				}
+			]
+			x: 14.25d
+			y: -10.0d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "beyondthebond:albino_nightfury_scales" }
+			id: "31E0DEBB03D9E265"
+			optional: true
+			rewards: [
+				{
+					id: "2B03F191151DB4EA"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "433DA6262F2A22CB"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:rare_scales"
+					criterion: ""
+					icon: { id: "beyondthebond:albino_nightfury_scales" }
+					id: "4743FF12506F39BB"
+					type: "advancement"
+				}
+			]
+			x: 15.75d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"2C289190C99322A5"
+				"68986057E8EFA937"
+				"28FD5E5B9629E3B0"
+				"29B7EB363E02A61A"
+				"4A4D96B943F3537A"
+				"1BEF5FBF1F221974"
+				"64F02035CBD73D90"
+				"31E0DEBB03D9E265"
+			]
+			icon: { id: "beyondthebond:affectionate_root" }
+			id: "405669CFE834F100"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					id: "4042308E8AB2F939"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1437D9A6249606E6"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "7FDF17C1555618CD"
+					item: { count: 2, id: "beyondthebond:gilded_dragon_root" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1DE5CEDD65B4FA8F"
+					type: "checkmark"
+				}
+			]
+			x: 13.5d
+			y: -11.75d
+		}
+		{
+			dependencies: ["405669CFE834F100"]
+			icon: { id: "beyondthebond:king_of_dragons_essence" }
+			id: "49F544BC4DE05A77"
+			optional: true
+			rewards: [
+				{
+					id: "1C61F4E12A4EC987"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "1646FE16E8631CB8"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7BCE39478127FF1A"
+					item: { count: 1, id: "beyondthebond:king_of_dragons_essence" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -13.25d
+		}
 	]
 }

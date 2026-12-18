@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "root": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#dragonsedge:personality_roots"
+          }
+        ]
+      }
+    }
+  }
+}

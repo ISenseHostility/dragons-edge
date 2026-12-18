@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "bookofdragons:nightfury_scales"
+      "tag": "dragonsedge:scales/nightfury"
     },
     {
       "item": "minecraft:golden_carrot"

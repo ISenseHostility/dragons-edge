@@ -1,0 +1,85 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "beyondthebond:albino_nightfury_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_deadlynadder_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_gronckle_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_hideouszippleback_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_hobgobbler_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_monstrousnightmare_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_skrill_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_speed_stinger_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_terrible_terror_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:albino_whisperingdeath_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_nightfury_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_deadlynadder_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_gronckle_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_hideouszippleback_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_hobgobbler_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_monstrousnightmare_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_skrill_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_speed_stinger_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_terrible_terror_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_whisperingdeath_scales",
+      "required": false
+    }
+  ]
+}

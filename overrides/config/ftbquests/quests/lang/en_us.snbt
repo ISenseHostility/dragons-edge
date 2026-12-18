@@ -270,6 +270,15 @@
 	]
 	quest.17F98AB2F1401EAD.quest_subtitle: "Fletch arrows with Deadly Nadder scales"
 	quest.17F98AB2F1401EAD.title: "Spines"
+	quest.1BEF5FBF1F221974.quest_desc: [
+		"Two of your dragons of the same species, a female and a male that are not related, can raise a family. Keep them together: the journal's Relations page shows how they get on, and in time they become partners."
+		""
+		"Turn on Breeding permission for both on the journal's Breeding page. Once each has reached bond level 5 with you, hand-feed both a food they like, within a minute of each other. The female goes to her partner and lays an egg."
+		""
+		"A pair can breed again after half an hour."
+	]
+	quest.1BEF5FBF1F221974.quest_subtitle: "Get an egg from two of your dragons"
+	quest.1BEF5FBF1F221974.title: "Courtship"
 	quest.1D8D0176FD924173.quest_desc: [
 		"A Monstrous Nightmare sets its own skin on fire. A Monstrous Nightmare scale, gunpowder and coal or charcoal make four fire charges, with no blaze powder needed."
 		""
@@ -305,6 +314,20 @@
 	]
 	quest.289E5EC7CB74945C.quest_subtitle: "Look at a Terrible Terror"
 	quest.289E5EC7CB74945C.title: "Field Notes: Terrible Terror"
+	quest.28FD5E5B9629E3B0.quest_desc: [
+		"Draconic Roots come in fifty kinds, one for each personality. Look in the chests of dungeons and other structures, or buy them from the wandering trader."
+		""
+		"Feed one to your own dragon while it is awake and idle, and it takes on the root's personality. Its temperament stays the same."
+	]
+	quest.28FD5E5B9629E3B0.quest_subtitle: "Find a Draconic Root"
+	quest.28FD5E5B9629E3B0.title: "A Change of Heart"
+	quest.29B7EB363E02A61A.quest_desc: [
+		"Four gold ingots, four Draconic Roots of any kind and a diamond make two Gilded Draconic Roots."
+		""
+		"Feed one to your dragon and it feels a step better about something it dislikes. It cannot turn a dislike into a like. A Netherine Draconic Root, from four diamonds, four Gilded Roots and a netherite ingot, goes further: it turns indifference into a like, or a like into a love."
+	]
+	quest.29B7EB363E02A61A.quest_subtitle: "Craft a Gilded Draconic Root"
+	quest.29B7EB363E02A61A.title: "A Golden Root"
 	quest.2B5A34415F0B2943.quest_desc: [
 		"Now that you have iron to your name, a travelling Hooligan merchant will start turning up near you. A message tells you when one has arrived."
 		""
@@ -314,6 +337,15 @@
 	]
 	quest.2B5A34415F0B2943.quest_subtitle: "Trade with a Hooligan"
 	quest.2B5A34415F0B2943.title: "A Stranger in Camp"
+	quest.2C289190C99322A5.quest_desc: [
+		"Every dragon has a personality of its own on top of its temperament, one of fifty. It has its own likes and dislikes too: food, gifts, toys, weather, time of day, biomes, how high it flies, where it rests and what it likes to do. Two Night Furies can disagree about salmon."
+		""
+		"Its pages are in the Book of Dragons, and J opens the dragon journal. They fill in as you find out what it likes. Something a dragon dislikes costs a little friendship, until it gets used to it."
+		""
+		"Tick this off once you have read your dragon's pages."
+	]
+	quest.2C289190C99322A5.quest_subtitle: "Read your dragon's personality"
+	quest.2C289190C99322A5.title: "A Mind of Its Own"
 	quest.2EB9B34739508C45.quest_desc: [
 		"Flying straight is only half of it. Learn to dodge."
 	]
@@ -340,6 +372,13 @@
 	]
 	quest.31C707D752B8468A.quest_subtitle: "Get the Book from a Hooligan"
 	quest.31C707D752B8468A.title: "The Book of Dragons"
+	quest.31E0DEBB03D9E265.quest_desc: [
+		"Once in a long while a Night Fury is born white. Shear an albino dragon and its scales come off white; shear one that has been turned black and they come off black. The scale recipes in this book take them like ordinary scales."
+		""
+		"Five Albino Night Fury Scales and four Netherine Draconic Roots make an Albino Draconic Root. Five wither roses and four Netherine Roots make a Melanistic one. Brew either into an Awkward Potion for an essence that turns any of your dragons white or black for good, and its young can inherit the colours."
+	]
+	quest.31E0DEBB03D9E265.quest_subtitle: "Shear albino or melanistic scales"
+	quest.31E0DEBB03D9E265.title: "Light and Shadow"
 	quest.32A4066E0E2328A2.quest_desc: [
 		"Keep at it until the dragon is yours."
 		""
@@ -424,6 +463,13 @@
 	]
 	quest.3F61D1522B185EDF.quest_subtitle: "Look at a Gronckle"
 	quest.3F61D1522B185EDF.title: "Field Notes: Gronckle"
+	quest.405669CFE834F100.quest_desc: [
+		"You know your dragons' minds, their games and their families."
+		""
+		"Finish any five of the eight quests below this one, then tick it off."
+	]
+	quest.405669CFE834F100.quest_subtitle: "Finish any five bonding quests"
+	quest.405669CFE834F100.title: "Kindred Spirits"
 	quest.40FD7492AC0FF96F.quest_desc: [
 		"Taming is the beginning. Feed your dragon, travel with it and keep it company, and your bond grows level by level."
 		""
@@ -452,6 +498,20 @@
 	]
 	quest.49E7621F17883635.quest_subtitle: "Tame dragons of two different species"
 	quest.49E7621F17883635.title: "A Second Dragon"
+	quest.49F544BC4DE05A77.quest_desc: [
+		"An Awkward Potion brewed with the dragon egg from the End makes a King of Dragons Essence. One egg makes one essence. Right-click your dragon with it and it becomes a King of Dragons for good."
+		""
+		"A King never runs out of stamina and can be trained to rank S. Wild dragons within 50 blocks keep the peace and follow it, and there you can tame one with a right-click, skipping the trials of taming; its friendship you still have to earn. Alpha Call summons your other dragons. It has no key until you set one in Controls."
+	]
+	quest.49F544BC4DE05A77.quest_subtitle: "Brew a King of Dragons Essence"
+	quest.49F544BC4DE05A77.title: "King of Dragons"
+	quest.4A4D96B943F3537A.quest_desc: [
+		"Potions for dragons, not for you. Brew an Awkward Potion with any dragon scale to make a Draconic Bloodbrew, then right-click your dragon with it."
+		""
+		"For six minutes one stat, chosen at random, rises to rank S and another falls to rank D. Brew an Eye of Ender into it for a Draconic Fatebrew, which lets you choose both."
+	]
+	quest.4A4D96B943F3537A.quest_subtitle: "Brew a Draconic Bloodbrew"
+	quest.4A4D96B943F3537A.title: "Draconic Bloodbrew"
 	quest.4D8B1CE03C242D7C.quest_desc: [
 		"Nobody believes a hunter’s tale. They believe a picture."
 		""
@@ -509,6 +569,15 @@
 	]
 	quest.630435A4EAA4080C.quest_subtitle: "Learn most of what there is to know about one species"
 	quest.630435A4EAA4080C.title: "Know Your Dragon"
+	quest.64F02035CBD73D90.quest_desc: [
+		"Place the egg and keep it the way its species likes. A Night Fury egg wants darkness, a Deadly Nadder egg bright light, a Hideous Zippleback egg shade with water beside it, and a Monstrous Nightmare or Skrill egg fire, magma or lava beside it. The others only need safe ground."
+		""
+		"Right-click the egg to see what it needs and how long is left; sneak and right-click to pick it back up. It hatches after about twenty minutes while you are nearby, into a hatchling that is already yours. It grows up in about forty."
+		""
+		"Tick this off once it has hatched."
+	]
+	quest.64F02035CBD73D90.quest_subtitle: "Hatch an egg"
+	quest.64F02035CBD73D90.title: "Hatchling"
 	quest.66DE32F30BE14625.quest_desc: [
 		"Right-click your own tamed dragon with shears to take the scales it has shed. Once sheared, it needs a while before it has more."
 		""
@@ -528,6 +597,15 @@
 	]
 	quest.677F219F56CB83A1.quest_subtitle: "Make a name tag from Terrible Terror scales"
 	quest.677F219F56CB83A1.title: "Terror Mail"
+	quest.68986057E8EFA937.quest_desc: [
+		"Dragons like to play. Open your dragon's pages in the Book of Dragons, turn to Play together and pick a game: tag, fetch, plush toys, a race or a friendly spar. A dragon that is not in the mood will decline."
+		""
+		"Exercise trains its stats, up to rank A. The Stat training page shows how far each one has come."
+		""
+		"Tick this off once you have played a game."
+	]
+	quest.68986057E8EFA937.quest_subtitle: "Play a game with your dragon"
+	quest.68986057E8EFA937.title: "Playtime"
 	quest.68AC0D32260123D9.quest_desc: [
 		"Taming is a slow process of befriending a dragon."
 		""
@@ -1868,7 +1946,7 @@
 	quest.5D67ED6DD0F95BCD.quest_subtitle: "Make fish and chips"
 	quest.5D67ED6DD0F95BCD.title: "Fish and Chips"
 	quest.5DE37539C72BC4C0.quest_desc: [
-		"For the roof. It spins faster when the weather turns."
+		"For the roof. It turns to face the wind and spins faster when the weather turns."
 	]
 	quest.5DE37539C72BC4C0.quest_subtitle: "Craft a wind vane"
 	quest.5DE37539C72BC4C0.title: "Which Way the Wind Blows"
@@ -1986,6 +2064,13 @@
 	]
 	quest.7BD638979A23ACC6.quest_subtitle: "Brew a drink"
 	quest.7BD638979A23ACC6.title: "Something Stronger"
+	quest.7CE7C399B6C912DD.quest_desc: [
+		"A rider checks the wind before taking off. An anemometer shows how hard it blows and a wind pointer which way. Set them on a roof or a tower, where the wind is strongest."
+		""
+		"Three copper ingots on two sticks make an anemometer. Swap the outer two for iron ingots and it is a wind pointer."
+	]
+	quest.7CE7C399B6C912DD.quest_subtitle: "Craft an anemometer and a wind pointer"
+	quest.7CE7C399B6C912DD.title: "Weather Eye"
 	quest.7F730F1D357108A4.quest_desc: [
 		"The best rod there is, made from the metal the sea gave you."
 	]
@@ -2609,9 +2694,9 @@
 	quest.139BC806CAB9B57C.quest_subtitle: "Finish the five Snoggletog quests"
 	quest.139BC806CAB9B57C.title: "Snoggletog"
 	quest.163211E049DCDB9D.quest_desc: [
-		"Fish landed, bullseye hit and the race flown. Spring has come to Berk."
+		"Fish landed, bullseye hit, kite up and the race flown. Spring has come to Berk."
 	]
-	quest.163211E049DCDB9D.quest_subtitle: "Finish the three Thawfest contests"
+	quest.163211E049DCDB9D.quest_subtitle: "Finish the four Thawfest contests"
 	quest.163211E049DCDB9D.title: "Thawfest"
 	quest.1CBB6E73CCD71372.quest_desc: [
 		"Snoggletog is for giving. Eight paper make a Present, and a dye colours the wrapping. Put a gift inside, write who it is for after To:, then pack it."
@@ -2659,7 +2744,7 @@
 	quest.44BF2A174CBA46DD.quest_subtitle: "Catch 25 fish"
 	quest.44BF2A174CBA46DD.title: "The Fishing Contest"
 	quest.48156783E53016D5.quest_desc: [
-		"Berk keeps two great festivals. Snoggletog comes at midwinter, with lights, gifts and a feast. Thawfest comes in spring, when Vikings compete at fishing, archery and dragon racing."
+		"Berk keeps two great festivals. Snoggletog comes at midwinter, with lights, gifts and a feast. Thawfest comes in spring, when Vikings compete at fishing, archery, kite flying and dragon racing."
 		""
 		"The quest book cannot tell the season, so both festivals are open all year. A Serene Seasons calendar shows when each one falls."
 		""
@@ -2667,6 +2752,15 @@
 	]
 	quest.48156783E53016D5.quest_subtitle: "Snoggletog and Thawfest, open all year"
 	quest.48156783E53016D5.title: "Berk Celebrates"
+	quest.4E843B40C9300D84.quest_desc: [
+		"Between the contests, Berk flies kites. Three dyes, two sticks, two leather and a lead make a kite, and the dyes colour its wings and tail."
+		""
+		"Hold it and right-click to let it out. A good wind lifts it on its own; on a calm day, run with it. Right-click again to bring it down."
+		""
+		"This counts when you look up at a kite in the sky."
+	]
+	quest.4E843B40C9300D84.quest_subtitle: "Fly a kite and watch it climb"
+	quest.4E843B40C9300D84.title: "Kite Flying"
 	quest.67969D174B5164DC.quest_desc: [
 		"Thawfest's archery contest is won at range. Hit the very centre of a target block from at least thirty blocks away."
 		""

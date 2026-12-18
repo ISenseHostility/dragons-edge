@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "bookofdragons:skrill_scales"
+      "tag": "dragonsedge:scales/skrill"
     },
     {
       "item": "minecraft:redstone"

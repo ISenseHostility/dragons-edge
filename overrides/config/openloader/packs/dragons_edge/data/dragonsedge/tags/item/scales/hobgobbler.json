@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:hobgobbler_scales",
+    {
+      "id": "beyondthebond:albino_hobgobbler_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_hobgobbler_scales",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "kite": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "looking_at": {
+              "type": "livingwind:kite"
+            }
+          }
+        }
+      }
+    }
+  }
+}

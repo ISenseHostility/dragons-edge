@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:monstrousnightmare_scales",
+    {
+      "id": "beyondthebond:albino_monstrousnightmare_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_monstrousnightmare_scales",
+      "required": false
+    }
+  ]
+}

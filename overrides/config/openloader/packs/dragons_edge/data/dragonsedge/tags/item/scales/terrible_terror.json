@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:terrible_terror_scales",
+    {
+      "id": "beyondthebond:albino_terrible_terror_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_terrible_terror_scales",
+      "required": false
+    }
+  ]
+}

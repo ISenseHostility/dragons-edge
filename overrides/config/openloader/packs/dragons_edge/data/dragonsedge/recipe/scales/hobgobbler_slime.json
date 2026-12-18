@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "bookofdragons:hobgobbler_scales"
+      "tag": "dragonsedge:scales/hobgobbler"
     },
     {
       "item": "minecraft:rotten_flesh"

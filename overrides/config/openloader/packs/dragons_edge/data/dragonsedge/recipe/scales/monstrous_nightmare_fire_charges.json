@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "bookofdragons:monstrousnightmare_scales"
+      "tag": "dragonsedge:scales/monstrousnightmare"
     },
     {
       "item": "minecraft:gunpowder"

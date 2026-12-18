@@ -207,7 +207,7 @@
 					value: 25
 				}
 			]
-			x: 3.0d
+			x: 2.25d
 			y: 2.0d
 		}
 		{
@@ -235,7 +235,7 @@
 					type: "advancement"
 				}
 			]
-			x: 4.5d
+			x: 3.75d
 			y: 2.0d
 		}
 		{
@@ -264,7 +264,7 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
+			x: 6.75d
 			y: 2.0d
 		}
 		{
@@ -314,6 +314,7 @@
 			dependencies: [
 				"44BF2A174CBA46DD"
 				"67969D174B5164DC"
+				"4E843B40C9300D84"
 				"3E15D639BF0CA376"
 			]
 			icon: { id: "minecraft:goat_horn" }
@@ -345,6 +346,35 @@
 			]
 			x: 4.5d
 			y: 3.5d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "livingwind:kite" }
+			id: "4E843B40C9300D84"
+			rewards: [
+				{
+					id: "7FE6A26F9027848C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3AD774E300BBE26B"
+					item: { count: 8, id: "livingwind:confetti" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:fly_kite"
+					criterion: ""
+					icon: { id: "livingwind:kite" }
+					id: "3E330A17ED4B46E8"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 2.0d
 		}
 	]
 }

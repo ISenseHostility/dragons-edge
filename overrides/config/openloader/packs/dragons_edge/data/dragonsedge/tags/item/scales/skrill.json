@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:skrill_scales",
+    {
+      "id": "beyondthebond:albino_skrill_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:melanic_skrill_scales",
+      "required": false
+    }
+  ]
+}
