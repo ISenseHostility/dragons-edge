@@ -31,6 +31,7 @@ while the repository is public. If it is private, upload the files from
 <ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>212 mods</strong>, <strong>439 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-1-dragons.png" alt="Befriend Dragons" width="800"></p>
 <p>Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.</p>
+<p>A tamed dragon sheds scales you can shear. Each species' scales craft into something of their own, from Monstrous Nightmare fire charges to the Whispering Death Pick, and Fireproof Scalemail makes your gear fireproof, as netherite is.</p>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-2-explore.png" alt="Explore" width="800"></p>
 <p>A world made to be seen from the air: Terralith and Tectonic terrain, towers in every biome, a village in the clouds, overhauled dungeons and temples, and vast strongholds. Before you can fly, Small Ships gives you a longship.</p>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-3-village.png" alt="Build a Village" width="800"></p>

@@ -38,6 +38,8 @@ There is no tech tree, no gear grind and no rush. Progress is measured by how fa
 
 Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.
 
+A tamed dragon sheds scales you can shear, and each species' scales craft into something of their own, from Monstrous Nightmare fire charges to the Whispering Death Pick. Eight scales make Fireproof Scalemail, which makes armour, weapons and tools fireproof at a smithing table, as netherite is.
+
 Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Friends & Foes and Waddles fill out the rest of the wildlife, with duplicate animals between them switched off. Exposure's cameras let you photograph them, and a few quests ask for pictures.
 
 <img src="branding/header-2-explore.png" alt="Explore" width="100%">
@@ -84,7 +86,7 @@ Four side chapters can be done at any time:
 - **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined and Euphoria Patches, Dynamic Trees, Falling Leaves, Snow! Real Magic!, Auroras, AmbientSounds, Sound Physics Remastered and a main menu of its own.
 - **Quality of life:** JEI, Jade, AppleSkin, Inventory Essentials, Crafting Tweaks, TrashSlot, Right Click Harvest, Ore Excavation, Corpse, Simple Backups for scheduled world backups, and Crash Assistant to explain crashes.
 - **Performance:** Sodium, Lithium, ModernFix, FerriteCore, AllTheLeaks, ImmediatelyFast, Entity Culling, Structure Layout Optimizer and Dynamic FPS, with spark for tracking down lag. The shader starts on its Medium profile; choose a higher one in the shader's settings if your machine has room.
-- **Glue:** a small datapack ties the mods together. Duplicate fish and rope are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle. Each species' scales craft into something of their own, such as fire charges from Monstrous Nightmare scales or lava from Gronckle scales, and Fireproof Scalemail makes armour, weapons and tools fireproof at a smithing table, like netherite.
+- **Glue:** a small datapack ties the mods together. Duplicate fish and rope are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle. Dragon scales have recipes of their own, and Fireproof Scalemail fireproofs gear.
 
 <p align="center">
   <img src="branding/menu/preview.png" alt="The Dragon's Edge main menu" width="80%"><br>
