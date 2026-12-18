@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "magistuarmory:messer_sword"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "type": "neoforge:difference",
+    "base": {
+      "item": "magistuarmory:messer_sword"
+    },
+    "subtracted": {
+      "type": "neoforge:components",
+      "items": "magistuarmory:messer_sword",
+      "components": {
+        "minecraft:fire_resistant": {}
+      }
+    }
+  },
+  "addition": {
+    "item": "bookofdragons:fireproof_scalemail"
+  },
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:messer_sword",
+    "components": {
+      "minecraft:fire_resistant": {},
+      "minecraft:lore": [
+        "{\"color\":\"gold\",\"italic\":false,\"text\":\"Fireproof\"}"
+      ]
+    }
+  }
+}

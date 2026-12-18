@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "wstweaks:immolation_blade"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "type": "neoforge:difference",
+    "base": {
+      "item": "wstweaks:immolation_blade"
+    },
+    "subtracted": {
+      "type": "neoforge:components",
+      "items": "wstweaks:immolation_blade",
+      "components": {
+        "minecraft:fire_resistant": {}
+      }
+    }
+  },
+  "addition": {
+    "item": "bookofdragons:fireproof_scalemail"
+  },
+  "result": {
+    "count": 1,
+    "id": "wstweaks:immolation_blade",
+    "components": {
+      "minecraft:fire_resistant": {},
+      "minecraft:lore": [
+        "{\"color\":\"gold\",\"italic\":false,\"text\":\"Fireproof\"}"
+      ]
+    }
+  }
+}

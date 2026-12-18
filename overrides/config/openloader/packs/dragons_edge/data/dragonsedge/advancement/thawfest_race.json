@@ -1,0 +1,53 @@
+{
+  "criteria": {
+    "village": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "#bookofdragons:dragons"
+          },
+          "location": {
+            "structures": "#minecraft:village"
+          }
+        }
+      }
+    },
+    "tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "#bookofdragons:dragons"
+          },
+          "location": {
+            "structures": [
+              "totw_modded:regular",
+              "totw_modded:desert",
+              "totw_modded:derelict_grass",
+              "totw_modded:ice",
+              "totw_modded:derelict",
+              "totw_modded:ocean",
+              "totw_modded:jungle",
+              "totw_modded:ocean_warm",
+              "totw_modded:badlands"
+            ]
+          }
+        }
+      }
+    },
+    "roost": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "#bookofdragons:dragons"
+          },
+          "location": {
+            "structures": "#bookofdragons:on_roost_maps"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "criteria": {
+    "deadly_nadder_arrows": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/deadly_nadder_arrows"
+      }
+    },
+    "speed_stinger_arrows": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/speed_stinger_arrows"
+      }
+    },
+    "monstrous_nightmare_fire_charges": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/monstrous_nightmare_fire_charges"
+      }
+    },
+    "hideous_zippleback_gunpowder": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/hideous_zippleback_gunpowder"
+      }
+    },
+    "gronckle_lava": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/gronckle_lava"
+      }
+    },
+    "skrill_glowstone": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/skrill_glowstone"
+      }
+    },
+    "night_fury_night_vision": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/night_fury_night_vision"
+      }
+    },
+    "whispering_death_pick": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/whispering_death_pick"
+      }
+    },
+    "terrible_terror_name_tag": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/terrible_terror_name_tag"
+      }
+    },
+    "hobgobbler_slime": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "dragonsedge:scales/hobgobbler_slime"
+      }
+    }
+  }
+}

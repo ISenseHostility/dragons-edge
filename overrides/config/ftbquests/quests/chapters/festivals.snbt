@@ -1,0 +1,350 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "festivals"
+	group: "0D578979369BB77C"
+	icon: { id: "mcwlights:festive_lantern" }
+	id: "75918141BCA1687A"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2B5A34415F0B2943"]
+			icon: { id: "sereneseasons:calendar" }
+			id: "48156783E53016D5"
+			rewards: [
+				{
+					id: "7A9FA2099E62B4CB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "60698BC7262D55DC"
+					item: { count: 1, id: "sereneseasons:calendar" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3063A1F2516979B7"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "mcwlights:festive_lantern" }
+			id: "36FBB0012514D16D"
+			rewards: [
+				{
+					id: "1B2D4824C0C991D0"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3710604D20576E2F"
+					item: { count: 16, id: "minecraft:iron_nugget" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "206D7095227C5D3B"
+					item: { count: 4, id: "mcwlights:festive_lantern" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "supplementaries:candle_holder_red" }
+			id: "28E28CD06496DB2D"
+			rewards: [
+				{
+					id: "1FCFE2401956F6D2"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5279BDB07F74ADD3"
+					item: { count: 4, id: "minecraft:candle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:snoggletog_candles"
+					criterion: ""
+					icon: { id: "supplementaries:candle_holder" }
+					id: "725349D2C1643B3E"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "supplementaries:bunting_red" }
+			id: "2FA4B728EB149C26"
+			rewards: [
+				{
+					id: "21758DDC36D13824"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2706ABA16D9263D6"
+					item: { count: 8, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:snoggletog_buntings"
+					criterion: ""
+					icon: { id: "supplementaries:bunting_green" }
+					id: "17D838F2CEBDA825"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "supplementaries:present_green" }
+			id: "1CBB6E73CCD71372"
+			rewards: [
+				{
+					id: "50D9B22208C26DB7"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "560CB0B13751F766"
+					item: { count: 8, id: "minecraft:cookie" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:snoggletog_present"
+					criterion: ""
+					icon: { id: "supplementaries:present_red" }
+					id: "1020C23B97A881CB"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "farmersdelight:honey_glazed_ham_block" }
+			id: "4250C0C4ACAE9EB0"
+			rewards: [
+				{
+					id: "401DDCAC72A9B17C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7DF93A40D896C76E"
+					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "38C29BEAD4457DA8"
+					item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }
+					type: "item"
+				}
+				{
+					id: "122953DC95549838"
+					item: { count: 4, id: "brewinandchewin:mead" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:fishing_rod" }
+			id: "44BF2A174CBA46DD"
+			rewards: [
+				{
+					id: "4BB80FB545FCACC5"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3A20C70A57533D7F"
+					item: { count: 16, id: "aquaculture:worm" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "73B160D3ECCFCED5"
+					stat: "minecraft:fish_caught"
+					type: "stat"
+					value: 25
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:target" }
+			id: "67969D174B5164DC"
+			rewards: [
+				{
+					id: "5F3B25EF554AE404"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "17E76026C273530F"
+					item: { count: 32, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:adventure/bullseye"
+					criterion: ""
+					id: "39265C0DFED90C9E"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "supplementaries:flag_red" }
+			id: "3E15D639BF0CA376"
+			rewards: [
+				{
+					id: "2B71C565F91426BA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "461223808AC9B28D"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:thawfest_race"
+					criterion: ""
+					icon: { id: "bookofdragons:dragon_whistle" }
+					id: "2A8FFB0D5156125A"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"36FBB0012514D16D"
+				"28E28CD06496DB2D"
+				"2FA4B728EB149C26"
+				"1CBB6E73CCD71372"
+				"4250C0C4ACAE9EB0"
+			]
+			icon: { id: "supplementaries:present_red" }
+			id: "139BC806CAB9B57C"
+			rewards: [
+				{
+					id: "4C3E5123883A8A37"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "142E0BC0832DCEFF"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "4DF568A69ED377DD"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+				{
+					id: "64F2BF72227CB518"
+					table_id: 2788183171831966582L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1E7D714596715CBC"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"44BF2A174CBA46DD"
+				"67969D174B5164DC"
+				"3E15D639BF0CA376"
+			]
+			icon: { id: "minecraft:goat_horn" }
+			id: "163211E049DCDB9D"
+			rewards: [
+				{
+					id: "61A9512E1237F305"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2FC084922671D31F"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "3A15D1B708D1D2F3"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5E3FFA3028E05C2B"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+	]
+}

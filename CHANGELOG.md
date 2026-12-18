@@ -3,8 +3,25 @@
 ## 1.5.0
 
 **Quests**
-- Six new keeping quests in The Book of Dragons, for looking after a dragon once it is tamed: name it with a name tag, hand-feed it its favourite food, shear it for its scales, scrub it clean with a sponge and a water bucket, and tame a second species. Finish any four and tick off Dragon Keeper for emeralds and a Ball Plush. All six are optional. 416 quests, up from 410.
-- Each keeping quest counts a new advancement in the pack's datapack. `tools/dragon_diets.py` writes the favourite-food one from the species files, so it stays in step with each species' favourites, Aquaculture's fish included.
+- Six new keeping quests in The Book of Dragons, for looking after a dragon once it is tamed: name it with a name tag, hand-feed it its favourite food, shear it for its scales, scrub it clean with a sponge and a water bucket, and tame a second species. Finish any four and tick off Dragon Keeper for emeralds and a Ball Plush. All six are optional.
+- Ten new scale quests in The Book of Dragons, one for each species' new scale recipe, open once you have sheared a dragon. Craft any five and tick off Scalesmith for emeralds and a Fireproof Scalemail. Proof Against Fire, after Fireproof, asks you to fireproof a piece of gear. All twelve are optional.
+- A new side chapter, Festivals, in two sets. Snoggletog: four festive lanterns, four candle holders, six buntings to hang in the Great Hall, a wrapped present, and a feast of honey-glazed ham and a keg's worth of mead. Thawfest, Berk's games: a fishing contest of 25 fish, a bullseye on a target block from 30 blocks away, and a race on dragonback through a village, a Towers of the Wild tower and a dragon roost. Each set ends in a gate quest; Snoggletog's lets you choose a toy. FTB Quests cannot tell which season it is, so both sets are open all year; the first quest gives you a Serene Seasons calendar so you can keep them in season. The chapter opens once you have traded with the Hooligan merchant.
+- 439 quests in nine chapters, up from 410 in eight.
+- The keeping, scale and festival quests count new advancements in the pack's datapack. `tools/dragon_diets.py` writes the favourite-food one from the species files, so it stays in step with each species' favourites, Aquaculture's fish included.
+
+**Dragons**
+- Each species' scales craft into something of their own, so every dragon you befriend is worth shearing:
+  - Deadly Nadder: 8 arrows, from scales, a stick and a feather.
+  - Speed Stinger: 8 arrows of Slowness, from scales ringed with 8 arrows.
+  - Monstrous Nightmare: 4 fire charges, with gunpowder and coal.
+  - Hideous Zippleback: 4 gunpowder, with coal.
+  - Gronckle: a lava bucket, with a bucket and 4 cobblestone.
+  - Skrill: 4 glowstone dust, with redstone.
+  - Night Fury: a long Potion of Night Vision, with a golden carrot and a glass bottle.
+  - Whispering Death: the Whispering Death Pick, an iron pickaxe with Efficiency III, from 3 scales and 2 sticks.
+  - Terrible Terror: a name tag, with paper and string.
+  - Hobgobbler: 4 slime balls, with 4 rotten flesh.
+- Fireproof Scalemail fireproofs gear, as netherite is. At a smithing table, put armour, a weapon or a tool in the middle slot and Fireproof Scalemail in the right-hand slot, and leave the template slot empty. The gear keeps its enchantments, damage and name, no longer burns in fire or lava when dropped, and says Fireproof in its tooltip. It works on all 370 pieces of gear in the pack that wear down, Epic Knights armour and weapons included; netherite gear and the Wildfire Crown are fireproof already. `tools/fireproof_gear.py` writes the recipes from the game's and the mods' own tags, so run it again after adding mods with gear.
 
 **Performance**
 - The shader starts on Complementary's Medium profile instead of Ultra. Medium turns off coloured lighting, world-space reflections, rain puddles, anisotropic filtering and shadows cast by mobs, draws shadows to 128 blocks instead of 224, and sets light shafts, block reflections, clouds and detail one step lower. Coloured lighting alone took about 160 MB of video memory and recalculated it every frame. If your machine has room, choose a higher profile at the top of the shader's settings. Updating puts an existing install on Medium too, so set your profile again if you had changed it.

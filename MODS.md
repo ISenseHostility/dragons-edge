@@ -197,7 +197,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 416 quests in eight chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 439 quests in nine chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |

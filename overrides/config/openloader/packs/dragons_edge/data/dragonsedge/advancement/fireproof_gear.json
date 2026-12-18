@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "fireproofed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#dragonsedge:fireproofable",
+            "components": {
+              "minecraft:fire_resistant": {}
+            }
+          }
+        ]
+      }
+    }
+  }
+}

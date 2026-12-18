@@ -11,7 +11,7 @@ Dragon's Edge
 ## Summary
 
 ```
-Befriend and ride dragons, chart a wild world, and build a Viking village. A How to Train Your Dragon pack built on Book of Dragons, with 416 quests to guide you.
+Befriend and ride dragons, chart a wild world, and build a Viking village. A How to Train Your Dragon pack built on Book of Dragons, with 439 quests to guide you.
 ```
 
 ## Description
@@ -28,7 +28,7 @@ while the repository is public. If it is private, upload the files from
 <p><strong>Explore a wild world, befriend dragons, and build a village worth coming home to.</strong></p>
 <p>Dragon's Edge is a <em>How to Train Your Dragon</em> modpack built around <a href="https://www.curseforge.com/minecraft/mc-mods/book-of-dragons">Book of Dragons</a>. You wash ashore with nothing. By the end you ride a dragon whose trust you earned, over a village you founded.</p>
 <p>There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.</p>
-<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>212 mods</strong>, <strong>416 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
+<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>212 mods</strong>, <strong>439 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-1-dragons.png" alt="Befriend Dragons" width="800"></p>
 <p>Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.</p>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-2-explore.png" alt="Explore" width="800"></p>
@@ -38,11 +38,11 @@ while the repository is public. If it is private, upload the files from
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-4-food.png" alt="Farm, Fish and Feast" width="800"></p>
 <p>Farmer's Delight cooking, kegs for mead and cheese, deep fishing with Aquaculture, and seasons that change what grows.</p>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-5-quests.png" alt="Guided by Quests" width="800"></p>
-<p>A quest book with <strong>416 quests</strong> leads you through the pack without forcing an order. Every quest pays out something that fits it, and the gate quests let you choose your reward.</p>
+<p>A quest book with <strong>439 quests</strong> leads you through the pack without forcing an order. Every quest pays out something that fits it, and the gate quests let you choose your reward.</p>
 <p><strong>Five main questlines</strong></p>
 <ol><li><strong>Landfall</strong> &ndash; survive the first nights and turn a beach into a camp.</li><li><strong>The Book of Dragons</strong> &ndash; meet the Hooligans, study dragons, tame your first and take off.</li><li><strong>Cartographer</strong> &ndash; chart the world: towers, roosts, landmarks and the sky village.</li><li><strong>Founding a Village</strong> &ndash; grow the camp into a colony with room for dragons.</li><li><strong>Chief</strong> &ndash; every dragon species, a complete Book and a thriving town. There is no final boss.</li></ol>
-<p><strong>Three side chapters</strong></p>
-<ul><li><strong>Hearth</strong> &ndash; cooking, fishing, storage and home comforts.</li><li><strong>Wilds</strong> &ndash; the world's animals and how to photograph them, the sea and old ruins.</li><li><strong>Craft</strong> &ndash; armour, enchanting and trade.</li></ul>
+<p><strong>Four side chapters</strong></p>
+<ul><li><strong>Hearth</strong> &ndash; cooking, fishing, storage and home comforts.</li><li><strong>Wilds</strong> &ndash; the world's animals and how to photograph them, the sea and old ruins.</li><li><strong>Craft</strong> &ndash; armour, enchanting and trade.</li><li><strong>Festivals</strong> &ndash; Snoggletog and Thawfest: lights, gifts, a feast, a fishing contest and a dragon race.</li></ul>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-6-more.png" alt="Also in the Pack" width="800"></p>
 <ul><li><strong>Looks and sound:</strong> Distant Horizons, Iris with Complementary Reimagined + Euphoria Patches, Dynamic Trees, falling leaves, auroras, ambient and physical sound.</li><li><strong>Maps and travel:</strong> Xaero's Minimap and World Map, Waystones, Nature's and Explorer's Compass.</li><li><strong>Quality of life:</strong> JEI, Jade, inventory sorting, backpacks, storage drawers, right-click harvesting, vein mining, a corpse that keeps your items, cameras and photographs, automatic world backups.</li><li><strong>Multiplayer:</strong> per-player loot chests, land claims, proximity voice chat, shared quest progress for teams.</li><li><strong>Performance:</strong> Sodium, Lithium, ModernFix, FerriteCore, AllTheLeaks and Dynamic FPS, with spark to track down lag. The shader starts on its Medium profile, with glowing ores.</li></ul>
 <p><strong>Playing together:</strong> the pack is built for small groups. One FTB Teams party shares a quest book and its claimed land, Simple Voice Chat gives proximity voice. Each version comes with a ready-made server pack among its files, and the <a href="https://github.com/ISenseHostility/dragons-edge/blob/main/SERVER.md">server guide</a> covers setting it up.</p>

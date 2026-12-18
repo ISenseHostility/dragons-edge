@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "candles": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#supplementaries:candle_holders",
+            "count": {
+              "min": 4
+            }
+          }
+        ]
+      }
+    }
+  }
+}
