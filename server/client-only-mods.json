@@ -134,12 +134,6 @@
       "reason": "Rendering and shaders"
     },
     {
-      "modId": "fallingleaves",
-      "projectID": 463155,
-      "name": "Fallingleaves",
-      "reason": "Rendering and shaders"
-    },
-    {
       "modId": "fancymenu",
       "projectID": 367706,
       "name": "FancyMenu",

@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.7.0
+
+**Dragons**
+- Added Beyond the Bond. Every dragon has one of 50 personalities on top of its temperament, and likes and dislikes of its own: food, gifts, toys, weather, time of day, biomes, flight height, resting places and activities. Two dragons of the same species can disagree about salmon or thunderstorms. Things a dragon dislikes cost a little friendship, until it gets used to them.
+  - Train a dragon's stats by exercising it, up to rank A. Play fetch, race and bathe together, and run obedience lessons with the Rattle-Staff.
+  - Breed tamed dragons. Their egg hatches after about 20 minutes, if it is kept the way its species likes: a Night Fury egg in darkness, a Deadly Nadder egg in bright light, a Zippleback egg in shade next to water, and Monstrous Nightmare and Skrill eggs next to fire, magma or lava.
+  - Draconic Roots change a dragon's personality. Find them in structure chests or buy them from the wandering trader.
+  - Its pages are in the Book of Dragons. J opens the dragon journal. Alpha Call, for a King of Dragons, has no key until you set one in Controls.
+
+**World**
+- Added Living Wind. Wind changes with the weather, the seasons and height, with calm days, breezy days and gusts. It pushes a flying dragon off its line, leans it into turns, flutters its wings and carries its breath, through Book of Dragons' own wind settings. On an ordinary day the effect is slight; in a storm or a windy spell it is strong.
+  - Leaves, petals, grass and dust blow with the wind, and the shader's grass, leaves and clouds move with it.
+  - Small Ships' sails, Supplementaries' wind vanes and Amendments' wall lanterns follow the same wind.
+  - Adds kites, flags, pinwheels, balloons, confetti, a wind vane, a windmill and an anemometer.
+  - The wind does not push players, mobs or dropped items.
+- Removed Falling Leaves. Living Wind's falling leaves replace it, and blow with the wind.
+
 ## 1.6.0
 
 **Quests**

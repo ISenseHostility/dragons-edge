@@ -82,6 +82,14 @@
       }
     },
     {
+      "projectID": 1831857,
+      "name": "Book of Dragons: Beyond the Bond",
+      "author": "Dana3012",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/beyond-the-bond",
+      "category": "dragons",
+      "note": "Gives every dragon a personality and likes and dislikes of its own, from food and weather to how high it flies. Train its stats, play fetch, race and bathe together, and breed tamed dragons and hatch their eggs. Its pages are in the Book; J opens the dragon journal."
+    },
+    {
       "projectID": 1766276,
       "name": "FAUNA Engine",
       "author": "MrMagister",
@@ -882,12 +890,12 @@
       "note": "Held torches and lanterns light up the area around you."
     },
     {
-      "projectID": 463155,
-      "name": "Falling Leaves",
-      "author": "Cheaterpaul",
-      "url": "https://www.curseforge.com/minecraft/mc-mods/falling-leaves-forge",
+      "projectID": 1743716,
+      "name": "Living Wind",
+      "author": "MacatMovie",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/living-wind",
       "category": "looks",
-      "note": "Leaves drift down from trees."
+      "note": "Wind that shifts with the weather, the seasons and height. Leaves, petals and dust blow with it, the shader's grass and clouds move with it, and it pushes flying dragons and their breath. Adds kites, flags, pinwheels, balloons, confetti and a wind vane."
     },
     {
       "projectID": 1105290,

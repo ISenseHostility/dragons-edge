@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="branding/badges/mods.png" alt="212 mods" height="50">
+  <img src="branding/badges/mods.png" alt="213 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.6.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.7.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 212 mods, resource packs and shaders in Dragon's Edge 1.6.0, grouped by what they do in the pack.<br>
+  All 213 mods, resource packs and shaders in Dragon's Edge 1.7.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>8</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>11</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
+  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>9</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>11</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
   <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>8</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>7</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
   <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>15</sub><br>
   <a href="#libs">Libraries</a>&nbsp;<sub>39</sub>
@@ -42,6 +42,7 @@ The dragons, and every other creature that shares their world.
 | Mod | What it does | By |
 |:--|:--|:--|
 | [**Book of Dragons**](https://www.curseforge.com/minecraft/mc-mods/book-of-dragons) | The heart of the pack: dragons to study, befriend, tame and ride, and the Book that records them. | MrMagister |
+| [**Book of Dragons: Beyond the Bond**](https://www.curseforge.com/minecraft/mc-mods/beyond-the-bond) | Gives every dragon a personality and likes and dislikes of its own, from food and weather to how high it flies. Train its stats, play fetch, race and bathe together, and breed tamed dragons and hatch their eggs. Its pages are in the Book; J opens the dragon journal. | Dana3012 |
 | [**FAUNA Engine**](https://www.curseforge.com/minecraft/mc-mods/fauna-engine) | The animal behaviour engine Book of Dragons is built on. | MrMagister |
 | [**Naturalist**](https://www.curseforge.com/minecraft/mc-mods/naturalist) | Real-world animals: bears, deer, alligators, birds, snakes and more. | crispytwig |
 | [**Critters and Companions**](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions) | Small creatures such as otters, ferrets, red pandas, koi and dragonflies. | joosh\_7889 |
@@ -238,7 +239,7 @@ Distance, light, animation and sound.
 | [**Iris Shaders**](https://www.curseforge.com/minecraft/mc-mods/irisshaders)<br><sub>client only</sub> | Shader pack support. | coderbot |
 | [**Faster Iris Shadow Mapper**](https://www.curseforge.com/minecraft/mc-mods/faster-iris-shadow-mapper)<br><sub>client only</sub> | Faster shadows with shaders on. | maDU59\_ |
 | [**Sodium Dynamic Lights**](https://www.curseforge.com/minecraft/mc-mods/dynamiclights-reforged)<br><sub>client only</sub> | Held torches and lanterns light up the area around you. | ol1v3 |
-| [**Falling Leaves**](https://www.curseforge.com/minecraft/mc-mods/falling-leaves-forge)<br><sub>client only</sub> | Leaves drift down from trees. | Cheaterpaul |
+| [**Living Wind**](https://www.curseforge.com/minecraft/mc-mods/living-wind) | Wind that shifts with the weather, the seasons and height. Leaves, petals and dust blow with it, the shader's grass and clouds move with it, and it pushes flying dragons and their breath. Adds kites, flags, pinwheels, balloons, confetti and a wind vane. | MacatMovie |
 | [**Auroras**](https://www.curseforge.com/minecraft/mc-mods/auroras)<br><sub>client only</sub> | Auroras in the night sky. | Verph |
 | [**Skin Layers 3D**](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d)<br><sub>client only</sub> | Player skin layers rendered in 3D. | tr7zw |
 | [**Not Enough Animations**](https://www.curseforge.com/minecraft/mc-mods/not-enough-animations)<br><sub>client only</sub> | More player animations, such as eating, map reading and climbing. | tr7zw |

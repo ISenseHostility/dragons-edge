@@ -40,11 +40,13 @@ Book of Dragons is the heart of the pack. Dragons here are animals with their ow
 
 A tamed dragon sheds scales you can shear, and each species' scales craft into something of their own, from Monstrous Nightmare fire charges to the Whispering Death Pick. Eight scales make Fireproof Scalemail, which makes armour, weapons and tools fireproof at a smithing table, as netherite is.
 
+Beyond the Bond gives every dragon a personality and likes and dislikes of its own, so two Night Furies can disagree about salmon or thunderstorms. Train its stats, play fetch, race and bathe together, and breed tamed dragons and hatch their eggs. Its pages are in the Book, and J opens the dragon journal.
+
 Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Friends & Foes and Waddles fill out the rest of the wildlife, with duplicate animals between them switched off. Exposure's cameras let you photograph them, and a few quests ask for pictures.
 
 <img src="branding/header-2-explore.png" alt="Explore" width="100%">
 
-A world made to be seen from the air. Terralith and Tectonic shape the terrain; Towers of the Wild, Sky Villages, Towns and Towers, When Dungeons Arise, Better Archeology and YUNG's Better dungeons, mineshafts, strongholds, temples, monuments, fortresses and witch huts fill it.
+A world made to be seen from the air, with wind that changes with the weather, the seasons and height and pushes a flying dragon off its line. Terralith and Tectonic shape the terrain; Towers of the Wild, Sky Villages, Towns and Towers, When Dungeons Arise, Better Archeology and YUNG's Better dungeons, mineshafts, strongholds, temples, monuments, fortresses and witch huts fill it.
 
 Before you can fly, Small Ships gives you a longship. Xaero's Minimap and World Map, Nature's Compass, Explorer's Compass and Waystones help you find your way, and Lootr gives every player their own loot in every structure chest. Towers, sky villages and treasure rooms can hold roost maps, saddles and Gronckle Iron.
 
@@ -83,7 +85,7 @@ Four side chapters can be done at any time:
 
 <img src="branding/header-6-more.png" alt="Also in the Pack" width="100%">
 
-- **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined and Euphoria Patches, Dynamic Trees, Falling Leaves, Snow! Real Magic!, Auroras, AmbientSounds, Sound Physics Remastered and a main menu of its own.
+- **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined and Euphoria Patches, Dynamic Trees, Living Wind, Snow! Real Magic!, Auroras, AmbientSounds, Sound Physics Remastered and a main menu of its own.
 - **Quality of life:** JEI, Jade, AppleSkin, Inventory Essentials, Crafting Tweaks, TrashSlot, Right Click Harvest, Ore Excavation, Corpse, Simple Backups for scheduled world backups, and Crash Assistant to explain crashes.
 - **Performance:** Sodium, Lithium, ModernFix, FerriteCore, AllTheLeaks, ImmediatelyFast, Entity Culling, Structure Layout Optimizer and Dynamic FPS, with spark for tracking down lag. The shader starts on its Medium profile; choose a higher one in the shader's settings if your machine has room.
 - **Glue:** a small datapack ties the mods together. Duplicate fish and rope are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle. Dragon scales have recipes of their own, and Fireproof Scalemail fireproofs gear.
