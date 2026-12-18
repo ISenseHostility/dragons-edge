@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "faunaengine:attack_particle",
+      "required": false
+    }
+  ]
+}

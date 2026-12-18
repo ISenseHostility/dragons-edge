@@ -7,6 +7,7 @@
 - Kite Flying, a fourth Thawfest contest: get a kite up and look at it in the sky. The Thawfest gate now asks for all four contests.
 - Weather Eye, in Hearth next to Which Way the Wind Blows: craft an anemometer and a wind pointer. Optional.
 - 451 quests, up from 439.
+- The root, egg, rare scale and kite quests count new advancements in the pack's datapack. Kite Flying uses the game's own looking-at check, which reaches 100 blocks, so it sees a kite high in the sky.
 
 **Dragons**
 - Added Beyond the Bond. Every dragon has one of 50 personalities on top of its temperament, and likes and dislikes of its own: food, gifts, toys, weather, time of day, biomes, flight height, resting places and activities. Two dragons of the same species can disagree about salmon or thunderstorms. Things a dragon dislikes cost a little friendship, until it gets used to them.
@@ -18,11 +19,16 @@
 
 **World**
 - Added Living Wind. Wind changes with the weather, the seasons and height, with calm days, breezy days and gusts. It pushes a flying dragon off its line, leans it into turns, flutters its wings and carries its breath, through Book of Dragons' own wind settings. On an ordinary day the effect is slight; in a storm or a windy spell it is strong.
+  - Dragon breath is carried by Book of Dragons' setting only. The pack's datapack keeps Living Wind's own particle wind off it, which would otherwise push it a second time.
   - Leaves, petals, grass and dust blow with the wind, and the shader's grass, leaves and clouds move with it.
   - Small Ships' sails, Supplementaries' wind vanes and Amendments' wall lanterns follow the same wind.
-  - Adds kites, flags, pinwheels, balloons, confetti, a wind vane, a windmill and an anemometer.
+  - Adds kites, flags, pinwheels, balloons, confetti, a wind vane, a windmill, an anemometer and a wind pointer.
   - The wind does not push players, mobs or dropped items.
+  - If your frame rate drops, Living Wind's settings in the Mods list can thin out or turn off its ambient leaves and dust.
 - Removed Falling Leaves. Living Wind's falling leaves replace it, and blow with the wind.
+
+**Pack**
+- New default keys: J opens the dragon journal, and Alpha Call starts unbound, so neither clashes with Sophisticated Backpacks (I) or the shader toggle (K). If you update an existing game, check both in Controls.
 
 ## 1.6.0
 
