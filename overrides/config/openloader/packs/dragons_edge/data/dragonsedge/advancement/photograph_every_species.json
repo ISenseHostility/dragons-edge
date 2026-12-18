@@ -1,0 +1,136 @@
+{
+  "criteria": {
+    "deadlynadder": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:deadlynadder"
+          }
+        ]
+      }
+    },
+    "gronckle": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:gronckle"
+          }
+        ]
+      }
+    },
+    "hideouszippleback": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:hideous_zippleback"
+          }
+        ]
+      }
+    },
+    "hobgobbler": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:hobgobbler"
+          }
+        ]
+      }
+    },
+    "monstrousnightmare": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:monstrousnightmare"
+          }
+        ]
+      }
+    },
+    "nightfury": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:nightfury"
+          }
+        ]
+      }
+    },
+    "skrill": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:skrill"
+          }
+        ]
+      }
+    },
+    "speed_stinger": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:speed_stinger"
+          }
+        ]
+      }
+    },
+    "terrible_terror": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:terrible_terror"
+          }
+        ]
+      }
+    },
+    "whisperingdeath": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "bookofdragons:whispering_death"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "deadlynadder"
+    ],
+    [
+      "gronckle"
+    ],
+    [
+      "hideouszippleback"
+    ],
+    [
+      "hobgobbler"
+    ],
+    [
+      "monstrousnightmare"
+    ],
+    [
+      "nightfury"
+    ],
+    [
+      "skrill"
+    ],
+    [
+      "speed_stinger"
+    ],
+    [
+      "terrible_terror"
+    ],
+    [
+      "whisperingdeath"
+    ]
+  ]
+}

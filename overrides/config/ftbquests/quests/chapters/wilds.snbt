@@ -2316,5 +2316,35 @@
 			x: 0.75d
 			y: -5.5d
 		}
+		{
+			dependencies: ["3212EDA2C9DAE44C"]
+			icon: { id: "minecraft:packed_ice" }
+			id: "1D507DFA4EE6F91F"
+			optional: true
+			rewards: [
+				{
+					id: "40091EE482474FBD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 4L
+					id: "3D56881203B9EEB1"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "725090A209D114A1"
+					observe_type: 0
+					timer: 20L
+					to_observe: "rare_ice:rare_ice"
+					type: "observation"
+				}
+			]
+			x: 11.25d
+			y: 11.5d
+		}
 	]
 }

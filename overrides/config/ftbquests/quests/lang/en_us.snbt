@@ -260,6 +260,15 @@
 	]
 	quest.120F35274F8D7875.quest_subtitle: "Make slime balls from Hobgobbler scales"
 	quest.120F35274F8D7875.title: "Drool"
+	quest.1593708D131826A7.quest_desc: [
+		"One picture proves dragons are real. Five make a field guide."
+		""
+		"Get dragons of five different species into your photographs, wild or tame, one at a time or several together."
+		""
+		"Photograph all ten and The Illustrated Book in Chief is yours too."
+	]
+	quest.1593708D131826A7.quest_subtitle: "Photograph five species"
+	quest.1593708D131826A7.title: "Field Photographer"
 	quest.159F0ACBBCF01FF0.quest_desc: [
 		"Two heads: one breathes gas, the other lights it. Zipplebacks come out at night in swamps and marshes, and along rivers when it rains."
 		""
@@ -325,6 +334,13 @@
 	]
 	quest.2634F682A510425D.quest_subtitle: "Fireproof a piece of gear with Fireproof Scalemail"
 	quest.2634F682A510425D.title: "Proof Against Fire"
+	quest.27D7776BB09EDDC7.quest_desc: [
+		"Five lilies of the valley and four Netherine Draconic Roots make an Albino Draconic Root. Five wither roses and four Netherine Roots make a Melanistic one. Brew either into an Awkward Potion for an essence."
+		""
+		"Right-click one of your dragons with it and the dragon turns white or black for good. Its young can inherit the colours."
+	]
+	quest.27D7776BB09EDDC7.quest_subtitle: "Brew an Albino or Melanistic Essence"
+	quest.27D7776BB09EDDC7.title: "A Change of Colour"
 	quest.289E5EC7CB74945C.quest_desc: [
 		"Small as a cat and never alone. Terrors gather in packs along beaches and stony shores, out over the sea, and in jungles near water. They are about by day."
 		""
@@ -355,6 +371,13 @@
 	]
 	quest.2B5A34415F0B2943.quest_subtitle: "Trade with a Hooligan"
 	quest.2B5A34415F0B2943.title: "A Stranger in Camp"
+	quest.2BAE51C4BE7F6C4C.quest_desc: [
+		"Scales are not only for crafting. Use a dragon's scales on a block and they stay there, like the shields on the walls of the Great Hall."
+		""
+		"Hang the scales of three different species. Albino and melanistic scales count for their species."
+	]
+	quest.2BAE51C4BE7F6C4C.quest_subtitle: "Hang the scales of three species"
+	quest.2BAE51C4BE7F6C4C.title: "Trophy Wall"
 	quest.2C289190C99322A5.quest_desc: [
 		"Every dragon has a personality of its own on top of its temperament, one of fifty. It has its own likes and dislikes too: food, gifts, toys, weather, time of day, biomes, how high it flies, where it rests and what it likes to do. Two Night Furies can disagree about salmon."
 		""
@@ -393,10 +416,17 @@
 	quest.31E0DEBB03D9E265.quest_desc: [
 		"Once in a long while a Night Fury is born white. Shear an albino dragon and its scales come off white; shear one that has been turned black and they come off black. The scale recipes in this book take them like ordinary scales."
 		""
-		"Five Albino Night Fury Scales and four Netherine Draconic Roots make an Albino Draconic Root. Five wither roses and four Netherine Roots make a Melanistic one. Brew either into an Awkward Potion for an essence that turns any of your dragons white or black for good, and its young can inherit the colours."
+		"Five Albino Night Fury Scales or five lilies of the valley, and four Netherine Draconic Roots, make an Albino Draconic Root. Five wither roses and four Netherine Roots make a Melanistic one. Brew either into an Awkward Potion for an essence that turns any of your dragons white or black for good, and its young can inherit the colours."
 	]
 	quest.31E0DEBB03D9E265.quest_subtitle: "Shear albino or melanistic scales"
 	quest.31E0DEBB03D9E265.title: "Light and Shadow"
+	quest.3276610879020774.quest_desc: [
+		"A Bloodbrew leaves it to chance. Brew an Eye of Ender into a Draconic Bloodbrew and you choose."
+		""
+		"Right-click your dragon with the Fatebrew, then pick one stat to rise to rank S and one to fall to rank D. It lasts six minutes."
+	]
+	quest.3276610879020774.quest_subtitle: "Brew a Draconic Fatebrew"
+	quest.3276610879020774.title: "Choose Your Fate"
 	quest.32A4066E0E2328A2.quest_desc: [
 		"Keep at it until the dragon is yours."
 		""
@@ -484,7 +514,7 @@
 	quest.405669CFE834F100.quest_desc: [
 		"You know your dragons' minds, their games and their families."
 		""
-		"Finish any five of the eight quests below this one, then tick it off."
+		"Finish any five of the eleven quests below this one, then tick it off."
 	]
 	quest.405669CFE834F100.quest_subtitle: "Finish any five bonding quests"
 	quest.405669CFE834F100.title: "Kindred Spirits"
@@ -530,6 +560,15 @@
 	]
 	quest.4A4D96B943F3537A.quest_subtitle: "Brew a Draconic Bloodbrew"
 	quest.4A4D96B943F3537A.title: "Draconic Bloodbrew"
+	quest.4B2797D60E3DFE7D.quest_desc: [
+		"Brew a Nether Star into a Draconic Bloodbrew for an Alpha's Essence."
+		""
+		"Right-click your dragon with it and every one of its stats is rank S for six minutes. Its scales may change for good while it lasts."
+		""
+		"The Nether Star comes from the Wither. Bring friends."
+	]
+	quest.4B2797D60E3DFE7D.quest_subtitle: "Brew an Alpha's Essence"
+	quest.4B2797D60E3DFE7D.title: "The Alpha"
 	quest.4D8B1CE03C242D7C.quest_desc: [
 		"Nobody believes a hunter’s tale. They believe a picture."
 		""
@@ -744,6 +783,13 @@
 	]
 	quest.0EA5761DCDEDBFBA.quest_subtitle: "Craft a waystone"
 	quest.0EA5761DCDEDBFBA.title: "A Way Back"
+	quest.1469C4AA468CEC7D.quest_desc: [
+		"In the swamps, villagers build out over the water and get about by boat."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.1469C4AA468CEC7D.quest_subtitle: "Find a swamp village"
+	quest.1469C4AA468CEC7D.title: "Stilts and Skiffs"
 	quest.15F91F7C3FCE0E7C.quest_desc: [
 		"Where the Nature's Compass finds biomes, the Explorer's Compass finds structures: towers, villages, roosts and ruins."
 		""
@@ -800,11 +846,23 @@
 	]
 	quest.1DB1AA29960DA564.quest_subtitle: "Reach five different kinds of tower"
 	quest.1DB1AA29960DA564.title: "Tower Collector"
+	quest.2345DA3552B3F71A.quest_desc: [
+		"Wandering traders have to rest somewhere. Their tents stand by the water in Terralith's Desert Oasis."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.2345DA3552B3F71A.quest_subtitle: "Find a traders' camp"
+	quest.2345DA3552B3F71A.title: "The Oasis Camp"
 	quest.292897318A38C3DC.quest_desc: [
 		"Between the towers and the great ruins are smaller places: a pub, a camp, a well. Find any two of the five, then tick this off."
 	]
 	quest.292897318A38C3DC.quest_subtitle: "Find any two wayside stops"
 	quest.292897318A38C3DC.title: "Wayside Stops"
+	quest.29D1E6B0B70E0C67.quest_desc: [
+		"Villagers live in more places than the plains. Find any three of the six villages above this one, then tick this off."
+	]
+	quest.29D1E6B0B70E0C67.quest_subtitle: "Find any three villages"
+	quest.29D1E6B0B70E0C67.title: "Villages of the World"
 	quest.2D9976139E8A9DDF.quest_desc: [
 		"Leave the shore behind. Any ocean counts, warm or frozen."
 		""
@@ -812,6 +870,13 @@
 	]
 	quest.2D9976139E8A9DDF.quest_subtitle: "Stand in an ocean"
 	quest.2D9976139E8A9DDF.title: "Open Water"
+	quest.2FACA54C311D04A0.quest_desc: [
+		"Even the far-off mushroom islands have a village, built among the giant mushrooms."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.2FACA54C311D04A0.quest_subtitle: "Find a mushroom village"
+	quest.2FACA54C311D04A0.title: "Under the Caps"
 	quest.376F9F33F740E03A.quest_desc: [
 		"This kind of tower stands in deep lukewarm ocean."
 		""
@@ -845,6 +910,13 @@
 	]
 	quest.393849EF77BB6377.quest_subtitle: "Find any two great landmarks"
 	quest.393849EF77BB6377.title: "Landmarks"
+	quest.3B3768C2FF5EA802.quest_desc: [
+		"Deep in the jungle, villagers build in timber and leaves among the great trees."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.3B3768C2FF5EA802.quest_subtitle: "Find a jungle village"
+	quest.3B3768C2FF5EA802.title: "Drums in the Jungle"
 	quest.3C36B5D1BECA7AA9.quest_desc: [
 		"Different dragons favour different roosts. Hooligans sell a map for each kind."
 		""
@@ -954,6 +1026,13 @@
 	]
 	quest.5E240735FF603D86.quest_subtitle: "Find this stop"
 	quest.5E240735FF603D86.title: "Greenwood Pub"
+	quest.61DA96D53D80747A.quest_desc: [
+		"Far out over the deep ocean, ships moored together make a village of their own."
+		""
+		"This counts as soon as you step aboard."
+	]
+	quest.61DA96D53D80747A.quest_subtitle: "Find a village of ships"
+	quest.61DA96D53D80747A.title: "A Village Afloat"
 	quest.627D8AD10A4CAAF3.quest_desc: [
 		"This kind of tower stands in snowy and frozen country."
 		""
@@ -1010,6 +1089,13 @@
 	]
 	quest.6F699C64BF87A99D.quest_subtitle: "Stand in the badlands"
 	quest.6F699C64BF87A99D.title: "Painted Rock"
+	quest.703C313032EB0DC6.quest_desc: [
+		"Timber halls and steep roofs in the northern forests. These villagers build much as Berk does."
+		""
+		"Look in Terralith's Snowy Maple Forest, Forested Highlands and Shield. This counts as soon as you set foot inside."
+	]
+	quest.703C313032EB0DC6.quest_subtitle: "Find a Nordic village"
+	quest.703C313032EB0DC6.title: "Kin in the North"
 	quest.74FA2D0434E1346E.quest_desc: [
 		"A cartographer who has only seen one coastline is not much of a cartographer. Visit any five of the eight kinds of country, then tick this off."
 	]
@@ -1392,7 +1478,7 @@
 	quest.12CCA20C0FB4EFB3.quest_subtitle: "Have a Miner dig down to bedrock"
 	quest.12CCA20C0FB4EFB3.title: "Rock Bottom"
 	quest.1429B99D4806E265.quest_desc: [
-		"A village that makes everything it needs. Craft any four of the six specialist huts, then tick this off."
+		"A village that makes everything it needs. Craft any four of the eight specialist huts, then tick this off."
 	]
 	quest.1429B99D4806E265.quest_subtitle: "Craft any four specialist huts"
 	quest.1429B99D4806E265.title: "Master Crafters"
@@ -1464,6 +1550,11 @@
 	]
 	quest.28BBC82B8475A7E4.quest_subtitle: "Reach 50 citizens"
 	quest.28BBC82B8475A7E4.title: "Village"
+	quest.29D6EBCC06817D0A.quest_desc: [
+		"Two guards watch the road in from a Gatehouse. At higher levels it can link your colony to another one."
+	]
+	quest.29D6EBCC06817D0A.quest_subtitle: "Build a Gatehouse"
+	quest.29D6EBCC06817D0A.title: "The Gate"
 	quest.2A09D9DF00979D08.quest_desc: [
 		"Dragons shed. Collect a scale from every species."
 	]
@@ -1514,6 +1605,13 @@
 	]
 	quest.38908F1596800AD5.quest_subtitle: "Look at a Night Fury"
 	quest.38908F1596800AD5.title: "Field Notes: Night Fury"
+	quest.3921C6CAED9B4C4D.quest_desc: [
+		"A picture of every dragon on the Edge, from the Terrible Terror to the Night Fury. The Book of Dragons was never this complete."
+		""
+		"Photograph all ten species, wild or tame."
+	]
+	quest.3921C6CAED9B4C4D.quest_subtitle: "Photograph every species"
+	quest.3921C6CAED9B4C4D.title: "The Illustrated Book"
 	quest.392D3D6D091671C9.quest_desc: [
 		"One of the largest and most dangerous places in the world. Find it with an Explorer's Compass."
 		""
@@ -1535,6 +1633,11 @@
 	]
 	quest.3B80DD12018C8C7F.quest_subtitle: "Find this raider hold"
 	quest.3B80DD12018C8C7F.title: "Illager Galley"
+	quest.3D0AF89AA3C263F1.quest_desc: [
+		"Not every rider has a dragon. A Stablemaster raises horses and readies them for your knights."
+	]
+	quest.3D0AF89AA3C263F1.quest_subtitle: "Build a Stable"
+	quest.3D0AF89AA3C263F1.title: "Hooves Before Wings"
 	quest.3D642E599624E86F.quest_desc: [
 		"Any Viking will tell you these are bad luck. They turn up in grassland and open woods, and are drawn to fields of crops. See one anyway."
 	]
@@ -1607,7 +1710,7 @@
 	quest.61F724A02FF7D60D.quest_desc: [
 		"Your village is not the only thing that has grown on the Edge. Bandits and Illagers hold towers, forts and ships of their own."
 		""
-		"Find any three of the six, then tick this off."
+		"Find any three of the seven, then tick this off."
 	]
 	quest.61F724A02FF7D60D.quest_subtitle: "Find any three raider holds"
 	quest.61F724A02FF7D60D.title: "Raiders’ Bane"
@@ -1637,6 +1740,13 @@
 	]
 	quest.6EEB923D51253255.quest_subtitle: "Tame a Night Fury"
 	quest.6EEB923D51253255.title: "Offspring of Lightning and Death"
+	quest.706F1300912F07CB.quest_desc: [
+		"A Chef cooks the richer dishes to order, so your citizens eat better than bread and stew."
+		""
+		"This counts when you craft the hut block. Have your Builder put it up."
+	]
+	quest.706F1300912F07CB.quest_subtitle: "Craft a Chef's Kitchen"
+	quest.706F1300912F07CB.title: "Chef's Kitchen"
 	quest.70E2658B6DBC8E36.quest_desc: [
 		"Breed pairs of three different species and raise their eggs where each one is comfortable: darkness for a Night Fury, bright light for a Nadder, shade beside water for a Zippleback, fire or lava for a Nightmare or a Skrill."
 		""
@@ -1668,6 +1778,13 @@
 	]
 	quest.786949D6459EC9A9.quest_subtitle: "Find this raider hold"
 	quest.786949D6459EC9A9.title: "Bandit Village"
+	quest.79C7D552B31C3DF7.quest_desc: [
+		"A Nether Miner makes trips to the Nether and brings back what it can find there. It is a dangerous job, and every trip takes food, armour and tools."
+		""
+		"This counts when you craft the hut block. Have your Builder put it up."
+	]
+	quest.79C7D552B31C3DF7.quest_subtitle: "Craft a Nether Mine"
+	quest.79C7D552B31C3DF7.title: "Nether Mine"
 	quest.7A47ADEF86A7DE93.quest_desc: [
 		"Potions and stranger ingredients, brewed in the village."
 		""
@@ -1717,6 +1834,13 @@
 	]
 	quest.7F5EC86898F15BB8.quest_subtitle: "Craft this hut"
 	quest.7F5EC86898F15BB8.title: "Dyer’s Hut"
+	quest.7FBA4BE853877175.quest_desc: [
+		"Pillagers have built in the northern forests too, in timber much like your own."
+		""
+		"Look in Terralith's Snowy Maple Forest, Forested Highlands and Shield. This opens once you have finished Cartographer, and counts as soon as you set foot inside."
+	]
+	quest.7FBA4BE853877175.quest_subtitle: "Find a Nordic raider outpost"
+	quest.7FBA4BE853877175.title: "Raiders of the North"
 	chapter.0ECD4EEBC2DCA50C.chapter_subtitle: ["Cooking, fishing, storage and the comforts of home."]
 	chapter.0ECD4EEBC2DCA50C.title: "Hearth"
 	quest.0210F90A62784408.quest_desc: [
@@ -2200,6 +2324,13 @@
 	]
 	quest.1832E0F3868E2781.quest_subtitle: "Enter an ocean monument"
 	quest.1832E0F3868E2781.title: "The Drowned Halls"
+	quest.1D507DFA4EE6F91F.quest_desc: [
+		"Now and then the ice in cold country has something frozen inside it: treasure, tools, and once in a while dragon scales, a roost map or a Draconic Root."
+		""
+		"Look at a block of Rare Ice for a moment to tick this off, then break it to free what is inside."
+	]
+	quest.1D507DFA4EE6F91F.quest_subtitle: "Spot something frozen in the ice"
+	quest.1D507DFA4EE6F91F.title: "Frozen in Time"
 	quest.1E78A0507B9BB4A9.quest_desc: [
 		"The temple you can see is the smallest part of it."
 		""

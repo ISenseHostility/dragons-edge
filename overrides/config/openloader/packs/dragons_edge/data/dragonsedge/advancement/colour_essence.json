@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "essence": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "beyondthebond:albino_essence",
+              "beyondthebond:melanistic_essence"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,6 +1,13 @@
 {
   "replace": false,
   "values": [
-    {"id": "beyondthebond:debug_gender_stick", "required": false}
+    {"id": "beyondthebond:debug_gender_stick", "required": false},
+    {"id": "beyondthebond:deathgripper_egg", "required": false},
+    {"id": "bookofdragons:debug_tame_stick", "required": false},
+    {"id": "bookofdragons:advancement_icon", "required": false},
+    {"id": "bookofdragons:gronckle_egg", "required": false},
+    {"id": "bookofdragons:monstrous_nightmare_egg", "required": false},
+    {"id": "bookofdragons:speed_stinger_egg", "required": false},
+    {"id": "bookofdragons:whispering_death_egg", "required": false}
   ]
 }

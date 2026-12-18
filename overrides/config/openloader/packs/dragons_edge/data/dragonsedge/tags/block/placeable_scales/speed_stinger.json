@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:placeable_speedstinger_scales",
+    {
+      "id": "beyondthebond:placeable_albino_speed_stinger_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:placeable_melanic_speed_stinger_scales",
+      "required": false
+    }
+  ]
+}

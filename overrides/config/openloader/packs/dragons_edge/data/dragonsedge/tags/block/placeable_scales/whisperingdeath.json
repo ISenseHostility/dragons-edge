@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:placeable_whisperingdeath_scales",
+    {
+      "id": "beyondthebond:placeable_albino_whisperingdeath_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:placeable_melanic_whisperingdeath_scales",
+      "required": false
+    }
+  ]
+}

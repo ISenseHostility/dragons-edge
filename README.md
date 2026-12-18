@@ -64,22 +64,22 @@ Farmer's Delight cooking, kegs for mead and cheese from Brewin' and Chewin', dee
 
 ### Questlines
 
-A quest book with **457 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
+A quest book with **476 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
 
 | # | Questline | Quests | What it covers |
 |:-:|---|:-:|---|
 | 1 | **Landfall** | 32 | The first day and night, then food, then iron: tools, shelter, a campfire, a farm, fishing, livestock and a kitchen. Getting iron brings the travelling Hooligan merchant who sells the Book of Dragons. Optional quests sail a Viking knarr and longship. |
-| 2 | **The Book of Dragons** | 64 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. Optional keeping quests cover naming, feeding, shearing and washing a dragon, and taming a second species; optional scale quests craft each species' scales into something useful and fireproof your gear with Fireproof Scalemail; optional bonding quests cover a dragon's personality, games, Draconic Roots and potions, breeding and hatching an egg, rare white and black scales, and a King of Dragons. |
-| 3 | **Cartographer** | 53 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country and dragon roosts. Ends above the clouds at a sky village. |
+| 2 | **The Book of Dragons** | 69 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. Optional keeping quests cover naming, feeding, shearing and washing a dragon, and taming a second species; optional scale quests craft each species' scales into something useful and fireproof your gear with Fireproof Scalemail; optional bonding quests cover a dragon's personality, games, Draconic Roots and potions (Fatebrew, Alpha's Essence and the albino and melanistic essences), breeding and hatching an egg, rare white and black scales, and a King of Dragons. Optional quests also photograph five species and hang scales on a trophy wall. |
+| 3 | **Cartographer** | 60 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country, villages of the world and dragon roosts. Ends above the clouds at a sky village. |
 | 4 | **Founding a Village** | 54 | Found a MineColonies colony and grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons. |
-| 5 | **Chief** | 57 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. Optional quests ask for a dragon stat trained to rank A and eggs hatched from three species. |
+| 5 | **Chief** | 63 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. Optional quests ask for a dragon stat trained to rank A, eggs hatched from three species, a photograph of every species, a kitchen, a nether mine, a stable and a gatehouse. |
 
 Four side chapters can be done at any time:
 
 | Chapter | Quests | What it covers |
 |---|:-:|---|
 | **Hearth** | 76 | The garden, the kitchen, the cellar (kegs, cheese and brews), the fishing shed, the home and the weather. |
-| **Wilds** | 75 | Spotting animals by habitat, photography, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples and the Nether fortress). |
+| **Wilds** | 76 | Spotting animals by habitat, photography, the sea (shipwrecks, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples, Rare Ice and the Nether fortress). |
 | **Craft** | 33 | The forge (Epic Knights steel, chainmail and plate), the enchanter, spawners and trade. |
 | **Festivals** | 13 | Snoggletog at midwinter (festive lanterns, candles, buntings for the Great Hall, a wrapped present and a feast with mead) and Thawfest in spring (flags and pinwheels, a fishing contest, archery, kite flying and a dragon race between a village, a tower and a roost). Both are open all year. |
 
@@ -160,7 +160,7 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/config/defaultoptions/` | Default game options and keybinds, applied by Default Options on first launch |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
-| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the script that builds the Book of Dragons species files and the favourite-food advancement, the script that writes the fireproofing recipes for every piece of gear in the pack, the script that draws the dragon egg textures, and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
+| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version and the quest book's item counts, titles and links, the script that builds the Book of Dragons species files and the favourite-food advancement, the script that writes the fireproofing recipes for every piece of gear in the pack, the script that draws the dragon egg textures, the script that checks CurseForge for mod updates (`python3 tools/check_updates.py`), and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
 | `branding/` | Icon, banners, section headers, badges and the main menu preview. All of it is pixel art drawn by the code in `branding/src/`, which also draws the main menu images in `overrides/config/fancymenu/assets/`; the pixel fonts there are under the SIL Open Font Licence |
 | `profileImage/` | Pack icon |
 | `SERVER.md` | Building and running a server |

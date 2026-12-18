@@ -26,5 +26,7 @@
   "tip.dragonsedge.roots": "Draconic Roots change a dragon's personality. Look for them in structure chests and at the wandering trader.",
   "tip.dragonsedge.kite": "A kite needs wind to climb, or a run-up. Right-click to let it out and again to reel it in.",
   "tip.dragonsedge.wind_settings": "If Living Wind's leaves and dust slow your game, lower Ambient Density Multiplier or turn off Ambient Particles in its settings under Mods.",
-  "tip.dragonsedge.viking_ships": "A dockyard also builds Viking ships: a knarr that breaks ice, a longship with oars, and a big transport drakkar. They sail best in cold water."
+  "tip.dragonsedge.viking_ships": "A dockyard also builds Viking ships: a knarr that breaks ice, a longship with oars, and a big transport drakkar. They sail best in cold water.",
+  "tip.dragonsedge.rare_ice": "Ice in cold country sometimes has something frozen inside. Break Rare Ice to free it: now and then dragon scales, a roost map or a Draconic Root.",
+  "tip.dragonsedge.dragon_colours": "An Albino or Melanistic Essence turns a dragon white or black for good. Brew one from an Albino or Melanistic Draconic Root."
 }

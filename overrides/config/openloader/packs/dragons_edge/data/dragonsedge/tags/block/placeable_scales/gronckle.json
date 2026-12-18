@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bookofdragons:placeable_gronckle_scales",
+    {
+      "id": "beyondthebond:placeable_albino_gronckle_scales",
+      "required": false
+    },
+    {
+      "id": "beyondthebond:placeable_melanic_gronckle_scales",
+      "required": false
+    }
+  ]
+}

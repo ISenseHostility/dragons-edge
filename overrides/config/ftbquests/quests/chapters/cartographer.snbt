@@ -1564,5 +1564,209 @@
 			x: 22.0d
 			y: 1.5d
 		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:spyglass" }
+			id: "61DA96D53D80747A"
+			optional: true
+			rewards: [
+				{
+					id: "2469C429DD872431"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5A30DE2F90AE89D9"
+					item: { count: 1, id: "minecraft:spyglass" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "70E606E2AF54D6FD"
+					structure: "towns_and_towers:village_ocean"
+					type: "structure"
+				}
+			]
+			x: 13.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:lily_pad" }
+			id: "1469C4AA468CEC7D"
+			optional: true
+			rewards: [
+				{
+					id: "1115E0C5862592F9"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4L
+					id: "1A8836C0552FE348"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "151CF67E438E597D"
+					structure: "towns_and_towers:village_swamp"
+					type: "structure"
+				}
+			]
+			x: 15.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:red_mushroom" }
+			id: "2FACA54C311D04A0"
+			optional: true
+			rewards: [
+				{
+					id: "6CFE2F6A607F40B6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4L
+					id: "19B0E5A595C22448"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5BF33BBC11814152"
+					structure: "towns_and_towers:village_mushroom_fields"
+					type: "structure"
+				}
+			]
+			x: 16.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:cocoa_beans" }
+			id: "3B3768C2FF5EA802"
+			optional: true
+			rewards: [
+				{
+					id: "4535111D6444F2DD"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4L
+					id: "3E13EC17E15BB2DB"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1DC082619FA0C320"
+					structure: "towns_and_towers:village_jungle"
+					type: "structure"
+				}
+			]
+			x: 18.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:spruce_log" }
+			id: "703C313032EB0DC6"
+			optional: true
+			rewards: [
+				{
+					id: "301210E8DA35352C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 6L
+					id: "5690255691B90BA4"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "459065C1C8880879"
+					structure: "towns_and_towers:exclusives/village_swedish"
+					type: "structure"
+				}
+			]
+			x: 19.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:lead" }
+			id: "2345DA3552B3F71A"
+			optional: true
+			rewards: [
+				{
+					id: "764707B0785470FF"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4L
+					id: "61625B1957C7110B"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4433A51DA00553CE"
+					structure: "towns_and_towers:exclusives/village_wandering_trader_camp"
+					type: "structure"
+				}
+			]
+			x: 21.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"61DA96D53D80747A"
+				"1469C4AA468CEC7D"
+				"2FACA54C311D04A0"
+				"3B3768C2FF5EA802"
+				"703C313032EB0DC6"
+				"2345DA3552B3F71A"
+			]
+			icon: { id: "minecraft:bell" }
+			id: "29D1E6B0B70E0C67"
+			min_required_dependencies: 3
+			optional: true
+			rewards: [
+				{
+					id: "32670DBDEC2593A1"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 12L
+					id: "19757A7CB4FA223E"
+					item: { count: 12, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "306544FBA9F88769"
+					type: "checkmark"
+				}
+			]
+			x: 17.25d
+			y: -6.5d
+		}
 	]
 }

@@ -1,5 +1,37 @@
 # Changelog
 
+## 1.9.0
+
+**Fixes**
+- JEI hides seven more items that cannot be used in survival: Book of Dragons' debug taming stick and advancement icon, four Book of Dragons eggs that no loot, recipe or structure gives (Gronckle, Monstrous Nightmare, Speed Stinger and Whispering Death; Beyond the Bond's eggs are the ones that hatch), and Beyond the Bond's Deathgripper egg, a species the pack does not have.
+- An Albino Draconic Root can be made without an albino Night Fury: five lilies of the valley and four Netherine Draconic Roots make one, like the melanistic root's wither roses. Before, its recipe needed five Albino Night Fury Scales, which only an albino Night Fury sheds. The Light and Shadow and A Change of Colour quests say so.
+- Two new loading-screen tips: Rare Ice, and turning a dragon white or black with an essence.
+
+**Quests**
+- Field Photographer, in The Book of Dragons after Proof for the Book: photograph dragons of five species. The Illustrated Book, in Chief: photograph all ten. Wild or tame, one at a time or several in one picture.
+- Choose Your Fate and The Alpha, in The Book of Dragons after Bloodbrew: brew a Draconic Fatebrew and an Alpha's Essence. A Change of Colour, after A Golden Root: brew an Albino or Melanistic Essence. Kindred Spirits counts all three, so it is now any five of eleven.
+- Trophy Wall, in The Book of Dragons after Shed Scales: place scales of three species as blocks.
+- Villages of the World, in Cartographer after Neighbours: find three of six Towns and Towers villages, the floating ocean village, the swamp, mushroom, jungle and Swedish villages and the wandering trader's oasis camp. Each has a quest of its own.
+- Raiders of the North, in Chief: find a Swedish pillager outpost. Raiders' Bane now asks for three of seven outposts.
+- Chef's Kitchen and Nether Mine, in Chief: craft a kitchen hut and a nether mine hut. Master Crafters is now four of eight huts.
+- Hooves Before Wings and The Gate, in Chief: build a stable and a gatehouse in your colony.
+- Frozen in Time, in Wilds after Dust It Off: find a block of Rare Ice.
+- All new quests are optional. 476 quests, up from 457.
+
+**World**
+- Rare Ice can hold dragon things: a species' scales, a roost map or a Draconic Root. About one block in nine has one frozen inside, a quarter of the blocks that hold anything at all.
+
+**Updates**
+- Updated Amendments to 2.3.7, Collective to 9.3, FTB Quests to 2101.1.42 and MezzConfig to 0.7.5.
+
+**For pack makers**
+- `python3 tools/check_updates.py` asks CurseForge for a newer file of every mod, sorts them into release updates, beta updates and betas held back because the pack runs a release of that mod, and with `--deps` downloads each update and lists the mods and versions it needs.
+- `python3 tools/build_modlist.py --check` also checks the quest book: item tasks whose count is only on the item (FTB Quests then asks for one), quests with no title, dependencies on quests that do not exist, tasks for pack advancements the datapack does not have, and a quest count in the README, CurseForge page or mod list that no longer matches.
+
+**Not in this version**
+- MineColonies Compatibility 3.62 and MineColonies Tweaks 3.36 need a MineColonies snapshot newer than the pack's 1.1.1420 release, so they stay at 3.61 and 3.34 until MineColonies has a release to match.
+- Draggle-Tail Utils is still left out: Beyond the Bond 0.1.4 and Draggle-Tail Utils 2.4.1 are still the latest files, and the game still does not start with both.
+
 ## 1.8.0
 
 **Fixes**

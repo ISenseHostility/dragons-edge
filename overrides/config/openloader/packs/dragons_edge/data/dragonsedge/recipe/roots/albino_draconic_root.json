@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MRM",
+    "RCR",
+    "MRM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:lily_of_the_valley"
+    },
+    "R": {
+      "item": "beyondthebond:netherine_dragon_root"
+    },
+    "C": {
+      "item": "minecraft:lily_of_the_valley"
+    }
+  },
+  "result": {
+    "id": "beyondthebond:albino_draconic_root",
+    "count": 1
+  }
+}

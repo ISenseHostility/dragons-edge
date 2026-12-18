@@ -23,6 +23,10 @@ stale without any error in the game:
     tools/dragon_diets.py builds from one Book of Dragons jar
   - the version and counts drawn on the badges and banners, which
     tools/build_branding.js records in branding/badges/values.json
+  - the quest count written in README.md, CURSEFORGE.md and tools/modlist.json
+  - the quest book: item tasks whose count is only on the item (FTB Quests
+    then asks for one), quests with no title, dependencies on quests that do
+    not exist, and tasks for pack advancements the datapack does not have
 """
 import argparse
 import json
@@ -156,6 +160,52 @@ def check_files(manifest, data):
     stale = [f"{k} {drawn.get(k)} (now {v})" for k, v in current.items() if drawn.get(k) != v]
     if stale:
         problems.append("the art in branding/ shows " + ", ".join(stale) + ": run node tools/build_branding.js")
+
+    # The descriptions give the quest count in words.
+    for doc in ("README.md", "CURSEFORGE.md", "tools/modlist.json"):
+        for line_no, line in enumerate((ROOT / doc).read_text(encoding="utf-8").splitlines(), 1):
+            for n in re.findall(r"\b(\d+) quests\b", line):
+                if int(n) != current["quests"]:
+                    problems.append(f"{doc} line {line_no} says {n} quests, but the quest book has {current['quests']}")
+    return problems + check_quests()
+
+
+def check_quests():
+    """Mistakes in the quest files that FTB Quests loads without complaint."""
+    problems = []
+    lang = (QUESTS.parent / "lang" / "en_us.snbt").read_text(encoding="utf-8")
+    titled = set(re.findall(r"\n\tquest\.([0-9A-F]{16})\.title:", lang))
+    adv_dir = ROOT / "overrides" / "config" / "openloader" / "packs" / "dragons_edge" / "data" / "dragonsedge" / "advancement"
+    pack_advs = {p.relative_to(adv_dir).with_suffix("").as_posix() for p in adv_dir.rglob("*.json")}
+    quests, deps = {}, []
+    for f in sorted(QUESTS.glob("*.snbt")):
+        text = f.read_text(encoding="utf-8")
+        chapter = re.search(r'^\tid: "([0-9A-F]{16})"', text, re.M)
+        if chapter:  # a whole chapter can be a dependency too
+            quests[chapter.group(1)] = f.name
+        block = re.search(r"\n\tquests: \[(.*?)\n\t\]", text, re.S)
+        for q in re.finditer(r"\n\t\t\{\n(.*?)\n\t\t\}", block.group(1) if block else "", re.S):
+            body = q.group(1)
+            qid = re.search(r'^\t\t\tid: "([0-9A-F]{16})"', body, re.M).group(1)
+            quests[qid] = f.name
+            d = re.search(r"^\t\t\tdependencies: \[(.*?)\]", body, re.M | re.S)
+            deps += [(f.name, qid, x) for x in re.findall(r'"([0-9A-F]{16})"', d.group(1))] if d else []
+            if qid not in titled:
+                problems.append(f"quest {qid} in {f.name} has no title in lang/en_us.snbt")
+            tasks = re.search(r"^\t\t\ttasks: \[\n(.*?)\n\t\t\t\]", body, re.M | re.S)
+            for task in re.split(r"\n\t\t\t\t\}\n\t\t\t\t\{", tasks.group(1)) if tasks else []:
+                # FTB Quests reads the amount from the task's own count and ignores the item's
+                n = re.search(r"item: \{[^}]*\bcount: (\d+)", task)
+                if 'type: "item"' in task and n and int(n.group(1)) > 1 and not re.search(r"^\t+count: \d+L", task, re.M):
+                    problems.append(f"quest {qid} in {f.name} asks for {n.group(1)} of an item, but the count is only on "
+                                    f"the item, so one is enough: add count: {n.group(1)}L to the task")
+                adv = re.search(r'advancement: "dragonsedge:([^"]+)"', task)
+                if adv and adv.group(1) not in pack_advs:
+                    problems.append(f"quest {qid} in {f.name} needs dragonsedge:{adv.group(1)}, which the pack datapack "
+                                    f"does not have")
+    for name, qid, dep in deps:
+        if dep not in quests:
+            problems.append(f"quest {qid} in {name} depends on {dep}, which is not a quest")
     return problems
 
 
