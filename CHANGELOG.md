@@ -8,7 +8,7 @@
 - Two new loading-screen tips: Rare Ice, and turning a dragon white or black with an essence.
 - Two When Dungeons Arise advancements, Fishing In The Dark (find a Fishing Hut) and Guns and Roses (find the Thornborn Towers), never loaded: they follow an advancement the mod no longer has. They now follow the mod's first advancement.
 - Six errors are gone from the start of every server log: Exposure's four film recipes for Create, which is not in the pack, and two MineColonies Compatibility loot tables for blocks that only exist with Create or Refined Storage. They now load only when those mods are there.
-- The Towns and Towers quests that need a Terralith biome say which biomes to look in. Where the structure is usually within an Explorer's Compass's reach they say so, and the rarest, the Oasis Camp and the Swedish and classic outposts, warn that the nearest is often tens of thousands of blocks away.
+- The Towns and Towers quests that need a Terralith biome say which biomes to look in. Where the structure is usually within an Explorer's Compass's reach they say so. The rarest, the Oasis Camp, the classic village and the Swedish and classic outposts, warn that the nearest can be beyond the ten thousand blocks the compass searches.
 
 **Quests**
 - Field Photographer, in The Book of Dragons after Proof for the Book: photograph dragons of five species. The Illustrated Book, in Chief: photograph all ten. Wild or tame, one at a time or several in one picture.
