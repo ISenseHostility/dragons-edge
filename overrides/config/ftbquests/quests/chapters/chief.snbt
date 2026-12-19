@@ -1620,6 +1620,9 @@
 				"3B80DD12018C8C7F"
 				"7E2908ADF5E91182"
 				"7FBA4BE853877175"
+				"657141A4C50A8551"
+				"57021BA8AC2B796B"
+				"14BB080B39A41DE7"
 			]
 			icon: { id: "minecraft:iron_axe" }
 			id: "61F724A02FF7D60D"
@@ -1645,7 +1648,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 15.75d
+			x: 17.25d
 			y: -5.5d
 		}
 		{
@@ -1939,6 +1942,178 @@
 			]
 			x: 9.0d
 			y: 8.0d
+		}
+		{
+			dependencies: ["3C7D64C633EEAD37"]
+			icon: { id: "minecraft:crossbow" }
+			id: "657141A4C50A8551"
+			optional: true
+			rewards: [
+				{
+					id: "477E047C832C129E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 32L
+					id: "2E44C253CD66B06F"
+					item: { count: 32, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5CEA10E0CBAFAD14"
+					structure: "towns_and_towers:exclusives/pillager_outpost_mediterranean"
+					type: "structure"
+				}
+			]
+			x: 18.75d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3C7D64C633EEAD37"]
+			icon: { id: "minecraft:crossbow" }
+			id: "57021BA8AC2B796B"
+			optional: true
+			rewards: [
+				{
+					id: "22F82D2C4BD687E2"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7E2DA7665DF56B4E"
+					item: { count: 1, id: "minecraft:crossbow" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4FD1DF67E1526903"
+					structure: "towns_and_towers:exclusives/pillager_outpost_tudor"
+					type: "structure"
+				}
+			]
+			x: 20.25d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3C7D64C633EEAD37"]
+			icon: { id: "minecraft:crossbow" }
+			id: "14BB080B39A41DE7"
+			optional: true
+			rewards: [
+				{
+					id: "1DC5E49AD7E9BF17"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "2E1B94C306C57158"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4119ECCCA1F144F3"
+					structure: "towns_and_towers:exclusives/pillager_outpost_classic"
+					type: "structure"
+				}
+			]
+			x: 20.25d
+			y: -4.0d
+		}
+		{
+			dependencies: ["27F46741F23582EF"]
+			hide_dependency_lines: true
+			icon: { id: "minecolonies:blockhutgraveyard" }
+			id: "2969BD91FC2BB240"
+			optional: true
+			rewards: [
+				{
+					id: "4E846CA67BF89A03"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4L
+					id: "3B2E73953FD23434"
+					item: { count: 4, id: "minecraft:candle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/citizen_bury"
+					criterion: ""
+					icon: { id: "minecolonies:blockhutgraveyard" }
+					id: "3AF8E203661F9F2C"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["2969BD91FC2BB240"]
+			icon: { id: "minecraft:golden_apple" }
+			id: "434957FA68B97510"
+			optional: true
+			rewards: [
+				{
+					id: "2CAB308F7A67FF9E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 2L
+					id: "64153327CE551EDF"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/citizen_resurrect"
+					criterion: ""
+					icon: { id: "minecraft:golden_apple" }
+					id: "12D843CC0D8A2585"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["434957FA68B97510"]
+			icon: { id: "minecraft:totem_of_undying" }
+			id: "6CC1AC741397BB05"
+			optional: true
+			rewards: [
+				{
+					id: "3FF7826C3A4C5624"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "30E6A94530E8CDD9"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/undertaker_totem"
+					criterion: ""
+					icon: { id: "minecraft:totem_of_undying" }
+					id: "2EEA99674A9D4E76"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 9.5d
 		}
 	]
 }

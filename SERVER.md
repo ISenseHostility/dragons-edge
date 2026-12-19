@@ -77,6 +77,20 @@ Either way the result is `build/DragonsEdge-Server-<version>.zip`.
 
 Memory is set in `user_jvm_args.txt` (8 GB by default). The same file tunes the default garbage collector for shorter pauses.
 
+### An error when the server stops
+
+Every time the server stops, Small Ships 2.0.2 logs `Cannot call getFullPath() on non-file config null at path smallships-server.toml`, followed by `Uncaught exception in server thread`. It looks like a crash, but it happens at the very end, after the worlds and players have been saved: Small Ships reads its config file again after NeoForge has already unloaded it. Nothing is lost and the next start is normal. It is a bug in Small Ships, and until a version fixes it, it can be ignored.
+
+### Testing a build
+
+`tools/test_server.sh` starts a server pack on a fresh world and checks that it comes up cleanly, as a quick test before a release:
+
+```bash
+tools/test_server.sh --accept-eula
+```
+
+It unzips `build/DragonsEdge-Server-<version>.zip` into `build/server-test`, installs NeoForge there (only the first run downloads it), waits for the server to start, checks that FTB Quests loaded every quest in the repository, stops the server and lists the errors in its log, with the known harmless ones marked. `--command "..."` runs a console command once the server is up, such as `locate structure towns_and_towers:wreckage_ocean`, and prints the answer. `--memory 6G` gives it less memory than the pack's 8 GB. `--accept-eula` is required, because the server only starts once the Minecraft EULA is accepted. It needs Java 21, Python 3, curl and unzip.
+
 ### Settings the pack ships
 
 `server.properties` comes with a few values set; the server fills in the rest on first start.

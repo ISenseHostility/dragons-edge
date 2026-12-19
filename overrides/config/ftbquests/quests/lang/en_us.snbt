@@ -847,19 +847,26 @@
 	quest.1DB1AA29960DA564.quest_subtitle: "Reach five different kinds of tower"
 	quest.1DB1AA29960DA564.title: "Tower Collector"
 	quest.2345DA3552B3F71A.quest_desc: [
-		"Wandering traders have to rest somewhere. Their tents stand by the water in Terralith's Desert Oasis."
+		"Wandering traders have to rest somewhere. Their tents stand by the water in Terralith's Desert Oasis, a biome found in deserts."
 		""
-		"This counts as soon as you set foot inside."
+		"Only a few oases have a camp, so the nearest is often very far away, beyond the ten thousand blocks an Explorer's Compass searches. This counts as soon as you set foot inside."
 	]
 	quest.2345DA3552B3F71A.quest_subtitle: "Find a traders' camp"
 	quest.2345DA3552B3F71A.title: "The Oasis Camp"
+	quest.25BC32FED4A5FDF6.quest_desc: [
+		"Cobblestone, oak planks and gravel paths: a village built the way they were long ago."
+		""
+		"Look on Terralith's Alpha Islands, rare islands far out at sea. Few have a village, so the nearest is often more than ten thousand blocks away, beyond an Explorer's Compass. This counts as soon as you set foot inside."
+	]
+	quest.25BC32FED4A5FDF6.quest_subtitle: "Find a classic village"
+	quest.25BC32FED4A5FDF6.title: "The Old Ways"
 	quest.292897318A38C3DC.quest_desc: [
 		"Between the towers and the great ruins are smaller places: a pub, a camp, a well. Find any two of the five, then tick this off."
 	]
 	quest.292897318A38C3DC.quest_subtitle: "Find any two wayside stops"
 	quest.292897318A38C3DC.title: "Wayside Stops"
 	quest.29D1E6B0B70E0C67.quest_desc: [
-		"Villagers live in more places than the plains. Find any three of the six villages above this one, then tick this off."
+		"Villagers live in more places than the plains. Find any three of the nine villages above this one, then tick this off."
 	]
 	quest.29D1E6B0B70E0C67.quest_subtitle: "Find any three villages"
 	quest.29D1E6B0B70E0C67.title: "Villages of the World"
@@ -877,6 +884,13 @@
 	]
 	quest.2FACA54C311D04A0.quest_subtitle: "Find a mushroom village"
 	quest.2FACA54C311D04A0.title: "Under the Caps"
+	quest.3673C5B75D8E102B.quest_desc: [
+		"Dark timber frames filled in with brick, up on the high ground."
+		""
+		"Look in Terralith's Highlands. A Nature's Compass finds the biome, and an Explorer's Compass the village itself. This counts as soon as you set foot inside."
+	]
+	quest.3673C5B75D8E102B.quest_subtitle: "Find a Tudor village"
+	quest.3673C5B75D8E102B.title: "Timber and Brick"
 	quest.376F9F33F740E03A.quest_desc: [
 		"This kind of tower stands in deep lukewarm ocean."
 		""
@@ -1019,6 +1033,13 @@
 	]
 	quest.58F630143C28CCF5.quest_subtitle: "Reach this tower"
 	quest.58F630143C28CCF5.title: "Overgrown Tower"
+	quest.59501E4DA3B47D6C.quest_desc: [
+		"Whitewashed walls and clay-tiled roofs, built where the land is dry and scrubby."
+		""
+		"Look in Terralith's Shrubland, Brushland and Hot Shrubland. A Nature's Compass finds the biome, and an Explorer's Compass the village itself. This counts as soon as you set foot inside."
+	]
+	quest.59501E4DA3B47D6C.quest_subtitle: "Find a Mediterranean village"
+	quest.59501E4DA3B47D6C.title: "White Walls"
 	quest.5E240735FF603D86.quest_desc: [
 		"A tavern tucked away in the woods."
 		""
@@ -1092,7 +1113,7 @@
 	quest.703C313032EB0DC6.quest_desc: [
 		"Timber halls and steep roofs in the northern forests. These villagers build much as Berk does."
 		""
-		"Look in Terralith's Snowy Maple Forest, Forested Highlands and Shield. This counts as soon as you set foot inside."
+		"Look in Terralith's Snowy Maple Forest, Forested Highlands and Shield. A Nature's Compass finds the biome, and an Explorer's Compass the village itself. This counts as soon as you set foot inside."
 	]
 	quest.703C313032EB0DC6.quest_subtitle: "Find a Nordic village"
 	quest.703C313032EB0DC6.title: "Kin in the North"
@@ -1482,6 +1503,13 @@
 	]
 	quest.1429B99D4806E265.quest_subtitle: "Craft any four specialist huts"
 	quest.1429B99D4806E265.title: "Master Crafters"
+	quest.14BB080B39A41DE7.quest_desc: [
+		"Even on the old islands, pillagers have dug in."
+		""
+		"Look on Terralith's Alpha Islands, rare islands far out at sea. This is the rarest outpost of all: the nearest is often tens of thousands of blocks away. This opens once you have finished Cartographer, and counts as soon as you set foot inside."
+	]
+	quest.14BB080B39A41DE7.quest_subtitle: "Find a classic raider outpost"
+	quest.14BB080B39A41DE7.title: "An Old Foe"
 	quest.16EAA376CB24EB1F.quest_desc: [
 		"A Barracks has room for four towers. Build them all."
 	]
@@ -1550,6 +1578,13 @@
 	]
 	quest.28BBC82B8475A7E4.quest_subtitle: "Reach 50 citizens"
 	quest.28BBC82B8475A7E4.title: "Village"
+	quest.2969BD91FC2BB240.quest_desc: [
+		"When a citizen dies, a grave marks the spot. An Undertaker at your Graveyard digs it up and lays them to rest there, where the colony remembers them."
+		""
+		"Do not leave a grave too long: it decays, and then there is nobody left to bury."
+	]
+	quest.2969BD91FC2BB240.quest_subtitle: "Have your Undertaker bury a citizen"
+	quest.2969BD91FC2BB240.title: "Laid to Rest"
 	quest.29D6EBCC06817D0A.quest_desc: [
 		"Two guards watch the road in from a Gatehouse. At higher levels it can link your colony to another one."
 	]
@@ -1648,6 +1683,13 @@
 	]
 	quest.4044102197F11264.quest_subtitle: "Build a Barracks Tower"
 	quest.4044102197F11264.title: "Rudimentary Regiment"
+	quest.434957FA68B97510.quest_desc: [
+		"Before burying anyone, the Undertaker tries to bring them back. It seldom works."
+		""
+		"The chance grows with the Graveyard's level, the Undertaker's Mana and the University's Resurrection Chance research. A higher-level Mystical Site raises the most it can be."
+	]
+	quest.434957FA68B97510.quest_subtitle: "Have your Undertaker bring a citizen back"
+	quest.434957FA68B97510.title: "Back from Valhalla"
 	quest.43BACD90E04CB939.quest_desc: [
 		"For the chief who has everything."
 	]
@@ -1685,6 +1727,13 @@
 	]
 	quest.564B3508A61AE49F.quest_subtitle: "Build a Combat Academy"
 	quest.564B3508A61AE49F.title: "Chivalry’s Not Dead"
+	quest.57021BA8AC2B796B.quest_desc: [
+		"A tower of brick and timber in the highlands, and the pillagers watching from the top of it."
+		""
+		"Look in Terralith's Highlands. A Nature's Compass finds the biome, and an Explorer's Compass the outpost itself. This opens once you have finished Cartographer, and counts as soon as you set foot inside."
+	]
+	quest.57021BA8AC2B796B.quest_subtitle: "Find a Tudor raider outpost"
+	quest.57021BA8AC2B796B.title: "The Brick Tower"
 	quest.58067F274D90AD42.quest_desc: [
 		"Thirty soldiers. Raiders will think twice."
 	]
@@ -1710,7 +1759,7 @@
 	quest.61F724A02FF7D60D.quest_desc: [
 		"Your village is not the only thing that has grown on the Edge. Bandits and Illagers hold towers, forts and ships of their own."
 		""
-		"Find any three of the seven, then tick this off."
+		"Find any three of the ten, then tick this off."
 	]
 	quest.61F724A02FF7D60D.quest_subtitle: "Find any three raider holds"
 	quest.61F724A02FF7D60D.title: "Raiders’ Bane"
@@ -1721,6 +1770,13 @@
 	]
 	quest.62779E3DA54FC4F3.quest_subtitle: "Look at a Whispering Death"
 	quest.62779E3DA54FC4F3.title: "Field Notes: Whispering Death"
+	quest.657141A4C50A8551.quest_desc: [
+		"Pillagers have walled themselves in on the dry scrubland, behind white stone."
+		""
+		"Look in Terralith's Shrubland, Brushland and Hot Shrubland. A Nature's Compass finds the biome, and an Explorer's Compass the outpost itself. This opens once you have finished Cartographer, and counts as soon as you set foot inside."
+	]
+	quest.657141A4C50A8551.quest_subtitle: "Find a Mediterranean raider outpost"
+	quest.657141A4C50A8551.title: "Raiders in the Scrub"
 	quest.6A8F47C0F0021500.quest_desc: [
 		"Look for it by day in hot, dry lands and around lava pools, and in the air near barrens roosts. It hunts alone, sets itself alight when angered and eats beef."
 		""
@@ -1733,6 +1789,13 @@
 	]
 	quest.6BD1978CE48D05BF.quest_subtitle: "Build a Mystical Site"
 	quest.6BD1978CE48D05BF.title: "Candy for Your Eyes"
+	quest.6CC1AC741397BB05.quest_desc: [
+		"Once the University has researched Raising the Dead, which needs a level 5 Graveyard, the Undertaker can use Totems of Undying to bring the dead back far more often. Now and then one crumbles in the attempt."
+		""
+		"Right-click your Undertaker, open their Inventory and put a totem in. This counts the next time they try to bring someone back. They keep up to two, so the reward is the second."
+	]
+	quest.6CC1AC741397BB05.quest_subtitle: "Give your Undertaker a Totem of Undying"
+	quest.6CC1AC741397BB05.title: "A Powerful Charm"
 	quest.6EEB923D51253255.quest_desc: [
 		"The rarest and the fastest. Never engage this dragon. Your only chance: hide and pray it does not find you."
 		""
@@ -1837,7 +1900,7 @@
 	quest.7FBA4BE853877175.quest_desc: [
 		"Pillagers have built in the northern forests too, in timber much like your own."
 		""
-		"Look in Terralith's Snowy Maple Forest, Forested Highlands and Shield. This opens once you have finished Cartographer, and counts as soon as you set foot inside."
+		"Look in Terralith's Snowy Maple Forest, Forested Highlands and Shield. These outposts are rare, and the nearest can be beyond the ten thousand blocks an Explorer's Compass searches. This opens once you have finished Cartographer, and counts as soon as you set foot inside."
 	]
 	quest.7FBA4BE853877175.quest_subtitle: "Find a Nordic raider outpost"
 	quest.7FBA4BE853877175.title: "Raiders of the North"
@@ -2353,6 +2416,13 @@
 	]
 	quest.27274792B644D3BB.quest_subtitle: "Spot a komodo dragon"
 	quest.27274792B644D3BB.title: "Not That Kind of Dragon"
+	quest.279BCA1B2ABAFB59.quest_desc: [
+		"Not every wreck sinks out of sight. Some ships run aground in shallow water and stay there, half above the waves, with their barrels still aboard."
+		""
+		"This counts as soon as you climb aboard."
+	]
+	quest.279BCA1B2ABAFB59.quest_subtitle: "Find a wrecked ship in the shallows"
+	quest.279BCA1B2ABAFB59.title: "Run Aground"
 	quest.28598704D84820AE.quest_desc: [
 		"Black and white suits an old tale. For the real thing, you want colour."
 		""

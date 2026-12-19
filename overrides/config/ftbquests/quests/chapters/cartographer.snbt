@@ -1739,6 +1739,9 @@
 				"3B3768C2FF5EA802"
 				"703C313032EB0DC6"
 				"2345DA3552B3F71A"
+				"59501E4DA3B47D6C"
+				"3673C5B75D8E102B"
+				"25BC32FED4A5FDF6"
 			]
 			icon: { id: "minecraft:bell" }
 			id: "29D1E6B0B70E0C67"
@@ -1765,8 +1768,92 @@
 					type: "checkmark"
 				}
 			]
-			x: 17.25d
+			x: 15.0d
 			y: -6.5d
+		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:quartz_bricks" }
+			id: "59501E4DA3B47D6C"
+			optional: true
+			rewards: [
+				{
+					id: "4386B389C2594E31"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4L
+					id: "46C4B7E0C97D1FB1"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3DC7CE4267DD9234"
+					structure: "towns_and_towers:exclusives/village_mediterranean"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:bricks" }
+			id: "3673C5B75D8E102B"
+			optional: true
+			rewards: [
+				{
+					id: "77B54217DF14F57A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4L
+					id: "4045011C8367FC25"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1CE4EB10A076D5DD"
+					structure: "towns_and_towers:exclusives/village_tudor"
+					type: "structure"
+				}
+			]
+			x: 10.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["09F005A0CAA33B4B"]
+			icon: { id: "minecraft:cobblestone" }
+			id: "25BC32FED4A5FDF6"
+			optional: true
+			rewards: [
+				{
+					id: "62E565A3251DBFC3"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8L
+					id: "61E134E5672E7F17"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "69A9F650061A135B"
+					structure: "towns_and_towers:exclusives/village_classic"
+					type: "structure"
+				}
+			]
+			x: 9.0d
+			y: -8.0d
 		}
 	]
 }

@@ -6,17 +6,21 @@
 - JEI hides seven more items that cannot be used in survival: Book of Dragons' debug taming stick and advancement icon, four Book of Dragons eggs that no loot, recipe or structure gives (Gronckle, Monstrous Nightmare, Speed Stinger and Whispering Death; Beyond the Bond's eggs are the ones that hatch), and Beyond the Bond's Deathgripper egg, a species the pack does not have.
 - An Albino Draconic Root can be made without an albino Night Fury: five lilies of the valley and four Netherine Draconic Roots make one, like the melanistic root's wither roses. Before, its recipe needed five Albino Night Fury Scales, which only an albino Night Fury sheds. The Light and Shadow and A Change of Colour quests say so.
 - Two new loading-screen tips: Rare Ice, and turning a dragon white or black with an essence.
+- Two When Dungeons Arise advancements, Fishing In The Dark (find a Fishing Hut) and Guns and Roses (find the Thornborn Towers), never loaded: they follow an advancement the mod no longer has. They now follow the mod's first advancement.
+- Six errors are gone from the start of every server log: Exposure's four film recipes for Create, which is not in the pack, and two MineColonies Compatibility loot tables for blocks that only exist with Create or Refined Storage. They now load only when those mods are there.
+- The Towns and Towers quests that need a Terralith biome say which biomes to look in. Where the structure is usually within an Explorer's Compass's reach they say so, and the rarest, the Oasis Camp and the Swedish and classic outposts, warn that the nearest is often tens of thousands of blocks away.
 
 **Quests**
 - Field Photographer, in The Book of Dragons after Proof for the Book: photograph dragons of five species. The Illustrated Book, in Chief: photograph all ten. Wild or tame, one at a time or several in one picture.
 - Choose Your Fate and The Alpha, in The Book of Dragons after Bloodbrew: brew a Draconic Fatebrew and an Alpha's Essence. A Change of Colour, after A Golden Root: brew an Albino or Melanistic Essence. Kindred Spirits counts all three, so it is now any five of eleven.
 - Trophy Wall, in The Book of Dragons after Shed Scales: place scales of three species as blocks.
-- Villages of the World, in Cartographer after Neighbours: find three of six Towns and Towers villages, the floating ocean village, the swamp, mushroom, jungle and Swedish villages and the wandering trader's oasis camp. Each has a quest of its own.
-- Raiders of the North, in Chief: find a Swedish pillager outpost. Raiders' Bane now asks for three of seven outposts.
+- Villages of the World, in Cartographer after Neighbours: find three of nine Towns and Towers villages, the floating ocean village, the swamp, mushroom, jungle, Swedish, Mediterranean, Tudor and classic villages and the wandering trader's oasis camp. Each has a quest of its own.
+- Raiders of the North, Raiders in the Scrub, The Brick Tower and An Old Foe, in Chief: find a Swedish, Mediterranean, Tudor and classic pillager outpost. Raiders' Bane now asks for three of ten.
 - Chef's Kitchen and Nether Mine, in Chief: craft a kitchen hut and a nether mine hut. Master Crafters is now four of eight huts.
 - Hooves Before Wings and The Gate, in Chief: build a stable and a gatehouse in your colony.
-- Frozen in Time, in Wilds after Dust It Off: find a block of Rare Ice.
-- All new quests are optional. 476 quests, up from 457.
+- Laid to Rest, Back from Valhalla and A Powerful Charm, in Chief: have your Undertaker bury a citizen, bring one back, and use a Totem of Undying.
+- Frozen in Time, in Wilds after Dust It Off: find a block of Rare Ice. Run Aground, after Lost at Sea: find a ship wrecked in the shallows.
+- All new quests are optional. 486 quests, up from 457.
 
 **World**
 - Rare Ice can hold dragon things: a species' scales, a roost map or a Draconic Root. About one block in nine has one frozen inside, a quarter of the blocks that hold anything at all.
@@ -26,7 +30,11 @@
 
 **For pack makers**
 - `python3 tools/check_updates.py` asks CurseForge for a newer file of every mod, sorts them into release updates, beta updates and betas held back because the pack runs a release of that mod, and with `--deps` downloads each update and lists the mods and versions it needs.
+- `tools/test_server.sh --accept-eula` starts the server pack on a fresh world, checks that every quest loads, runs any console commands you give it and lists the errors in the log, with the known harmless ones marked.
 - `python3 tools/build_modlist.py --check` also checks the quest book: item tasks whose count is only on the item (FTB Quests then asks for one), quests with no title, dependencies on quests that do not exist, tasks for pack advancements the datapack does not have, and a quest count in the README, CurseForge page or mod list that no longer matches.
+
+**Server**
+- SERVER.md explains the error Small Ships logs every time the server stops. It comes after the world has saved and does no harm.
 
 **Not in this version**
 - MineColonies Compatibility 3.62 and MineColonies Tweaks 3.36 need a MineColonies snapshot newer than the pack's 1.1.1420 release, so they stay at 3.61 and 3.34 until MineColonies has a release to match.
