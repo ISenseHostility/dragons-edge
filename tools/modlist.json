@@ -98,6 +98,14 @@
       "note": "The animal behaviour engine Book of Dragons is built on."
     },
     {
+      "projectID": 1661614,
+      "name": "Draggle-Tail Utils",
+      "author": "AliceTheKitsune",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils",
+      "category": "dragons",
+      "note": "More for Book of Dragons: the Spatripper, a tidal-class dragon of swamps and rivers; eels, which dragons fear; dragon nip, dragon root and purple oleander, and the effects and potions made from them; the Dragon Eye, which draws a map to a structure once it is lit with dragon fire; a dragon feeder and fire bowls; and dragon lairs, hunter camps and ships, and racing tracks to find."
+    },
+    {
       "projectID": 627986,
       "name": "Naturalist",
       "author": "crispytwig",
@@ -1556,6 +1564,14 @@
       "note": "A broken tag entry no longer stops a world from loading."
     },
     {
+      "projectID": 1892045,
+      "name": "Draggle-Tail Utils x Beyond the Bond Compat",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils-x-beyond-the-bond-compat",
+      "category": "perf",
+      "note": "Lets Draggle-Tail Utils and Beyond the Bond run together. Both change the same line of FAUNA Engine's flight code, and without it the game does not start. Made for this pack."
+    },
+    {
       "projectID": 361579,
       "name": "spark",
       "author": "lucko",
@@ -1586,6 +1602,14 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/athena",
       "category": "libs",
       "note": "Required by Chipped."
+    },
+    {
+      "projectID": 817423,
+      "name": "AzureLib",
+      "author": "AzureDoomC",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/azurelib",
+      "category": "libs",
+      "note": "Required by Draggle-Tail Utils."
     },
     {
       "projectID": 531761,
@@ -1658,6 +1682,14 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/cristel-lib",
       "category": "libs",
       "note": "Required by Towns and Towers."
+    },
+    {
+      "projectID": 309927,
+      "name": "Curios API",
+      "author": "TheIllusiveC4",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/curios",
+      "category": "libs",
+      "note": "Required by Draggle-Tail Utils."
     },
     {
       "projectID": 549225,
@@ -1772,6 +1804,14 @@
       "note": "Required by Amendments, Smarter Farmers and Supplementaries."
     },
     {
+      "projectID": 1466817,
+      "name": "More Structure Control",
+      "author": "Vortianski",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/more-structure-control",
+      "category": "libs",
+      "note": "Required by Draggle-Tail Utils."
+    },
+    {
       "projectID": 669659,
       "name": "MRU",
       "author": "IMB11",
@@ -1860,6 +1900,14 @@
       "note": "Required by Sophisticated Backpacks."
     },
     {
+      "projectID": 1760051,
+      "name": "Super Simple Racing Rings",
+      "author": "AliceTheKitsune",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/super-simple-racing-rings",
+      "category": "libs",
+      "note": "Rings to build race tracks from, with time limits and rewards. Required by Draggle-Tail Utils, whose racing tracks are made of them."
+    },
+    {
       "projectID": 438332,
       "name": "SuperMartijn642's Config Lib",
       "author": "SuperMartijn642",
@@ -1884,14 +1932,5 @@
       "note": "Required by all eight YUNG's Better mods."
     }
   ],
-  "left_out": [
-    {
-      "projectID": 1661614,
-      "name": "Draggle-Tail Utils",
-      "author": "AliceTheKitsune",
-      "url": "https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils",
-      "since": "1.8.0",
-      "note": "The game does not start with it and Beyond the Bond together (tested with Draggle-Tail Utils 2.4.1 and Beyond the Bond 0.1.4). Both use a mixin redirect on the same call in Book of Dragons' flight code, isQteActive() in FaunaBase.travelTimed, and only one mod can redirect a call. Changing either mod's redirect to MixinExtras' ModifyExpressionValue fixes it: a locally patched copy of Beyond the Bond started fine with it. Neither mod has a public issue tracker to report this to. Its libraries, Curios, AzureLib, More Structure Control and Super Simple Racing Rings, were left out with it. It also has twelve loot tables that do not load on 1.21.1."
-    }
-  ]
+  "left_out": []
 }
