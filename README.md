@@ -42,7 +42,7 @@ A tamed dragon sheds scales you can shear, and each species' scales craft into s
 
 Beyond the Bond gives every dragon a personality and likes and dislikes of its own, so two Night Furies can disagree about salmon or thunderstorms. Train its stats, play fetch, race and bathe together, and breed tamed dragons and hatch their eggs. Its pages are in the Book, and J opens the dragon journal.
 
-Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Friends & Foes and Waddles fill out the rest of the wildlife, with duplicate animals between them switched off. Exposure's cameras let you photograph them, and a few quests ask for pictures.
+Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Friends & Foes, Waddles and Crustaceans fill out the rest of the wildlife, with duplicate animals between them switched off. Exposure's cameras let you photograph them, and a few quests ask for pictures.
 
 <img src="branding/header-2-explore.png" alt="Explore" width="100%">
 
@@ -58,17 +58,17 @@ For everything you build by hand: the full Macaw's set (roofs, bridges, doors, w
 
 <img src="branding/header-4-food.png" alt="Farm, Fish and Feast" width="100%">
 
-Farmer's Delight cooking, kegs for mead and cheese from Brewin' and Chewin', deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
+Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats, kegs for mead and cheese from Brewin' and Chewin', deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
 
 <img src="branding/header-5-quests.png" alt="Guided by Quests" width="100%">
 
 ### Questlines
 
-A quest book with **486 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
+A quest book with **494 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
 
 | # | Questline | Quests | What it covers |
 |:-:|---|:-:|---|
-| 1 | **Landfall** | 32 | The first day and night, then food, then iron: tools, shelter, a campfire, a farm, fishing, livestock and a kitchen. Getting iron brings the travelling Hooligan merchant who sells the Book of Dragons. Optional quests sail a Viking knarr and longship. |
+| 1 | **Landfall** | 33 | The first day and night, then food, then iron: bone tools, shelter, a campfire, a farm, fishing, livestock and a kitchen. Iron takes a copper-reinforced pickaxe, and getting it brings the travelling Hooligan merchant who sells the Book of Dragons. Optional quests sail a Viking knarr and longship. |
 | 2 | **The Book of Dragons** | 69 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. Optional keeping quests cover naming, feeding, shearing and washing a dragon, and taming a second species; optional scale quests craft each species' scales into something useful and fireproof your gear with Fireproof Scalemail; optional bonding quests cover a dragon's personality, games, Draconic Roots and potions (Fatebrew, Alpha's Essence and the albino and melanistic essences), breeding and hatching an egg, rare white and black scales, and a King of Dragons. Optional quests also photograph five species and hang scales on a trophy wall. |
 | 3 | **Cartographer** | 63 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country, villages of the world and dragon roosts. Ends above the clouds at a sky village. |
 | 4 | **Founding a Village** | 54 | Found a MineColonies colony and grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons. |
@@ -78,17 +78,18 @@ Four side chapters can be done at any time:
 
 | Chapter | Quests | What it covers |
 |---|:-:|---|
-| **Hearth** | 76 | The garden, the kitchen, the cellar (kegs, cheese and brews), the fishing shed, the home and the weather. |
-| **Wilds** | 77 | Spotting animals by habitat, photography, the sea (shipwrecks, a wreck run aground, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples, Rare Ice and the Nether fortress). |
-| **Craft** | 33 | The forge (Epic Knights steel, chainmail and plate), the enchanter, spawners and trade. |
+| **Hearth** | 80 | The garden, the kitchen, the cellar (kegs, cheese and brews), the fishing shed, the home and the weather. |
+| **Wilds** | 78 | Spotting animals by habitat, photography, the sea (shipwrecks, a wreck run aground, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples, Rare Ice and the Nether fortress). |
+| **Craft** | 35 | The forge (Epic Knights steel, chainmail and plate), the enchanter (with new enchantments and curses), spawners and trade. |
 | **Festivals** | 13 | Snoggletog at midwinter (festive lanterns, candles, buntings for the Great Hall, a wrapped present and a feast with mead) and Thawfest in spring (flags and pinwheels, a fishing contest, archery, kite flying and a dragon race between a village, a tower and a roost). Both are open all year. |
 
 <img src="branding/header-6-more.png" alt="Also in the Pack" width="100%">
 
 - **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined and Euphoria Patches, Dynamic Trees, Living Wind, Snow! Real Magic!, Auroras, AmbientSounds, Sound Physics Remastered and a main menu of its own.
+- **A harder start:** Primitive Start puts bone tools before stone: logs need an axe, sticks come from leaves, and iron needs a copper-reinforced pickaxe. More Interactions adds food poisoning from raw meat, squids that harry boats, feather plucking and shearing with a sword, Improved Slimes makes slimes tougher but weak to fire, and Enchantment Enhancements adds twelve enchantments and six curses.
 - **Quality of life:** JEI, Jade, AppleSkin, Inventory Essentials, Crafting Tweaks, TrashSlot, Right Click Harvest, Ore Excavation, Corpse, Simple Backups for scheduled world backups, and Crash Assistant to explain crashes.
 - **Performance:** Sodium, Lithium, ModernFix, FerriteCore, AllTheLeaks, ImmediatelyFast, Entity Culling, Structure Layout Optimizer and Dynamic FPS, with spark for tracking down lag. The shader starts on its Medium profile; choose a higher one in the shader's settings if your machine has room.
-- **Glue:** a small datapack ties the mods together. Duplicate fish and rope are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle. Dragon scales have recipes of their own, and Fireproof Scalemail fireproofs gear.
+- **Glue:** a small datapack ties the mods together. Duplicate fish, rope and foods are unified, duplicate animals are switched off, dragon items turn up in structure chests, and Magnum Torches need Gronckle Iron, so keeping monsters out of your village means befriending a Gronckle. Dragon scales have recipes of their own, and Fireproof Scalemail fireproofs gear.
 
 <p align="center">
   <img src="branding/menu/preview.png" alt="The Dragon's Edge main menu" width="80%"><br>

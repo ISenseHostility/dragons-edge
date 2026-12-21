@@ -967,5 +967,60 @@
 			x: 15.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["000A0B32FA2005DD"]
+			icon: { id: "minecraft:enchanted_book" }
+			id: "174B8C9078923E05"
+			optional: true
+			rewards: [
+				{
+					id: "B6D3A91E65247F64"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "171022263369DD3B"
+					item: { count: 8, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:enchant_enhanced"
+					criterion: ""
+					id: "23FC5468BCF3A9B3"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4271C9F7245044E0"]
+			icon: { id: "primitivestart:plated_bone_pickaxe" }
+			id: "37954E76014B3F79"
+			optional: true
+			rewards: [
+				{
+					id: "592EED5B96FB2B65"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6C54B94DFD7EFC8B"
+					item: { count: 4, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "466FC374BA3854B0"
+					item: { count: 1, id: "primitivestart:plated_bone_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -3.5d
+		}
 	]
 }

@@ -15,7 +15,9 @@
 	quest.04A1A82FA8813F15.quest_subtitle: "Smelt an iron ingot"
 	quest.04A1A82FA8813F15.title: "Acquire Hardware"
 	quest.0E72BAC9F27AF4B2.quest_desc: [
-		"Two tools you will reach for constantly. A bucket carries water for farms, milk for the kitchen and lava for fuel. Shears take wool without harming the sheep."
+		"Two tools you will reach for constantly. A bucket carries water for farms, milk for the kitchen and lava for fuel."
+		""
+		"Shears take wool without harming the sheep; a sword takes it too, but the sheep feels it. Shears also pluck a feather from a chicken, and it grows back in a minute or so. Two bones make a pair of bone shears if iron is short."
 	]
 	quest.0E72BAC9F27AF4B2.quest_subtitle: "Craft a bucket and shears"
 	quest.0E72BAC9F27AF4B2.title: "Bucket and Shears"
@@ -62,9 +64,11 @@
 	quest.23D159C46ADA9D71.quest_subtitle: "Craft a waystone"
 	quest.23D159C46ADA9D71.title: "One Step from Home"
 	quest.2944C2DE0A2BA6B3.quest_desc: [
-		"Make a wooden pickaxe, find exposed stone and dig out enough cobblestone for a proper set of tools."
+		"The first real tools are made of bone. Animals often leave a bone or two when they die, and skeletons drop plenty. Three bones and two sticks make a bone axe, and the same again in another shape makes a bone pickaxe."
+		""
+		"With an axe in hand a tree comes down in moments. Turn the logs into planks, make a pickaxe of wood or bone, find exposed stone and dig out enough cobblestone for a proper set of tools."
 	]
-	quest.2944C2DE0A2BA6B3.quest_subtitle: "Mine stone with a wooden pickaxe"
+	quest.2944C2DE0A2BA6B3.quest_subtitle: "Craft a bone axe and mine stone"
 	quest.2944C2DE0A2BA6B3.title: "Stone and Timber"
 	quest.37122F71B25FEEA9.quest_desc: [
 		"A calendar tells you the current season and how long it has left. Handy for planning harvests."
@@ -105,16 +109,18 @@
 	quest.4F67BC97F5562DE9.quest_subtitle: "Survive a full day and night"
 	quest.4F67BC97F5562DE9.title: "Still Standing"
 	quest.511A540A1A1F912C.quest_desc: [
-		"Trees on the Edge are whole, living things. Chop through the base of the trunk and the entire tree comes down at once, so stand clear."
+		"Trees on the Edge are whole, living things, and they do not come down for bare hands. You can tear at a trunk without a tool, but it takes an age, and a log in a wall or a ruin breaks without leaving anything behind."
 		""
-		"Thicker trunks take longer to cut. Branches and leaves drop sticks and seeds; plant a seed on dirt and a new tree grows where you put it."
+		"Start with the leaves. They break quickly by hand, and now and then a stick falls out. Gather a few handfuls."
 		""
-		"Turn your first logs into planks and sticks."
+		"Once you have an axe, chop through the base of the trunk and the entire tree comes down at once, so stand clear. Branches and leaves drop sticks and seeds; plant a seed on dirt and a new tree grows where you put it."
 	]
-	quest.511A540A1A1F912C.quest_subtitle: "Fell a tree and make sticks"
+	quest.511A540A1A1F912C.quest_subtitle: "Gather sticks from the leaves"
 	quest.511A540A1A1F912C.title: "Timber!"
 	quest.525FBBE6D7B6F2A8.quest_desc: [
-		"Everything starts at a crafting table. Not sure how to make something? Look it up in the item list on the right of your inventory: click an item for its recipe, right-click for its uses."
+		"Everything starts at a crafting table. With no logs yet, tie four sticks together in your inventory grid for improvised planks, and four of those make the table."
+		""
+		"Not sure how to make something? Look it up in the item list on the right of your inventory: click an item for its recipe, right-click for its uses."
 	]
 	quest.525FBBE6D7B6F2A8.quest_subtitle: "Craft a crafting table"
 	quest.525FBBE6D7B6F2A8.title: "Workbench"
@@ -141,6 +147,8 @@
 		""
 		"Ships carry cargo and crew and are much faster than a rowing boat with the wind behind them. Bring a ship back to a dockyard to repair or upgrade it."
 		""
+		"Squids sometimes rise under a boat and bite at it. They rock it about but cannot sink it."
+		""
 		"Go aboard your new ship to finish this quest."
 	]
 	quest.6406EB7DCBB91FF9.quest_subtitle: "Build your first ship and go aboard"
@@ -148,7 +156,7 @@
 	quest.67C69D5779AD4064.quest_desc: [
 		"Stone tools wear out fast. Find a cave or dig into a hillside, bring torches and look for the pale, speckled ore."
 		""
-		"Iron is common in mountains and anywhere below sea level. You need a stone pickaxe or better to mine it."
+		"Iron is common in mountains and anywhere below sea level. It takes a copper-reinforced pickaxe or better to mine it; with stone it breaks slowly and drops nothing."
 	]
 	quest.67C69D5779AD4064.quest_subtitle: "Mine 3 raw iron"
 	quest.67C69D5779AD4064.title: "Into the Dark"
@@ -217,6 +225,8 @@
 	quest.7DB8432D545D9191.quest_desc: [
 		"A camp is not a camp without a fire. A campfire cooks food without fuel and keeps the dark back."
 		""
+		"Cook your meat and fish before you eat them. Raw food can make you ill, and you go hungry again much faster for a while."
+		""
 		"No coal yet? Smelt logs in a furnace for charcoal."
 	]
 	quest.7DB8432D545D9191.quest_subtitle: "Craft a campfire"
@@ -228,6 +238,15 @@
 	]
 	quest.7E319D69A61EC6E3.quest_subtitle: "Harvest 6 wheat"
 	quest.7E319D69A61EC6E3.title: "First Harvest"
+	quest.9FF4854F9D603881.quest_desc: [
+		"Stone will not cut iron ore on the Edge, and neither will wood or plain bone. Iron needs copper behind it."
+		""
+		"Mine copper ore with a stone pickaxe and smelt some of it. Two copper ingots on top of four planks make a smithing table. Raw copper, a copper ingot and raw copper again, from top to bottom, make a reinforcement template."
+		""
+		"At the smithing table, put in the template, a bone pickaxe and a piece of raw copper. The reinforced pickaxe that comes out can mine iron."
+	]
+	quest.9FF4854F9D603881.quest_subtitle: "Reinforce a bone pickaxe with copper"
+	quest.9FF4854F9D603881.title: "Bound in Copper"
 	chapter.50B3B54E7EED063F.chapter_subtitle: ["Find, study and befriend your first dragon."]
 	chapter.50B3B54E7EED063F.title: "The Book of Dragons"
 	quest.030E2CA7CC4F3DCD.quest_desc: [
@@ -769,6 +788,8 @@
 	quest.09F005A0CAA33B4B.title: "Neighbours"
 	quest.0C1C97B82EB9A729.quest_desc: [
 		"Slow water, thick air and things that only come out at night."
+		""
+		"The slimes here are tougher than they look and hit harder too. Blades and arrows do less to them than you would expect, but fire and magic hurt them all the more, so let a dragon do the work. Now and then an enormous one turns up. It answers to Bob."
 		""
 		"A Nature's Compass will point you to the nearest one."
 	]
@@ -2141,6 +2162,13 @@
 	]
 	quest.5290F05528BE2976.quest_subtitle: "Craft a wooden plate"
 	quest.5290F05528BE2976.title: "Set the Table"
+	quest.536A119BF629CAC2.quest_desc: [
+		"Put a fish through a blast furnace for its bones, or keep the fish bones that come up on the line or off the cutting board. A bowl and a water bottle make a bowl of water; add the bones and boil it in a furnace or the cooking pot for fish stock."
+		""
+		"Stock, a cooked fillet and a strand of kelp make the soup. Fillets from the fillet knife or the cutting board both count."
+	]
+	quest.536A119BF629CAC2.quest_subtitle: "Make fish soup"
+	quest.536A119BF629CAC2.title: "Fish Soup"
 	quest.54DEC1B7440BA668.quest_desc: [
 		"Jars hold food, liquids and the odd firefly. Line a shelf with them."
 	]
@@ -2302,6 +2330,25 @@
 	]
 	quest.7F730F1D357108A4.quest_subtitle: "Craft a neptunium fishing rod"
 	quest.7F730F1D357108A4.title: "The Last Rod"
+	quest.B2F4BDA722E6C542.quest_desc: [
+		"Cook a bone on a campfire or in a furnace for gelatin, then set it between two sugar for a marshmallow."
+		""
+		"Put the marshmallow on a stick and toast it on a campfire or in a smoker. A furnace burns it black."
+	]
+	quest.B2F4BDA722E6C542.quest_subtitle: "Toast a marshmallow"
+	quest.B2F4BDA722E6C542.title: "Toasted"
+	quest.CCA1263B61A0AE86.quest_desc: [
+		"Crabs scuttle along sandy beaches, and they pinch anyone who crowds them. Lobsters keep to the sea floor offshore."
+		""
+		"Either one cooks whole on a campfire, in a smoker or in a furnace. A cooked crab is a good meal, and a tamed dragon will eat one too."
+	]
+	quest.CCA1263B61A0AE86.quest_subtitle: "Cook a crab"
+	quest.CCA1263B61A0AE86.title: "Shell Out"
+	quest.FE1305E162D33389.quest_desc: [
+		"Two pieces of cooked meat and a stick make a skewer. Chicken is the easy one. Beef, pork, mutton and rabbit go on a stick the same way, and so do squid and spider legs, if you are brave enough to cook them."
+	]
+	quest.FE1305E162D33389.quest_subtitle: "Make a cooked chicken skewer"
+	quest.FE1305E162D33389.title: "On a Stick"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
 	chapter.336D65E59A5AD073.title: "Wilds"
 	quest.013F8BFF7194142E.quest_desc: [
@@ -2356,7 +2403,7 @@
 	quest.0A528475C613409F.quest_subtitle: "Spot an elephant"
 	quest.0A528475C613409F.title: "The Largest on Land"
 	quest.0B0E1E789CFC9E95.quest_desc: [
-		"Crabs scuttle along beaches. Look straight at one for a moment and it is recorded."
+		"Crabs scuttle along sandy beaches, and they pinch anyone who crowds them. Look straight at one for a moment and it is recorded."
 	]
 	quest.0B0E1E789CFC9E95.quest_subtitle: "Spot a crab"
 	quest.0B0E1E789CFC9E95.title: "Sideways"
@@ -2751,10 +2798,19 @@
 	]
 	quest.7DDA59A6BAC18B1C.quest_subtitle: "Spot a ferret"
 	quest.7DDA59A6BAC18B1C.title: "Long and Quick"
+	quest.F67FF60B0CC45FD5.quest_desc: [
+		"Lobsters crawl over the sea floor, a few blocks down and deeper, in groups. Look straight at one for a moment and it is recorded."
+		""
+		"A lobster cooks whole, and its claw is worth keeping: brewed into an awkward potion, it makes a potion of water breathing."
+	]
+	quest.F67FF60B0CC45FD5.quest_subtitle: "Spot a lobster"
+	quest.F67FF60B0CC45FD5.title: "Claws Out"
 	chapter.63D413ED862156DD.chapter_subtitle: ["Armour and weapons, enchanting, and trade."]
 	chapter.63D413ED862156DD.title: "Craft"
 	quest.000A0B32FA2005DD.quest_desc: [
 		"Build an enchanting table and put your levels to use. Quest rewards add up."
+		""
+		"Read the hint beside each offer before you pay. The table can lay a curse on a tool or a piece of armour as well as a blessing, and a grindstone will not lift a curse. A dis-enchanting table will."
 	]
 	quest.000A0B32FA2005DD.quest_subtitle: "Enchant an item"
 	quest.000A0B32FA2005DD.title: "Enchanter"
@@ -2788,6 +2844,13 @@
 	]
 	quest.158B2014B59FE29A.quest_subtitle: "Craft a barbute"
 	quest.158B2014B59FE29A.title: "Keep Your Head"
+	quest.174B8C9078923E05.quest_desc: [
+		"The enchanting table knows more than the old words. Beheading, Berserker and Paralysis for blades, Freeze and Explosive Tip for bows, Dodge and Scared for leggings, Reflection and Magic Protection for armour, Dropper for a chestplate, Sickle for a hoe and Enduring for anything you cannot bear to lose."
+		""
+		"Enchant an item with one of them, or find a book that holds one."
+	]
+	quest.174B8C9078923E05.quest_subtitle: "Get one of the newer enchantments"
+	quest.174B8C9078923E05.title: "Beyond Sharpness"
 	quest.1858BE9BAA01F431.quest_desc: [
 		"A trading post lets you trade with every villager nearby from one place."
 	]
@@ -2825,6 +2888,13 @@
 	]
 	quest.2F4DBE93AFB32DE6.quest_subtitle: "Craft a piece of steel chainmail"
 	quest.2F4DBE93AFB32DE6.title: "Link by Link"
+	quest.37954E76014B3F79.quest_desc: [
+		"Bone tools do not have to be thrown away. Raw gold, a gold ingot and raw gold again, from top to bottom, make a plating template."
+		""
+		"At the smithing table, the template, a reinforced bone pickaxe and a gold ingot make a plated one. It mines everything an iron pickaxe can, takes enchantments better than gold does and lasts far longer than gold."
+	]
+	quest.37954E76014B3F79.quest_subtitle: "Plate a reinforced bone pickaxe with gold"
+	quest.37954E76014B3F79.title: "Gilded Bone"
 	quest.383CD2EE5C4352F2.quest_desc: [
 		"Dragons are not the only thing out there. Start with a piece of iron armour."
 		""
@@ -2843,7 +2913,7 @@
 	quest.406F962FDBE5BFCB.quest_subtitle: "Defend a village from a raid"
 	quest.406F962FDBE5BFCB.title: "Hero of the Village"
 	quest.4271C9F7245044E0.quest_desc: [
-		"For armour trims and for the upgrade to netherite, if you ever go that far."
+		"Copper or iron on top, planks below. It reinforces and plates bone tools, puts trims on armour, and takes gear up to netherite, if you ever go that far."
 	]
 	quest.4271C9F7245044E0.quest_subtitle: "Craft a smithing table"
 	quest.4271C9F7245044E0.title: "Smithing Table"
@@ -2900,7 +2970,7 @@
 	quest.6A9123062F0A3089.quest_subtitle: "Obtain diamond armour"
 	quest.6A9123062F0A3089.title: "Cover Me in Diamonds"
 	quest.724666ACA45E14D4.quest_desc: [
-		"A grindstone strips every enchantment off an item and gives some of the experience back. The dis-enchanting table is for the ones you want to keep."
+		"A grindstone strips every enchantment but a curse off an item and gives some of the experience back. The dis-enchanting table takes the curses too, along with the ones you want to keep."
 	]
 	quest.724666ACA45E14D4.quest_subtitle: "Craft a grindstone"
 	quest.724666ACA45E14D4.title: "Clean Slate"

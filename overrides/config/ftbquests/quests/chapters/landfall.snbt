@@ -72,7 +72,7 @@
 				}
 				{
 					id: "29926B93E0F0E303"
-					item: { count: 16, id: "minecraft:oak_planks" }
+					item: { count: 3, id: "minecraft:bone" }
 					type: "item"
 				}
 			]
@@ -88,7 +88,7 @@
 		}
 		{
 			dependencies: ["525FBBE6D7B6F2A8"]
-			icon: { id: "minecraft:stone_pickaxe" }
+			icon: { id: "primitivestart:bone_axe" }
 			id: "2944C2DE0A2BA6B3"
 			rewards: [
 				{
@@ -103,6 +103,11 @@
 				}
 			]
 			tasks: [
+				{
+					id: "0741D4661C1F71BC"
+					item: { count: 1, id: "primitivestart:bone_axe" }
+					type: "item"
+				}
 				{
 					advancement: "minecraft:story/mine_stone"
 					criterion: ""
@@ -609,7 +614,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4F67BC97F5562DE9"]
+			dependencies: ["9FF4854F9D603881"]
 			icon: { id: "minecraft:raw_iron" }
 			id: "67C69D5779AD4064"
 			rewards: [
@@ -632,7 +637,7 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
+			x: 16.5d
 			y: 2.0d
 		}
 		{
@@ -659,7 +664,7 @@
 					type: "advancement"
 				}
 			]
-			x: 16.5d
+			x: 18.0d
 			y: 2.0d
 		}
 		{
@@ -691,7 +696,7 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
+			x: 18.0d
 			y: 3.5d
 		}
 		{
@@ -717,7 +722,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 15.0d
+			x: 16.5d
 			y: 3.5d
 		}
 		{
@@ -961,6 +966,32 @@
 				}
 			]
 			x: 27.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4F67BC97F5562DE9"]
+			icon: { id: "primitivestart:reinforced_bone_pickaxe" }
+			id: "9FF4854F9D603881"
+			rewards: [
+				{
+					id: "52F986863D5BB726"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "472DBF033D7EA44C"
+					item: { count: 8, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0191AEF951AF1811"
+					item: { count: 1, id: "primitivestart:reinforced_bone_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 15.0d
 			y: 2.0d
 		}
 	]

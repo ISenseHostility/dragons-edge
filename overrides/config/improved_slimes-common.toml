@@ -1,0 +1,28 @@
+#Whether magma cubes get the same changes. The game treats them as a kind of slime.
+affectMagmaCubes = false
+
+[health]
+	#Health multiplier for small slimes (size 1 and 2).
+	smallSlimes = 2.0
+	#Health multiplier for large slimes (size 3 and up).
+	largeSlimes = 1.5
+	#Health multiplier for rare slimes. Used instead of the multipliers above.
+	rareSlimes = 1.25
+
+[rareSlime]
+	#Chance, in percent (0 to 100), that a naturally spawned slime becomes a rare slime.
+	chance = 0.5
+	#Size of rare slimes (1 to 127). The biggest natural slime is size 4. A rare slime that wouldn't fit where it spawns is made as big as fits.
+	size = 6
+
+[boost]
+	#Attack damage multiplier.
+	strength = 1.35
+	#Damage from fire and magic is multiplied by this. Which damage types count is set by the improved_slimes:slime_weaknesses damage type tag.
+	weakness = 1.3
+
+[resistance]
+	#Damage from physical attacks is divided by this. Fire and magic are not resisted.
+	damage = 1.5
+	#Knockback is divided by this. 1 turns knockback resistance off.
+	knockback = 2.0

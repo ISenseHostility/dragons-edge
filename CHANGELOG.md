@@ -1,5 +1,38 @@
 # Changelog
 
+## 1.10.0
+
+**New mods**
+- Primitive Start: a harder first day. Logs need an axe, so the first tools are bone, bound with sticks from leaves; four sticks make improvised planks, and four of those a crafting table. Animals often drop a bone or two. Iron ore needs a copper-reinforced pickaxe: a reinforcement template, a bone pickaxe and raw copper at a smithing table, which two copper ingots and four planks now make. A reinforced bone tool can be plated with gold. Trees grown by Dynamic Trees can still be felled by hand, slowly; the logs that need an axe are the ones in walls, ruins and other structures.
+- Enchantment Enhancements: twelve enchantments, such as Beheading, Freeze, Dodge, Reflection and Sickle, and six curses. The enchanting table can lay a curse on a tool or a piece of armour, never on a book; a dis-enchanting table takes it off again.
+- Food Enhancements: skewers, marshmallows, juices, soups, pies and more, with green apples from birch leaves and in village chests.
+- Crustaceans: crabs on sandy beaches, which pinch anyone who crowds them, and lobsters on the sea floor. Both cook whole, and a claw brews an awkward potion into water breathing.
+- Improved Slimes: slimes have more health, hit harder and shrug off blows and knockback, but fire and magic hurt them more. Now and then an enormous one called Bob turns up.
+- More Interactions: raw meat and fish can give food poisoning, shears pluck a feather from a chicken, a sword shears a sheep, squids bite at boats, punching a cactus or fire hurts, a broken tool leaves some of its material behind, and a pickaxe cracks bricks.
+
+**Settings**
+- Primitive Start's feather plucking is off. More Interactions plucks feathers too, and the feather grows back.
+- Explosive Tip arrows and the Curse of Detonation hurt but never break blocks.
+- Improved Slimes leaves magma cubes alone: fire does not hurt them, so they would only get tougher.
+- Squids rock boats and ships but cannot break or sink them. Small Ships keeps hull damage, so a ship bitten often enough could otherwise go down.
+- Naturalist's crab no longer spawns: Crustaceans' crab is the pack's crab now. Crab meat left over converts in the crafting grid.
+
+**Unified**
+- Food Enhancements and Farmer's Delight both have pumpkin slices, cake slices, milk bottles and fried eggs. Food Enhancements' recipes now make the Farmer's Delight items (shears on a pumpkin give four slices, a cake gives seven), its own copies are hidden in JEI, and its nine-slices-to-a-pumpkin and milk bottle recipes are gone. Apple cider, melon juice and pumpkin soup stay two different foods each.
+- Honeyed wheat takes three wheat and a honey bottle and makes three, enough for one milk and honey bread. Two wheat and a honey bottle are Farmer's Delight's honey cookies, and the two recipes used to clash.
+- Aquaculture's cooked fillets count for fish soup, and its fish bones make fish stock.
+- Green apples also drop from Dynamic Trees' birch leaves, which are the birch leaves you actually find.
+- Lobsters join the fish dragons hunt, and crabs and lobsters, raw or cooked, are dragon food. Raw crab and lobster can give food poisoning.
+
+**Quests**
+- Landfall follows the new first day. Timber! gathers sticks from leaves, Workbench explains improvised planks and gives three bones in place of sixteen planks, and Stone and Timber also asks for a bone axe. Bound in Copper, before Into the Dark: reinforce a bone pickaxe with copper. Into the Dark, Acquire Hardware, Follow the Vein and Bucket and Shears move along to make room. Campfire warns about raw food, Bucket and Shears covers plucking and bone shears, and Launch Day covers squids.
+- Sideways, in Wilds, now looks for a Crustaceans crab. Claws Out, after Lost at Sea: spot a lobster.
+- On a Stick and Toasted, in Hearth after A Good Knife: make a chicken skewer and toast a marshmallow. Shell Out, after Tackle Box: cook a crab. Fish Soup, after Fillet Knife.
+- Beyond Sharpness, in Craft after Enchanter: get one of the new enchantments. Gilded Bone, after Smithing Table: plate a reinforced bone pickaxe with gold. Enchanter and Clean Slate say how curses come and go, and Smithing Table says what it is for now.
+- Black Water, in Cartographer, warns about the slimes.
+- Bound in Copper is part of the iron stage; the other new quests are optional. Quests you have already finished stay finished. 494 quests, up from 486.
+- Three new loading-screen tips: the first tools, copper before iron, and raw food.
+
 ## 1.9.0
 
 **Fixes**

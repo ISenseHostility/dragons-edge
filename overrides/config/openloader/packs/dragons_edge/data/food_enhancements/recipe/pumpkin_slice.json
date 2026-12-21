@@ -1,0 +1,16 @@
+{
+  "type": "food_enhancements:crafting_shapeless_damage_tool",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:pumpkin"
+    },
+    {
+      "tag": "food_enhancements:shears"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "farmersdelight:pumpkin_slice"
+  }
+}

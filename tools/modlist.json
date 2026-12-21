@@ -146,6 +146,22 @@
       "note": "Spiders climb walls and ceilings properly."
     },
     {
+      "projectID": 616110,
+      "name": "Crustaceans",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/crustaceans",
+      "category": "dragons",
+      "note": "Crabs on sandy beaches and lobsters on the sea floor. Catch them in a bucket and cook them; a crab's claw brews a Potion of Water Breathing. Mind the pinch."
+    },
+    {
+      "projectID": 721551,
+      "name": "Improved Slimes",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/improved-slimes",
+      "category": "dragons",
+      "note": "Tougher slimes that shrug off blades and knockback but fear fire and magic, so dragon fire makes short work of them. Now and then a giant one turns up."
+    },
+    {
       "projectID": 513688,
       "name": "Terralith",
       "author": "Starmute",
@@ -312,6 +328,14 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/rare-ice",
       "category": "world",
       "note": "Items frozen inside ice in cold places, waiting to be broken out."
+    },
+    {
+      "projectID": 649820,
+      "name": "More Interactions",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/more-interactions",
+      "category": "world",
+      "note": "Small touches: shear a sheep with a sword, pluck a feather from a chicken with shears, crack bricks with a pickaxe, and a broken tool leaves a piece of its material. Raw meat can make you ill, cacti and fire hurt bare hands, and squids nip at boats."
     },
     {
       "projectID": 263420,
@@ -706,6 +730,14 @@
       "note": "Sand that grows sugar cane and cacti faster."
     },
     {
+      "projectID": 430471,
+      "name": "Food Enhancements",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/food-enhancements",
+      "category": "food",
+      "note": "Over eighty foods and drinks from things you already have: skewers, pies, soups, juices, wines, caramel, marshmallows and toast. Spiders, squid and bats drop ingredients, and birch leaves now and then drop a green apple."
+    },
+    {
       "projectID": 509041,
       "name": "Epic Knights",
       "author": "magistu_",
@@ -762,12 +794,28 @@
       "note": "Changes to wither skeletons, including where they spawn."
     },
     {
+      "projectID": 616035,
+      "name": "Primitive Start",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/primitive-start",
+      "category": "gear",
+      "note": "A harder first day. Trees need an axe, so the first tools are bone, bound with sticks from leaves. Iron needs a copper-reinforced pickaxe, and bone tools can be reinforced with copper and plated with gold."
+    },
+    {
+      "projectID": 508538,
+      "name": "Enchantment Enhancements",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/enchantment-enhancements",
+      "category": "gear",
+      "note": "Twelve new enchantments, from Sickle and Beheading to Dodge and Reflection, and six new curses. The enchanting table can lay a curse on gear, though never on a book."
+    },
+    {
       "projectID": 289412,
       "name": "FTB Quests",
       "author": "FTB",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
       "category": "quests",
-      "note": "The quest book: 486 quests in nine chapters."
+      "note": "The quest book: 494 quests in nine chapters."
     },
     {
       "projectID": 272515,
@@ -1545,7 +1593,7 @@
       "author": "BlayTheNinth",
       "url": "https://www.curseforge.com/minecraft/mc-mods/balm",
       "category": "libs",
-      "note": "Required by Crafting Tweaks, Inventory Essentials, KleeSlabs, NetherPortalFix, TrashSlot and Waystones."
+      "note": "Required by Crafting Tweaks, Crustaceans, Enchantment Enhancements, Food Enhancements, Improved Slimes, Inventory Essentials, KleeSlabs, More Interactions, NetherPortalFix, Primitive Start, TrashSlot and Waystones."
     },
     {
       "projectID": 522992,

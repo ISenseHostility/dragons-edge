@@ -12,6 +12,10 @@
     {
       "id": "upgrade_aquatic:perch",
       "required": false
+    },
+    {
+      "id": "crustaceans:lobster",
+      "required": false
     }
   ]
 }

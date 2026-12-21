@@ -1,0 +1,27 @@
+[spawning]
+	#If true, crabs spawn naturally.
+	crabs = true
+	#Spawn weight of crabs. Higher is more common.
+	crabWeight = 12
+	#Smallest crab group.
+	crabMinGroupSize = 2
+	#Largest crab group.
+	crabMaxGroupSize = 4
+	#If true, lobsters spawn naturally.
+	lobsters = true
+	#Spawn weight of lobsters. Higher is more common.
+	lobsterWeight = 12
+	#Smallest lobster group.
+	lobsterMinGroupSize = 3
+	#Largest lobster group.
+	lobsterMaxGroupSize = 6
+
+[pinching]
+	#Damage dealt by one pinch (in half-hearts). Set to 0 to turn pinching off.
+	damage = 2.0
+	#If true, crabs also pinch on Peaceful difficulty.
+	pinchInPeaceful = false
+	#If true, crabs also pinch other mobs (turtles, villagers, pets...), not just players.
+	pinchOtherMobs = false
+	#If true, crabs that have a name, are on a lead or were released from a bucket also pinch. Baby crabs never pinch.
+	petCrabsPinch = false
