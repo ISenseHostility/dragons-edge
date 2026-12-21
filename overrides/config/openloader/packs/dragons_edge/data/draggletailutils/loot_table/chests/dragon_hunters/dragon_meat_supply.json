@@ -1,0 +1,94 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "draggletailutils:chests/dragon_hunters/dragon_meat_loot/universal_dishes"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "draggletailutils:chests/dragon_hunters/dragon_meat_loot/unfertilized_dragon_eggs"
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 1.0,
+        "min": 1.0
+      }
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "draggletailutils:chests/dragon_hunters/dragon_meat_loot/boulder_meat"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "draggletailutils:chests/dragon_hunters/dragon_meat_loot/mystery_meat"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "draggletailutils:chests/dragon_hunters/dragon_meat_loot/stoker_meat"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "draggletailutils:chests/dragon_hunters/dragon_meat_loot/strike_meat"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "draggletailutils:chests/dragon_hunters/dragon_meat_loot/sharp_meat"
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 1.0,
+        "min": 1.0
+      }
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3.0,
+                "min": 1.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "draggletailutils:dragon_bone"
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3.0,
+                "min": 1.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "draggletailutils:dragon_blood"
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 4.0,
+        "min": 2.0
+      }
+    }
+  ],
+  "random_sequence": "draggletailutils:chests/dragon_hunters/dragon_meat_supply"
+}

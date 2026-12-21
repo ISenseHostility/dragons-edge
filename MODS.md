@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="branding/badges/mods.png" alt="220 mods" height="50">
+  <img src="branding/badges/mods.png" alt="225 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.10.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.11.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 220 mods, resource packs and shaders in Dragon's Edge 1.10.0, grouped by what they do in the pack.<br>
+  All 225 mods, resource packs and shaders in Dragon's Edge 1.11.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -26,10 +26,10 @@
 <br>
 
 <p align="center">
-  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>11</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>22</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
+  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>12</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>22</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
   <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>9</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>9</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
   <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>15</sub><br>
-  <a href="#libs">Libraries</a>&nbsp;<sub>39</sub>
+  <a href="#libs">Libraries</a>&nbsp;<sub>43</sub>
 </p>
 
 <br>
@@ -44,6 +44,7 @@ The dragons, and every other creature that shares their world.
 | [**Book of Dragons**](https://www.curseforge.com/minecraft/mc-mods/book-of-dragons) | The heart of the pack: dragons to study, befriend, tame and ride, and the Book that records them. | MrMagister |
 | [**Book of Dragons: Beyond the Bond**](https://www.curseforge.com/minecraft/mc-mods/beyond-the-bond) | Gives every dragon a personality and likes and dislikes of its own, from food and weather to how high it flies. Train its stats, play fetch, race and bathe together, and breed tamed dragons and hatch their eggs. Its pages are in the Book; J opens the dragon journal. | Dana3012 |
 | [**FAUNA Engine**](https://www.curseforge.com/minecraft/mc-mods/fauna-engine) | The animal behaviour engine Book of Dragons is built on. | MrMagister |
+| [**Draggle-Tail Utils**](https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils) | More for Book of Dragons: the Spatripper, a tidal-class dragon of swamps and rivers; eels, which dragons fear; dragon nip, dragon root and purple oleander, and the effects and potions made from them; the Dragon Eye, which draws a map to a structure once it is lit with dragon fire; a dragon feeder and fire bowls; and dragon lairs, hunter camps and ships, and racing tracks to find. | AliceTheKitsune |
 | [**Naturalist**](https://www.curseforge.com/minecraft/mc-mods/naturalist) | Real-world animals: bears, deer, alligators, birds, snakes and more. | crispytwig |
 | [**Critters and Companions**](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions) | Small creatures such as otters, ferrets, red pandas, koi and dragonflies. | joosh\_7889 |
 | [**Friends & Foes**](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge) | Mobs from Minecraft's mob votes: copper golems, glares, mooblooms, wildfires and more. | Faboslav |
@@ -368,6 +369,7 @@ Code that other mods need. Each says which mods require it.
 |:--|:--|:--|
 | [**Architectury API**](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | Required by Better Archeology, Critters and Companions, Epic Knights, FTB Library, FTB Quests, FTB Teams, JamLib, Rare Ice, RightClickHarvest, Simple Discord Rich Presence and Sky Villages. | shedaniel |
 | [**Athena**](https://www.curseforge.com/minecraft/mc-mods/athena) | Required by Chipped. | terrariumearth |
+| [**AzureLib**](https://www.curseforge.com/minecraft/mc-mods/azurelib) | Required by Draggle-Tail Utils. | AzureDoomC |
 | [**Balm**](https://www.curseforge.com/minecraft/mc-mods/balm) | Required by Crafting Tweaks, Crustaceans, Enchantment Enhancements, Food Enhancements, Improved Slimes, Inventory Essentials, KleeSlabs, More Interactions, NetherPortalFix, Primitive Start, TrashSlot and Waystones. | BlayTheNinth |
 | [**BlockUI**](https://www.curseforge.com/minecraft/mc-mods/blockui) | Required by MineColonies and Structurize. | Raycoms |
 | [**Blueprint**](https://www.curseforge.com/minecraft/mc-mods/blueprint) | Required by Upgrade Aquatic. | TeamAbnormals |
@@ -377,6 +379,7 @@ Code that other mods need. Each says which mods require it.
 | [**CoroUtil**](https://www.curseforge.com/minecraft/mc-mods/coroutil) | Required by What Are They Up To. | Corosus |
 | [**CreativeCore**](https://www.curseforge.com/minecraft/mc-mods/creativecore) | Required by AmbientSounds. | CreativeMD |
 | [**Cristel Lib**](https://www.curseforge.com/minecraft/mc-mods/cristel-lib) | Required by Towns and Towers. | Cristelknight |
+| [**Curios API**](https://www.curseforge.com/minecraft/mc-mods/curios) | Required by Draggle-Tail Utils. | TheIllusiveC4 |
 | [**Framework**](https://www.curseforge.com/minecraft/mc-mods/framework) | Required by Goblin Traders. | MrCrayfish |
 | [**FTB Library**](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) | Required by FTB Quests and FTB Teams. | FTB |
 | [**GeckoLib**](https://www.curseforge.com/minecraft/mc-mods/geckolib) | Required by Critters and Companions. | Gecko |
@@ -391,6 +394,7 @@ Code that other mods need. Each says which mods require it.
 | [**MezzConfig**](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | Required by Just Enough Items. | mezz |
 | [**MonoLib**](https://www.curseforge.com/minecraft/mc-mods/monolib) | Required by Dis-Enchanting Table. | jason13official |
 | [**Moonlight Lib**](https://www.curseforge.com/minecraft/mc-mods/selene) | Required by Amendments, Smarter Farmers and Supplementaries. | MehVahdJukaar |
+| [**More Structure Control**](https://www.curseforge.com/minecraft/mc-mods/more-structure-control) | Required by Draggle-Tail Utils. | Vortianski |
 | [**MRU**](https://www.curseforge.com/minecraft/mc-mods/mru) | Required by Sounds. | IMB11 |
 | [**Open Loader**](https://www.curseforge.com/minecraft/mc-mods/open-loader) | Loads Dragon's Edge's own datapack: recipe changes and structure loot. | DarkhaxDev |
 | [**Patchouli**](https://www.curseforge.com/minecraft/mc-mods/patchouli) | Runs the in-game guide books of Dynamic Trees, Dynamic Trees Plus and Storage Drawers. | Vazkii |
@@ -402,23 +406,10 @@ Code that other mods need. Each says which mods require it.
 | [**Resourceful Lib**](https://www.curseforge.com/minecraft/mc-mods/resourceful-lib) | Required by Chipped and Handcrafted. | ThatGravyBoat |
 | [**Searchables**](https://www.curseforge.com/minecraft/mc-mods/searchables)<br><sub>client only</sub> | Required by Controlling. | Jaredlll08 |
 | [**Sophisticated Core**](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | Required by Sophisticated Backpacks. | P3pp3rF1y |
+| [**Super Simple Racing Rings**](https://www.curseforge.com/minecraft/mc-mods/super-simple-racing-rings) | Rings to build race tracks from, with time limits and rewards. Required by Draggle-Tail Utils, whose racing tracks are made of them. | AliceTheKitsune |
 | [**SuperMartijn642's Config Lib**](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) | Required by Durability Tooltip. | SuperMartijn642 |
 | [**YetAnotherConfigLib**](https://www.curseforge.com/minecraft/mc-mods/yacl) | Required by Critters and Companions and Sounds. | isXander |
 | [**YUNG's API**](https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge) | Required by all eight YUNG's Better mods. | YUNGNICKYOUNG |
-
-<p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
-
-<br>
-
-<a name="left-out"></a>
-
-### Left out
-
-Mods that were tried for the pack and left out, and why.
-
-| Mod | Why | Since |
-|:--|:--|:--|
-| [**Draggle-Tail Utils**](https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils)<br><sub>by AliceTheKitsune</sub> | The game does not start with it and Beyond the Bond together (tested with Draggle-Tail Utils 2.4.1 and Beyond the Bond 0.1.4). Both use a mixin redirect on the same call in Book of Dragons' flight code, isQteActive() in FaunaBase.travelTimed, and only one mod can redirect a call. Changing either mod's redirect to MixinExtras' ModifyExpressionValue fixes it: a locally patched copy of Beyond the Bond started fine with it. Neither mod has a public issue tracker to report this to. Its libraries, Curios, AzureLib, More Structure Control and Super Simple Racing Rings, were left out with it. It also has twelve loot tables that do not load on 1.21.1. | 1.8.0 |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 

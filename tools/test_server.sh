@@ -174,6 +174,12 @@ KNOWN = [
      "a frame or painting in a generated structure has nothing to hang on, and is dropped"),
     ("KleeSlabs/]: Slab upgrade_aquatic:",
      "KleeSlabs' own list names coloured kelpy slabs that Upgrade Aquatic 7 no longer has; it skips them"),
+    ("Tried to load invalid item: 'Item must not be minecraft:air'",
+     "a villager in a generated structure (Terralith, Towns and Towers, Better Archeology, Draggle-Tail "
+     "Utils) has a trade saved by an older Minecraft with an empty second price; the trade loads without it"),
+    ("Couldn't read tag list draggletailutils:is_projectile",
+     "Draggle-Tail Utils ships this damage type tag as an empty file. Nothing uses the tag, and a "
+     "datapack cannot replace it, because every copy of a tag is read"),
 ]
 
 failed = False

@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.11.0
+
+**New mods**
+- Draggle-Tail Utils, left out since 1.8.0 because the game did not start with it and Beyond the Bond. It brings the dragon hunters, with camps, outposts and ships to find, and the Spatripper, a tidal-class dragon of swamps and rivers. Dragon nip calms a dragon, dragon root sets dragons against each other, and dragons keep away from eels. Light a Dragon Eye with dragon fire and it draws a map to a dragon lair, a hunter outpost or another place, depending on the dragon. It also adds a dragon feeder and fire bowls.
+- Draggle-Tail Utils x Beyond the Bond Compat, made for this pack. Draggle-Tail Utils and Beyond the Bond change the same line of FAUNA Engine's flight code, and only one of them could; it lets both changes apply, so the game starts with both mods.
+- Curios API, AzureLib, More Structure Control and Super Simple Racing Rings, which Draggle-Tail Utils needs.
+
+**Fixes**
+- Ten of Draggle-Tail Utils' loot tables, for the hunters' chests and the racing rewards, were written for an older Minecraft and did not load. The pack datapack repairs them. Two more name dragon eggs that no longer exist; they stay empty, so hunter chests hold no dragon eggs.
+- Draggle-Tail Utils' Botany Pots recipes load only when Botany Pots is installed, which it is not in this pack.
+
 ## 1.10.0
 
 **New mods**
