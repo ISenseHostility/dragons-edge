@@ -1,0 +1,14 @@
+{
+  "repaletter": {
+    "type": "blueprint:chance",
+    "replaces_block": "minecraft:water_cauldron",
+    "replaces_with": {
+      "Name": "amendments:cauldron_hack",
+      "Properties": {
+        "potion": "false"
+      }
+    },
+    "chance": 0.65
+  },
+  "structures": "#minecraft:village"
+}

@@ -24,6 +24,9 @@
 - Green apples also drop from Dynamic Trees' birch leaves, which are the birch leaves you actually find.
 - Lobsters join the fish dragons hunt, and crabs and lobsters, raw or cooked, are dragon food. Raw crab and lobster can give food poisoning.
 
+**Fixes**
+- The server log no longer shows "Failed to encode Structure Repaletter Entry" errors from Blueprint. Amendments turns some cauldrons in villages and witch huts into its dye and potion cauldrons, with a kind of rule that Blueprint cannot save, so every village saved with its chunk logged the error and dropped the rule. The pack now gives the same three rules as Blueprint's own kinds, which save: about two in three water cauldrons in a village still become dye cauldrons.
+
 **Quests**
 - Landfall follows the new first day. Timber! gathers sticks from leaves, Workbench explains improvised planks and gives three bones in place of sixteen planks, and Stone and Timber also asks for a bone axe. Bound in Copper, before Into the Dark: reinforce a bone pickaxe with copper. Into the Dark, Acquire Hardware, Follow the Vein and Bucket and Shears move along to make room. Campfire warns about raw food, Bucket and Shears covers plucking and bone shears, and Launch Day covers squids.
 - Sideways, in Wilds, now looks for a Crustaceans crab. Claws Out, after Lost at Sea: spot a lobster.

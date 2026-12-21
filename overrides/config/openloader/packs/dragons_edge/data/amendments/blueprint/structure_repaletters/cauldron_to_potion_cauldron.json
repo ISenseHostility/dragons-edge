@@ -1,0 +1,13 @@
+{
+  "repaletter": {
+    "type": "blueprint:simple",
+    "replaces_block": "minecraft:cauldron",
+    "replaces_with": {
+      "Name": "amendments:cauldron_hack",
+      "Properties": {
+        "potion": "true"
+      }
+    }
+  },
+  "structures": "#amendments:add_potion_cauldron"
+}
