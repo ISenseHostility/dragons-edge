@@ -23,7 +23,8 @@ stale without any error in the game:
     tools/dragon_diets.py builds from one Book of Dragons jar
   - the version and counts drawn on the badges and banners, which
     tools/build_branding.js records in branding/badges/values.json
-  - the quest count written in README.md, CURSEFORGE.md and tools/modlist.json
+  - the quest and mod counts written in README.md, CURSEFORGE.md and tools/modlist.json
+  - the width given to each badge on the CurseForge page, which must match the image
   - the quest book: item tasks whose count is only on the item (FTB Quests
     then asks for one), quests with no title, dependencies on quests that do
     not exist, and tasks for pack advancements the datapack does not have
@@ -31,6 +32,7 @@ stale without any error in the game:
 import argparse
 import json
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -161,12 +163,27 @@ def check_files(manifest, data):
     if stale:
         problems.append("the art in branding/ shows " + ", ".join(stale) + ": run node tools/build_branding.js")
 
-    # The descriptions give the quest count in words.
+    # The descriptions give the quest and mod counts in words.
     for doc in ("README.md", "CURSEFORGE.md", "tools/modlist.json"):
         for line_no, line in enumerate((ROOT / doc).read_text(encoding="utf-8").splitlines(), 1):
             for n in re.findall(r"\b(\d+) quests\b", line):
                 if int(n) != current["quests"]:
                     problems.append(f"{doc} line {line_no} says {n} quests, but the quest book has {current['quests']}")
+            for n in re.findall(r"\b(\d+) mods\b", line):
+                if int(n) != current["mods"]:
+                    problems.append(f"{doc} line {line_no} says {n} mods, but manifest.json has {current['mods']}")
+
+    # CurseForge drops an image's height and keeps its width, so each badge on the CurseForge page
+    # gives its width: half the image's, as the badges are drawn at twice the size they are shown.
+    # A badge's width changes with the number drawn on it.
+    page = (ROOT / "CURSEFORGE.md").read_text(encoding="utf-8")
+    for name, attrs in re.findall(r'branding/badges/([\w-]+)\.png"([^>]*)>', page):
+        png = ROOT / "branding" / "badges" / f"{name}.png"
+        want = struct.unpack(">I", png.read_bytes()[16:20])[0] // 2
+        given = re.search(r'\bwidth="(\d+)"', attrs)
+        if not given or int(given.group(1)) != want:
+            problems.append(f'CURSEFORGE.md shows the {name} badge with {given.group(0) if given else "no width"}: '
+                            f'give it width="{want}", half the width of branding/badges/{name}.png')
     return problems + check_quests()
 
 

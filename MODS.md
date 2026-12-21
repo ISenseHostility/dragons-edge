@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="branding/badges/mods.png" alt="225 mods" height="50">
+  <img src="branding/badges/mods.png" alt="226 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
   <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.11.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 225 mods, resource packs and shaders in Dragon's Edge 1.11.0, grouped by what they do in the pack.<br>
+  All 226 mods, resource packs and shaders in Dragon's Edge 1.11.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -28,7 +28,7 @@
 <p align="center">
   <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>12</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>22</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
   <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>9</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>9</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
-  <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>15</sub><br>
+  <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>16</sub><br>
   <a href="#libs">Libraries</a>&nbsp;<sub>43</sub>
 </p>
 
@@ -353,6 +353,7 @@ Faster rendering, lighter game logic and less memory.
 | [**Clumps**](https://www.curseforge.com/minecraft/mc-mods/clumps) | Merges experience orbs to cut lag. | Jaredlll08 |
 | [**Fast Leaf Decay**](https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay) | Leaves disappear quickly after a tree is cut. | olafskiii |
 | [**Load My F\*\*\*ing Tags**](https://www.curseforge.com/minecraft/mc-mods/lmft) | A broken tag entry no longer stops a world from loading. | Blodhgarm |
+| [**Draggle-Tail Utils x Beyond the Bond Compat**](https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils-x-beyond-the-bond-compat) | Lets Draggle-Tail Utils and Beyond the Bond run together. Both change the same line of FAUNA Engine's flight code, and without it the game does not start. Made for this pack. | SENSE |
 | [**spark**](https://www.curseforge.com/minecraft/mc-mods/spark) | Finds the cause of lag: run /spark profiler on a server or in singleplayer. | lucko |
 | [**Dynamic FPS**](https://www.curseforge.com/minecraft/mc-mods/dynamic-fps)<br><sub>client only</sub> | Lowers the frame rate and volume while the game is in the background or minimised. | juliand665 |
 

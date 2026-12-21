@@ -22,13 +22,16 @@ The images load from this repository's `branding/` folder, which only works
 while the repository is public. If it is private, upload the files from
 `branding/` in the editor instead, in the order they appear.
 
+Each badge gives a width as well as a height: CurseForge drops an image's height but keeps its width.
+`python3 tools/build_modlist.py --check` says when a width no longer matches its badge.
+
 ```html
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/banner.png" alt="Dragon's Edge" width="800"></p>
-<p style="text-align: center;"><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/mods.png" alt="Mod count" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/quests.png" alt="Quest count" height="50"> <a href="https://github.com/ISenseHostility/dragons-edge"><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/github.png" alt="Source on GitHub" height="50"></a></p>
+<p style="text-align: center;"><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/minecraft.png" alt="Minecraft 1.21.1" width="154" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/neoforge.png" alt="NeoForge 21.1.268" width="148" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/mods.png" alt="Mod count" width="104" height="50"> <img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/quests.png" alt="Quest count" width="122" height="50"> <a href="https://github.com/ISenseHostility/dragons-edge"><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/badges/github.png" alt="Source on GitHub" width="158" height="50"></a></p>
 <p><strong>Explore a wild world, befriend dragons, and build a village worth coming home to.</strong></p>
 <p>Dragon's Edge is a <em>How to Train Your Dragon</em> modpack built around <a href="https://www.curseforge.com/minecraft/mc-mods/book-of-dragons">Book of Dragons</a>. You wash ashore with nothing. By the end you ride a dragon whose trust you earned, over a village you founded.</p>
 <p>There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.</p>
-<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>225 mods</strong>, <strong>494 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
+<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>226 mods</strong>, <strong>494 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-1-dragons.png" alt="Befriend Dragons" width="800"></p>
 <p>Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.</p>
 <p>A tamed dragon sheds scales you can shear. Each species' scales craft into something of their own, from Monstrous Nightmare fire charges to the Whispering Death Pick, and Fireproof Scalemail makes your gear fireproof, as netherite is.</p>

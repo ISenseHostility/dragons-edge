@@ -1564,6 +1564,14 @@
       "note": "A broken tag entry no longer stops a world from loading."
     },
     {
+      "projectID": 1892045,
+      "name": "Draggle-Tail Utils x Beyond the Bond Compat",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils-x-beyond-the-bond-compat",
+      "category": "perf",
+      "note": "Lets Draggle-Tail Utils and Beyond the Bond run together. Both change the same line of FAUNA Engine's flight code, and without it the game does not start. Made for this pack."
+    },
+    {
       "projectID": 361579,
       "name": "spark",
       "author": "lucko",
