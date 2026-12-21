@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "food_enhancements:bowl_of_water"
+    },
+    {
+      "tag": "dragonsedge:fish_bones"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "food_enhancements:bowl_of_fish_bones"
+  }
+}

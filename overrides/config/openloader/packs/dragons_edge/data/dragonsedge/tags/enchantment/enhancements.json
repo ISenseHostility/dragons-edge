@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "enchantment_enhancements:beheading",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:berserker",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:dodge",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:dropper",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:enduring",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:explosive_tip",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:freeze",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:magic_protection",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:paralysis",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:reflection",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:scared",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:sickle",
+      "required": false
+    }
+  ]
+}

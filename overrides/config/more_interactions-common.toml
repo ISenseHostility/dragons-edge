@@ -1,0 +1,58 @@
+[brokenToolDrops]
+	#Enables material drops from broken tools. Uses the tool's repair material: planks, cobblestone, iron, gold, diamond or netherite.
+	enabled = true
+
+[crackBricks]
+	#Lets pickaxes (the more_interactions:is_pickaxe item tag) crack bricks.
+	enabled = true
+	#Which blocks can be cracked, and what they turn into, as "<block> -> <cracked block>".
+	bricks = ["minecraft:stone_bricks -> minecraft:cracked_stone_bricks", "minecraft:infested_stone_bricks -> minecraft:infested_cracked_stone_bricks", "minecraft:nether_bricks -> minecraft:cracked_nether_bricks", "minecraft:polished_blackstone_bricks -> minecraft:cracked_polished_blackstone_bricks", "minecraft:deepslate_bricks -> minecraft:cracked_deepslate_bricks", "minecraft:deepslate_tiles -> minecraft:cracked_deepslate_tiles"]
+
+[shearWithSword]
+	#Lets swords (the more_interactions:is_sword item tag) shear sheep (the more_interactions:is_sheep entity tag).
+	enabled = true
+	#Damage done to the sheep while shearing it, in half hearts.
+	damage = 1.0
+
+[foodPoisoning]
+	#Enables food poisoning.
+	enabled = true
+	#The chance to get food poisoning from one piece of raw food, in percent (0 to 100).
+	chance = 50
+	#How long food poisoning lasts, in seconds.
+	durationSeconds = 20
+	#How bad food poisoning is: WEAK, MILD or SEVERE (Hunger I, II or III). AUTO follows the difficulty: none on Peaceful, WEAK on Easy, MILD on Normal and SEVERE on Hard.
+	#Allowed Values: AUTO, WEAK, MILD, SEVERE
+	severity = "AUTO"
+
+[touchCactus]
+	#Enables getting hurt by punching a cactus.
+	enabled = true
+	#Damage taken from punching a cactus, in half hearts.
+	damage = 2.0
+
+[pluckFeathers]
+	#Lets shears (the more_interactions:is_shears item tag) pluck feathers from chickens (the more_interactions:is_chicken entity tag).
+	enabled = true
+	#Damage done to the chicken by plucking a feather, in half hearts.
+	damage = 1.0
+	#How long a plucked chicken needs to grow its feather back before it can be plucked again, in seconds.
+	regrowSeconds = 60
+
+[squids]
+	#Squids hunt baby turtles.
+	attackBabyTurtles = true
+	#Squids attack the boats of players sailing over them. Never happens on Peaceful.
+	attackBoats = true
+	#Damage done by one squid bite, in half hearts. A boat breaks when it takes more than 4 damage in a short time.
+	damage = 3.0
+	#Squid bites can break a boat. When false, bites only rock the boat.
+	breakBoats = false
+	#Squid bites can also break a boat or raft with a chest, which spills its cargo into the water. Needs breakBoats.
+	breakChestBoats = false
+
+[touchFire]
+	#Enables getting burned by punching fire.
+	enabled = true
+	#How long you burn after punching fire, in seconds.
+	burnSeconds = 4

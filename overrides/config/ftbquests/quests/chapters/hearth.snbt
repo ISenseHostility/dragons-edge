@@ -2249,5 +2249,113 @@
 			x: 13.5d
 			y: 12.5d
 		}
+		{
+			dependencies: ["3AD0B51802D3A55E"]
+			icon: { id: "food_enhancements:cooked_chicken_skewer" }
+			id: "FE1305E162D33389"
+			optional: true
+			rewards: [
+				{
+					id: "C88CDF67E880EB8B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5F1CA002252196AF"
+					item: { count: 4, id: "minecraft:cooked_chicken" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "D1629AE9E2E2ACFF"
+					item: { count: 1, id: "food_enhancements:cooked_chicken_skewer" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["FE1305E162D33389"]
+			icon: { id: "food_enhancements:smoldering_marshmallow" }
+			id: "B2F4BDA722E6C542"
+			optional: true
+			rewards: [
+				{
+					id: "5EF182D04F266D8F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "F72ACEC073E4C2B7"
+					item: { count: 8, id: "minecraft:sugar" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "592E6443D9E687D5"
+					item: { count: 1, id: "food_enhancements:smoldering_marshmallow" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["70311D1CA28FB747"]
+			icon: { id: "crustaceans:cooked_crab" }
+			id: "CCA1263B61A0AE86"
+			optional: true
+			rewards: [
+				{
+					id: "9B0A850BD2C5ADCA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6CDEB8F7CD906D1B"
+					item: { count: 2, id: "crustaceans:cooked_lobster" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2FB2F48922DEE471"
+					item: { count: 1, id: "crustaceans:cooked_crab" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6100D979B52D9387"]
+			icon: { id: "food_enhancements:fish_soup" }
+			id: "536A119BF629CAC2"
+			optional: true
+			rewards: [
+				{
+					id: "6BD0CAB08E419F1A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "03087D815F247CE4"
+					item: { count: 4, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "9EA5E0477ACC7997"
+					item: { count: 1, id: "food_enhancements:fish_soup" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.5d
+		}
 	]
 }

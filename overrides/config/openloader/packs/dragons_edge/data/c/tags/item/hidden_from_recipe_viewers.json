@@ -8,6 +8,10 @@
     {"id": "bookofdragons:gronckle_egg", "required": false},
     {"id": "bookofdragons:monstrous_nightmare_egg", "required": false},
     {"id": "bookofdragons:speed_stinger_egg", "required": false},
-    {"id": "bookofdragons:whispering_death_egg", "required": false}
+    {"id": "bookofdragons:whispering_death_egg", "required": false},
+    {"id": "food_enhancements:cake_slice", "required": false},
+    {"id": "food_enhancements:fried_egg", "required": false},
+    {"id": "food_enhancements:milk_bottle", "required": false},
+    {"id": "food_enhancements:pumpkin_slice", "required": false}
   ]
 }

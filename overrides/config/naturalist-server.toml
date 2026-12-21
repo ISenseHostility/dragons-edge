@@ -22,7 +22,7 @@
 		black_bear_removed = false
 		boar_removed = false
 		capybara_removed = false
-		crab_removed = false
+		crab_removed = true
 		deer_removed = false
 		duck_removed = false
 		elephant_removed = false

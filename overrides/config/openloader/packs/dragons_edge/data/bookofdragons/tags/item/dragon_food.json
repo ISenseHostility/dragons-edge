@@ -4,6 +4,22 @@
     {
       "id": "aquaculture:fish_fillet_raw",
       "required": false
+    },
+    {
+      "id": "crustaceans:crab",
+      "required": false
+    },
+    {
+      "id": "crustaceans:cooked_crab",
+      "required": false
+    },
+    {
+      "id": "crustaceans:lobster",
+      "required": false
+    },
+    {
+      "id": "crustaceans:cooked_lobster",
+      "required": false
     }
   ]
 }

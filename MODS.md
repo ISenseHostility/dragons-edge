@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="branding/badges/mods.png" alt="214 mods" height="50">
+  <img src="branding/badges/mods.png" alt="220 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.9.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.10.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 214 mods, resource packs and shaders in Dragon's Edge 1.9.0, grouped by what they do in the pack.<br>
+  All 220 mods, resource packs and shaders in Dragon's Edge 1.10.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -26,8 +26,8 @@
 <br>
 
 <p align="center">
-  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>9</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>21</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
-  <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>8</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>7</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
+  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>11</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>22</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
+  <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>9</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>9</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
   <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>15</sub><br>
   <a href="#libs">Libraries</a>&nbsp;<sub>39</sub>
 </p>
@@ -50,6 +50,8 @@ The dragons, and every other creature that shares their world.
 | [**Waddles**](https://www.curseforge.com/minecraft/mc-mods/waddles) | Adélie penguins on cold shores. | Girafi |
 | [**Upgrade Aquatic**](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic) | A livelier ocean: new fish, jellyfish, thrashers, coral and underwater blocks. | TeamAbnormals |
 | [**Nyf's Spiders**](https://www.curseforge.com/minecraft/mc-mods/nyfs-spiders) | Spiders climb walls and ceilings properly. | Nyfaria |
+| [**Crustaceans**](https://www.curseforge.com/minecraft/mc-mods/crustaceans) | Crabs on sandy beaches and lobsters on the sea floor. Catch them in a bucket and cook them; a crab's claw brews a Potion of Water Breathing. Mind the pinch. | SENSE |
+| [**Improved Slimes**](https://www.curseforge.com/minecraft/mc-mods/improved-slimes) | Tougher slimes that shrug off blades and knockback but fear fire and magic, so dragon fire makes short work of them. Now and then a giant one turns up. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -83,6 +85,7 @@ Terrain, biomes and the places worth flying to.
 | [**Snow! Real Magic!**](https://www.curseforge.com/minecraft/mc-mods/snow-real-magic) | Snow that settles in layers on stairs, fences and plants. | Snownee |
 | [**Snow Under Trees**](https://www.curseforge.com/minecraft/mc-mods/snow-under-trees) | Snow settles under trees in snowy biomes. | bl4ckscor3 |
 | [**Rare Ice**](https://www.curseforge.com/minecraft/mc-mods/rare-ice) | Items frozen inside ice in cold places, waiting to be broken out. | shedaniel |
+| [**More Interactions**](https://www.curseforge.com/minecraft/mc-mods/more-interactions) | Small touches: shear a sheep with a sword, pluck a feather from a chicken with shears, crack bricks with a pickaxe, and a broken tool leaves a piece of its material. Raw meat can make you ill, cacti and fire hurt bare hands, and squids nip at boats. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -168,6 +171,7 @@ Crops, fishing, cooking and brewing.
 | [**Serene Seasons**](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) | Seasons that change the weather and which crops will grow. | TheAdubbz |
 | [**RightClickHarvest**](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest) | Right-click a ripe crop to harvest and replant it. | jamalam360 |
 | [**Snad**](https://www.curseforge.com/minecraft/mc-mods/snad) | Sand that grows sugar cane and cacti faster. | TheRoBrit |
+| [**Food Enhancements**](https://www.curseforge.com/minecraft/mc-mods/food-enhancements) | Over eighty foods and drinks from things you already have: skewers, pies, soups, juices, wines, caramel, marshmallows and toast. Spiders, squid and bats drop ingredients, and birch leaves now and then drop a green apple. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -187,6 +191,8 @@ Armour, weapons, enchanting and spawners.
 | [**Apothic Spawners**](https://www.curseforge.com/minecraft/mc-mods/apothic-spawners) | Spawners you can pick up, move and modify. | Shadows\_of\_Fire |
 | [**Cosmetic Armor Reworked**](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | Wear one set of armour for looks and another for protection. | LainMI |
 | [**Wither Skeleton Tweaks**](https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks) | Changes to wither skeletons, including where they spawn. | Shadows\_of\_Fire |
+| [**Primitive Start**](https://www.curseforge.com/minecraft/mc-mods/primitive-start) | A harder first day. Trees need an axe, so the first tools are bone, bound with sticks from leaves. Iron needs a copper-reinforced pickaxe, and bone tools can be reinforced with copper and plated with gold. | SENSE |
+| [**Enchantment Enhancements**](https://www.curseforge.com/minecraft/mc-mods/enchantment-enhancements) | Twelve new enchantments, from Sickle and Beheading to Dodge and Reflection, and six new curses. The enchanting table can lay a curse on gear, though never on a book. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -199,7 +205,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 486 quests in nine chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 494 quests in nine chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |
@@ -362,7 +368,7 @@ Code that other mods need. Each says which mods require it.
 |:--|:--|:--|
 | [**Architectury API**](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | Required by Better Archeology, Critters and Companions, Epic Knights, FTB Library, FTB Quests, FTB Teams, JamLib, Rare Ice, RightClickHarvest, Simple Discord Rich Presence and Sky Villages. | shedaniel |
 | [**Athena**](https://www.curseforge.com/minecraft/mc-mods/athena) | Required by Chipped. | terrariumearth |
-| [**Balm**](https://www.curseforge.com/minecraft/mc-mods/balm) | Required by Crafting Tweaks, Inventory Essentials, KleeSlabs, NetherPortalFix, TrashSlot and Waystones. | BlayTheNinth |
+| [**Balm**](https://www.curseforge.com/minecraft/mc-mods/balm) | Required by Crafting Tweaks, Crustaceans, Enchantment Enhancements, Food Enhancements, Improved Slimes, Inventory Essentials, KleeSlabs, More Interactions, NetherPortalFix, Primitive Start, TrashSlot and Waystones. | BlayTheNinth |
 | [**BlockUI**](https://www.curseforge.com/minecraft/mc-mods/blockui) | Required by MineColonies and Structurize. | Raycoms |
 | [**Blueprint**](https://www.curseforge.com/minecraft/mc-mods/blueprint) | Required by Upgrade Aquatic. | TeamAbnormals |
 | [**Bookshelf**](https://www.curseforge.com/minecraft/mc-mods/bookshelf) | Required by Tips. | DarkhaxDev |

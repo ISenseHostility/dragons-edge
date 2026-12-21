@@ -818,7 +818,7 @@
 					id: "79E4DE8938215527"
 					observe_type: 5
 					timer: 20L
-					to_observe: "naturalist:crab"
+					to_observe: "crustaceans:crab"
 					type: "observation"
 				}
 			]
@@ -2372,6 +2372,35 @@
 				}
 			]
 			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6283F89EDBD2FC3D"]
+			icon: { id: "crustaceans:lobster" }
+			id: "F67FF60B0CC45FD5"
+			optional: true
+			rewards: [
+				{
+					id: "A6F8A9A79572189C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7B56487A784F1A87"
+					item: { count: 2, id: "crustaceans:claw" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2A2B64F3E60BD2C5"
+					observe_type: 5
+					timer: 20L
+					to_observe: "crustaceans:lobster"
+					type: "observation"
+				}
+			]
+			x: 16.5d
 			y: 2.0d
 		}
 	]
