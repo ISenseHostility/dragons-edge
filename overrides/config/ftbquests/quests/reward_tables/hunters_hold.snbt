@@ -1,0 +1,11 @@
+{
+	id: "300BF43F172749B2"
+	loot_size: 1
+	order_index: 36
+	rewards: [
+		{ id: "5D7895FD7506FBE7", item: { count: 1, id: "draggletailutils:dragon_eye_lens" }, type: "item" }
+		{ id: "7F3C10A5E7D3158F", item: { count: 3, id: "draggletailutils:dragon_tooth" }, type: "item" }
+		{ id: "303E36A290812694", item: { count: 6, id: "draggletailutils:sagefruit" }, type: "item" }
+		{ id: "504EA7510C4A2BCE", item: { count: 8, id: "bookofdragons:gronckle_iron" }, type: "item" }
+	]
+}

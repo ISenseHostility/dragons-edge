@@ -1,0 +1,120 @@
+{
+  "criteria": {
+    "boulder": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map",
+            "components": {
+              "minecraft:custom_name": "\"Boulder Dragon Eye map\""
+            }
+          }
+        ]
+      }
+    },
+    "mystery": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map",
+            "components": {
+              "minecraft:custom_name": "\"Mystery Dragon Eye map\""
+            }
+          }
+        ]
+      }
+    },
+    "sharp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map",
+            "components": {
+              "minecraft:custom_name": "\"Sharp Dragon Eye map\""
+            }
+          }
+        ]
+      }
+    },
+    "stoker": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map",
+            "components": {
+              "minecraft:custom_name": "\"Stoker Dragon Eye map\""
+            }
+          }
+        ]
+      }
+    },
+    "strike": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map",
+            "components": {
+              "minecraft:custom_name": "\"Strike Dragon Eye map\""
+            }
+          }
+        ]
+      }
+    },
+    "tidal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map",
+            "components": {
+              "minecraft:custom_name": "\"Tidal Dragon Eye map\""
+            }
+          }
+        ]
+      }
+    },
+    "tracker": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map",
+            "components": {
+              "minecraft:custom_name": "\"Tracker Dragon Eye map\""
+            }
+          }
+        ]
+      }
+    },
+    "unknown": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map",
+            "components": {
+              "minecraft:custom_name": "\"Unknown Dragon Eye map\""
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "boulder",
+      "mystery",
+      "sharp",
+      "stoker",
+      "strike",
+      "tidal",
+      "tracker",
+      "unknown"
+    ]
+  ]
+}

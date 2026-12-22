@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "freed": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "#bookofdragons:dragons",
+          "nbt": "{Tags:[\"dragonsedge.netted\"],IsCaughtByNet:0b}"
+        }
+      }
+    }
+  }
+}

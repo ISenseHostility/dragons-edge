@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "draggletailutils:northern_hunter_ship",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:medium_hunter_ship",
+      "required": false
+    }
+  ]
+}

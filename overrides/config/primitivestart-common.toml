@@ -2,13 +2,25 @@
 boneDropItem = "minecraft:bone"
 #Use shears on a chicken to pluck a feather from it.
 enablePlucking = false
-#Breaking leaves has a chance to drop a stick.
+#Breaking leaves (the block tag #primitivestart:drops_sticks) has a chance to drop a stick.
 enableStickDrops = true
-#Animals have a chance to drop extra bones when they die.
+#Animals (the entity type tag #primitivestart:drops_extra_bones) have a chance to drop extra bones when they die.
 enableBoneDrops = true
 #Chance (0-100) for leaves to drop a stick.
 stickDropChance = 15
-#Logs (#minecraft:logs) can only be harvested with an axe. Without one they break slowly and drop nothing.
+#Logs (the block tag #primitivestart:needs_axe) can only be harvested with an axe. Without one they break slowly and drop nothing.
 requireAxeForLogs = true
 #Item ID dropped when plucking a chicken (e.g. 'minecraft:feather').
 featherDropItem = "minecraft:feather"
+#How many more extra bones each level of Looting can add, at the same chance (0-64). 0 turns the bonus off.
+boneDropLootingBonus = 1
+#How many extra bones an animal can drop (0-64).
+boneDropCount = 2
+#The first time a player hits a log without an axe, tell them on the action bar that logs need one.
+showLogHint = true
+#How many seconds a plucked chicken's feathers take to grow back. Until then it can't be plucked again.
+featherRegrowSeconds = 300
+#Only drop extra bones when a player killed the animal, so mob farms don't flood bones.
+boneDropsRequirePlayerKill = false
+#Chance (0-100) for each of those bones to drop.
+boneDropChance = 50

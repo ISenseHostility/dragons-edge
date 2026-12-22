@@ -8,11 +8,11 @@
   <img src="branding/badges/mods.png" alt="226 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.11.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.12.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 226 mods, resource packs and shaders in Dragon's Edge 1.11.0, grouped by what they do in the pack.<br>
+  All 226 mods, resource packs and shaders in Dragon's Edge 1.12.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -206,7 +206,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 494 quests in nine chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 527 quests in ten chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |
@@ -407,7 +407,7 @@ Code that other mods need. Each says which mods require it.
 | [**Resourceful Lib**](https://www.curseforge.com/minecraft/mc-mods/resourceful-lib) | Required by Chipped and Handcrafted. | ThatGravyBoat |
 | [**Searchables**](https://www.curseforge.com/minecraft/mc-mods/searchables)<br><sub>client only</sub> | Required by Controlling. | Jaredlll08 |
 | [**Sophisticated Core**](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | Required by Sophisticated Backpacks. | P3pp3rF1y |
-| [**Super Simple Racing Rings**](https://www.curseforge.com/minecraft/mc-mods/super-simple-racing-rings) | Rings to build race tracks from, with time limits and rewards. Required by Draggle-Tail Utils, whose racing tracks are made of them. | AliceTheKitsune |
+| [**Super Simple Racing Rings**](https://www.curseforge.com/minecraft/mc-mods/super-simple-racing-rings) | Rings to build race tracks from, with time limits and rewards. The pack adds recipes for the rings, the arrows that point to the next one and the four tools that set them up. Required by Draggle-Tail Utils, whose racing tracks are made of them. | AliceTheKitsune |
 | [**SuperMartijn642's Config Lib**](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) | Required by Durability Tooltip. | SuperMartijn642 |
 | [**YetAnotherConfigLib**](https://www.curseforge.com/minecraft/mc-mods/yacl) | Required by Critters and Companions and Sounds. | isXander |
 | [**YUNG's API**](https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge) | Required by all eight YUNG's Better mods. | YUNGNICKYOUNG |

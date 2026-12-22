@@ -1,0 +1,28 @@
+name: Check the pack
+
+# Runs the repository's own check on every push and pull request: the mod list,
+# the quest book, the default keys, the badges and the settings that name files.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Not actions/checkout: it starts a SHA-1 repository, and this one uses SHA-256 commit ids.
+      - name: Get the repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git init --quiet --object-format=sha256 .
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+          git fetch --quiet --depth 1 origin "$GITHUB_SHA"
+          git checkout --quiet FETCH_HEAD
+      - name: Check the pack's files against each other
+        run: python3 tools/build_modlist.py --check

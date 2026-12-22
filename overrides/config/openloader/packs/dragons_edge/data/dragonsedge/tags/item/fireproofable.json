@@ -97,6 +97,62 @@
       "required": false
     },
     {
+      "id": "draggletailutils:dragon_hunter_bow",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:dragon_proof_axe",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:dragon_proof_mace",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:dragon_proof_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:gronckle_iron_mace",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:gronckle_iron_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:rusty_dragon_proof_axe",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:rusty_dragon_proof_mace",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:rusty_dragon_proof_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:slightly_rusty_dragon_proof_axe",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:slightly_rusty_dragon_proof_mace",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:slightly_rusty_dragon_proof_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:two_headed_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:viking_axe",
+      "required": false
+    },
+    {
       "id": "farmersdelight:diamond_knife",
       "required": false
     },
@@ -1462,6 +1518,78 @@
     },
     {
       "id": "minecraft:wooden_sword",
+      "required": false
+    },
+    {
+      "id": "primitivestart:bone_axe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:bone_hoe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:bone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:bone_shears",
+      "required": false
+    },
+    {
+      "id": "primitivestart:bone_shovel",
+      "required": false
+    },
+    {
+      "id": "primitivestart:bone_sword",
+      "required": false
+    },
+    {
+      "id": "primitivestart:plated_bone_axe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:plated_bone_hoe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:plated_bone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:plated_bone_shears",
+      "required": false
+    },
+    {
+      "id": "primitivestart:plated_bone_shovel",
+      "required": false
+    },
+    {
+      "id": "primitivestart:plated_bone_sword",
+      "required": false
+    },
+    {
+      "id": "primitivestart:reinforced_bone_axe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:reinforced_bone_hoe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:reinforced_bone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "primitivestart:reinforced_bone_shears",
+      "required": false
+    },
+    {
+      "id": "primitivestart:reinforced_bone_shovel",
+      "required": false
+    },
+    {
+      "id": "primitivestart:reinforced_bone_sword",
       "required": false
     },
     {

@@ -7,7 +7,7 @@
   "tip.dragonsedge.treats": "Every dragon has a treat: gold ore for a Gronckle, pufferfish for a Zippleback, tropical fish for a Nadder or a Night Fury.",
   "tip.dragonsedge.gronckle_iron": "Magnum Torches keep monsters from spawning around your village, and they need Gronckle Iron. A tamed Gronckle makes it from rock.",
   "tip.dragonsedge.roost_maps": "Towers, sky villages and old treasure rooms can hold roost maps. Right-click one to find its roost.",
-  "tip.dragonsedge.whistle": "A Dragon Whistle calls its dragon from far away, as long as you are outside in the Overworld.",
+  "tip.dragonsedge.whistle": "A Dragon Whistle calls its dragon from far away, as long as you are outside in the Overworld. Put it in the whistle slot beside your inventory and F6 blows it.",
   "tip.dragonsedge.plush": "Many dragons treat plushes as toys and will play with one.",
   "tip.dragonsedge.fireproof": "Eight dragon scales around a slime ball make Fireproof Scalemail, which fire and lava cannot destroy.",
   "tip.dragonsedge.sky_villages": "Some villages are built above the clouds. You will need a dragon to reach them.",
@@ -31,5 +31,12 @@
   "tip.dragonsedge.dragon_colours": "An Albino or Melanistic Essence turns a dragon white or black for good. Brew one from an Albino or Melanistic Draconic Root.",
   "tip.dragonsedge.first_tools": "No axe yet? Break leaves for sticks. Bones and sticks make your first tools, and animals often drop a bone or two.",
   "tip.dragonsedge.copper_iron": "Iron ore needs a copper-reinforced pickaxe: a reinforcement template, a bone pickaxe and raw copper at a smithing table.",
-  "tip.dragonsedge.raw_food": "Raw meat and fish can give you food poisoning. Cook them first, even if it is only on a campfire."
+  "tip.dragonsedge.raw_food": "Raw meat and fish can give you food poisoning. Cook them first, even if it is only on a campfire.",
+  "tip.dragonsedge.netted_dragon": "Found a dragon wound up in a hunters' net? Right-click it to pull the net away.",
+  "tip.dragonsedge.cursed_statue": "Cannot place or break blocks near a hunters' camp? A cursed statue is awake nearby. Empty your hands, sneak and right-click it to put it to sleep.",
+  "tip.dragonsedge.dragon_root": "Hunters' arrows are dipped in dragon root and knock a dragon out for a minute. A Dragon Root Remedy wakes it at once.",
+  "tip.dragonsedge.dragon_nip": "Dragon nip calms a wild dragon for a few seconds. Sagefruit makes it friendly for good, as long as nobody hits it.",
+  "tip.dragonsedge.dragon_eye": "A Dragon Eye needs a tooth to open, dragon fire to light it, and a lens and an empty map to draw where it looks.",
+  "tip.dragonsedge.spatripper": "The Noxious Spatripper lives in swamps and along rivers, and wild ones attack on sight. It cannot say no to a pufferfish.",
+  "tip.dragonsedge.racing_rings": "Racing Rings and Racing Arrows can be crafted, and four ring tools move, turn, resize and sort them into tracks. Lay out a course for your dragon."
 }

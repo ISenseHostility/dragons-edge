@@ -1,0 +1,708 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragon_hunters"
+	group: "0D578979369BB77C"
+	icon: { id: "draggletailutils:unlocked_dragon_eye" }
+	id: "108AE84152141EB1"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2B5A34415F0B2943"]
+			icon: { id: "draggletailutils:net_item" }
+			id: "1208F702D04798FE"
+			rewards: [
+				{
+					id: "1D8D7DA4BC64252F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "50B91C06305E3523"
+					item: { count: 8, id: "draggletailutils:dragon_nip" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3303247262E982F1"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:dark_oak_gronckle_wooden_head" }
+			id: "7C1E9A1BB7F138ED"
+			rewards: [
+				{
+					id: "504BC842D14D10B0"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "319EFD9FE6CFB52B"
+					item: { count: 16, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "716DE089757BEE58"
+					structure: "draggletailutils:hunter_camp"
+					type: "structure"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:net_item" }
+			id: "5635168006D357D6"
+			rewards: [
+				{
+					id: "3934E15D5DECAAB5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "371AD576F67B977C"
+					item: { count: 2, id: "draggletailutils:sagefruit" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:free_netted_dragon"
+					criterion: ""
+					icon: { id: "draggletailutils:net_item" }
+					id: "341837F19159824E"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:owl_pin_collection" }
+			id: "130B0748C7AA1C5B"
+			optional: true
+			rewards: [
+				{
+					id: "570FC21BE366648B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "32A960BEA94090D6"
+					item: { count: 4, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:hunter_trinket"
+					criterion: ""
+					icon: { id: "draggletailutils:owl_pin_collection" }
+					id: "53B089C48312E7A0"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:black_banner" }
+			id: "5A993D2D598803FF"
+			rewards: [
+				{
+					id: "154C42996853AAFB"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "15D394D94CEDE4EA"
+					item: { count: 2, id: "minecraft:map" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "36BE9075E0E83E30"
+					structure: "#dragonsedge:hunter_ships"
+					type: "structure"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:cursed_statue" }
+			id: "16137FC6AC84DBF2"
+			rewards: [
+				{
+					id: "10A9FFA5D4B505EE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "59A3E880FAAFAA4F"
+					item: { count: 8, id: "minecraft:glowstone" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:quiet_cursed_statue"
+					criterion: ""
+					icon: { id: "draggletailutils:cursed_statue" }
+					id: "73F560EBD89CBC03"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:rusty_dragon_proof_axe" }
+			id: "35D93D28D1901749"
+			optional: true
+			rewards: [
+				{
+					id: "1621F24B17E1C9B3"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "74629D77251E5B39"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5DE9338E4A1C4C33"
+					structure: "draggletailutils:hunter_outpost"
+					type: "structure"
+				}
+			]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:dragon_hunter_bow" }
+			id: "3C5198BE70444C6B"
+			rewards: [
+				{
+					id: "1FCCEB16BE232250"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "349AFA1740D8B0FF"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "draggletailutils:dragon_hunter"
+					entityTypeTag: "#dragonsedge:dragon_hunters"
+					icon: { id: "draggletailutils:dragon_hunter_bow" }
+					id: "37FC102F62DE116E"
+					type: "kill"
+					value: 10L
+				}
+			]
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7C1E9A1BB7F138ED"
+				"5635168006D357D6"
+				"130B0748C7AA1C5B"
+				"5A993D2D598803FF"
+				"16137FC6AC84DBF2"
+				"35D93D28D1901749"
+				"3C5198BE70444C6B"
+			]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:oak_gronckle_wooden_head" }
+			id: "342959C2B8F68C5B"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					id: "1C7D77571EADBB67"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "779FB8108F0F5B7B"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "548B9388C67C1539"
+					table_id: 3462129290372925874L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "14ED6210D0649343"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			id: "5D793279755E4B53"
+			rewards: [
+				{
+					id: "3053DE14CB5EF27F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "38EE99FE650E563B"
+					item: { count: 6, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "75B6CEAFFD479903"
+					item: { count: 1, id: "draggletailutils:locked_dragon_eye" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D793279755E4B53"]
+			id: "786331093E53A7BC"
+			rewards: [
+				{
+					id: "33C88F287EB4FCB1"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "74EA96694E5AF4F0"
+					item: { count: 1, id: "draggletailutils:dragon_tooth" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "13E9AB35E8ACA08A"
+					item: { count: 1, id: "draggletailutils:dragon_tooth" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["786331093E53A7BC"]
+			id: "5595291244EDB962"
+			rewards: [
+				{
+					id: "79AAE6A18CA96173"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5DA972E09671E83F"
+					item: { count: 8, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "517328F93C01C59E"
+					item: { count: 1, id: "draggletailutils:unlocked_dragon_eye" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5595291244EDB962"]
+			id: "58484801D0761AB2"
+			rewards: [
+				{
+					id: "36B7F4DD24347302"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "700D4CB9D1B9E628"
+					item: { count: 2, id: "minecraft:campfire" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3C76874A4B47C660"
+					item: { count: 1, id: "draggletailutils:fire_bowl" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58484801D0761AB2"]
+			id: "57B860B46DBFAF1F"
+			rewards: [
+				{
+					id: "3B46375AD6F687F3"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "13B064EE7D670742"
+					item: { count: 2, id: "minecraft:map" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D60725E030F34C0"
+					item: { count: 1, id: "draggletailutils:dragon_eye_lens" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57B860B46DBFAF1F"]
+			icon: { id: "draggletailutils:unlocked_dragon_eye" }
+			id: "70D265C3F71102E6"
+			rewards: [
+				{
+					id: "34E3D5357A950EC8"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "798161C85753E9CE"
+					item: { count: 8, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:dragon_eye_map"
+					criterion: ""
+					icon: { id: "minecraft:filled_map" }
+					id: "112444830D0553A1"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:magma_block" }
+			id: "7A61A450C6476188"
+			rewards: [
+				{
+					id: "170A70A8663C784E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7758759CFF2BF0D1"
+					item: { count: 4, id: "draggletailutils:sagefruit" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "37B90A9E39E9FE8C"
+					structure: "#dragonsedge:dragon_lairs"
+					type: "structure"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A61A450C6476188"]
+			icon: { id: "draggletailutils:dragon_skull_1" }
+			id: "38E48D3F5D1C1F3B"
+			optional: true
+			rewards: [
+				{
+					id: "55F06A27D93037C4"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "39424192F7BBA2E9"
+					item: { count: 12, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "1B4A013240F35CAA"
+					table_id: 1613660506286769382L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					icon: { id: "minecraft:magma_block" }
+					id: "706E4BF48D00B113"
+					structure: "draggletailutils:dragon_lair_volcano"
+					type: "structure"
+				}
+				{
+					icon: { id: "minecraft:mossy_stone_bricks" }
+					id: "155A98AD1560736A"
+					structure: "draggletailutils:dragon_lair_rookery"
+					type: "structure"
+				}
+				{
+					icon: { id: "minecraft:short_grass" }
+					id: "5C94667DF683EC86"
+					structure: "draggletailutils:dragon_lair_oasis"
+					type: "structure"
+				}
+			]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:dragon_nip" }
+			id: "35666AE2A9FA527F"
+			rewards: [
+				{
+					id: "52D1F6F066081A6D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1632974CA51BC6BD"
+					item: { count: 4, id: "draggletailutils:dragon_nip" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:calm_dragon"
+					criterion: ""
+					icon: { id: "draggletailutils:dragon_nip" }
+					id: "16012A335C9B35CE"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:dragon_root" }
+			id: "31C846B06BF02941"
+			rewards: [
+				{
+					id: "5B96477144288644"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "376D626617EAEA8D"
+					item: { count: 4, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "39DCE329E913DC03"
+					item: { count: 8, id: "draggletailutils:dragon_root" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:dragon_hunter_arrow" }
+			id: "786C89137BF2C36D"
+			optional: true
+			rewards: [
+				{
+					id: "38A2BB6AAAEE6D8E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3A30CD659ACA5D8A"
+					item: { count: 16, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5067D2618FCEC997"
+					item: { count: 8, id: "draggletailutils:dragon_hunter_arrow" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:purple_oleander" }
+			id: "7AE0E13DFDF01F89"
+			rewards: [
+				{
+					id: "15FDDBFF0FC22C71"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1FEB89258E0640E4"
+					item: { count: 8, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5EBC10107B5FD058"
+					item: { count: 1, id: "draggletailutils:dragon_root_remedy" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:eel_bucket" }
+			id: "1B08FEF2E3D5DD08"
+			rewards: [
+				{
+					id: "1AEBFCAFC7B270FA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7DCE3B61AECF8A0C"
+					item: { count: 1, id: "minecraft:bucket" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:catch_eel"
+					criterion: ""
+					icon: { id: "draggletailutils:eel_bucket" }
+					id: "583793230A22CB44"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:sagefruit" }
+			id: "3FD087E2580184A7"
+			rewards: [
+				{
+					id: "175C76742E91747F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "56D6DA92B1F639FB"
+					item: { count: 1, id: "draggletailutils:sagefruit_sapling" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:befriend_wild_dragon"
+					criterion: ""
+					icon: { id: "draggletailutils:sagefruit" }
+					id: "154A62123BDCBB90"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1208F702D04798FE"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:roaring_horn" }
+			id: "1DC56B7FEA5577DA"
+			optional: true
+			rewards: [
+				{
+					id: "3B770297F2F36678"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7448E14EAA6909C7"
+					item: { count: 1, id: "minecraft:name_tag" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5128110DC2B5C979"
+					item: { count: 1, id: "draggletailutils:roaring_horn" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.0d
+		}
+	]
+}

@@ -110,6 +110,20 @@ Simple Backups saves the world as a zip every two hours while someone is online,
 
 To restore, stop the server, move the world folder aside and unzip a backup in its place.
 
+### Bringing back a lost dragon
+
+Draggle-Tail Utils keeps a copy of each tamed dragon, so one that has died or vanished can come back without restoring the whole world. An operator does it in the game, standing where the dragon should appear:
+
+```
+/draggletail restoreDragon <file>
+```
+
+Press Tab after `restoreDragon` to see the files. They are in `draggletail_dragon_backups` in the world folder and are named after the species, such as `gronckle_<id>.nbt`. The server log names the dragon and its file each time it saves one, so search the log for the dragon's name if there are several of a species.
+
+- The copy is made when the owner right-clicks the dragon, at most once per twenty minutes of play, so the dragon comes back as it was the last time that happened. A dragon nobody has touched since 1.11.0 has no copy.
+- The dragon comes back with its owner, name and training. If the old one is still alive somewhere there will be two, so make sure it is gone first.
+- It has to be run by a player. The server console cannot.
+
 ### Finding lag
 
 spark is a profiler for when the server falls behind. As an operator, run `/spark profiler start`, play on for a few minutes, then run `/spark profiler stop`. spark answers with a link to a report that shows which mods and which parts of the world take the time. Attach that link when you report a lag problem. `/spark tps` and `/spark health` give a quick summary without a full profile.

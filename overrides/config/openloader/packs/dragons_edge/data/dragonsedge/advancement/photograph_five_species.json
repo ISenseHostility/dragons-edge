@@ -70,6 +70,16 @@
         ]
       }
     },
+    "spatripper": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "draggletailutils:spatripper"
+          }
+        ]
+      }
+    },
     "speed_stinger": {
       "trigger": "exposure:frame_exposed",
       "conditions": {
@@ -108,45 +118,6 @@
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
-      "nightfury"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "monstrousnightmare",
-      "skrill"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "monstrousnightmare",
-      "speed_stinger"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "monstrousnightmare",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "monstrousnightmare",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
       "nightfury",
       "skrill"
     ],
@@ -155,85 +126,15 @@
       "gronckle",
       "hideouszippleback",
       "hobgobbler",
-      "nightfury",
-      "speed_stinger"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "nightfury",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "nightfury",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "skrill",
-      "speed_stinger"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "skrill",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "skrill",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
       "monstrousnightmare",
       "nightfury",
-      "skrill"
+      "spatripper"
     ],
     [
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "nightfury",
       "speed_stinger"
@@ -242,6 +143,7 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "nightfury",
       "terrible_terror"
@@ -250,6 +152,7 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "nightfury",
       "whisperingdeath"
@@ -258,6 +161,16 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "skrill",
       "speed_stinger"
@@ -266,6 +179,7 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "skrill",
       "terrible_terror"
@@ -274,6 +188,7 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "skrill",
       "whisperingdeath"
@@ -282,6 +197,34 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "speed_stinger",
       "terrible_terror"
@@ -290,6 +233,7 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "speed_stinger",
       "whisperingdeath"
@@ -298,6 +242,7 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
       "monstrousnightmare",
       "terrible_terror",
       "whisperingdeath"
@@ -306,6 +251,16 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
       "nightfury",
       "skrill",
       "speed_stinger"
@@ -314,205 +269,105 @@
       "deadlynadder",
       "gronckle",
       "hideouszippleback",
-      "nightfury",
-      "skrill",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "nightfury",
-      "skrill",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hideouszippleback",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
       "hobgobbler",
-      "monstrousnightmare",
       "nightfury",
-      "skrill"
+      "skrill",
+      "terrible_terror"
     ],
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
       "hobgobbler",
-      "monstrousnightmare",
       "nightfury",
+      "skrill",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
       "speed_stinger"
     ],
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
       "hobgobbler",
-      "monstrousnightmare",
       "nightfury",
+      "spatripper",
       "terrible_terror"
     ],
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
       "hobgobbler",
-      "monstrousnightmare",
       "nightfury",
+      "spatripper",
       "whisperingdeath"
     ],
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
       "hobgobbler",
-      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
       "skrill",
+      "spatripper",
       "speed_stinger"
     ],
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
       "hobgobbler",
-      "monstrousnightmare",
       "skrill",
+      "spatripper",
       "terrible_terror"
     ],
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
       "hobgobbler",
-      "monstrousnightmare",
       "skrill",
+      "spatripper",
       "whisperingdeath"
     ],
     [
       "deadlynadder",
       "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "speed_stinger"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
+      "hideouszippleback",
       "hobgobbler",
       "skrill",
       "speed_stinger",
@@ -521,6 +376,7 @@
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
       "hobgobbler",
       "skrill",
       "speed_stinger",
@@ -529,6 +385,7 @@
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
       "hobgobbler",
       "skrill",
       "terrible_terror",
@@ -537,6 +394,34 @@
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
       "hobgobbler",
       "speed_stinger",
       "terrible_terror",
@@ -545,6 +430,16 @@
     [
       "deadlynadder",
       "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
       "monstrousnightmare",
       "nightfury",
       "skrill",
@@ -553,357 +448,195 @@
     [
       "deadlynadder",
       "gronckle",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "monstrousnightmare",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "monstrousnightmare",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "monstrousnightmare",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "nightfury",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "gronckle",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
       "nightfury",
-      "skrill"
+      "skrill",
+      "terrible_terror"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
       "nightfury",
+      "skrill",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
       "speed_stinger"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
       "nightfury",
+      "spatripper",
       "terrible_terror"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
       "nightfury",
+      "spatripper",
       "whisperingdeath"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
       "monstrousnightmare",
       "skrill",
+      "spatripper",
       "speed_stinger"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
       "skrill",
+      "spatripper",
       "terrible_terror"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
       "skrill",
+      "spatripper",
       "whisperingdeath"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
+      "skrill",
       "speed_stinger",
       "terrible_terror"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
+      "skrill",
       "speed_stinger",
       "whisperingdeath"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "monstrousnightmare",
+      "skrill",
       "terrible_terror",
       "whisperingdeath"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
       "nightfury",
       "skrill",
+      "spatripper",
       "speed_stinger"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "nightfury",
       "skrill",
+      "spatripper",
       "terrible_terror"
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
-      "hobgobbler",
       "nightfury",
       "skrill",
+      "spatripper",
       "whisperingdeath"
     ],
     [
       "deadlynadder",
-      "hideouszippleback",
-      "hobgobbler",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "hobgobbler",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "hobgobbler",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "hobgobbler",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "hobgobbler",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "hobgobbler",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "hobgobbler",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "speed_stinger"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
+      "gronckle",
       "hideouszippleback",
       "nightfury",
       "skrill",
@@ -912,6 +645,7 @@
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
       "nightfury",
       "skrill",
@@ -920,6 +654,7 @@
     ],
     [
       "deadlynadder",
+      "gronckle",
       "hideouszippleback",
       "nightfury",
       "skrill",
@@ -928,6 +663,34 @@
     ],
     [
       "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
       "hideouszippleback",
       "nightfury",
       "speed_stinger",
@@ -936,6 +699,34 @@
     ],
     [
       "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
       "hideouszippleback",
       "skrill",
       "speed_stinger",
@@ -944,6 +735,25 @@
     ],
     [
       "deadlynadder",
+      "gronckle",
+      "hideouszippleback",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
@@ -952,565 +762,330 @@
     ],
     [
       "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "monstrousnightmare",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "hobgobbler",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "deadlynadder",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "deadlynadder",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
-      "skrill"
+      "skrill",
+      "terrible_terror"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
+      "skrill",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
       "speed_stinger"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
+      "spatripper",
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
+      "spatripper",
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
       "hobgobbler",
       "monstrousnightmare",
       "skrill",
+      "spatripper",
       "speed_stinger"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
       "skrill",
+      "spatripper",
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
       "skrill",
+      "spatripper",
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
+      "skrill",
       "speed_stinger",
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
+      "skrill",
       "speed_stinger",
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
+      "skrill",
       "terrible_terror",
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
       "hobgobbler",
       "nightfury",
       "skrill",
+      "spatripper",
       "speed_stinger"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "nightfury",
       "skrill",
+      "spatripper",
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "nightfury",
       "skrill",
+      "spatripper",
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
       "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "hobgobbler",
       "skrill",
       "speed_stinger",
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
+      "nightfury",
       "skrill",
       "speed_stinger",
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
+      "nightfury",
       "skrill",
       "terrible_terror",
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "nightfury",
       "speed_stinger",
       "terrible_terror",
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "hobgobbler",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
       "monstrousnightmare",
       "nightfury",
       "skrill",
+      "spatripper",
       "speed_stinger"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "monstrousnightmare",
       "nightfury",
       "skrill",
+      "spatripper",
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "gronckle",
-      "hideouszippleback",
       "monstrousnightmare",
       "nightfury",
       "skrill",
+      "spatripper",
       "whisperingdeath"
     ],
     [
-      "gronckle",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "monstrousnightmare",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "nightfury",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hideouszippleback",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "speed_stinger"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "terrible_terror"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "skrill",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "nightfury",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "monstrousnightmare",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "speed_stinger",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "skrill",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "nightfury",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
-      "gronckle",
-      "hobgobbler",
-      "skrill",
-      "speed_stinger",
-      "terrible_terror",
-      "whisperingdeath"
-    ],
-    [
+      "deadlynadder",
       "gronckle",
       "monstrousnightmare",
       "nightfury",
@@ -1519,6 +1094,7 @@
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "gronckle",
       "monstrousnightmare",
       "nightfury",
@@ -1527,6 +1103,7 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "gronckle",
       "monstrousnightmare",
       "nightfury",
@@ -1535,6 +1112,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "gronckle",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "gronckle",
       "monstrousnightmare",
       "nightfury",
@@ -1543,6 +1148,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "gronckle",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "gronckle",
       "monstrousnightmare",
       "skrill",
@@ -1551,6 +1184,43 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "gronckle",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "gronckle",
       "nightfury",
       "skrill",
@@ -1559,6 +1229,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "gronckle",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "gronckle",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1567,6 +1265,7 @@
       "speed_stinger"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1575,6 +1274,7 @@
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1583,6 +1283,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1591,6 +1319,7 @@
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1599,6 +1328,7 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1607,6 +1337,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1615,6 +1373,7 @@
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1623,6 +1382,7 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1631,6 +1391,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "monstrousnightmare",
@@ -1639,6 +1427,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "nightfury",
@@ -1647,6 +1463,7 @@
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "nightfury",
@@ -1655,6 +1472,7 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "nightfury",
@@ -1663,6 +1481,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "nightfury",
@@ -1671,6 +1517,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "hobgobbler",
       "skrill",
@@ -1679,6 +1553,43 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "hobgobbler",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "monstrousnightmare",
       "nightfury",
@@ -1687,6 +1598,7 @@
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "monstrousnightmare",
       "nightfury",
@@ -1695,6 +1607,7 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "hideouszippleback",
       "monstrousnightmare",
       "nightfury",
@@ -1703,6 +1616,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "monstrousnightmare",
       "nightfury",
@@ -1711,6 +1652,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "monstrousnightmare",
       "skrill",
@@ -1719,6 +1688,43 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hideouszippleback",
       "nightfury",
       "skrill",
@@ -1727,6 +1733,52 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hideouszippleback",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hideouszippleback",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
@@ -1735,6 +1787,7 @@
       "terrible_terror"
     ],
     [
+      "deadlynadder",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
@@ -1743,6 +1796,7 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
@@ -1751,6 +1805,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hobgobbler",
       "monstrousnightmare",
       "nightfury",
@@ -1759,6 +1841,34 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hobgobbler",
       "monstrousnightmare",
       "skrill",
@@ -1767,6 +1877,43 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "hobgobbler",
       "nightfury",
       "skrill",
@@ -1775,9 +1922,1162 @@
       "whisperingdeath"
     ],
     [
+      "deadlynadder",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
       "monstrousnightmare",
       "nightfury",
       "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "deadlynadder",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "deadlynadder",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "hobgobbler",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hideouszippleback",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "gronckle",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "gronckle",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "monstrousnightmare",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "hobgobbler",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hideouszippleback",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror"
+    ],
+    [
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "whisperingdeath"
+    ],
+    [
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hobgobbler",
+      "monstrousnightmare",
+      "nightfury",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hobgobbler",
+      "monstrousnightmare",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "hobgobbler",
+      "nightfury",
+      "skrill",
+      "spatripper",
+      "speed_stinger",
+      "terrible_terror",
+      "whisperingdeath"
+    ],
+    [
+      "monstrousnightmare",
+      "nightfury",
+      "skrill",
+      "spatripper",
       "speed_stinger",
       "terrible_terror",
       "whisperingdeath"

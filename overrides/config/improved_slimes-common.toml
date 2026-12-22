@@ -1,5 +1,7 @@
 #Whether magma cubes get the same changes. The game treats them as a kind of slime.
 affectMagmaCubes = false
+#Whether the mod changes slimes at all. Turn this off and load your world before removing the mod: slimes lose their boosts as they load, so none are left boosted.
+enabled = true
 
 [health]
 	#Health multiplier for small slimes (size 1 and 2).

@@ -18,7 +18,8 @@ The advancement dragonsedge:fireproof_gear, for the quest Proof Against Fire in
 The Book of Dragons, asks for an item in that tag that is fire resistant.
 
 The script reads the tags from the jars, so run it again after adding, removing
-or updating a mod that has gear:
+or updating mods. It records the files it was run for in tools/jar_checks.json,
+and tools/build_modlist.py --check fails when manifest.json has moved on:
 
     python3 tools/fireproof_gear.py --mods DIR --minecraft JAR
 
@@ -34,6 +35,8 @@ import re
 import sys
 import zipfile
 from pathlib import Path
+
+import jar_checks
 
 ROOT = Path(__file__).resolve().parent.parent
 PACKS = ROOT / "overrides" / "config" / "openloader" / "packs"
@@ -164,6 +167,7 @@ def main():
         by_ns[item.split(":")[0]] = by_ns.get(item.split(":")[0], 0) + 1
     print(f"Wrote {len(gear)} fireproofing recipes: " + ", ".join(f"{n} {ns}" for ns, n in sorted(by_ns.items())))
     print(f"Wrote {TAG.relative_to(ROOT)}")
+    jar_checks.record("fireproofing")
 
 
 if __name__ == "__main__":

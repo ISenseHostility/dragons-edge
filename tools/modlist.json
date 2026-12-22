@@ -103,7 +103,12 @@
       "author": "AliceTheKitsune",
       "url": "https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils",
       "category": "dragons",
-      "note": "More for Book of Dragons: the Spatripper, a tidal-class dragon of swamps and rivers; eels, which dragons fear; dragon nip, dragon root and purple oleander, and the effects and potions made from them; the Dragon Eye, which draws a map to a structure once it is lit with dragon fire; a dragon feeder and fire bowls; and dragon lairs, hunter camps and ships, and racing tracks to find."
+      "note": "More for Book of Dragons: the Spatripper, a tidal-class dragon of swamps and rivers; eels, which dragons fear; dragon nip, dragon root and purple oleander, and the effects and potions made from them; the Dragon Eye, which draws a map to a structure once it is lit with dragon fire; a dragon feeder and fire bowls; and dragon lairs, hunter camps and ships, and racing tracks to find.",
+      "file": {
+        "id": 10051937,
+        "name": "draggletailutils-2.4.1-1.21.1.jar",
+        "use": "species data"
+      }
     },
     {
       "projectID": 627986,
@@ -823,7 +828,7 @@
       "author": "FTB",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
       "category": "quests",
-      "note": "The quest book: 494 quests in nine chapters."
+      "note": "The quest book: 527 quests in ten chapters."
     },
     {
       "projectID": 272515,
@@ -1094,8 +1099,8 @@
       "category": "packs",
       "note": "Extra effects and options for Complementary Reimagined.",
       "file": {
-        "id": 10204692,
-        "name": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+        "id": 10505930,
+        "name": "EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar",
         "use": "shader patch"
       }
     },
@@ -1905,7 +1910,7 @@
       "author": "AliceTheKitsune",
       "url": "https://www.curseforge.com/minecraft/mc-mods/super-simple-racing-rings",
       "category": "libs",
-      "note": "Rings to build race tracks from, with time limits and rewards. Required by Draggle-Tail Utils, whose racing tracks are made of them."
+      "note": "Rings to build race tracks from, with time limits and rewards. The pack adds recipes for the rings, the arrows that point to the next one and the four tools that set them up. Required by Draggle-Tail Utils, whose racing tracks are made of them."
     },
     {
       "projectID": 438332,

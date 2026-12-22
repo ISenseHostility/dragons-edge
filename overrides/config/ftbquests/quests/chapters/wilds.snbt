@@ -2403,5 +2403,185 @@
 			x: 16.5d
 			y: 2.0d
 		}
+		{
+			dependencies: ["3212EDA2C9DAE44C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:trial_spawner" }
+			id: "190CFF1AFDF6856B"
+			optional: true
+			rewards: [
+				{
+					id: "5726575B0F85D32C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "132DAB1669B1C477"
+					item: { count: 8, id: "minecraft:wind_charge" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "314A1C8A02A788DF"
+					structure: "minecraft:trial_chambers"
+					type: "structure"
+				}
+			]
+			x: 13.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3212EDA2C9DAE44C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:sculk_shrieker" }
+			id: "5DC659132FF000AE"
+			optional: true
+			rewards: [
+				{
+					id: "5AC0E16C2098ED5D"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1843C809959D3F7E"
+					item: { count: 16, id: "minecraft:white_wool" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1D0B681BFE28CA63"
+					structure: "minecraft:ancient_city"
+					type: "structure"
+				}
+			]
+			x: 15.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3212EDA2C9DAE44C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:dark_oak_door" }
+			id: "788FADDD64B0A44B"
+			optional: true
+			rewards: [
+				{
+					id: "5F93849F60DDFC4C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "198D6E29EC938996"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3FC0BF43FFFB2537"
+					structure: "minecraft:mansion"
+					type: "structure"
+				}
+			]
+			x: 16.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3212EDA2C9DAE44C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:gilded_blackstone" }
+			id: "7EEFF46D8AD61B63"
+			optional: true
+			rewards: [
+				{
+					id: "5D39F49CFF59282D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "30C72F56D1038E35"
+					item: { count: 12, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "185DC33BDD689684"
+					structure: "minecraft:bastion_remnant"
+					type: "structure"
+				}
+			]
+			x: 13.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3212EDA2C9DAE44C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:purpur_pillar" }
+			id: "3FB5C06A8927A434"
+			optional: true
+			rewards: [
+				{
+					id: "5FBC0CEAB5986341"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "7843AD09AB78F88B"
+					item: { count: 8, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5DB7A6347D50E46C"
+					structure: "minecraft:end_city"
+					type: "structure"
+				}
+			]
+			x: 15.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"190CFF1AFDF6856B"
+				"5DC659132FF000AE"
+				"788FADDD64B0A44B"
+				"7EEFF46D8AD61B63"
+				"3FB5C06A8927A434"
+			]
+			icon: { id: "minecraft:heavy_core" }
+			id: "5A4F3B057EEDC2D4"
+			min_required_dependencies: 3
+			optional: true
+			rewards: [
+				{
+					id: "38AEAA791712C124"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "3DD3DE5AFEA29EC9"
+					item: { count: 12, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "19B45E05CE792215"
+					table_id: 3973617076597720389L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "33B71B6120D17D90"
+					type: "checkmark"
+				}
+			]
+			x: 15.0d
+			y: 10.0d
+		}
 	]
 }
