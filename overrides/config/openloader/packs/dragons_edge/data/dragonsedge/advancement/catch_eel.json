@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "eel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#draggletailutils:eel_items"
+          }
+        ]
+      }
+    }
+  }
+}

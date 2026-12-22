@@ -97,6 +97,20 @@
         }
       }
     },
+    "spatripper": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:pufferfish",
+            "upgrade_aquatic:lionfish"
+          ]
+        },
+        "entity": {
+          "type": "draggletailutils:spatripper"
+        }
+      }
+    },
     "speed_stinger": {
       "trigger": "minecraft:player_interacted_with_entity",
       "conditions": {
@@ -151,6 +165,7 @@
       "monstrous_nightmare",
       "nightfury",
       "skrill",
+      "spatripper",
       "speed_stinger",
       "terrible_terror",
       "whispering_death"

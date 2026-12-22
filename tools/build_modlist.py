@@ -19,15 +19,22 @@ stale without any error in the game:
   - the default shader in overrides/config/iris.properties, and its settings
     file in overrides/shaderpacks/
   - the version shown on the main menu
-  - the Book of Dragons species files in the pack datapack, which
-    tools/dragon_diets.py builds from one Book of Dragons jar
+  - the dragon species files in the pack datapack, which tools/dragon_diets.py
+    builds from one Book of Dragons and one Draggle-Tail Utils jar
   - the version and counts drawn on the badges and banners, which
     tools/build_branding.js records in branding/badges/values.json
   - the quest and mod counts written in README.md, CURSEFORGE.md and tools/modlist.json
   - the width given to each badge on the CurseForge page, which must match the image
+  - keys that two controls share by accident (tools/check_keys.py)
+  - mods added or updated since tools/fireproof_gear.py and tools/check_keys.py
+    last read the mod jars, which would leave new gear that cannot be made
+    fireproof, or a new control on a key already taken
   - the quest book: item tasks whose count is only on the item (FTB Quests
     then asks for one), quests with no title, dependencies on quests that do
-    not exist, and tasks for pack advancements the datapack does not have
+    not exist, tasks for pack advancements or structure tags the datapack does
+    not have, and choices from reward tables that do not exist
+  - JSON in the pack's datapack and resource packs that does not parse, which
+    the game skips with only a line in the log
 """
 import argparse
 import json
@@ -36,6 +43,9 @@ import struct
 import sys
 from pathlib import Path
 
+import check_keys
+import jar_checks
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "MODS.md"
 OPTIONS = ROOT / "overrides" / "config" / "defaultoptions" / "options.txt"
@@ -43,6 +53,7 @@ IRIS = ROOT / "overrides" / "config" / "iris.properties"
 SHADERPACKS = ROOT / "overrides" / "shaderpacks"
 MENU = ROOT / "overrides" / "config" / "fancymenu" / "customization" / "dragons_edge_title_screen.txt"
 QUESTS = ROOT / "overrides" / "config" / "ftbquests" / "quests" / "chapters"
+PACKS = ROOT / "overrides" / "config" / "openloader" / "packs"
 DRAWN = ROOT / "branding" / "badges" / "values.json"
 
 
@@ -184,6 +195,15 @@ def check_files(manifest, data):
         if not given or int(given.group(1)) != want:
             problems.append(f'CURSEFORGE.md shows the {name} badge with {given.group(0) if given else "no width"}: '
                             f'give it width="{want}", half the width of branding/badges/{name}.png')
+
+    for f in sorted(PACKS.rglob("*.json")):
+        try:
+            json.loads(f.read_text(encoding="utf-8"))
+        except ValueError as e:
+            problems.append(f"{f.relative_to(ROOT)} is not valid JSON: {e}")
+
+    problems += check_keys.problems()
+    problems += jar_checks.problems({m["projectID"]: m["name"] for m in data["mods"]})
     return problems + check_quests()
 
 
@@ -192,7 +212,11 @@ def check_quests():
     problems = []
     lang = (QUESTS.parent / "lang" / "en_us.snbt").read_text(encoding="utf-8")
     titled = set(re.findall(r"\n\tquest\.([0-9A-F]{16})\.title:", lang))
-    adv_dir = ROOT / "overrides" / "config" / "openloader" / "packs" / "dragons_edge" / "data" / "dragonsedge" / "advancement"
+    pack_data = PACKS / "dragons_edge" / "data" / "dragonsedge"
+    structure_tags = {p.stem for p in (pack_data / "tags" / "worldgen" / "structure").glob("*.json")}
+    tables = {int(re.search(r'^\tid: "([0-9A-F]{16})"', p.read_text(encoding="utf-8"), re.M).group(1), 16)
+              for p in (QUESTS.parent / "reward_tables").glob("*.snbt")}
+    adv_dir = pack_data / "advancement"
     pack_advs = {p.relative_to(adv_dir).with_suffix("").as_posix() for p in adv_dir.rglob("*.json")}
     quests, deps = {}, []
     for f in sorted(QUESTS.glob("*.snbt")):
@@ -220,6 +244,12 @@ def check_quests():
                 if adv and adv.group(1) not in pack_advs:
                     problems.append(f"quest {qid} in {f.name} needs dragonsedge:{adv.group(1)}, which the pack datapack "
                                     f"does not have")
+                tag = re.search(r'structure: "#dragonsedge:([^"]+)"', task)
+                if tag and tag.group(1) not in structure_tags:
+                    problems.append(f"quest {qid} in {f.name} needs the structure tag dragonsedge:{tag.group(1)}, which "
+                                    f"the pack datapack does not have")
+            problems += [f"quest {qid} in {f.name} offers a choice from reward table {int(t):016X}, which does not exist"
+                         for t in re.findall(r"table_id: (\d+)L", body) if int(t) not in tables]
     for name, qid, dep in deps:
         if dep not in quests:
             problems.append(f"quest {qid} in {name} depends on {dep}, which is not a quest")

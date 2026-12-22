@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "trinket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#curios:collections"
+          }
+        ]
+      }
+    }
+  }
+}

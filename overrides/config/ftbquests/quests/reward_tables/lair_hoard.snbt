@@ -1,0 +1,11 @@
+{
+	id: "1664DFAE514CC4E6"
+	loot_size: 1
+	order_index: 37
+	rewards: [
+		{ id: "5F7637B6B79E2F74", item: { count: 5, id: "minecraft:diamond" }, type: "item" }
+		{ id: "73CA49ECD886B332", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+		{ id: "7ACD57094A2EDA49", item: { count: 1, id: "draggletailutils:jade_collection" }, type: "item" }
+		{ id: "57420D2544517B58", item: { count: 2, id: "minecraft:netherite_scrap" }, type: "item" }
+	]
+}

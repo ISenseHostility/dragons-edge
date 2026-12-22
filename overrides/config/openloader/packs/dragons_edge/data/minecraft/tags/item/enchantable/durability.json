@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "draggletailutils:dragon_hunter_bow",
+      "required": false
+    }
+  ]
+}

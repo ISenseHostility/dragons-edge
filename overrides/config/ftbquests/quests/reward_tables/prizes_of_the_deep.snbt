@@ -1,0 +1,11 @@
+{
+	id: "37251FAD94088545"
+	loot_size: 1
+	order_index: 38
+	rewards: [
+		{ id: "779052FA7F61454A", item: { count: 4, id: "minecraft:echo_shard" }, type: "item" }
+		{ id: "13A0AC1A811288EF", item: { count: 2, id: "minecraft:shulker_shell" }, type: "item" }
+		{ id: "32899A5D44867800", item: { count: 2, id: "minecraft:netherite_scrap" }, type: "item" }
+		{ id: "3152F53B46EACF4C", item: { count: 1, id: "minecraft:totem_of_undying" }, type: "item" }
+	]
+}

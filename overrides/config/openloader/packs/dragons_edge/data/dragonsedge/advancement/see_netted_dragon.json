@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "looking_at": {
+              "type": "#bookofdragons:dragons",
+              "nbt": "{IsCaughtByNet:1b}"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "dragonsedge:mark_netted_dragons"
+  }
+}

@@ -2067,5 +2067,95 @@
 			x: 18.25d
 			y: 5.75d
 		}
+		{
+			dependencies: ["4D8B1CE03C242D7C"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:spatripper_scales" }
+			id: "71BAF19936D3ABCA"
+			optional: true
+			rewards: [
+				{
+					id: "75E571F4EACD4E83"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "72C79D2CB98881B1"
+					item: { count: 2, id: "exposure:black_and_white_film" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:photograph_spatripper"
+					criterion: ""
+					icon: { id: "exposure:camera" }
+					id: "17643A691E3614CD"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 8.25d
+		}
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:pufferfish" }
+			id: "1600D082407A0586"
+			optional: true
+			rewards: [
+				{
+					id: "3C0D285E3CA438FA"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "102DEF377D0D9D92"
+					item: { count: 4, id: "minecraft:pufferfish" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:tame_spatripper"
+					criterion: ""
+					icon: { id: "minecraft:pufferfish" }
+					id: "1EEBF2ADEF8A73A2"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["66DE32F30BE14625"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:sea_lantern" }
+			id: "5A0B7645A3262D1F"
+			optional: true
+			rewards: [
+				{
+					id: "110959182C449019"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7DB68E821AC7DF40"
+					item: { count: 8, id: "minecraft:prismarine_crystals" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:spatripper_scales"
+					criterion: ""
+					icon: { id: "minecraft:sea_lantern" }
+					id: "5CDB6689A644AD76"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 8.25d
+		}
 	]
 }

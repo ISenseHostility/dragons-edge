@@ -1,5 +1,44 @@
 # Changelog
 
+## 1.12.0
+
+**Dragon Hunters**
+- A new side chapter, Dragon Hunters, with 24 quests, open once you have met the Hooligan merchant. Find the hunters' camps, ships and outposts, pull a net off a dragon, put a cursed statue to sleep and fight the hunters. Learn what calms a dragon (dragon nip, sagefruit), what harms it (dragon root) and what cures it. Find a Dragon Eye, unlock it, light it with dragon fire and follow its map to a dragon lair.
+- Dragon lairs are closer together. There was at most one in every 4,000 by 4,000 blocks, and most of those places had none; now there is up to one in every 1,900 by 1,900, and three places in five have one. Hunters' outposts are closer together too, up to one in every 1,600 by 1,600. This only changes land nobody has been to yet.
+- The Gronckle Iron Spear, the Two-Headed Spear and the Map of the Archipelago can be crafted. Nothing gave them before. The Gronckle Iron Spear takes three Gronckle Iron.
+- Racing Rings, Racing Arrows and the four ring tools can be crafted, so you can lay out a flying course of your own. They were creative-only.
+
+**The Spatripper**
+- The Noxious Spatripper now counts as a species like the others: its photograph counts for Field Photographer, taming it for A Second Dragon, its scales for Trophy Wall, and feeding it a favourite for Its Favourite.
+- One of its scales, coal or charcoal and a block of glass make two sea lanterns.
+- It eats Upgrade Aquatic's lionfish like pufferfish, and Aquaculture's red grouper and tambaqui like tropical fish.
+- Three quests in The Book of Dragons: photograph one, tame one and make sea lanterns. The quests that ask for all ten species still ask for ten.
+
+**Quests**
+- Deep Places, in Wilds after Dust It Off: find a trial chamber, an ancient city, a woodland mansion, a bastion and an End city. Any three finish the set.
+- All the new quests outside Dragon Hunters are optional, and quests you have finished stay finished. 527 quests, up from 494.
+- Seven new loading-screen tips: netted dragons, cursed statues, dragon root, dragon nip, the Dragon Eye, the Spatripper and racing rings.
+
+**Fixes**
+- Three keys did two things at once. `G` opened the Curios screen as well as your dragon's inventory; Curios has no key now, and its button on the inventory screen does the same. The ` key used the dragon whistle as well as mining a vein; the whistle is on `F6` now. `J` cleared pop-up messages as well as opening the dragon journal; that has no key now. If you already have the pack, your own key settings stay as they are: change them under Options, Controls.
+- The Dragon Eye freezes the game or the server while it looks for a place, and it could look for a very long time when there was nothing to find. It looks less far now, and with lairs and outposts closer together it still finds them, usually in about a second. The first lair of each kind after the game starts can still take up to half a minute, because Draggle-Tail Utils' lairs are very large and saved for an older Minecraft; only the mod can change that.
+- Primitive Start's bone, copper and gold tools and Draggle-Tail Utils' weapons can be made fireproof with Fireproof Scalemail. 402 pieces of gear have a recipe, up from 370.
+- Draggle-Tail Utils' nine spears and maces can be enchanted as swords can, and its hunters' bow as a bow can.
+
+**Updates**
+- Enchantment Enhancements 1.10.2: things with Enduring no longer burn, and Sickle replants what it harvests.
+- Primitive Start 21.1.4: a hint says so when a log needs an axe, tooltips say which pickaxes can mine iron ore, and guide advancements cover the first steps. Bone arrows are reinforced or plated in the crafting grid now, eight around raw copper or a gold nugget.
+- Crustaceans 1.2.0: crabs and lobsters come in more colours and have sounds.
+- Lootr 1.11.38.128, Euphoria Patches 1.11.8, Double Doors 7.6, Collective 9.7, Food Enhancements 21.1.4, More Interactions 21.1.2, Improved Slimes 21.1.0.3, AmbientSounds 6.4.1, Durability Tooltip 1.3.0, Entity Model Features 3.3.17, Entity Texture Features 7.2.11, Friends & Foes 5.0.9, MezzConfig 0.7.6, Sophisticated Core 1.5.52, Structure Layout Optimizer 1.0.14, Structurize 1.0.840, Supplementaries 4.1.8 and Turbo for Distant Horizons 1.6.8 fix bugs.
+- The MineColonies add-ons with newer files need a newer MineColonies, which is only out as a snapshot, so they stay as they are.
+
+**Server**
+- The server guide covers `/draggletail restoreDragon`, which brings back a dragon that has died or vanished from the copy Draggle-Tail Utils keeps.
+
+**For pack makers**
+- `python3 tools/build_modlist.py --check` also fails when two controls share a key by accident, when a mod has been added or updated since the fireproofing recipes and the keys were last checked against the mod jars, when a quest names a structure tag or reward table that does not exist, and when a datapack file is not valid JSON. GitHub runs it on every push.
+- `tools/check_keys.py` finds keys that two mods share, and controls the pack gives no key. `tools/dragon_diets.py` also builds the Spatripper's species file; its `--jar` option is now `--mods`, a folder.
+
 ## 1.11.0
 
 **New mods**

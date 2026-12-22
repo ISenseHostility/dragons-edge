@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "draggletailutils:dragon_lair_volcano",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:dragon_lair_rookery",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:dragon_lair_oasis",
+      "required": false
+    }
+  ]
+}

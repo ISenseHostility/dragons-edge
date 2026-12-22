@@ -1,0 +1,24 @@
+{
+  "structures": [
+    {
+      "structure": "draggletailutils:dragon_lair_volcano",
+      "weight": 1
+    },
+    {
+      "structure": "draggletailutils:dragon_lair_rookery",
+      "weight": 1
+    },
+    {
+      "structure": "draggletailutils:dragon_lair_oasis",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 120,
+    "separation": 64,
+    "salt": 1378442002,
+    "frequency": 0.6,
+    "frequency_reduction_method": "legacy_type_1"
+  }
+}

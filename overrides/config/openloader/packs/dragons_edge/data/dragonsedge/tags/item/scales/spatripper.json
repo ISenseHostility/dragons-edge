@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "draggletailutils:spatripper_scales",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "draggletailutils:dragon_hunter",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:dragon_hunter_brute",
+      "required": false
+    }
+  ]
+}

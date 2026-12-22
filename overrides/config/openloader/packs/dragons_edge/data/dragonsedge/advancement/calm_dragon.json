@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "nip": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "draggletailutils:dragon_nip"
+        },
+        "entity": {
+          "type": "#bookofdragons:dragons"
+        }
+      }
+    }
+  }
+}

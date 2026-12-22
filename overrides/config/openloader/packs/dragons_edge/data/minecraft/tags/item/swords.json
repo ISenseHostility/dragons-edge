@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "draggletailutils:gronckle_iron_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:two_headed_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:rusty_dragon_proof_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:slightly_rusty_dragon_proof_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:dragon_proof_spear",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:gronckle_iron_mace",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:rusty_dragon_proof_mace",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:slightly_rusty_dragon_proof_mace",
+      "required": false
+    },
+    {
+      "id": "draggletailutils:dragon_proof_mace",
+      "required": false
+    }
+  ]
+}

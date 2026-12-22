@@ -1,23 +1,23 @@
 [spawning]
 	#If true, crabs spawn naturally.
 	crabs = true
-	#Spawn weight of crabs. Higher is more common.
+	#Spawn weight of crabs, from 0 to 1000. Higher is more common.
 	crabWeight = 12
-	#Smallest crab group.
+	#Smallest crab group, from 1 to 16.
 	crabMinGroupSize = 2
-	#Largest crab group.
+	#Largest crab group, from 1 to 16.
 	crabMaxGroupSize = 4
 	#If true, lobsters spawn naturally.
 	lobsters = true
-	#Spawn weight of lobsters. Higher is more common.
+	#Spawn weight of lobsters, from 0 to 1000. Higher is more common.
 	lobsterWeight = 12
-	#Smallest lobster group.
+	#Smallest lobster group, from 1 to 16.
 	lobsterMinGroupSize = 3
-	#Largest lobster group.
+	#Largest lobster group, from 1 to 16.
 	lobsterMaxGroupSize = 6
 
 [pinching]
-	#Damage dealt by one pinch (in half-hearts). Set to 0 to turn pinching off.
+	#Damage dealt by one pinch (in half-hearts), from 0 to 100. Set to 0 to turn pinching off.
 	damage = 2.0
 	#If true, crabs also pinch on Peaceful difficulty.
 	pinchInPeaceful = false

@@ -295,6 +295,13 @@
 	]
 	quest.159F0ACBBCF01FF0.quest_subtitle: "Look at a Hideous Zippleback"
 	quest.159F0ACBBCF01FF0.title: "Field Notes: Hideous Zippleback"
+	quest.1600D082407A0586.quest_desc: [
+		"A Spatripper loves pufferfish, venom and all, and will not say no to a lionfish. Dragon nip or a sagefruit helps you get close enough to offer one."
+		""
+		"The quests that ask for every species still ask for ten. This one is for you."
+	]
+	quest.1600D082407A0586.quest_subtitle: "Tame a Noxious Spatripper"
+	quest.1600D082407A0586.title: "The Eleventh Species"
 	quest.17534C3E10C9D304.quest_desc: [
 		"Go and find one. Dragons see, hear and remember, and each has its own temperament."
 		""
@@ -341,6 +348,8 @@
 	quest.1F73E74823A4F40F.title: "Roost Discoverer"
 	quest.21FBEAE302E319C4.quest_desc: [
 		"Right-click your tamed dragon with the whistle to bind it. After that the whistle calls it from far away, as long as you are outside in the Overworld."
+		""
+		"Put it in the whistle slot beside your inventory and F6 blows it, whatever you are holding."
 		""
 		"The closer your bond, the farther away it hears you."
 	]
@@ -633,6 +642,11 @@
 	]
 	quest.59AEE2568CF2BE26.quest_subtitle: "Craft a Dragon Whistle"
 	quest.59AEE2568CF2BE26.title: "Whistle"
+	quest.5A0B7645A3262D1F.quest_desc: [
+		"Water does not put out a Spatripper's fire. One of its scales, a piece of coal or charcoal and a block of glass make two sea lanterns, without going near a guardian."
+	]
+	quest.5A0B7645A3262D1F.quest_subtitle: "Make sea lanterns from Spatripper scales"
+	quest.5A0B7645A3262D1F.title: "Fire Under Water"
 	quest.5E45DB7065697DEB.quest_desc: [
 		"Where a whistle calls one dragon, a Rattle-Staff commands all of them. Shift and right-click a dragon to bind it to the staff."
 		""
@@ -691,6 +705,13 @@
 	]
 	quest.68AC0D32260123D9.quest_subtitle: "Give a wild dragon what it asks of you"
 	quest.68AC0D32260123D9.title: "Earning Trust"
+	quest.71BAF19936D3ABCA.quest_desc: [
+		"There is an eleventh species, and the old Book has no page for it. The Noxious Spatripper is a tidal-class dragon that lives in swamps and along rivers, and wild ones attack people on sight."
+		""
+		"Keep your distance. They start to appear once a world is a few days old."
+	]
+	quest.71BAF19936D3ABCA.quest_subtitle: "Photograph a Noxious Spatripper"
+	quest.71BAF19936D3ABCA.title: "Something in the Swamp"
 	quest.723C01B3CE421A08.quest_desc: [
 		"Saddles cannot be crafted. Look for one in village, dungeon and ruin chests, or fish one up as treasure."
 		""
@@ -2434,6 +2455,15 @@
 	]
 	quest.1832E0F3868E2781.quest_subtitle: "Enter an ocean monument"
 	quest.1832E0F3868E2781.title: "The Drowned Halls"
+	quest.190CFF1AFDF6856B.quest_desc: [
+		"Halls of copper and tuff, buried in the stone. The spawners here count how many of you have come and send more to match. Beat them for a trial key, and use it on a vault."
+		""
+		"A cartographer who knows you well sells a map to the nearest one."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.190CFF1AFDF6856B.quest_subtitle: "Enter a trial chamber"
+	quest.190CFF1AFDF6856B.title: "Tried and Tested"
 	quest.1D507DFA4EE6F91F.quest_desc: [
 		"Now and then the ice in cold country has something frozen inside it: treasure, tools, and once in a while dragon scales, a roost map or a Draconic Root."
 		""
@@ -2557,6 +2587,13 @@
 	]
 	quest.3E310A67D09BA683.quest_subtitle: "Spot any three woodland animals"
 	quest.3E310A67D09BA683.title: "Woodland Watcher"
+	quest.3FB5C06A8927A434.quest_desc: [
+		"Past the End's own dragon, a gateway leads to the outer islands. Purple towers stand on some of them, guarded by shulkers. Their shells make boxes that keep what you put in them, and a ship at anchor may have an elytra aboard."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.3FB5C06A8927A434.quest_subtitle: "Enter an End city"
+	quest.3FB5C06A8927A434.title: "Cities at the End"
 	quest.41BB6738B7FBEAC1.quest_desc: [
 		"Snakes turn up in swamps, forests and open plains. Watch where you step. Look straight at one for a moment and it is recorded."
 	]
@@ -2642,6 +2679,13 @@
 	]
 	quest.5734EDAE169B7C96.quest_subtitle: "Find a rascal three times"
 	quest.5734EDAE169B7C96.title: "Hide and Seek"
+	quest.5A4F3B057EEDC2D4.quest_desc: [
+		"The five hardest places in any world, and none of them wants visitors."
+		""
+		"Enter any three of the five places around this quest, then tick it off."
+	]
+	quest.5A4F3B057EEDC2D4.quest_subtitle: "Enter any three deep places"
+	quest.5A4F3B057EEDC2D4.title: "Deep Places"
 	quest.5AE1D41B3A36128F.quest_desc: [
 		"Alligators lie still in swamp water. Count the logs twice. Look straight at one for a moment and it is recorded."
 	]
@@ -2657,6 +2701,15 @@
 	]
 	quest.5D96F22770191595.quest_subtitle: "Spot a whale"
 	quest.5D96F22770191595.title: "Leviathan"
+	quest.5DC659132FF000AE.quest_desc: [
+		"Under the tallest mountains, in the deep dark, lies a city nobody lives in. Something is still there. It is blind, so it listens."
+		""
+		"Sneak, carry wool to muffle your steps, and leave at once if the ground starts to shake."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.5DC659132FF000AE.quest_subtitle: "Enter an ancient city"
+	quest.5DC659132FF000AE.title: "Do Not Wake It"
 	quest.5E61830D1911C3D1.quest_desc: [
 		"Hippos keep to the rivers of warm country, and guard them. Look straight at one for a moment and it is recorded."
 	]
@@ -2779,6 +2832,15 @@
 	]
 	quest.788749BF3839220F.quest_subtitle: "Find any three strange places"
 	quest.788749BF3839220F.title: "Odd Corners"
+	quest.788FADDD64B0A44B.quest_desc: [
+		"Deep in the dark forest stands a house as big as a hall. The illagers in it have no use for guests. The evokers among them each carry a totem that cheats death once."
+		""
+		"A cartographer who knows you well sells a map to one, and a Dragon Eye lit by strike-class fire looks for them too."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.788FADDD64B0A44B.quest_subtitle: "Enter a woodland mansion"
+	quest.788FADDD64B0A44B.title: "The House in the Dark"
 	quest.7B3683A9A0665550.quest_desc: [
 		"A lonely cabin in the high snow. The one who lives there throws ice."
 		""
@@ -2798,6 +2860,15 @@
 	]
 	quest.7DDA59A6BAC18B1C.quest_subtitle: "Spot a ferret"
 	quest.7DDA59A6BAC18B1C.title: "Long and Quick"
+	quest.7EEFF46D8AD61B63.quest_desc: [
+		"A piglin stronghold in the Nether, black outside and gold within. Wear a piece of gold armour and they let you pass, until you open a chest or mine their gold. The brutes attack you whatever you wear."
+		""
+		"This is where netherite smithing templates come from."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.7EEFF46D8AD61B63.quest_subtitle: "Enter a bastion"
+	quest.7EEFF46D8AD61B63.title: "Gilded Halls"
 	quest.F67FF60B0CC45FD5.quest_desc: [
 		"Lobsters crawl over the sea floor, a few blocks down and deeper, in groups. Look straight at one for a moment and it is recorded."
 		""
@@ -3085,6 +3156,182 @@
 	]
 	quest.67969D174B5164DC.quest_subtitle: "Hit a bullseye from 30 blocks away"
 	quest.67969D174B5164DC.title: "On Target"
+	chapter.108AE84152141EB1.chapter_subtitle: ["The people who net dragons, the plants that calm them, and the Eye that finds them."]
+	chapter.108AE84152141EB1.title: "Dragon Hunters"
+	quest.1208F702D04798FE.quest_desc: [
+		"Not everyone out here wants to be friends with a dragon. Hunters net them, cage them and ship them off. They camp in open country, keep outposts, and sail both the warm seas and the cold."
+		""
+		"The top row of this chapter is about the hunters. The bottom row is about what calms a dragon and what harms one. The middle row is about the Dragon Eye, which can show you where dragons lair."
+		""
+		"Hunters shoot on sight and there is rarely only one. Bring armour, a shield and a friend, then tick this off to begin."
+	]
+	quest.1208F702D04798FE.quest_subtitle: "Hear about the dragon hunters"
+	quest.1208F702D04798FE.title: "Nets and Cages"
+	quest.130B0748C7AA1C5B.quest_desc: [
+		"The chests in outposts and ships hold things taken from all over the Archipelago: a carved comb, an owl pin, a shark tooth, an ancient shield and more."
+		""
+		"Wear one in a trinket slot, on the inventory screen, and it does something for you. Its tooltip says what."
+	]
+	quest.130B0748C7AA1C5B.quest_subtitle: "Find one of the hunters' treasures"
+	quest.130B0748C7AA1C5B.title: "Trinkets of the Archipelago"
+	quest.16137FC6AC84DBF2.quest_desc: [
+		"If you can neither place nor break a block near a hunters' camp, one of their statues is awake. The curse reaches dozens of blocks and lifts when the statue sleeps."
+		""
+		"Look for the statue on a camp's tower, in an outpost or aboard a big ship. Empty both hands, then sneak and right-click it. After that it can be mined, and it makes a harmless decoration at home."
+	]
+	quest.16137FC6AC84DBF2.quest_subtitle: "Put a cursed statue to sleep"
+	quest.16137FC6AC84DBF2.title: "The Curse of the Statue"
+	quest.1B08FEF2E3D5DD08.quest_desc: [
+		"Dragons are afraid of eels. Look for eels in rivers and scoop one up in a water bucket, or buy one from the Hooligan merchant."
+		""
+		"Do not offer one to a dragon you like. Smoked, though, it is a decent meal for a Viking."
+	]
+	quest.1B08FEF2E3D5DD08.quest_subtitle: "Catch an eel"
+	quest.1B08FEF2E3D5DD08.title: "Slippery"
+	quest.1DC56B7FEA5577DA.quest_desc: [
+		"A goat horn, two copper ingots and a dragon bone make a horn that sounds like a dragon. Blow it, and the wild dragons that sagefruit has made friendly will follow you, out of the hunters' country and home to yours."
+		""
+		"Hunters keep dragon bones in their supply chests."
+	]
+	quest.1DC56B7FEA5577DA.quest_subtitle: "Craft a Roaring Horn"
+	quest.1DC56B7FEA5577DA.title: "Follow the Horn"
+	quest.31C846B06BF02941.quest_desc: [
+		"Dragon root is the hunters' weapon. It grows in plains and forests and on beaches. Break the plant for one root, or chop the block underneath with an axe for a handful."
+		""
+		"Wild dragons that come near the growing root turn on each other, so never plant it by your stable. Brewed strong and put on an arrow, it knocks a dragon out. Only the boulder class shrugs it off."
+	]
+	quest.31C846B06BF02941.quest_subtitle: "Gather eight dragon root"
+	quest.31C846B06BF02941.title: "What the Arrows Are Dipped In"
+	quest.342959C2B8F68C5B.quest_desc: [
+		"Word gets around, among hunters and among dragons."
+		""
+		"Finish any four of the seven quests below, then tick this off."
+	]
+	quest.342959C2B8F68C5B.quest_subtitle: "Finish four of the quests below"
+	quest.342959C2B8F68C5B.title: "No More Cages"
+	quest.35666AE2A9FA527F.quest_desc: [
+		"Dragon nip grows in plains, meadows and forests, and the Hooligan merchant sells it. Right-click a dragon with some and it relaxes for a few seconds, long enough to walk away, or to offer it something better."
+		""
+		"It also settles a dragon that dragon root has set against the others. A Skrill and a Whispering Death take no notice of it."
+	]
+	quest.35666AE2A9FA527F.quest_subtitle: "Calm a dragon with dragon nip"
+	quest.35666AE2A9FA527F.title: "Easy Now"
+	quest.35D93D28D1901749.quest_desc: [
+		"The hunters run their trade from a few large outposts in taiga, savanna and hill country. They are far apart. Fly high and look for one, or let the Dragon Eye below show you the way."
+		""
+		"The best of their loot is here, and so are their brutes."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.35D93D28D1901749.quest_subtitle: "Enter a dragon hunters' outpost"
+	quest.35D93D28D1901749.title: "The Outpost"
+	quest.38E48D3F5D1C1F3B.quest_desc: [
+		"A volcano, a rookery and an oasis: three kinds of lair, a long way apart. See all of them and you will know the Archipelago better than any hunter does."
+	]
+	quest.38E48D3F5D1C1F3B.quest_subtitle: "Visit a volcano, a rookery and an oasis lair"
+	quest.38E48D3F5D1C1F3B.title: "All Three Lairs"
+	quest.3C5198BE70444C6B.quest_desc: [
+		"Ten fewer hunters is ten fewer nets. Archers and brutes both count."
+		""
+		"Archers dip their arrows in dragon root, which puts a dragon to sleep in the air. Land and fight on foot, or keep your dragon well away. Brutes carry old dragon-proof axes, spears and maces, and now and then one drops."
+	]
+	quest.3C5198BE70444C6B.quest_subtitle: "Defeat ten dragon hunters"
+	quest.3C5198BE70444C6B.title: "Hunters, Hunted"
+	quest.3FD087E2580184A7.quest_desc: [
+		"Sagefruit grows on trees in swamps, jungles and hill country. A wild dragon that eats one stays friendly to every player from then on, until somebody hits it."
+		""
+		"It is not tamed, so it goes where it likes. It is a kind thing to do for a dragon that lives near your village."
+	]
+	quest.3FD087E2580184A7.quest_subtitle: "Feed a wild dragon sagefruit"
+	quest.3FD087E2580184A7.title: "A Friend to All"
+	quest.5595291244EDB962.quest_desc: [
+		"Put the locked Eye down and right-click it with a tooth in your hand. Three bars move in turn: click as each one crosses the line. Miss one and the tooth is lost."
+		""
+		"Once it opens, pick it up with a pickaxe. This counts when the open Eye is in your inventory."
+	]
+	quest.5595291244EDB962.quest_subtitle: "Unlock the Dragon Eye"
+	quest.5595291244EDB962.title: "Three Tumblers"
+	quest.5635168006D357D6.quest_desc: [
+		"Some camps have a catch: a dragon on the ground, wound up in a net. Walk up to it and right-click to pull the net away. Hitting it can break the net too, but no dragon will thank you for that."
+		""
+		"A wild dragon is still a wild dragon once it is loose. Give it room, or have dragon nip ready."
+		""
+		"If your own dragon is caught, free it the same way."
+	]
+	quest.5635168006D357D6.quest_subtitle: "Free a dragon from a net"
+	quest.5635168006D357D6.title: "Cut Loose"
+	quest.57B860B46DBFAF1F.quest_desc: [
+		"Each look through the Eye uses up a lens. Lenses turn up in buried treasure, igloos, jungle temples and the map chests of shipwrecks. The wandering trader sometimes sells one, at a price."
+	]
+	quest.57B860B46DBFAF1F.quest_subtitle: "Find a Dragon Eye Lens"
+	quest.57B860B46DBFAF1F.title: "A Lens to Look Through"
+	quest.58484801D0761AB2.quest_desc: [
+		"The Eye shows nothing until dragon fire lights it. Put the open Eye down, then put the fire bowl right against the side you placed it from."
+		""
+		"Now have a dragon shoot the bowl. The flames take the colour of the dragon's class, and the class decides what the Eye looks for. The Speed Stinger's spines will not do it."
+	]
+	quest.58484801D0761AB2.quest_subtitle: "Craft a fire bowl"
+	quest.58484801D0761AB2.title: "Give It Fire"
+	quest.5A993D2D598803FF.quest_desc: [
+		"Hunters' ships ride at anchor in every sea. The great northern ones lie among the ice of cold oceans, and smaller ones turn up everywhere else."
+		""
+		"This counts as soon as you set foot aboard."
+	]
+	quest.5A993D2D598803FF.quest_subtitle: "Board a dragon hunters' ship"
+	quest.5A993D2D598803FF.title: "Black Sails"
+	quest.5D793279755E4B53.quest_desc: [
+		"It is older than any hunter, and they would all like to have it. A Dragon Eye knows where the dragons are, if you can open it and give it fire."
+		""
+		"Look in the treasure chests of shipwrecks and in the libraries of strongholds."
+	]
+	quest.5D793279755E4B53.quest_subtitle: "Find a locked Dragon Eye"
+	quest.5D793279755E4B53.title: "The Dragon Eye"
+	quest.70D265C3F71102E6.quest_desc: [
+		"Right-click the lit Eye, put in a lens and an empty map, and take what it draws. It only works in the Overworld."
+		""
+		"Stoker fire looks for a volcano lair, boulder fire for a rookery, and mystery fire for an oasis. Sharp, strike, tidal and tracker fire find places people built. Whatever the fire, three maps in ten show a hunters' outpost."
+		""
+		"The world stands still while the Eye looks. That is usually over in a second or two, but the first lair it looks for after the game starts can take half a minute, so let it finish. If the map comes out blank there was nothing near enough: carry the Eye further and try again."
+	]
+	quest.70D265C3F71102E6.quest_subtitle: "Draw a map with the Dragon Eye"
+	quest.70D265C3F71102E6.title: "Where It Points"
+	quest.786331093E53A7BC.quest_desc: [
+		"The lock has no keyhole, only a gap shaped like a tooth. You will find dragon teeth in small dungeons, desert temples and hunters' chests, and the Hooligan merchant sells them once you have traded with them enough."
+		""
+		"Each try at the lock uses one up, so bring two or three."
+	]
+	quest.786331093E53A7BC.quest_subtitle: "Find a Mysterious Dragon Tooth"
+	quest.786331093E53A7BC.title: "A Tooth for a Key"
+	quest.786C89137BF2C36D.quest_desc: [
+		"Brew dragon root into a Thick Potion, which is glowstone dust in a water bottle, to make Dragon Root Extract. Eight arrows around a bottle of it make eight Dragon Hunter Arrows."
+		""
+		"One hit puts a dragon to sleep for a minute. That stops a fight without killing the dragon, and a hunter would call that a waste."
+	]
+	quest.786C89137BF2C36D.quest_subtitle: "Craft eight Dragon Hunter Arrows"
+	quest.786C89137BF2C36D.title: "A Sleeping Arrow"
+	quest.7A61A450C6476188.quest_desc: [
+		"Lairs are where wild dragons gather in numbers: a volcano on land, a rookery in warm seas, an oasis in colder ones. The Dragon Eye finds them, and so does a long flight."
+		""
+		"Go quietly. There will be more than one."
+		""
+		"This counts as soon as you set foot inside."
+	]
+	quest.7A61A450C6476188.quest_subtitle: "Enter a dragon lair"
+	quest.7A61A450C6476188.title: "Where Dragons Sleep"
+	quest.7AE0E13DFDF01F89.quest_desc: [
+		"Purple oleander, from the taiga, undoes dragon root. Brew the flower into a Thick Potion to make a remedy, and carry one when you fly near hunters. Use it on a dragon they have put to sleep and it wakes at once."
+		""
+		"Hunters carry it for their own accidents, so their supply chests sometimes have a bottle."
+	]
+	quest.7AE0E13DFDF01F89.quest_subtitle: "Brew a Dragon Root Remedy"
+	quest.7AE0E13DFDF01F89.title: "The Cure"
+	quest.7C1E9A1BB7F138ED.quest_desc: [
+		"Hunters pitch their camps in plains, savanna, taiga and hill country. They are the commonest sign of them, and there may be one closer to home than you would like."
+		""
+		"This counts as soon as you set foot in the camp."
+	]
+	quest.7C1E9A1BB7F138ED.quest_subtitle: "Enter a dragon hunters' camp"
+	quest.7C1E9A1BB7F138ED.title: "Smoke on the Plain"
 	chapter_group.0D578979369BB77C.title: "Side Quests"
 	reward_table.2FBAD03F83D2F947.title: "Survivor's Kit"
 	reward_table.3856B139175B67B1.title: "Stock the Pot"
@@ -3122,5 +3369,8 @@
 	reward_table.2D05294A687ADEF7.title: "A Book Worth Keeping"
 	reward_table.359D9737500E6E46.title: "Something to Sell"
 	reward_table.6E1B6D7F170356F4.title: "A Mark of Your Own"
+	reward_table.300BF43F172749B2.title: "From the Hunters' Hold"
+	reward_table.1664DFAE514CC4E6.title: "A Dragon's Hoard"
+	reward_table.37251FAD94088545.title: "Prizes from Deep Places"
 	task.2CA3877F8F7CDAAB.title: "Catch a fish with any rod"
 }

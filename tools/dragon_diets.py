@@ -12,18 +12,23 @@ it replaces the mod's copy.
 Every food on those lists is also a fact to discover in the species' Book
 entry, so only close relatives are added, not every Aquaculture fish.
 
+Draggle-Tail Utils adds a species of its own, the Spatripper, with a file of the
+same kind in its jar. It is handled the same way, with relatives of its own in
+SPECIES_KIN: adding those to every species would leave players with new facts to
+find in Book entries they had finished.
+
 It also writes the advancement dragonsedge:feed_favourite, which the quest
 Its Favourite in The Book of Dragons asks for: hand a dragon a food on its
 species' favourite list, relatives included.
 
-The pack's species files replace the mod's whole files, so rebuild them each
-time Book of Dragons is updated:
+The pack's species files replace the mods' whole files, so rebuild them each
+time Book of Dragons or Draggle-Tail Utils is updated:
 
-    python3 tools/dragon_diets.py              download the manifest's Book of Dragons and rebuild
-    python3 tools/dragon_diets.py --jar PATH   rebuild from a jar you already have
+    python3 tools/dragon_diets.py              download the manifest's two jars and rebuild
+    python3 tools/dragon_diets.py --mods DIR   rebuild from a folder of mod jars you already have
 
-It records the jar it read in tools/modlist.json; tools/build_modlist.py
---check fails when manifest.json names a different Book of Dragons file.
+It records the jars it read in tools/modlist.json; tools/build_modlist.py
+--check fails when manifest.json names a different file of either mod.
 """
 import argparse
 import json
@@ -36,12 +41,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATAPACK = ROOT / "overrides" / "config" / "openloader" / "packs" / "dragons_edge" / "data"
-OUT = DATAPACK / "bookofdragons" / "fauna" / "species"
 FAVOURITE = DATAPACK / "dragonsedge" / "advancement" / "feed_favourite.json"
 MODLIST = ROOT / "tools" / "modlist.json"
-PROJECT = 1413424  # Book of Dragons
 DOWNLOAD_URL = "https://www.curseforge.com/api/v1/mods/{project}/files/{file}/download"
-SPECIES = "data/bookofdragons/fauna/species/"
+# The mods with species files: their CurseForge project, their id, and how their jar's name starts.
+SOURCES = (
+    (1413424, "bookofdragons", "bookofdragons-"),
+    (1661614, "draggletailutils", "draggletailutils-"),
+)
+# Both mods list their dragons in this tag.
 DRAGONS = "data/bookofdragons/tags/entity_type/dragons.json"
 LISTS = ("favorite_food", "special_food")
 
@@ -52,10 +60,18 @@ KIN = {
     "minecraft:salmon": ["aquaculture:pink_salmon", "aquaculture:rainbow_trout", "aquaculture:brown_trout"],
     "minecraft:gold_ore": ["minecraft:deepslate_gold_ore"],
 }
+# Relatives that count for one species only: warm-water fish for the Spatripper, and a venomous one,
+# as it takes its venom from what it eats.
+SPECIES_KIN = {
+    "spatripper": {
+        "minecraft:pufferfish": ["upgrade_aquatic:lionfish"],
+        "minecraft:tropical_fish": ["aquaculture:red_grouper", "aquaculture:tambaqui"],
+    },
+}
 
 
-def fetch(file_id, folder):
-    req = urllib.request.Request(DOWNLOAD_URL.format(project=PROJECT, file=file_id),
+def fetch(project, file_id, folder):
+    req = urllib.request.Request(DOWNLOAD_URL.format(project=project, file=file_id),
                                  headers={"User-Agent": "modpack-tools"})
     with urllib.request.urlopen(req, timeout=120) as resp:
         name = urllib.parse.unquote(urllib.parse.urlparse(resp.geturl()).path.rsplit("/", 1)[-1])
@@ -64,87 +80,104 @@ def fetch(file_id, folder):
     return path
 
 
-def entity_of(species, dragons):
-    """The entity a species file describes: bookofdragons:<species>, or with the underscores dropped."""
-    for candidate in (f"bookofdragons:{species}", f"bookofdragons:{species.replace('_', '')}"):
+def entity_of(namespace, species, dragons):
+    """The entity a species file describes: <mod>:<species>, or with the underscores dropped."""
+    for candidate in (f"{namespace}:{species}", f"{namespace}:{species.replace('_', '')}"):
         if candidate in dragons:
             return candidate
-    sys.exit(f"{species}: no entity in Book of Dragons' dragons tag matches this species file")
+    sys.exit(f"{species}: no entity in {namespace}'s dragons tag matches this species file")
 
 
-def write_favourites(favourites, dragons):
+def write_favourites(favourites):
     """One criterion per species, any of which completes it: the species' entity, handed one of its favourites."""
     criteria = {
         species: {
             "trigger": "minecraft:player_interacted_with_entity",
             "conditions": {
                 "item": {"items": foods},
-                "entity": {"type": entity_of(species, dragons)},
+                "entity": {"type": entity},
             },
         }
-        for species, foods in sorted(favourites.items())
+        for species, (entity, foods) in sorted(favourites.items())
     }
     FAVOURITE.parent.mkdir(parents=True, exist_ok=True)
     data = {"criteria": criteria, "requirements": [list(criteria)]}
     FAVOURITE.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def rebuild(jar):
-    """Write the species files that gain a fish and the favourite-food advancement; return {species: [added ids]}."""
-    OUT.mkdir(parents=True, exist_ok=True)
+def rebuild(jars):
+    """Write the species files that gain a food and the favourite-food advancement; return {species: [added ids]}."""
     added = {}
     favourites = {}
-    with zipfile.ZipFile(jar) as z:
-        dragons = set(json.loads(z.read(DRAGONS).decode("utf-8"))["values"])
-        for entry in sorted(z.namelist()):
-            name = entry[len(SPECIES):]
-            if not entry.startswith(SPECIES) or "/" in name or not name.endswith(".json") or name.startswith("_"):
-                continue
-            data = json.loads(z.read(entry).decode("utf-8"))
-            identity = data.get("identity", {})
-            named = {i for key in (*LISTS, "general_food", "disliked_food") for i in identity.get(key, [])}
-            new = []
-            for key in LISTS:
-                for vanilla, kin in KIN.items():
-                    if vanilla in identity.get(key, []):
-                        extra = [k for k in kin if k not in named]
-                        identity[key].extend(extra)
-                        named.update(extra)
-                        new += extra
-            if new:
-                (OUT / name).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-                added[name[:-5]] = new
-            favourites[name[:-5]] = identity.get("favorite_food", [])
-    for stale in OUT.glob("*.json"):
-        if stale.stem not in added:
-            stale.unlink()
-    write_favourites(favourites, dragons)
+    for namespace, jar in jars.items():
+        out = DATAPACK / namespace / "fauna" / "species"
+        folder = f"data/{namespace}/fauna/species/"
+        written = set()
+        with zipfile.ZipFile(jar) as z:
+            dragons = {v["id"] if isinstance(v, dict) else v for v in json.loads(z.read(DRAGONS).decode("utf-8"))["values"]}
+            for entry in sorted(z.namelist()):
+                name = entry[len(folder):]
+                if not entry.startswith(folder) or "/" in name or not name.endswith(".json") or name.startswith("_"):
+                    continue
+                species = name[:-5]
+                data = json.loads(z.read(entry).decode("utf-8"))
+                identity = data.get("identity", {})
+                named = {i for key in (*LISTS, "general_food", "disliked_food") for i in identity.get(key, [])}
+                new = []
+                for key in LISTS:
+                    for food, kin in {**KIN, **SPECIES_KIN.get(species, {})}.items():
+                        if food in identity.get(key, []):
+                            extra = [k for k in kin if k not in named]
+                            identity[key].extend(extra)
+                            named.update(extra)
+                            new += extra
+                if new:
+                    out.mkdir(parents=True, exist_ok=True)
+                    (out / name).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                    written.add(name)
+                    added[species] = new
+                favourites[species] = (entity_of(namespace, species, dragons), identity.get("favorite_food", []))
+        for stale in out.glob("*.json"):
+            if stale.name not in written:
+                stale.unlink()
+    write_favourites(favourites)
     return added
 
 
-def record(file_id, jar_name):
+def record(files):
     data = json.loads(MODLIST.read_text(encoding="utf-8"))
-    entry = next(m for m in data["mods"] if m["projectID"] == PROJECT)
-    entry["file"] = {"id": file_id, "name": jar_name, "use": "species data"}
+    for project, (file_id, jar_name) in files.items():
+        entry = next(m for m in data["mods"] if m["projectID"] == project)
+        entry["file"] = {"id": file_id, "name": jar_name, "use": "species data"}
     MODLIST.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--jar", type=Path, help="the manifest's Book of Dragons jar, if you already have it, in place of downloading it")
+    ap.add_argument("--mods", type=Path, help="a folder with the manifest's mod jars, in place of downloading the two it needs")
     args = ap.parse_args()
 
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
-    file_id = next((f["fileID"] for f in manifest["files"] if f["projectID"] == PROJECT), None)
-    if file_id is None:
-        sys.exit("Book of Dragons is not in manifest.json")
+    file_ids = {f["projectID"]: f["fileID"] for f in manifest["files"]}
 
     with tempfile.TemporaryDirectory() as tmp:
-        jar = args.jar or fetch(file_id, Path(tmp))
-        added = rebuild(jar)
-        record(file_id, jar.name)
+        jars, files = {}, {}
+        for project, namespace, prefix in SOURCES:
+            if project not in file_ids:
+                sys.exit(f"{namespace} (project {project}) is not in manifest.json")
+            if args.mods:
+                found = sorted(args.mods.glob(f"{prefix}*.jar"))
+                if len(found) != 1:
+                    sys.exit(f"{args.mods}: {len(found)} files named {prefix}*.jar, where there should be one")
+                jars[namespace] = found[0]
+            else:
+                jars[namespace] = fetch(project, file_ids[project], Path(tmp))
+            files[project] = (file_ids[project], jars[namespace].name)
+        added = rebuild(jars)
+        record(files)
 
-    print(f"Built from {jar.name} (file {file_id}) into {OUT.relative_to(ROOT)}:")
+    print("Built from " + " and ".join(f"{name} (file {file_id})" for file_id, name in files.values())
+          + f" into {DATAPACK.relative_to(ROOT)}:")
     for species, ids in sorted(added.items()):
         print(f"  {species}: " + ", ".join(ids))
     print(f"Wrote {FAVOURITE.relative_to(ROOT)}")
