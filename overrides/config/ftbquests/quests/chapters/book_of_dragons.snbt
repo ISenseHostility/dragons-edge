@@ -1670,8 +1670,11 @@
 			]
 			tasks: [
 				{
+					advancement: "dragonsedge:play_game"
+					criterion: ""
+					icon: { id: "bookofdragons:ball_plush" }
 					id: "7F6D82092D2F9DE8"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 12.75d
@@ -1811,8 +1814,11 @@
 			]
 			tasks: [
 				{
+					advancement: "dragonsedge:hatch_egg"
+					criterion: ""
+					icon: { id: "minecraft:turtle_egg" }
 					id: "40AC785157D074DE"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 14.25d

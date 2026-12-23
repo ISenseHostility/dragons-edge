@@ -66,7 +66,7 @@ Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats
 
 ### Questlines
 
-A quest book with **527 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
+A quest book with **560 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
 
 | # | Questline | Quests | What it covers |
 |:-:|---|:-:|---|
@@ -76,7 +76,7 @@ A quest book with **527 quests** leads you through the pack without forcing an o
 | 4 | **Founding a Village** | 54 | Found a MineColonies colony and grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons. |
 | 5 | **Chief** | 69 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. Optional quests ask for a dragon stat trained to rank A, eggs hatched from three species, a photograph of every species, a kitchen, a nether mine, a stable, a gatehouse, the Undertaker's work and raider outposts. |
 
-Five side chapters can be done at any time:
+Seven side chapters can be done at any time:
 
 | Chapter | Quests | What it covers |
 |---|:-:|---|
@@ -84,7 +84,9 @@ Five side chapters can be done at any time:
 | **Wilds** | 84 | Spotting animals by habitat, photography, the sea (shipwrecks, a wreck run aground, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples, Rare Ice and the Nether fortress) and the deep places (trial chambers, ancient cities, mansions, bastions and End cities). |
 | **Craft** | 35 | The forge (Epic Knights steel, chainmail and plate), the enchanter (with new enchantments and curses), spawners and trade. |
 | **Festivals** | 13 | Snoggletog at midwinter (festive lanterns, candles, buntings for the Great Hall, a wrapped present and a feast with mead) and Thawfest in spring (flags and pinwheels, a fishing contest, archery, kite flying and a dragon race between a village, a tower and a roost). Both are open all year. |
-| **Dragon Hunters** | 24 | The hunters' camps, ships and outposts, a dragon to cut out of a net and a cursed statue to put to sleep; the plants and foods that calm a dragon or harm it; and the Dragon Eye, from finding one to following its map to a dragon lair. |
+| **Dragon Hunters** | 26 | The hunters' camps, ships and outposts, a dragon to cut out of a net, a cursed statue to put to sleep and a stolen dragon egg to take back and hatch; the plants and foods that calm a dragon or harm it; and the Dragon Eye, from finding one to following its map to a dragon lair. |
+| **Dragon Academy** | 20 | Lessons in a dragon's six stats and an obedience lesson, then games, a swim, a rest together, a barrel roll and a flight through a storm. Every one completes itself when you have done it. |
+| **Shipwright** | 11 | Better ships: copper plating, cotton sails and iron scantlings, the caravel, the transport drakkar and the galleon, and what to load the cannons with. |
 
 <img src="branding/header-6-more.png" alt="Also in the Pack" width="100%">
 
@@ -157,15 +159,15 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `modlist.html` | Plain mod list in the CurseForge export format |
 | `overrides/config/` | Mod configuration |
 | `overrides/config/ftbquests/quests/` | Quest chapters, their text and reward tables |
-| `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, scale recipes and fireproofing, unified duplicates, extra structure loot, dragon diets and prey, how far apart dragon lairs and hunter outposts are, the advancements some quests check, and fixes to other mods' data that fails to load |
+| `overrides/config/openloader/packs/dragons_edge/` | Pack datapack, loaded by Open Loader: recipe changes, scale recipes and fireproofing, unified duplicates, extra structure loot, the eggs hunters steal, dragon diets and prey, how far apart dragon lairs and hunter outposts are, the advancements some quests check, and fixes to other mods' data that fails to load |
 | `overrides/config/openloader/packs/dragons_edge_tips/` | Pack resource pack, loaded by Open Loader: the pack's loading-screen tips |
 | `overrides/config/openloader/packs/dragons_edge_textures/` | Pack resource pack, loaded by Open Loader: textures for Beyond the Bond's dragon eggs, drawn by `tools/egg_textures.py` |
 | `overrides/config/fancymenu/` | Custom main menu: layout, images and FancyMenu options |
 | `overrides/shaderpacks/` | Shader settings. The shader pack itself comes from CurseForge, and Euphoria Patcher builds the patched copy at first launch |
 | `overrides/config/defaultoptions/` | Default game options and keybinds, applied by Default Options on first launch |
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
-| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the default keys and the quest book's item counts, titles and links (`python3 tools/build_modlist.py --check`), the script that looks for keys two mods share (`python3 tools/check_keys.py`), the script that builds the dragon species files and the favourite-food advancement, the script that writes the fireproofing recipes for every piece of gear in the pack, the script that draws the dragon egg textures, the script that checks CurseForge for mod updates (`python3 tools/check_updates.py`), the script that starts the server pack to test it (`tools/test_server.sh`), and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
-| `.github/workflows/` | Runs `python3 tools/build_modlist.py --check` on every push |
+| `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the default keys and the quest book's item counts, titles and links (`python3 tools/build_modlist.py --check`), the script that looks for keys two mods share (`python3 tools/check_keys.py`), the script that builds the dragon species files and the favourite-food advancement, the script that writes the fireproofing recipes for every piece of gear in the pack, the script that draws the dragon egg textures, the script that checks CurseForge for mod updates (`python3 tools/check_updates.py`), the script that finds items nobody can get (`python3 tools/check_sources.py`), the scripts that start the server pack and the real game to test them (`tools/test_server.sh` and `python3 tools/test_client.py`), the script that builds everything a release needs (`python3 tools/build_release.py`), and the script that renders the art (`node tools/build_branding.js`, which needs Playwright) |
+| `.github/workflows/` | Runs `python3 tools/build_modlist.py --check` on every push, and drafts a release with both zips when a version tag is pushed |
 | `branding/` | Icon, banners, section headers, badges and the main menu preview. All of it is pixel art drawn by the code in `branding/src/`, which also draws the main menu images in `overrides/config/fancymenu/assets/`; the pixel fonts there are under the SIL Open Font Licence |
 | `profileImage/` | Pack icon |
 | `SERVER.md` | Building and running a server |
@@ -181,6 +183,6 @@ Mod jars are not stored here. Worlds, logs, caches and other per-machine files a
 
 Every mod belongs to its author; the full list, with what each one does and who made it, is in the [mod list](MODS.md). Special thanks to MrMagister for Book of Dragons. The default shader is [Complementary Reimagined](https://www.complementary.dev) by EminGT, with [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) by SpacEagle17.
 
-The repository's own work (quests, configuration, the datapack, scripts and art) is under the [MIT licence](LICENSE). Mods, resource packs and shaders are downloaded from CurseForge and keep their own licences. The dragon species files in the datapack are not covered by the MIT licence: those in `data/bookofdragons/fauna/species/` are MrMagister's and the Spatripper's in `data/draggletailutils/fauna/species/` is AliceTheKitsune's, with fish added by `tools/dragon_diets.py`. Nor are the datapack's copies of other mods' files that it repairs or loads only when another mod is present (`data/dungeons_arise/`, `data/create/`, `data/minecolonies_compatibility/`, `data/amendments/` and `data/draggletailutils/`): they belong to the authors of When Dungeons Arise, Exposure, MineColonies Compatibility, Amendments and Draggle-Tail Utils, with only a parent, an icon key, a load condition, a rule type or a loot table format from an older Minecraft changed, and, for Draggle-Tail Utils, how far apart its lairs and outposts are and how far its Dragon Eye maps reach. The recipes in `data/draggletailutils/recipe/` are the pack's own. Draggle-Tail Utils' two dragon egg tables are emptied, as the eggs they name no longer exist.
+The repository's own work (quests, configuration, the datapack, scripts and art) is under the [MIT licence](LICENSE). Mods, resource packs and shaders are downloaded from CurseForge and keep their own licences. The dragon species files in the datapack are not covered by the MIT licence: those in `data/bookofdragons/fauna/species/` are MrMagister's and the Spatripper's in `data/draggletailutils/fauna/species/` is AliceTheKitsune's, with fish added by `tools/dragon_diets.py`. Nor are the datapack's copies of other mods' files that it repairs or loads only when another mod is present (`data/dungeons_arise/`, `data/create/`, `data/minecolonies_compatibility/`, `data/amendments/` and `data/draggletailutils/`): they belong to the authors of When Dungeons Arise, Exposure, MineColonies Compatibility, Amendments and Draggle-Tail Utils, with only a parent, an icon key, a load condition, a rule type or a loot table format from an older Minecraft changed, and, for Draggle-Tail Utils, how far apart its lairs and outposts are and how far its Dragon Eye maps reach. The recipes in `data/draggletailutils/recipe/` are the pack's own. Draggle-Tail Utils' two dragon egg tables name eggs that no longer exist: the pack empties one and fills the other with Beyond the Bond's eggs.
 
 <sub><em>How to Train Your Dragon</em> is a trademark of DreamWorks Animation. This is an unofficial fan project and is not affiliated with or endorsed by DreamWorks.</sub>

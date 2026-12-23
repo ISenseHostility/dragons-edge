@@ -1,0 +1,343 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shipwright"
+	group: "0D578979369BB77C"
+	icon: { id: "smallships:dark_oak_galleon" }
+	id: "570C01BBE98918F1"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6406EB7DCBB91FF9"]
+			icon: { id: "smallships:dockyard" }
+			id: "3AFDB12D7AEFE123"
+			rewards: [
+				{
+					id: "6EA3B31309122F6D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3F62F8E07D6EEE8F"
+					item: { count: 64, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "48038A90E993144F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships:copper_plating" }
+			id: "4743695EBB7B62A4"
+			rewards: [
+				{
+					id: "243FE7378270F113"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "533CB40851ECDF52"
+					item: { count: 16, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "60BC88B3BFB3F18F"
+					item: { count: 1, id: "smallships:copper_plating" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships:cotton_sails" }
+			id: "1556D95F927D4EC6"
+			rewards: [
+				{
+					id: "4AA981C106B00C3C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "579B80FC19AF670E"
+					item: { count: 16, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3A913994A7015C08"
+					item: { count: 1, id: "smallships:cotton_sails" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships:iron_scantlings" }
+			id: "76031518A24195F3"
+			rewards: [
+				{
+					id: "2801EC4505806E09"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "63A7962E62E3D80B"
+					item: { count: 6, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7C1CE69C754CA613"
+					item: { count: 1, id: "smallships:iron_scantlings" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships:oak_caravel" }
+			id: "5F7404BB6CE13B99"
+			rewards: [
+				{
+					id: "300E99F7E82B1EA1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4318D767C4E51E04"
+					item: { count: 1, id: "minecraft:compass" }
+					type: "item"
+				}
+				{
+					id: "6489DD6970B4DF84"
+					item: { count: 4, id: "minecraft:map" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:board_great_ships"
+					criterion: "caravel"
+					icon: { id: "smallships:oak_caravel" }
+					id: "12A52ACD92FEACA1"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships_viking_addon:spruce_transport_drakkar" }
+			id: "4E4C543424BD003D"
+			rewards: [
+				{
+					id: "6874CF75B990F49E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4F9E686FC1FB5E3F"
+					item: { count: 8, id: "minecraft:barrel" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:board_great_ships"
+					criterion: "transport_drakkar"
+					icon: { id: "smallships_viking_addon:spruce_transport_drakkar" }
+					id: "220D7A0623D1038A"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships:dark_oak_galleon" }
+			id: "5B3B13B8E52FE0DB"
+			rewards: [
+				{
+					id: "73AF21F29CA1BB28"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "691F9D5AD313CC68"
+					item: { count: 1, id: "smallships:cannon" }
+					type: "item"
+				}
+				{
+					id: "62DD84F8AF32F182"
+					item: { count: 16, id: "smallships:cannon_ball" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:board_great_ships"
+					criterion: "galleon"
+					icon: { id: "smallships:dark_oak_galleon" }
+					id: "563310E1B3C81E9C"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships:chained_shot" }
+			id: "2EC4FCA8B13ACE6F"
+			rewards: [
+				{
+					id: "6FB88BD33CB97A5C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "26938D96C40A1DF3"
+					item: { count: 4, id: "minecraft:chain" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "79746E8C882F6F14"
+					item: { count: 1, id: "smallships:chained_shot" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships:grape_shot" }
+			id: "515D8688B97DB3A1"
+			rewards: [
+				{
+					id: "572B3384DDD591FF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4A479B7266FD721B"
+					item: { count: 4, id: "smallships:grape_shot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "170A058E4717E857"
+					item: { count: 1, id: "smallships:grape_shot" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3AFDB12D7AEFE123"]
+			hide_dependency_lines: true
+			icon: { id: "smallships:fine_grain_powder" }
+			id: "4F6488C75ED0AA30"
+			rewards: [
+				{
+					id: "1119848FC7D83553"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7DB125E1B9EA4643"
+					item: { count: 8, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4DEB70F57191581B"
+					item: { count: 1, id: "smallships:fine_grain_powder" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4743695EBB7B62A4"
+				"1556D95F927D4EC6"
+				"76031518A24195F3"
+				"5F7404BB6CE13B99"
+				"4E4C543424BD003D"
+				"5B3B13B8E52FE0DB"
+				"2EC4FCA8B13ACE6F"
+				"515D8688B97DB3A1"
+				"4F6488C75ED0AA30"
+			]
+			hide_dependency_lines: true
+			icon: { id: "smallships:cannon" }
+			id: "740C6EACC68FF55C"
+			min_required_dependencies: 6
+			rewards: [
+				{
+					id: "574F152F0E416C3D"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3E3929EA5DC44615"
+					item: { count: 1, id: "minecraft:heart_of_the_sea" }
+					type: "item"
+				}
+				{
+					id: "26B777DC829C6613"
+					item: { count: 3, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6331DFFECC240C92"
+					type: "checkmark"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+	]
+}

@@ -178,5 +178,3 @@ key_key.jade.toggle_liquid:key.keyboard.keypad.2
 key_key.jade.show_recipes:key.keyboard.keypad.3
 key_key.jade.show_uses:key.keyboard.keypad.4
 key_key.jade.narrate:key.keyboard.keypad.5
-key_key.unionlib.open_union_inventory:key.keyboard.unknown
-key_key.unionlib.test_bind:key.keyboard.unknown

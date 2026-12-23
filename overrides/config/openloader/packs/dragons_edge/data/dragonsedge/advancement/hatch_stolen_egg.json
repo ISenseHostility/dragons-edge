@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "hatch": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "hatch",
+        "found": true
+      }
+    }
+  }
+}

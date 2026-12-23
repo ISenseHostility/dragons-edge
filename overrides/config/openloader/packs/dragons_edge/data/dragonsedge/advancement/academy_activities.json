@@ -1,0 +1,85 @@
+{
+  "criteria": {
+    "tag": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "tag"
+        ]
+      }
+    },
+    "fetch": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "fetch"
+        ]
+      }
+    },
+    "plush": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "plush"
+        ]
+      }
+    },
+    "race": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "race"
+        ]
+      }
+    },
+    "spar": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "spar"
+        ]
+      }
+    },
+    "bath": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "bath"
+        ]
+      }
+    },
+    "rest_together": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "rest_together"
+        ]
+      }
+    },
+    "live_prey": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "live_prey"
+        ]
+      }
+    },
+    "acrobatics": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "acrobatics"
+        ]
+      }
+    }
+  }
+}

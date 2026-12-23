@@ -1,0 +1,610 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragon_academy"
+	group: "0D578979369BB77C"
+	icon: { id: "minecraft:bell" }
+	id: "53D618ADD2C46DA2"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["32A4066E0E2328A2"]
+			icon: { id: "minecraft:bell" }
+			id: "15641EE07F411615"
+			rewards: [
+				{
+					id: "27AE10D86B139876"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1DB7B1F15868FC57"
+					item: { count: 16, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7A2D6EA3BCF6F227"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:leather_boots" }
+			id: "49EEE804D6F62CFC"
+			rewards: [
+				{
+					id: "7CDC121A54608F7E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7B4673A2795C6B0F"
+					item: { count: 8, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_stats"
+					criterion: "con"
+					icon: { id: "minecraft:leather_boots" }
+					id: "4DC1759F5A42EB82"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:sugar" }
+			id: "549A21DD423FEBA8"
+			rewards: [
+				{
+					id: "18062A6CB82B7A24"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "56E03E26B4832065"
+					item: { count: 4, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_stats"
+					criterion: "ath"
+					icon: { id: "minecraft:sugar" }
+					id: "26C2F2624728EB28"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:feather" }
+			id: "530ED2856FD2A3F3"
+			rewards: [
+				{
+					id: "146BF0F1EA0027E2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "36FD4BA13B219DB3"
+					item: { count: 2, id: "minecraft:phantom_membrane" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_stats"
+					criterion: "agi"
+					icon: { id: "minecraft:feather" }
+					id: "5CD4FA35BF670541"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:iron_sword" }
+			id: "38FC9F187C41C742"
+			rewards: [
+				{
+					id: "4863E4F5EE4F0045"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "4B1500E8A2789FB8"
+					item: { count: 6, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_stats"
+					criterion: "prw"
+					icon: { id: "minecraft:iron_sword" }
+					id: "3D97A3B58F88C399"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:fire_charge" }
+			id: "32C9DCD6F04AA9BF"
+			rewards: [
+				{
+					id: "293C851CF9C63190"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "715EF5F64ED5E6E9"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_stats"
+					criterion: "pot"
+					icon: { id: "minecraft:fire_charge" }
+					id: "524C145A1EA86C1D"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:potion" }
+			id: "7F7BB095DDEFD888"
+			rewards: [
+				{
+					id: "3BE09E650385112D"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "4A6E0FFD18F4FAE3"
+					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_stats"
+					criterion: "vig"
+					icon: { id: "minecraft:potion" }
+					id: "6AE71616F13448BB"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"49EEE804D6F62CFC"
+				"549A21DD423FEBA8"
+				"530ED2856FD2A3F3"
+				"38FC9F187C41C742"
+				"32C9DCD6F04AA9BF"
+				"7F7BB095DDEFD888"
+			]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:writable_book" }
+			id: "7AAFCFFFB7896D9D"
+			rewards: [
+				{
+					id: "21B40C39847402A5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4728F01C8497A6EE"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2DBE6787397BF5C3"
+					type: "checkmark"
+				}
+			]
+			x: 5.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:rattlestaff" }
+			id: "59D0A2AF5A82FC1B"
+			rewards: [
+				{
+					id: "410322F303016A08"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "20AB33D8684D4AEE"
+					item: { count: 8, id: "minecraft:salmon" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_lesson"
+					criterion: ""
+					icon: { id: "bookofdragons:rattlestaff" }
+					id: "780BA76DB84DEEC0"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:rabbit_foot" }
+			id: "5B55797F8EA404C1"
+			rewards: [
+				{
+					id: "336D8017C451D5A7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6115BDD89726D67D"
+					item: { count: 8, id: "minecraft:cooked_chicken" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_activities"
+					criterion: "tag"
+					icon: { id: "minecraft:rabbit_foot" }
+					id: "5D29DF2F2C20F249"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:stick" }
+			id: "567A4F0DA2546F9E"
+			rewards: [
+				{
+					id: "7D5F4DCE9A3FDEE3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4AFEAE6932D540B9"
+					table_id: 2788183171831966582L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_activities"
+					criterion: "fetch"
+					icon: { id: "minecraft:stick" }
+					id: "687B94DFEB6F9618"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:clock" }
+			id: "310CC7D34CD12FDD"
+			rewards: [
+				{
+					id: "44BB88E6D3CF6278"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6C397A0670187754"
+					item: { count: 16, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_activities"
+					criterion: "race"
+					icon: { id: "minecraft:clock" }
+					id: "1CE8009C71E1479F"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:shield" }
+			id: "5E7A9FEC025C3269"
+			rewards: [
+				{
+					id: "11122B1C03A6A4D2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2F98F106DF3BF6B4"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_activities"
+					criterion: "spar"
+					icon: { id: "minecraft:shield" }
+					id: "50A8B17AB3ABE2EC"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:water_bucket" }
+			id: "53E801AA08ABF4D5"
+			rewards: [
+				{
+					id: "790902E0B284285A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1F2D8E87E071C1DA"
+					item: { count: 1, id: "minecraft:sponge" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_activities"
+					criterion: "bath"
+					icon: { id: "minecraft:water_bucket" }
+					id: "518F48FAE651304D"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:red_bed" }
+			id: "663EBCC74908B4E2"
+			rewards: [
+				{
+					id: "2A6E918224ECA326"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "541D209B2CB264C8"
+					item: { count: 16, id: "minecraft:white_wool" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_activities"
+					criterion: "rest_together"
+					icon: { id: "minecraft:red_bed" }
+					id: "4AE500925B8BA024"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:lead" }
+			id: "15A30854A7C54E2A"
+			rewards: [
+				{
+					id: "4A2D8DC0FA387920"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "20D8D5DA044B0A3C"
+					item: { count: 4, id: "minecraft:lead" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_activities"
+					criterion: "live_prey"
+					icon: { id: "minecraft:lead" }
+					id: "5E0639D34EEBDFBC"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:elytra" }
+			id: "7DD1634E879A1EF8"
+			rewards: [
+				{
+					id: "7A9838C1940DAC82"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3B51DCD0857DAEB4"
+					item: { count: 16, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:academy_activities"
+					criterion: "acrobatics"
+					icon: { id: "minecraft:elytra" }
+					id: "1B0F72D3535B22F0"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["15641EE07F411615"]
+			hide_dependency_lines: true
+			icon: { id: "livingwind:wind_vane" }
+			id: "44C867FFED89DD31"
+			rewards: [
+				{
+					id: "2A72FE6EF2BCD166"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "413D2F44B6013506"
+					item: { count: 2, id: "minecraft:lightning_rod" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:fly_in_storm"
+					criterion: ""
+					icon: { id: "livingwind:wind_vane" }
+					id: "31D3AFC1D1A65F7F"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"59D0A2AF5A82FC1B"
+				"5B55797F8EA404C1"
+				"567A4F0DA2546F9E"
+				"310CC7D34CD12FDD"
+				"5E7A9FEC025C3269"
+				"53E801AA08ABF4D5"
+				"663EBCC74908B4E2"
+				"15A30854A7C54E2A"
+				"7DD1634E879A1EF8"
+				"44C867FFED89DD31"
+			]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:ball_plush" }
+			id: "28525BE0D87C6A4D"
+			min_required_dependencies: 6
+			rewards: [
+				{
+					id: "3CF0EF01A8DF9B29"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "35AF9AA2E757BB19"
+					item: { count: 1, id: "beyondthebond:affectionate_root" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "29EEA64ADF87EC1C"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"7AAFCFFFB7896D9D"
+				"28525BE0D87C6A4D"
+			]
+			hide_dependency_lines: true
+			icon: { id: "bookofdragons:nightfury_scales" }
+			id: "7FC059C45752A97D"
+			rewards: [
+				{
+					id: "4E3D37815D6DACBE"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "2FBF4AB022517233"
+					table_id: 4074658396091334813L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "68CEE1E580D46ECE"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+}

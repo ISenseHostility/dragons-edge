@@ -1,0 +1,78 @@
+# What tools/test_client.py does in the game when no other steps are given.
+# Look at the screenshots in build/client-test afterwards: a script can not see a wrong texture.
+
+# A quiet place to stand, so nothing walks in on the test.
+server gamerule doMobSpawning false
+server gamerule doDaylightCycle false
+server time set 1000
+server weather clear
+server execute in minecraft:overworld run forceload add 976 976 1023 1023
+server execute in minecraft:overworld run tp Tester 1000.5 160 967.5 0 0
+server clear Tester
+server gamemode creative Tester
+wait 8
+server execute in minecraft:overworld run fill 976 150 960 1023 150 1023 minecraft:grass_block
+server execute in minecraft:overworld run tp Tester 1000.5 151 967.5 0 0
+server gamemode survival Tester
+server effect give Tester minecraft:resistance infinite 4 true
+# On a new world the server first has to make the land, and the client to load it.
+server say The ground is laid.
+expect The ground is laid.
+wait 5
+shot world
+
+# Every chapter of the quest book.
+book 5E01E224C9CEADF5
+shot quests-landfall
+book 50B3B54E7EED063F
+shot quests-book-of-dragons
+book 2D16D7A5EC6D0C9A
+shot quests-cartographer
+book 3E75DF048785092F
+shot quests-founding-a-village
+book 3505F601C57FB632
+shot quests-chief
+book 0ECD4EEBC2DCA50C
+shot quests-hearth
+book 336D65E59A5AD073
+shot quests-wilds
+book 63D413ED862156DD
+shot quests-craft
+book 75918141BCA1687A
+shot quests-festivals
+book 108AE84152141EB1
+shot quests-dragon-hunters
+book 53D618ADD2C46DA2
+shot quests-dragon-academy
+book 570C01BBE98918F1
+shot quests-shipwright
+key Escape
+wait 1
+
+# Riding a dragon through a lesson: Book of Dragons, Beyond the Bond, the compat mod that
+# reports the lesson, and the advancement the quest waits for all have to work.
+server advancement revoke Tester only dragonsedge:academy_stats
+server kill @e[type=bookofdragons:gronckle]
+server summon bookofdragons:gronckle 1000 151 971 {Inventory:[{Slot:0b,id:"minecraft:saddle",count:1}],CommandStance:0b,CommandModifier:0b,NeoForgeData:{"beyondthebond:statTrainingProgress":{CON:2399,PRW:19}},TamingRitualCompleted:1b,Owner:[I;-204305232,1915042993,-1158992467,-759264850],Social:[{F:0.0f,K:1.0f,L:1.0f,Id:[I;-204305232,1915042993,-1158992467,-759264850],Kd:"minecraft:player"}]}
+wait 2
+server ride Tester mount @e[type=bookofdragons:gronckle,limit=1]
+wait 1
+server execute as Tester at Tester run dragonpersonality stats train con
+hold w 3
+shot riding
+server execute as @a[advancements={dragonsedge:academy_stats={con=true}}] run say The walking lesson counted.
+expect The walking lesson counted.
+server execute as Tester at Tester run dragonpersonality stats stop
+server execute as Tester at Tester run dragonpersonality stats train prw
+wait 0.5
+click 1
+wait 2
+click 1
+wait 2
+click 1
+wait 2
+server execute as @a[advancements={dragonsedge:academy_stats={prw=true}}] run say The biting lesson counted.
+expect The biting lesson counted.
+server execute as Tester at Tester run dragonpersonality stats stop
+server ride Tester dismount
+server kill @e[type=bookofdragons:gronckle]

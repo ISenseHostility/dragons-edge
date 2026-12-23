@@ -91,6 +91,18 @@ tools/test_server.sh --accept-eula
 
 It unzips `build/DragonsEdge-Server-<version>.zip` into `build/server-test`, installs NeoForge there (only the first run downloads it), waits for the server to start, checks that FTB Quests loaded every quest in the repository, stops the server and lists the errors in its log, with the known harmless ones marked. `--command "..."` runs a console command once the server is up, such as `locate structure towns_and_towers:wreckage_ocean`, and prints the answer. `--memory 6G` gives it less memory than the pack's 8 GB. `--accept-eula` is required, because the server only starts once the Minecraft EULA is accepted. It needs Java 21, Python 3, curl and unzip.
 
+`tools/test_client.py` goes further and starts the real game on Linux, without a screen or an account, and joins that server with it:
+
+```bash
+tools/test_server.sh --accept-eula --keep
+```
+
+```bash
+python3 tools/test_client.py --accept-eula
+```
+
+It follows the steps in `tools/client_test.txt`: open every chapter of the quest book, ride a dragon through two lessons and see that both counted. Then it checks that every default key arrived and that nothing crashed. The screenshots are in `build/client-test`; look through them, because a script cannot see a wrong texture. `--steps FILE` runs other steps. It needs about 12 GB of memory, Xvfb, xdotool and ImageMagick, and its first run downloads the game and all the mods.
+
 ### Settings the pack ships
 
 `server.properties` comes with a few values set; the server fills in the rest on first start.

@@ -1,4 +1,82 @@
 {
   "type": "minecraft:chest",
-  "pools": []
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:deadly_nadder_egg",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:gronckle_egg",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:hideous_zippleback_egg",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:monstrous_nightmare_egg",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:terrible_terror_egg",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:hobgobbler_egg",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:speed_stinger_egg",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:whispering_death_egg",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:deathgripper_egg",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:skrill_egg",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beyondthebond:nightfury_egg",
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_custom_data",
+          "tag": "{dragonsedge_stolen:1b}"
+        },
+        {
+          "function": "minecraft:set_lore",
+          "mode": "append",
+          "lore": [
+            {
+              "translate": "item.dragonsedge.stolen_egg.lore",
+              "fallback": "Taken from a nest by dragon hunters",
+              "color": "gray"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

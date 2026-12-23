@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "game": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "activity",
+        "kind": [
+          "tag",
+          "fetch",
+          "plush",
+          "race",
+          "spar"
+        ]
+      }
+    }
+  }
+}

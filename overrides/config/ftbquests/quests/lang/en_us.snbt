@@ -664,7 +664,7 @@
 		""
 		"Right-click the egg to see what it needs and how long is left; sneak and right-click to pick it back up. It hatches after about twenty minutes while you are nearby, into a hatchling that is already yours. It grows up in about forty."
 		""
-		"Tick this off once it has hatched."
+		"This counts when it hatches."
 	]
 	quest.64F02035CBD73D90.quest_subtitle: "Hatch an egg"
 	quest.64F02035CBD73D90.title: "Hatchling"
@@ -692,7 +692,7 @@
 		""
 		"Exercise trains its stats, up to rank A. The Stat training page shows how far each one has come."
 		""
-		"Tick this off once you have played a game."
+		"This counts when you finish a game together. The Dragon Academy has a quest for each one."
 	]
 	quest.68986057E8EFA937.quest_subtitle: "Play a game with your dragon"
 	quest.68986057E8EFA937.title: "Playtime"
@@ -1647,7 +1647,7 @@
 	quest.31C563039031C2BD.quest_desc: [
 		"A dragon learns by doing. Start a stat on the Stat training page of its Book pages, then practise together: walking side by side, moving fast, making tight turns, fighting or breathing fire while you ride, or working hard and resting before it tires. The page shows how far each stat has come, up to rank A."
 		""
-		"Tick this off once one of your dragons has a stat at rank A."
+		"This counts when a lesson raises a stat at rank A, or brings one up to it. The Dragon Academy goes through all six."
 	]
 	quest.31C563039031C2BD.quest_subtitle: "Train one of a dragon's stats to rank A"
 	quest.31C563039031C2BD.title: "Top of the Class"
@@ -1855,7 +1855,7 @@
 	quest.70E2658B6DBC8E36.quest_desc: [
 		"Breed pairs of three different species and raise their eggs where each one is comfortable: darkness for a Night Fury, bright light for a Nadder, shade beside water for a Zippleback, fire or lava for a Nightmare or a Skrill."
 		""
-		"Tick this off once eggs of three species have hatched."
+		"An egg you took back from the dragon hunters counts too. This finishes by itself when the third species hatches."
 	]
 	quest.70E2658B6DBC8E36.quest_subtitle: "Hatch eggs of three species"
 	quest.70E2658B6DBC8E36.title: "A Full Nest"
@@ -3273,7 +3273,7 @@
 	quest.58484801D0761AB2.quest_subtitle: "Craft a fire bowl"
 	quest.58484801D0761AB2.title: "Give It Fire"
 	quest.5A993D2D598803FF.quest_desc: [
-		"Hunters' ships ride at anchor in every sea. The great northern ones lie among the ice of cold oceans, and smaller ones turn up everywhere else."
+		"Hunters' ships ride at anchor in every sea. The great ones lie in open ocean, warm or cold, and smaller ones in the far north among the ice."
 		""
 		"This counts as soon as you set foot aboard."
 	]
@@ -3291,7 +3291,7 @@
 		""
 		"Stoker fire looks for a volcano lair, boulder fire for a rookery, and mystery fire for an oasis. Sharp, strike, tidal and tracker fire find places people built. Whatever the fire, three maps in ten show a hunters' outpost."
 		""
-		"The world stands still while the Eye looks. That is usually over in a second or two, but the first lair it looks for after the game starts can take half a minute, so let it finish. If the map comes out blank there was nothing near enough: carry the Eye further and try again."
+		"The world stands still while the Eye looks. That is over in a second or two. If the map comes out blank there was nothing near enough: carry the Eye further and try again."
 	]
 	quest.70D265C3F71102E6.quest_subtitle: "Draw a map with the Dragon Eye"
 	quest.70D265C3F71102E6.title: "Where It Points"
@@ -3332,6 +3332,243 @@
 	]
 	quest.7C1E9A1BB7F138ED.quest_subtitle: "Enter a dragon hunters' camp"
 	quest.7C1E9A1BB7F138ED.title: "Smoke on the Plain"
+	quest.6C95B69981D6ED5C.quest_desc: [
+		"A grown dragon fights back. An egg does not, so the hunters rob nests. Every one of their great ships has an egg aboard, and now and then there is one in the best-guarded chests of an outpost."
+		""
+		"Find the egg and bring it home. Whoever is sitting on the chest will object."
+	]
+	quest.6C95B69981D6ED5C.quest_subtitle: "Take a dragon egg back from the hunters"
+	quest.6C95B69981D6ED5C.title: "Stolen Eggs"
+	quest.6FA9047DC14FD647.quest_desc: [
+		"Its parents are long gone, so it will have to be you. Set the egg down where its species would nest: darkness for a Night Fury, bright light for a Nadder, shade beside water for a Zippleback, fire or lava beside a Nightmare or a Skrill. The others only need safe ground."
+		""
+		"Right-click the egg to see what it needs and how long is left. What hatches is yours from its first breath."
+		""
+		"This counts when it hatches."
+	]
+	quest.6FA9047DC14FD647.quest_subtitle: "Hatch a stolen egg"
+	quest.6FA9047DC14FD647.title: "Raised by Hand"
+	chapter.53D618ADD2C46DA2.chapter_subtitle: ["Six lessons, a few games and one graduation."]
+	chapter.53D618ADD2C46DA2.title: "Dragon Academy"
+	quest.15641EE07F411615.quest_desc: [
+		"Berk teaches its young riders at the Dragon Academy. Yours has one classroom, the open sky, and your own dragon for a teacher."
+		""
+		"A dragon has six stats: Constitution, Athleticism, Agility, Prowess, Potency and Vigor. It is born with them, and lessons raise them a point at a time, from rank D through C and B up to A. Press J near your dragon for its journal: Stat training starts a lesson, and Play together starts a game."
+		""
+		"The top row of this chapter has the six lessons. The middle and bottom rows are what the two of you do between them. A lesson needs a grown dragon of your own that is awake, healthy and near you, and it ends early if either of you is attacked. Tick this off to begin."
+	]
+	quest.15641EE07F411615.quest_subtitle: "Read up on lessons and games"
+	quest.15641EE07F411615.title: "The Dragon Academy"
+	quest.49EEE804D6F62CFC.quest_desc: [
+		"Constitution is for the long road. Start its lesson and walk with your dragon on land, in the saddle or with it following you."
+		""
+		"About two minutes of steady walking earns a point. How fast a dragon learns depends on its personality."
+		""
+		"This counts when the lesson earns its point."
+	]
+	quest.49EEE804D6F62CFC.quest_subtitle: "Finish a Constitution lesson"
+	quest.49EEE804D6F62CFC.title: "The Long Walk"
+	quest.549A21DD423FEBA8.quest_desc: [
+		"Athleticism is speed. Run, swim or fly, as long as you keep moving quickly. Hold Left Control in the saddle to go faster."
+		""
+		"A minute and a half at speed earns a point."
+	]
+	quest.549A21DD423FEBA8.quest_subtitle: "Finish an Athleticism lesson"
+	quest.549A21DD423FEBA8.title: "Full Tilt"
+	quest.530ED2856FD2A3F3.quest_desc: [
+		"Agility is in the turns. Fly or run in circles, loops and figures of eight: three full circles' worth of smooth turning earns a point."
+		""
+		"Whipping round on the spot does not count. Keep moving and lean into it."
+	]
+	quest.530ED2856FD2A3F3.quest_subtitle: "Finish an Agility lesson"
+	quest.530ED2856FD2A3F3.title: "Figure of Eight"
+	quest.38FC9F187C41C742.quest_desc: [
+		"Prowess is how hard a dragon hits up close. Saddle up, start the lesson and left-click to bite, somewhere nobody will get hurt. It need not hit anything."
+		""
+		"While this lesson runs, left-click bites instead of breathing fire. Twenty bites earn a point. It takes a dragon big enough to ride."
+	]
+	quest.38FC9F187C41C742.quest_subtitle: "Finish a Prowess lesson"
+	quest.38FC9F187C41C742.title: "Teeth and Claws"
+	quest.32C9DCD6F04AA9BF.quest_desc: [
+		"Potency is the strength of a dragon's fire, or of whatever it breathes. In the saddle, left-click to fire, well away from anything that burns."
+		""
+		"Twenty shots, or as many seconds of steady breath, earn a point. A dragon with no ranged attack cannot take this lesson."
+	]
+	quest.32C9DCD6F04AA9BF.quest_subtitle: "Finish a Potency lesson"
+	quest.32C9DCD6F04AA9BF.title: "Mind the Haystacks"
+	quest.7F7BB095DDEFD888.quest_desc: [
+		"Vigor is stamina. Sprint and climb until your dragon has used up a good part of its strength, then let it rest before it is spent, and go again."
+		""
+		"A full bar of stamina, spent a bit at a time, earns a point. Nothing counts once it is nearly exhausted."
+	]
+	quest.7F7BB095DDEFD888.quest_subtitle: "Finish a Vigor lesson"
+	quest.7F7BB095DDEFD888.title: "Out of Breath"
+	quest.7AAFCFFFB7896D9D.quest_desc: [
+		"One lesson in each of the six. They can be with different dragons, and a dragon already so good at something that it is turned away counts as well."
+		""
+		"The journal's Stat training page is the report card itself. It shows what each stat was at birth, what you have added and how fast this dragon learns. Chief has a quest for bringing one up to rank A."
+	]
+	quest.7AAFCFFFB7896D9D.quest_subtitle: "Finish all six lessons"
+	quest.7AAFCFFFB7896D9D.title: "Report Card"
+	quest.59D0A2AF5A82FC1B.quest_desc: [
+		"Under Play together, pick Train with Rattle-Staff and hold the staff."
+		""
+		"Look at the empty sky and tap it, and let your dragon come to you. Point at clear ground and tap, and wait for it to get there. Then look at the sky again, hold the staff for a moment and let go, and have it stay put. The game tells you which one is next."
+		""
+		"This counts when the whole lesson is done. No Rattle-Staff yet? The Book of Dragons has a quest for making one."
+	]
+	quest.59D0A2AF5A82FC1B.quest_subtitle: "Finish a training lesson with the Rattle-Staff"
+	quest.59D0A2AF5A82FC1B.title: "Follow, Go, Stay"
+	quest.5B55797F8EA404C1.quest_desc: [
+		"Your dragon chases you first. Once it has caught you, chase it back and click it to tag it. Three rounds and it is done."
+		""
+		"A dragon in the wrong mood will turn a game down. Try again later, or offer it a different one."
+	]
+	quest.5B55797F8EA404C1.quest_subtitle: "Win a game of tag"
+	quest.5B55797F8EA404C1.title: "You’re It"
+	quest.567A4F0DA2546F9E.quest_desc: [
+		"Throw something for your dragon to bring back. Any item will do, so do not throw your best sword."
+		""
+		"Pick it up when the dragon drops it at your feet. This counts once you have it back."
+	]
+	quest.567A4F0DA2546F9E.quest_subtitle: "Play a game of fetch"
+	quest.567A4F0DA2546F9E.title: "Fetch!"
+	quest.310CC7D34CD12FDD.quest_desc: [
+		"Look the way you want to run and start a race. The game names a spot a short run ahead of you, and off you both go."
+		""
+		"This counts when you have both arrived. Nobody minds who was first."
+	]
+	quest.310CC7D34CD12FDD.quest_subtitle: "Race your dragon on foot"
+	quest.310CC7D34CD12FDD.title: "First One There"
+	quest.5E7A9FEC025C3269.quest_desc: [
+		"Dodge as your dragon comes in, then tap it with an empty hand. Five taps and it has had enough. Nobody gets hurt."
+		""
+		"Put the sword away first."
+	]
+	quest.5E7A9FEC025C3269.quest_subtitle: "Finish a friendly spar"
+	quest.5E7A9FEC025C3269.title: "Friendly Blows"
+	quest.53E801AA08ABF4D5.quest_desc: [
+		"Get into the water together and stay in it, close to each other, for a quarter of a minute or so. Stay out of the saddle."
+		""
+		"Tidal dragons love this. Some of the others put up with it."
+	]
+	quest.53E801AA08ABF4D5.quest_subtitle: "Go for a swim with your dragon"
+	quest.53E801AA08ABF4D5.title: "Bath Time"
+	quest.663EBCC74908B4E2.quest_desc: [
+		"Every dragon sleeps, and most of them keep their own hours. When yours is asleep, stay close to it for a quarter of a minute and do not run about."
+		""
+		"The journal shows how it likes to sleep, once you have found out."
+	]
+	quest.663EBCC74908B4E2.quest_subtitle: "Rest beside a sleeping dragon"
+	quest.663EBCC74908B4E2.title: "Curl Up"
+	quest.15A30854A7C54E2A.quest_desc: [
+		"Dried fish gets dull. When your dragon is hungry, lead an animal it eats up to it, or tie one to a fence nearby, and stand back."
+		""
+		"Which animals depends on the dragon: its journal lists the food it likes, and chicken means chickens. This counts when it catches the animal you brought."
+	]
+	quest.15A30854A7C54E2A.quest_subtitle: "Bring a hungry dragon something on a lead"
+	quest.15A30854A7C54E2A.title: "Fresh Catch"
+	quest.7DD1634E879A1EF8.quest_desc: [
+		"Climb until there is plenty of air under you, then lean one way and keep leaning until the horizon has gone all the way round."
+		""
+		"It takes a saddle, and 3D Flight Mode in the Book of Dragons settings, which is on unless you have turned it off."
+	]
+	quest.7DD1634E879A1EF8.quest_subtitle: "Roll your dragon right over in flight"
+	quest.7DD1634E879A1EF8.title: "Barrel Roll"
+	quest.44C867FFED89DD31.quest_desc: [
+		"Wind pushes a flying dragon, and it blows hardest in bad weather and high up. A good rider can hold a course in it."
+		""
+		"Wait for rain or a storm, then climb to a height of 160 or more on dragonback. Your minimap shows how high you are."
+	]
+	quest.44C867FFED89DD31.quest_subtitle: "Fly above 160 blocks while it rains"
+	quest.44C867FFED89DD31.title: "Into the Wind"
+	quest.28525BE0D87C6A4D.quest_desc: ["Six of the ten quests in the middle and bottom rows. Leave out whatever your dragon cannot stand."]
+	quest.28525BE0D87C6A4D.quest_subtitle: "Finish any six of the ten"
+	quest.28525BE0D87C6A4D.title: "Good Company"
+	quest.7FC059C45752A97D.quest_desc: [
+		"Hiccup would be proud, and Snotlout would say he did it faster."
+		""
+		"Take a prize, and take your dragon out for a flight with nothing to learn on it."
+	]
+	quest.7FC059C45752A97D.quest_subtitle: "Finish Report Card and Good Company"
+	quest.7FC059C45752A97D.title: "Graduation"
+	chapter.570C01BBE98918F1.chapter_subtitle: ["Upgrades, great ships and something to load the cannons with."]
+	chapter.570C01BBE98918F1.title: "Shipwright"
+	quest.3AFDB12D7AEFE123.quest_desc: [
+		"A ship is never finished. Sail it back to a dockyard, within 16 blocks, and open the Modify tab. There you can mend the hull and sails, fit upgrades and cannons, dye the sails and name her."
+		""
+		"The top row of this chapter has three upgrades, the middle row three ships worth saving up for, and the bottom row what to load your cannons with. Taking an upgrade off again gives back only part of it."
+		""
+		"Tick this off to begin."
+	]
+	quest.3AFDB12D7AEFE123.quest_subtitle: "Read how to improve a ship"
+	quest.3AFDB12D7AEFE123.title: "The Shipwright"
+	quest.4743695EBB7B62A4.quest_desc: [
+		"Copper keeps weed and shipworm off the hull, so the ship answers her helm faster: a fifth faster, in fact."
+		""
+		"Four copper ingots around a copper block make a set of plating."
+	]
+	quest.4743695EBB7B62A4.quest_subtitle: "Make copper plating"
+	quest.4743695EBB7B62A4.title: "A Copper Bottom"
+	quest.1556D95F927D4EC6.quest_desc: [
+		"Better sails make any ship a tenth faster."
+		""
+		"Seven white wool, a lead and a string make a set. If you still have the one from Seaworthy, that will do."
+	]
+	quest.1556D95F927D4EC6.quest_subtitle: "Make cotton sails"
+	quest.1556D95F927D4EC6.title: "More Canvas"
+	quest.76031518A24195F3.quest_desc: [
+		"Scantlings are the timbers that hold a hull together. Swap them for iron and the ship takes twice the punishment."
+		""
+		"Four iron ingots around an iron block make a set. Fit them before you go looking for a fight."
+	]
+	quest.76031518A24195F3.quest_subtitle: "Make iron scantlings"
+	quest.76031518A24195F3.title: "Iron Ribs"
+	quest.5F7404BB6CE13B99.quest_desc: [
+		"Most ships crawl when the wind is in their face. The caravel is faster with a head wind than without, and with a side wind too, and no sea slows her down."
+		""
+		"120 planks, 48 white wool, 24 string and 30 iron nuggets at a dockyard."
+	]
+	quest.5F7404BB6CE13B99.quest_subtitle: "Go aboard a caravel"
+	quest.5F7404BB6CE13B99.title: "Against the Wind"
+	quest.4E4C543424BD003D.quest_desc: [
+		"When Berk moves house, this is what it moves in. The transport drakkar has a sail and oars, breaks through ice and carries more than any other Viking ship."
+		""
+		"180 planks, 42 white wool, 32 string and 27 iron nuggets."
+	]
+	quest.4E4C543424BD003D.quest_subtitle: "Go aboard a transport drakkar"
+	quest.4E4C543424BD003D.title: "The Whole Village Aboard"
+	quest.5B3B13B8E52FE0DB.quest_desc: [
+		"The largest ship a dockyard builds: three masts and room for ten cannons, which do not slow her down."
+		""
+		"She needs deep water and a deep purse: 336 planks, 72 white wool, 36 string and 12 iron ingots."
+	]
+	quest.5B3B13B8E52FE0DB.quest_subtitle: "Go aboard a galleon"
+	quest.5B3B13B8E52FE0DB.title: "Three Masts"
+	quest.2EC4FCA8B13ACE6F.quest_desc: [
+		"Two cannon balls joined by a chain go through a sail and take the rigging with them. It does less harm to the hull and falls short of plain shot, but a hunters' ship without sails is not going anywhere."
+		""
+		"Four cannon balls and a chain make two."
+	]
+	quest.2EC4FCA8B13ACE6F.quest_subtitle: "Make chained shot"
+	quest.2EC4FCA8B13ACE6F.title: "Two Balls and a Chain"
+	quest.515D8688B97DB3A1.quest_desc: [
+		"Iron scraps packed around powder. It has no reach at all, and clears a deck like nothing else."
+		""
+		"Eight iron nuggets around gunpowder make one."
+	]
+	quest.515D8688B97DB3A1.quest_subtitle: "Make grape shot"
+	quest.515D8688B97DB3A1.title: "A Handful of Nails"
+	quest.4F6488C75ED0AA30.quest_desc: [
+		"Powder ground fine burns faster and throws a ball half as far again. Each reload uses one."
+		""
+		"Bone meal, gunpowder and charcoal make three."
+	]
+	quest.4F6488C75ED0AA30.quest_subtitle: "Make fine-grain powder"
+	quest.4F6488C75ED0AA30.title: "Finely Ground"
+	quest.740C6EACC68FF55C.quest_desc: ["Any six of the nine quests in this chapter. Gobber would like a word about a job."]
+	quest.740C6EACC68FF55C.quest_subtitle: "Finish any six of the nine"
+	quest.740C6EACC68FF55C.title: "Master Shipwright"
 	chapter_group.0D578979369BB77C.title: "Side Quests"
 	reward_table.2FBAD03F83D2F947.title: "Survivor's Kit"
 	reward_table.3856B139175B67B1.title: "Stock the Pot"

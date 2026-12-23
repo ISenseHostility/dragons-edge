@@ -828,7 +828,7 @@
       "author": "FTB",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
       "category": "quests",
-      "note": "The quest book: 527 quests in ten chapters."
+      "note": "The quest book: 560 quests in twelve chapters."
     },
     {
       "projectID": 272515,
@@ -1574,7 +1574,7 @@
       "author": "SENSE",
       "url": "https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils-x-beyond-the-bond-compat",
       "category": "perf",
-      "note": "Lets Draggle-Tail Utils and Beyond the Bond run together. Both change the same line of FAUNA Engine's flight code, and without it the game does not start. Made for this pack."
+      "note": "Lets Draggle-Tail Utils and Beyond the Bond run together. Both change the same line of FAUNA Engine's flight code, and without it the game does not start. It also stops the Dragon Eye's freeze, lets eggs from chests hatch and tells the quest book about lessons and games. Made for this pack."
     },
     {
       "projectID": 361579,

@@ -1,9 +1,10 @@
 """Remember which mod files the checks that read jars were last run for.
 
-tools/fireproof_gear.py and tools/check_keys.py need the mod jars, which are not
-in this repository, so tools/build_modlist.py --check cannot run them. Instead
-each records the file ids in manifest.json when it runs, in tools/jar_checks.json,
-and the check fails when a mod has been added or updated since.
+tools/fireproof_gear.py, tools/check_keys.py and tools/check_sources.py need the
+mod jars, which are not in this repository, so tools/build_modlist.py --check
+cannot run them. Instead each records the file ids in manifest.json when it
+runs, in tools/jar_checks.json, and the check fails when a mod has been added or
+updated since.
 """
 import json
 from pathlib import Path
@@ -13,6 +14,7 @@ RECORD = ROOT / "tools" / "jar_checks.json"
 COMMANDS = {
     "fireproofing": "python3 tools/fireproof_gear.py --mods DIR --minecraft JAR",
     "keys": "python3 tools/check_keys.py --mods DIR",
+    "sources": "python3 tools/check_sources.py --mods DIR --game JAR JAR",
 }
 
 
