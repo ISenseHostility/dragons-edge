@@ -1,18 +1,19 @@
 # What tools/test_client.py does in the game when no other steps are given.
 # Look at the screenshots in build/client-test afterwards: a script can not see a wrong texture.
 
-# A quiet place to stand, so nothing walks in on the test.
+# A quiet place to stand: a platform high up, with the air above it cleared in case of a mountain.
 server gamerule doMobSpawning false
 server gamerule doDaylightCycle false
 server time set 1000
 server weather clear
 server execute in minecraft:overworld run forceload add 976 976 1023 1023
-server execute in minecraft:overworld run tp Tester 1000.5 160 967.5 0 0
+server execute in minecraft:overworld run tp Tester 1000.5 260 967.5 0 0
 server clear Tester
 server gamemode creative Tester
 wait 8
-server execute in minecraft:overworld run fill 976 150 960 1023 150 1023 minecraft:grass_block
-server execute in minecraft:overworld run tp Tester 1000.5 151 967.5 0 0
+server execute in minecraft:overworld run fill 976 251 960 1023 260 1023 minecraft:air
+server execute in minecraft:overworld run fill 976 250 960 1023 250 1023 minecraft:grass_block
+server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 0
 server gamemode survival Tester
 server effect give Tester minecraft:resistance infinite 4 true
 # On a new world the server first has to make the land, and the client to load it.
@@ -53,7 +54,7 @@ wait 1
 # reports the lesson, and the advancement the quest waits for all have to work.
 server advancement revoke Tester only dragonsedge:academy_stats
 server kill @e[type=bookofdragons:gronckle]
-server summon bookofdragons:gronckle 1000 151 971 {Inventory:[{Slot:0b,id:"minecraft:saddle",count:1}],CommandStance:0b,CommandModifier:0b,NeoForgeData:{"beyondthebond:statTrainingProgress":{CON:2399,PRW:19}},TamingRitualCompleted:1b,Owner:[I;-204305232,1915042993,-1158992467,-759264850],Social:[{F:0.0f,K:1.0f,L:1.0f,Id:[I;-204305232,1915042993,-1158992467,-759264850],Kd:"minecraft:player"}]}
+server summon bookofdragons:gronckle 1000 251 971 {Inventory:[{Slot:0b,id:"minecraft:saddle",count:1}],CommandStance:0b,CommandModifier:0b,NeoForgeData:{"beyondthebond:statTrainingProgress":{CON:2399,PRW:19}},TamingRitualCompleted:1b,Owner:[I;-204305232,1915042993,-1158992467,-759264850],Social:[{F:0.0f,K:1.0f,L:1.0f,Id:[I;-204305232,1915042993,-1158992467,-759264850],Kd:"minecraft:player"}]}
 wait 2
 server ride Tester mount @e[type=bookofdragons:gronckle,limit=1]
 wait 1
