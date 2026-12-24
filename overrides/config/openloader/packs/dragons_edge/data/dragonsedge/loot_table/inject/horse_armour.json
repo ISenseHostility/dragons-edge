@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "magistuarmory:chainmail_horse_armor",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "magistuarmory:barding",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 32
+        }
+      ]
+    }
+  ],
+  "random_sequence": "dragonsedge:inject/horse_armour"
+}

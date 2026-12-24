@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#dragonsedge:dragon_eggs",
+            "predicates": {
+              "minecraft:custom_data": {
+                "dragonsedge_stolen": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

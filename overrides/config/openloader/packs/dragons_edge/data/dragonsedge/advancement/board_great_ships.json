@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "caravel": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "smallships:caravel"
+          }
+        }
+      }
+    },
+    "galleon": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "smallships:galleon"
+          }
+        }
+      }
+    },
+    "transport_drakkar": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "smallships_viking_addon:transport_drakkar"
+          }
+        }
+      }
+    }
+  }
+}

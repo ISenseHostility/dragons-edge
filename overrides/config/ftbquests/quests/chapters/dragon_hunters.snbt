@@ -704,5 +704,69 @@
 			x: 10.5d
 			y: 2.0d
 		}
+		{
+			dependencies: ["5A993D2D598803FF"]
+			hide_dependency_lines: true
+			icon: { id: "beyondthebond:deadly_nadder_egg" }
+			id: "6C95B69981D6ED5C"
+			optional: true
+			rewards: [
+				{
+					id: "4F1F5A575F33EBBF"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3174EDC630057B5B"
+					item: { count: 8, id: "minecraft:hay_block" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:stolen_egg"
+					criterion: ""
+					icon: { id: "beyondthebond:deadly_nadder_egg" }
+					id: "29D28951E0BDD890"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6C95B69981D6ED5C"]
+			icon: { id: "beyondthebond:gronckle_egg" }
+			id: "6FA9047DC14FD647"
+			optional: true
+			rewards: [
+				{
+					id: "4F55F4B501EDEAC6"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3B8A1A74205B4FC5"
+					item: { count: 16, id: "minecraft:salmon" }
+					type: "item"
+				}
+				{
+					id: "308D15DD94342742"
+					item: { count: 1, id: "beyondthebond:curious_root" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:hatch_stolen_egg"
+					criterion: ""
+					icon: { id: "beyondthebond:gronckle_egg" }
+					id: "5DB6BC1B39B187E4"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: -3.5d
+		}
 	]
 }

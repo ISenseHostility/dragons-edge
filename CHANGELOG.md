@@ -1,5 +1,38 @@
 # Changelog
 
+## 1.13.0
+
+**Dragon Academy**
+- A new side chapter, Dragon Academy, with 20 quests about what you and your dragon do together. Six lessons raise its six stats, and there is an obedience lesson with the Rattle-Staff, tag, fetch, a race, a friendly spar, a swim, a rest side by side, live prey, a barrel roll and a flight through a storm. All of them complete themselves once you have done it.
+- Four quests that you had to tick off now notice it themselves: Playtime, Hatchling, Top of the Class and A Full Nest. The hatched species A Full Nest asks for are counted from this version on.
+- The Prowess lesson can be finished. It counts bites made while riding, but left-click only ever breathed fire. Now left-click bites while that lesson runs.
+
+**Stolen eggs**
+- Dragon hunters steal eggs. Every one of their great ships has a dragon egg aboard, and now and then there is one in the best-guarded chests of an outpost. Take it home, set it down where its species would nest, and it hatches as your own dragon. Two new quests in Dragon Hunters.
+
+**Shipwright**
+- A new side chapter, Shipwright, with 11 quests: copper plating, cotton sails and iron scantlings, the caravel, the transport drakkar and the galleon, and chained shot, grape shot and fine-grain powder for the cannons.
+- 560 quests in all, up from 527. All the new ones are optional, and quests you have finished stay finished.
+- Five new loading-screen tips: lessons, the Prowess lesson, stolen eggs, nests and ship upgrades.
+
+**Fixes**
+- The Dragon Eye no longer freezes the game or the server while it looks for a lair. In our test the map was there within half a second, where the first one of each kind could take half a minute. New lairs also take less time to build.
+- Things nobody could get:
+  - Epic Knights' silver, tin and bronze gear needs metals this pack does not have. It is out of the recipe viewer, and so are its 60 fireproofing recipes: 342 pieces of gear have one now.
+  - When Dungeons Arise's chests with music discs can hold any disc in the pack. They could only hold three, so some discs were nowhere to be found.
+  - Chainmail horse armour and horse bardings turn up in village, dungeon and temple chests.
+  - The Crimson Nether Door, the Warped Mystic Door and the Club can be crafted.
+- Distant Horizons no longer writes a warning about Java's garbage collector in the chat when you join.
+
+**Updates**
+- ModernFix 5.29.0, Moonlight Lib 3.9.7, Collective 9.8 and Draggle-Tail Utils x Beyond the Bond Compat 1.1.0, which does the work behind the lessons, the eggs and the Dragon Eye.
+- MineColonies and its add-ons stay as they are: the newer add-ons need a MineColonies that is only out as a snapshot.
+
+**For pack makers**
+- `tools/test_client.py` starts the real game on a virtual screen, joins the test server, plays through the steps in `tools/client_test.txt` and takes screenshots. This version was tested with it.
+- `tools/check_sources.py` lists every item in the pack that has no recipe, loot, trade or other source. `tools/no_source.json` holds the ones that are meant to have none, each with its reason.
+- `tools/build_release.py` builds both zips and the release text. Pushing a version tag runs it on GitHub and leaves the result as a draft release.
+
 ## 1.12.0
 
 **Dragon Hunters**

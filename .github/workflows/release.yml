@@ -1,0 +1,56 @@
+name: Draft a release
+
+# Builds both zips and puts them in a draft release with the changelog filled in.
+# Nobody sees a draft until it is published: read it under Releases, then press Publish.
+#
+# It runs when a version tag such as v1.13.0 is pushed, or by hand: Actions, "Draft a
+# release", Run workflow. By hand there is no tag yet; GitHub makes it on publishing.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # Not actions/checkout: it starts a SHA-1 repository, and this one uses SHA-256 commit ids.
+      - name: Get the repository
+        run: |
+          gh auth setup-git
+          git init --quiet --object-format=sha256 .
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+          git fetch --quiet --depth 1 origin "$GITHUB_SHA"
+          git checkout --quiet FETCH_HEAD
+      - name: Check the pack's files against each other
+        run: python3 tools/build_modlist.py --check
+      - name: Build the zips and the release text
+        run: python3 tools/build_release.py --download
+      - name: Make the draft
+        run: |
+          version=$(python3 -c 'import json; print(json.load(open("manifest.json"))["version"])')
+          tag="v$version"
+          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$GITHUB_REF_NAME" != "$tag" ]; then
+            echo "::error::The tag is $GITHUB_REF_NAME, but manifest.json says $version."; exit 1
+          fi
+          files=("build/DragonsEdge-$version.zip" "build/DragonsEdge-Server-$version.zip")
+          if draft=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null); then
+            if [ "$draft" != true ]; then
+              echo "::error::$tag is already published. Raise the version in manifest.json first."; exit 1
+            fi
+            gh release edit "$tag" --draft --notes-file "build/CHANGELOG-$version.md"
+            gh release upload "$tag" "${files[@]}" --clobber
+          else
+            gh release create "$tag" "${files[@]}" --draft --target "$GITHUB_SHA" \
+              --title "Dragon's Edge $tag" --notes-file "build/CHANGELOG-$version.md"
+          fi
+          echo "Draft ready: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases" >> "$GITHUB_STEP_SUMMARY"

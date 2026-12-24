@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "hatch": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "hatch",
+        "species_hatched": {
+          "min": 3
+        }
+      }
+    }
+  }
+}

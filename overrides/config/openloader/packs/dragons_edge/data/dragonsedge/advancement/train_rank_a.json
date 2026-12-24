@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "stat": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "stat",
+        "rank": [
+          "A",
+          "S"
+        ]
+      }
+    }
+  }
+}

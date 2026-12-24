@@ -11,7 +11,9 @@ like netherite, so it survives fire and lava when dropped, and with a gold
 
 Gear is every item in the vanilla tag minecraft:enchantable/durability, which
 holds armour, weapons and tools; mods add their own to it. Items that are fire
-resistant already (netherite, and the few in ALREADY_FIREPROOF) are left out.
+resistant already (netherite, and the few in ALREADY_FIREPROOF) are left out, and
+so is gear that nobody can get, which the pack's datapack hides from the recipe
+viewer with the item tag c:hidden_from_recipe_viewers.
 
 It also writes the item tag dragonsedge:fireproofable, listing the same gear.
 The advancement dragonsedge:fireproof_gear, for the quest Proof Against Fire in
@@ -44,6 +46,7 @@ DATA = PACKS / "dragons_edge" / "data" / "dragonsedge"
 RECIPES = DATA / "recipe" / "fireproof"
 TAG = DATA / "tags" / "item" / "fireproofable.json"
 GEAR = "minecraft:enchantable/durability"
+HIDDEN = "c:hidden_from_recipe_viewers"
 SCALEMAIL = "bookofdragons:fireproof_scalemail"
 FIRE_RESISTANT = "minecraft:fire_resistant"
 LORE = json.dumps({"color": "gold", "italic": False, "text": "Fireproof"}, separators=(",", ":"))
@@ -137,8 +140,9 @@ def main():
         if (pack / "data").is_dir():
             tags.read_datapack(pack / "data")
 
+    hidden = set(tags.resolve(HIDDEN))
     gear = sorted({i for i in tags.resolve(GEAR)
-                   if "netherite" not in i.split(":")[1] and i not in ALREADY_FIREPROOF})
+                   if "netherite" not in i.split(":")[1] and i not in ALREADY_FIREPROOF and i not in hidden})
     if not any(i.startswith("minecraft:") for i in gear):
         sys.exit(f"{args.minecraft}: no vanilla gear found; is this the Minecraft 1.21.1 jar?")
 

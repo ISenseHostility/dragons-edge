@@ -1,0 +1,58 @@
+{
+  "criteria": {
+    "con": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "stat",
+        "kind": [
+          "con"
+        ]
+      }
+    },
+    "ath": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "stat",
+        "kind": [
+          "ath"
+        ]
+      }
+    },
+    "agi": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "stat",
+        "kind": [
+          "agi"
+        ]
+      }
+    },
+    "prw": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "stat",
+        "kind": [
+          "prw"
+        ]
+      }
+    },
+    "pot": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "stat",
+        "kind": [
+          "pot"
+        ]
+      }
+    },
+    "vig": {
+      "trigger": "dtu_btb_compat:dragon_bond",
+      "conditions": {
+        "event": "stat",
+        "kind": [
+          "vig"
+        ]
+      }
+    }
+  }
+}

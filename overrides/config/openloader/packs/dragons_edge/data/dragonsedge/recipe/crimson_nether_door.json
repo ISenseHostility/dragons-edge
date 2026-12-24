@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mcwdoors:crimson_nether_door"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A",
+    "B",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:crimson_planks"
+    },
+    "B": {
+      "item": "mcwdoors:print_nether"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "mcwdoors:crimson_nether_door"
+  }
+}

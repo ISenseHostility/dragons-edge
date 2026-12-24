@@ -1714,8 +1714,11 @@
 			]
 			tasks: [
 				{
+					advancement: "dragonsedge:train_rank_a"
+					criterion: ""
+					icon: { id: "bookofdragons:rattlestaff" }
 					id: "1F7A8598385DC0DF"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 7.5d
@@ -1741,8 +1744,11 @@
 			]
 			tasks: [
 				{
+					advancement: "dragonsedge:hatch_three_species"
+					criterion: ""
+					icon: { id: "beyondthebond:nightfury_egg" }
 					id: "7B78C5163CBB3C19"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 9.0d

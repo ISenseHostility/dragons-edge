@@ -26,9 +26,10 @@ stale without any error in the game:
   - the quest and mod counts written in README.md, CURSEFORGE.md and tools/modlist.json
   - the width given to each badge on the CurseForge page, which must match the image
   - keys that two controls share by accident (tools/check_keys.py)
-  - mods added or updated since tools/fireproof_gear.py and tools/check_keys.py
-    last read the mod jars, which would leave new gear that cannot be made
-    fireproof, or a new control on a key already taken
+  - mods added or updated since tools/fireproof_gear.py, tools/check_keys.py and
+    tools/check_sources.py last read the mod jars, which would leave new gear
+    that cannot be made fireproof, a new control on a key already taken, or an
+    item nobody can get
   - the quest book: item tasks whose count is only on the item (FTB Quests
     then asks for one), quests with no title, dependencies on quests that do
     not exist, tasks for pack advancements or structure tags the datapack does
@@ -54,6 +55,8 @@ SHADERPACKS = ROOT / "overrides" / "shaderpacks"
 MENU = ROOT / "overrides" / "config" / "fancymenu" / "customization" / "dragons_edge_title_screen.txt"
 QUESTS = ROOT / "overrides" / "config" / "ftbquests" / "quests" / "chapters"
 PACKS = ROOT / "overrides" / "config" / "openloader" / "packs"
+# The compat mod's advancement trigger, and the last file on CurseForge that did not have it yet (1.0.0).
+BOND_TRIGGER, COMPAT_PROJECT, COMPAT_WITHOUT_TRIGGER = "dtu_btb_compat:dragon_bond", 1892045, 10503095
 DRAWN = ROOT / "branding" / "badges" / "values.json"
 
 
@@ -127,6 +130,13 @@ def check_files(manifest, data):
             problems.append(f"{m['name']} is now file {current} in manifest.json, but tools/modlist.json records "
                             f"file {m['file']['id']} ({m['file']['name']}). Put the new file's id and name in "
                             f"tools/modlist.json; this check then says what else to rename.")
+
+    # An advancement whose trigger does not exist is only left out with a line in the log, and its quests never finish.
+    waiting = [f for f in PACKS.glob("*/data/*/advancement/**/*.json") if BOND_TRIGGER in f.read_text(encoding="utf-8")]
+    if waiting and file_ids.get(COMPAT_PROJECT, 0) <= COMPAT_WITHOUT_TRIGGER:
+        problems.append(f"{len(waiting)} advancements use {BOND_TRIGGER}, which Draggle-Tail Utils x Beyond the Bond Compat "
+                        f"has from version 1.1.0. manifest.json names file {file_ids.get(COMPAT_PROJECT)}, which is older. "
+                        f"Upload 1.1.0 to CurseForge and put its file ID there.")
 
     # Resource packs are switched on by exact file name.
     line = next((l for l in OPTIONS.read_text(encoding="utf-8").splitlines() if l.startswith("resourcePacks:")), "[]")
