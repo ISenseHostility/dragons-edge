@@ -614,7 +614,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["9FF4854F9D603881"]
+			dependencies: ["3FF4854F9D603881"]
 			icon: { id: "minecraft:raw_iron" }
 			id: "67C69D5779AD4064"
 			rewards: [
@@ -971,7 +971,7 @@
 		{
 			dependencies: ["4F67BC97F5562DE9"]
 			icon: { id: "primitivestart:reinforced_bone_pickaxe" }
-			id: "9FF4854F9D603881"
+			id: "3FF4854F9D603881"
 			rewards: [
 				{
 					id: "52F986863D5BB726"
@@ -993,6 +993,33 @@
 			]
 			x: 15.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["18A74ABF0D43B694"]
+			icon: { id: "primitivestart:bone_shield" }
+			id: "2F03265FD2EB9DAE"
+			optional: true
+			rewards: [
+				{
+					id: "43B516FE080681FB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1F8FB0C059E98C0A"
+					item: { count: 4, id: "minecraft:bone" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1C52446C2E69659C"
+					item: { count: 1, id: "primitivestart:bone_shield" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
 		}
 	]
 }

@@ -47,6 +47,8 @@ book 53D618ADD2C46DA2
 shot quests-dragon-academy
 book 570C01BBE98918F1
 shot quests-shipwright
+book 6DBAC9DEBFBF1C1D
+shot quests-dragon-races
 key Escape
 wait 1
 
@@ -77,3 +79,72 @@ expect The biting lesson counted.
 server execute as Tester at Tester run dragonpersonality stats stop
 server ride Tester dismount
 server kill @e[type=bookofdragons:gronckle]
+
+# A race through four rings at night: a blue start ring, two orange ones and a blue one to finish.
+# Only the ring where a race starts counts the others, so the finish has to be told that there are two.
+# The rings have to count the dragon, the loot table has to hand over the trophy, and the pack's
+# advancements have to see the race, the course's name, the trophy and the dark.
+server advancement revoke Tester only dragonsedge:start_race
+server advancement revoke Tester only dragonsedge:race_own_course
+server advancement revoke Tester only dragonsedge:race_trophies
+server advancement revoke Tester only dragonsedge:race_by_night
+server kill @e[type=ssrr:racing_ring]
+server clear Tester
+server time set 18000
+server tp Tester 1000.5 251 967.5 0 0
+server summon ssrr:racing_ring 1000.5 251 975 {TrackID:"TestCourse",isStart:1b,Active:1b,Scale:3f,winTicks:900,canRepeat:1b,detectionRange:64f,LootTableID:"draggletailutils:racing/racing_loot_t1",destroyOnWin:1b}
+server summon ssrr:racing_ring 1000.5 251 978 {TrackID:"TestCourse",Active:1b,Scale:3f,winTicks:-1,canRepeat:1b,detectionRange:64f}
+server summon ssrr:racing_ring 1000.5 251 981 {TrackID:"TestCourse",Active:1b,Scale:3f,winTicks:-1,canRepeat:1b,detectionRange:64f}
+server summon ssrr:racing_ring 1000.5 251 984 {TrackID:"TestCourse",isStart:1b,maxRings:2,Active:1b,Scale:3f,winTicks:900,canRepeat:1b,detectionRange:64f,LootTableID:"draggletailutils:racing/racing_loot_t1",destroyOnWin:1b}
+server summon bookofdragons:gronckle 1000 251 970 {Inventory:[{Slot:0b,id:"minecraft:saddle",count:1}],CommandStance:0b,CommandModifier:0b,TamingRitualCompleted:1b,Owner:[I;-204305232,1915042993,-1158992467,-759264850],Social:[{F:0.0f,K:1.0f,L:1.0f,Id:[I;-204305232,1915042993,-1158992467,-759264850],Kd:"minecraft:player"}]}
+wait 2
+server ride Tester mount @e[type=bookofdragons:gronckle,limit=1]
+wait 1
+shot race
+# A Gronckle on foot covers about a block in a second.
+hold w 20
+server execute as @a[advancements={dragonsedge:start_race=true,dragonsedge:race_own_course=true}] run say The race on a home-made course counted.
+expect The race on a home-made course counted.
+server execute as @a[advancements={dragonsedge:race_trophies={bronze=true},dragonsedge:race_by_night=true}] run say The race was won by night, with a trophy.
+expect The race was won by night, with a trophy.
+server ride Tester dismount
+server kill @e[type=bookofdragons:gronckle]
+server kill @e[type=ssrr:racing_ring]
+server time set 1000
+
+# Hanging up the trophy the race gave, and looking into a feeder with food in it.
+server advancement revoke Tester only dragonsedge:hang_race_trophy
+server advancement revoke Tester only dragonsedge:fill_feeder
+server item replace entity Tester container.0 with minecraft:air
+server execute as Tester if items entity @s container.* minecraft:brown_banner run loot replace entity Tester container.0 loot draggletailutils:racing/racing_loot_t1
+server execute in minecraft:overworld run tp Tester 1010.5 251 971.5 0 45
+wait 1
+key 1
+click 3
+wait 1
+shot trophy
+server execute as @a[advancements={dragonsedge:hang_race_trophy=true}] run say The trophy is up.
+expect The trophy is up.
+server clear Tester
+server execute in minecraft:overworld run setblock 1005 251 973 draggletailutils:dragon_feeder{Items:[{Slot:0b,id:"minecraft:cod",count:5}]}
+server execute in minecraft:overworld run tp Tester 1005.5 251 971.5 0 40
+wait 1
+click 3
+wait 1
+shot feeder
+server execute as @a[advancements={dragonsedge:fill_feeder=true}] run say The feeder has food in it.
+expect The feeder has food in it.
+key Escape
+
+# A sky track where the world put one. The straight kind has start rings that cannot be won and have no
+# prize, and the pack mends them when a player comes near. This may be the other kind, so one such ring
+# is set down next to the player.
+visit draggletailutils:racing_tracks/sky_track
+wait 5
+await @e[type=ssrr:racing_ring,nbt={isStart:1b}]
+server execute as @e[type=ssrr:racing_ring,nbt={isStart:1b},limit=1] at @s run tp Tester ~ ~ ~
+wait 2
+server execute at Tester run summon ssrr:racing_ring ~ ~ ~6 {TrackID:"skyTrack2",isStart:1b,Active:1b,Scale:3f,winTicks:-1,maxRings:22,LootTableID:"",Tags:["mend"]}
+await @e[tag=mend,nbt={maxRings:10,winTicks:300,destroyOnWin:1b,LootTableID:"draggletailutils:racing/racing_loot_t3"}]
+shot sky-track
+server kill @e[tag=mend]

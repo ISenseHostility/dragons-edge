@@ -43,5 +43,10 @@
   "tip.dragonsedge.prowess_lesson": "In a Prowess lesson left-click bites instead of breathing fire. The bite does not have to hit anything.",
   "tip.dragonsedge.stolen_eggs": "The hunters' great ships each have a stolen dragon egg aboard. Set one down where its species would nest and it hatches as your own dragon.",
   "tip.dragonsedge.nest_places": "Right-click a dragon egg to see what kind of place it needs and how long it still has to go.",
-  "tip.dragonsedge.ship_upgrades": "Sail a ship back to within 16 blocks of a dockyard to mend it, fit upgrades and cannons, dye its sails or name it."
+  "tip.dragonsedge.ship_upgrades": "Sail a ship back to within 16 blocks of a dockyard to mend it, fit upgrades and cannons, dye its sails or name it.",
+  "tip.dragonsedge.race_tracks": "Rings in the sky, or between rocks at sea, are race tracks. Fly through the blue ring to start, take every orange one, and finish through a blue ring.",
+  "tip.dragonsedge.race_again": "Lost a race? Land, then right-click the blue ring to light the others again. A track you win hands over its prize and is gone.",
+  "tip.dragonsedge.dragon_feeder": "A dragon feeder holds food and feeds tame dragons within five blocks whenever they are hungry. A cauldron and two logs make one.",
+  "tip.dragonsedge.raccoons": "Something has been in your chests? Raccoons rummage through chests and barrels.",
+  "tip.dragonsedge.bone_shield": "Three bones and four planks make a bone shield, long before you have iron for a better one."
 }

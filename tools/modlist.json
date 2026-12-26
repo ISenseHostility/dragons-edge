@@ -116,7 +116,7 @@
       "author": "crispytwig",
       "url": "https://www.curseforge.com/minecraft/mc-mods/naturalist",
       "category": "dragons",
-      "note": "Real-world animals: bears, deer, alligators, birds, snakes and more."
+      "note": "Real-world animals: bears, deer, moose, kangaroos, raccoons, alligators, whale sharks, birds, snakes and more. Its lobsters are switched off, because Crustaceans has them."
     },
     {
       "projectID": 574913,
@@ -164,7 +164,7 @@
       "author": "SENSE",
       "url": "https://www.curseforge.com/minecraft/mc-mods/crustaceans",
       "category": "dragons",
-      "note": "Crabs on sandy beaches and lobsters on the sea floor. Catch them in a bucket and cook them; a crab's claw brews a Potion of Water Breathing. Mind the pinch."
+      "note": "Crabs on sandy beaches and lobsters on the sea floor. Catch them in a bucket and cook them; a crab's claw brews a Potion of Water Breathing. Two lobsters in a hundred are blue. Mind the pinch."
     },
     {
       "projectID": 721551,
@@ -748,7 +748,7 @@
       "author": "SENSE",
       "url": "https://www.curseforge.com/minecraft/mc-mods/food-enhancements",
       "category": "food",
-      "note": "Over eighty foods and drinks from things you already have: skewers, pies, soups, juices, wines, caramel, marshmallows and toast. Spiders, squid and bats drop ingredients, and birch leaves now and then drop a green apple."
+      "note": "Some ninety foods and drinks from things you already have: a full breakfast, ice cream, skewers, pies, soups, juices, wines, caramel, marshmallows and toast. Spiders, squid and bats drop ingredients, and birch leaves now and then drop a green apple."
     },
     {
       "projectID": 509041,
@@ -812,7 +812,7 @@
       "author": "SENSE",
       "url": "https://www.curseforge.com/minecraft/mc-mods/primitive-start",
       "category": "gear",
-      "note": "A harder first day. Trees need an axe, so the first tools are bone, bound with sticks from leaves. Iron needs a copper-reinforced pickaxe, and bone tools can be reinforced with copper and plated with gold."
+      "note": "A harder first day. Trees need an axe, so the first tools are bone, bound with sticks from leaves. Iron needs a copper-reinforced pickaxe, and bone tools can be reinforced with copper and plated with gold. A bone shield stops the first arrows."
     },
     {
       "projectID": 508538,
@@ -820,7 +820,7 @@
       "author": "SENSE",
       "url": "https://www.curseforge.com/minecraft/mc-mods/enchantment-enhancements",
       "category": "gear",
-      "note": "Twelve new enchantments, from Sickle and Beheading to Dodge and Reflection, and six new curses. The enchanting table can lay a curse on gear, though never on a book."
+      "note": "Seventeen new enchantments, from Sickle and Timber to Dodge and Deflection, and eight new curses. The enchanting table can lay a curse on gear, though never on a book."
     },
     {
       "projectID": 289412,
@@ -828,7 +828,7 @@
       "author": "FTB",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
       "category": "quests",
-      "note": "The quest book: 560 quests in twelve chapters."
+      "note": "The quest book: 594 quests in thirteen chapters."
     },
     {
       "projectID": 272515,

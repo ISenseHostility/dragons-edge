@@ -1,0 +1,83 @@
+{
+  "criteria": {
+    "bronze": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "bookofdragons:nightfury"
+              }
+            }
+          }
+        ],
+        "items": [
+          {
+            "items": "minecraft:brown_banner",
+            "components": {
+              "minecraft:item_name": "{\"text\":\"Bronze Race Trophy\",\"color\":\"gold\"}"
+            }
+          }
+        ]
+      }
+    },
+    "silver": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "bookofdragons:nightfury"
+              }
+            }
+          }
+        ],
+        "items": [
+          {
+            "items": "minecraft:light_gray_banner",
+            "components": {
+              "minecraft:item_name": "{\"text\":\"Silver Race Trophy\",\"color\":\"gold\"}"
+            }
+          }
+        ]
+      }
+    },
+    "gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "bookofdragons:nightfury"
+              }
+            }
+          }
+        ],
+        "items": [
+          {
+            "items": "minecraft:yellow_banner",
+            "components": {
+              "minecraft:item_name": "{\"text\":\"Gold Race Trophy\",\"color\":\"gold\"}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bronze",
+      "silver",
+      "gold"
+    ]
+  ]
+}

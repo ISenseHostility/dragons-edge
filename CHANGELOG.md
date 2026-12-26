@@ -1,5 +1,46 @@
 # Changelog
 
+## 1.14.0
+
+**Dragon Races**
+- A new side chapter, Dragon Races, with 15 quests about the race tracks that hang in the sky and wind between rocks at sea. Find them, learn how a race works, win on each kind, race by night and on a Night Fury, then craft rings, arrows and ring tools and fly a course you laid out yourself. The Thawfest race leads into it.
+- Every win on a track brings a trophy along with the rest of the prize: a bronze, silver or gold banner to hang on the wall or plant by the door.
+- The straight sky track can be won. It counted its rings wrong, so flying it from end to end was never enough, and it had no prize at all. Now it gives the best one of the three, with a gold trophy. For that it has a time limit of 15 seconds, and it disappears once somebody has won it, as the other tracks do. Tracks in worlds you already have change when you come near them.
+
+**New wildlife**
+- Moose, kangaroos, raccoons, skunks, meerkats, anteaters, manatees, seahorses and whale sharks live on the Edge. Twelve new quests in Wilds: spot all nine, catch one of the rare blue lobsters and photograph the newcomers.
+- Field Naturalist, in Wilds, now asks for any two of five sets of animals. It was any two of four.
+- Wild dragons hunt kangaroos and raccoons.
+
+**More quests**
+- The Book of Dragons: build a dragon feeder and fill it. It feeds tame dragons within five blocks whenever they are hungry.
+- Hearth: a full breakfast, ice cream and crab cakes. Landfall: a bone shield. Craft: one of the five newest enchantments, which are Smelting, Timber, Deflection, Sense and Surefooted.
+- 594 quests in all, up from 560. The new ones outside Dragon Races are optional, and quests you have finished stay finished, apart from the five under Fixes.
+- Five new loading-screen tips: race tracks, racing again, dragon feeders, raccoons and bone shields.
+
+**Fixes**
+- Five quests have their text back and keep their progress: On a Stick, Toasted and Shell Out in Hearth, Bound in Copper in Landfall and Claws Out in Wilds. Since 1.10.0 they had no title or text of their own, started over with every update of the pack and did not hold back the quests after them. If you have done them before, they ask for it one last time.
+- MineColonies' Huscarl and Marksman speak. They had no voice lines, so they borrow the Knight's and the Archer's.
+- The Distant Horizons and Turbo updates fix holes left in distant terrain after flying fast and a five-second freeze when leaving a world.
+- There is one kind of bacon. Food Enhancements brought its own; its recipe makes Farmer's Delight's now, two at a time. Bacon you already have can still be eaten.
+- Naturalist's lobsters, giant lobsters and zobsters are switched off: Crustaceans already has lobsters.
+- The bone shield and Naturalist's tooth dagger can be made fireproof. 345 pieces of gear have a recipe, up from 342.
+
+**Updates**
+- Naturalist 2.1.1 brings the new animals.
+- Enchantment Enhancements 1.12.0: five new enchantments and two curses, Butterfingers and Notoriety. Paralysis and Freeze root their target to the spot.
+- Crustaceans 1.4.0: crabs breed, blue lobsters are rare, lobsters pinch back when you hit them, and sneaking gets you past a crab unhurt.
+- Food Enhancements 21.1.6: ice cream, a full breakfast, sushi rolls, jerky, fungi stew and beetroot salad.
+- Primitive Start 21.1.8: the bone shield, a bonus chest that fits the harder start, hints for copper and iron ore, and pages in the recipe viewer that say where sticks, bones and feathers come from. The reinforced bone sword does 5 damage in place of 6, and bone arrows do half a point more.
+- Distant Horizons 3.5.0, Turbo for Distant Horizons 1.7.1, MapHorizons 1.3.2, ModernFix 5.29.1, Moonlight Lib 3.9.9, Supplementaries 4.1.9, Sophisticated Core 1.5.53, Sounds 2.8.0, MRU 1.0.48, AzureLib 3.2.16 and More Structure Control 1.3.
+- MineColonies and its add-ons stay as they are: the newer add-ons need a MineColonies that is only out as a snapshot.
+
+**For pack makers**
+- `tools/test_server.sh --world DIR` starts the server on a copy of an older world. This version was tested with one from 1.13.0.
+- The client test flies a race, hangs up the trophy, looks into a full dragon feeder and visits a sky track. Two new steps, `visit` and `await`, help with that.
+- `tools/build_modlist.py --check` finds quest ids that FTB Quests cannot read.
+- `tools/guard_voices.py` writes the resource pack with the guards' voices.
+
 ## 1.13.0
 
 **Dragon Academy**

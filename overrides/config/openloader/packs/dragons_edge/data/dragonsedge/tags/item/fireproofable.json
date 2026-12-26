@@ -1281,6 +1281,14 @@
       "required": false
     },
     {
+      "id": "naturalist:tooth_dagger",
+      "required": false
+    },
+    {
+      "id": "naturalist:zobster_claw",
+      "required": false
+    },
+    {
       "id": "primitivestart:bone_axe",
       "required": false
     },
@@ -1294,6 +1302,10 @@
     },
     {
       "id": "primitivestart:bone_shears",
+      "required": false
+    },
+    {
+      "id": "primitivestart:bone_shield",
       "required": false
     },
     {

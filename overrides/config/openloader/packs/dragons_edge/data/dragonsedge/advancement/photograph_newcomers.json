@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "moose": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "naturalist:moose"
+          }
+        ]
+      }
+    },
+    "kangaroo": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "naturalist:kangaroo"
+          }
+        ]
+      }
+    },
+    "raccoon": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "entities_in_frame": [
+          {
+            "type": "naturalist:raccoon"
+          }
+        ]
+      }
+    }
+  }
+}

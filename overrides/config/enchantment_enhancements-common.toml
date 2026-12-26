@@ -1,2 +1,6 @@
-#Whether Explosive Tip arrows and Curse of Detonation break blocks. When true, players' Explosive Tip arrows break blocks like TNT, and mobs' arrows and Curse of Detonation follow the mobGriefing game rule. When false, the explosions still hurt entities but never break blocks.
+#Whether this mod's explosions may break blocks at all. When false, Explosive Tip arrows and Curse of Detonation never break blocks, whatever the two options below say; the explosions still hurt entities.
 explosionsBreakBlocks = false
+#Whether Explosive Tip arrows break blocks. Players' arrows break blocks like TNT, and mobs' arrows follow the mobGriefing game rule. When false, the explosions still hurt entities.
+explosiveTipBreaksBlocks = true
+#Whether Curse of Detonation breaks blocks when the cursed item explodes. Follows the mobGriefing game rule. When false, the explosion still hurts entities.
+detonationBreaksBlocks = true

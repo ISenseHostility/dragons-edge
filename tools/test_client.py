@@ -24,6 +24,8 @@ A steps file has one step to a line, and "--steps -" reads them from standard in
     look DX DY         turn the view
     say TEXT           type a line into the chat
     wait SECONDS
+    visit STRUCTURE    take the player, as a spectator, to the nearest structure of this kind
+    await SELECTOR     wait until the server finds such an entity; fails after two minutes
     expect TEXT        fail unless the server's log has TEXT since the last expect; waits up to 60 s
     shot NAME          save build/client-test/NAME.png
 
@@ -349,6 +351,23 @@ class Run:
             self.tool("xdotool", "key", "Return")
         elif verb == "wait":
             time.sleep(float(rest))
+        elif verb == "visit":
+            since = len(self.server_log.text())
+            self.command(f"execute at {PLAYER} run locate structure {rest}")
+            found = self.server_log.wait(rf"The nearest {re.escape(rest)} is at \[(-?\d+), ~, (-?\d+)\]", 60, since=since)
+            if found:
+                self.command(f"gamemode spectator {PLAYER}")
+                self.command(f"tp {PLAYER} {found[1]} 200 {found[2]}")
+            else:
+                self.fail(f"the server found no {rest}")
+        elif verb == "await":
+            since, end = len(self.server_log.text()), time.time() + 120
+            found = None
+            while not found and time.time() < end and self.running():
+                self.command(f"execute if entity {rest}")
+                found = self.server_log.wait(r"Test passed", 3, since=since)
+            if not found:
+                self.fail(f"no such entity: {rest}")
         elif verb == "expect":
             found = self.server_log.wait(re.escape(rest), 60, since=self.server_log.mark)
             if found:

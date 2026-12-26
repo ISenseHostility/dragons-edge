@@ -8,6 +8,14 @@
     {
       "id": "friendsandfoes:moobloom",
       "required": false
+    },
+    {
+      "id": "naturalist:kangaroo",
+      "required": false
+    },
+    {
+      "id": "naturalist:raccoon",
+      "required": false
     }
   ]
 }
