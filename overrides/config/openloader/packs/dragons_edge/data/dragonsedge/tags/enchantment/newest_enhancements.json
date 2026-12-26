@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "enchantment_enhancements:deflection",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:sense",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:smelting",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:surefooted",
+      "required": false
+    },
+    {
+      "id": "enchantment_enhancements:timber",
+      "required": false
+    }
+  ]
+}

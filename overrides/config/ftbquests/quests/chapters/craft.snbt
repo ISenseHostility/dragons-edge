@@ -974,7 +974,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "B6D3A91E65247F64"
+					id: "56D3A91E65247F64"
 					type: "xp"
 					xp: 100
 				}
@@ -1021,6 +1021,35 @@
 			]
 			x: 10.5d
 			y: -3.5d
+		}
+		{
+			dependencies: ["174B8C9078923E05"]
+			icon: { id: "minecraft:enchanted_book" }
+			id: "5984BC436B68B125"
+			optional: true
+			rewards: [
+				{
+					id: "41EBCFBB4C9E8AB2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1B192B163AA0BAFF"
+					item: { count: 8, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:enchant_newest"
+					criterion: ""
+					icon: { id: "minecraft:enchanted_book" }
+					id: "73B8B1655FD954A8"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -5.0d
 		}
 	]
 }

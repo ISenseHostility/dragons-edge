@@ -70,11 +70,25 @@
 	]
 	quest.2944C2DE0A2BA6B3.quest_subtitle: "Craft a bone axe and mine stone"
 	quest.2944C2DE0A2BA6B3.title: "Stone and Timber"
+	quest.2F03265FD2EB9DAE.quest_desc: [
+		"Arrows hurt, and iron is still a long way off. Three bones and four planks make a bone shield. It will not last forever, but neither will the skeletons."
+	]
+	quest.2F03265FD2EB9DAE.quest_subtitle: "Craft a bone shield"
+	quest.2F03265FD2EB9DAE.title: "Something to Hide Behind"
 	quest.37122F71B25FEEA9.quest_desc: [
 		"A calendar tells you the current season and how long it has left. Handy for planning harvests."
 	]
 	quest.37122F71B25FEEA9.quest_subtitle: "Craft a calendar"
 	quest.37122F71B25FEEA9.title: "Know the Seasons"
+	quest.3FF4854F9D603881.quest_desc: [
+		"Stone will not cut iron ore on the Edge, and neither will wood or plain bone. Iron needs copper behind it."
+		""
+		"Mine copper ore with a stone pickaxe and smelt some of it. Two copper ingots on top of four planks make a smithing table. Raw copper, a copper ingot and raw copper again, from top to bottom, make a reinforcement template."
+		""
+		"At the smithing table, put in the template, a bone pickaxe and a piece of raw copper. The reinforced pickaxe that comes out can mine iron."
+	]
+	quest.3FF4854F9D603881.quest_subtitle: "Reinforce a bone pickaxe with copper"
+	quest.3FF4854F9D603881.title: "Bound in Copper"
 	quest.428E6DB7BEFF5561.quest_desc: [
 		"Your pockets are already full. A chest keeps your things safe at camp and a furnace turns ore into metal and raw food into dinner."
 	]
@@ -238,15 +252,6 @@
 	]
 	quest.7E319D69A61EC6E3.quest_subtitle: "Harvest 6 wheat"
 	quest.7E319D69A61EC6E3.title: "First Harvest"
-	quest.9FF4854F9D603881.quest_desc: [
-		"Stone will not cut iron ore on the Edge, and neither will wood or plain bone. Iron needs copper behind it."
-		""
-		"Mine copper ore with a stone pickaxe and smelt some of it. Two copper ingots on top of four planks make a smithing table. Raw copper, a copper ingot and raw copper again, from top to bottom, make a reinforcement template."
-		""
-		"At the smithing table, put in the template, a bone pickaxe and a piece of raw copper. The reinforced pickaxe that comes out can mine iron."
-	]
-	quest.9FF4854F9D603881.quest_subtitle: "Reinforce a bone pickaxe with copper"
-	quest.9FF4854F9D603881.title: "Bound in Copper"
 	chapter.50B3B54E7EED063F.chapter_subtitle: ["Find, study and befriend your first dragon."]
 	chapter.50B3B54E7EED063F.title: "The Book of Dragons"
 	quest.030E2CA7CC4F3DCD.quest_desc: [
@@ -272,6 +277,13 @@
 	]
 	quest.10B473145703A1A1.quest_subtitle: "Have a Gronckle make Gronckle Iron"
 	quest.10B473145703A1A1.title: "Gronckle Iron"
+	quest.10EA61C90ABFE0FC.quest_desc: [
+		"Dragons eat a lot, and always while you are busy with something else. A dragon feeder holds food for them and hands it out by itself."
+		""
+		"A cauldron on two logs makes one. So does a bucket with three iron ingots and two logs."
+	]
+	quest.10EA61C90ABFE0FC.quest_subtitle: "Build a dragon feeder"
+	quest.10EA61C90ABFE0FC.title: "Dinner Is Served"
 	quest.120F35274F8D7875.quest_desc: [
 		"A Hobgobbler drools over anything, rotten scraps included. A Hobgobbler scale and four rotten flesh make four slime balls."
 		""
@@ -606,6 +618,13 @@
 	]
 	quest.4D8B1CE03C242D7C.quest_subtitle: "Photograph a dragon"
 	quest.4D8B1CE03C242D7C.title: "Proof for the Book"
+	quest.4E6B476D0D57CC44.quest_desc: [
+		"Set the feeder down where your dragons rest and fill it with what they like. A tame dragon within five blocks of it eats whenever it is hungry."
+		""
+		"Put the food in, then open the feeder once more to check on it."
+	]
+	quest.4E6B476D0D57CC44.quest_subtitle: "Put food in a dragon feeder"
+	quest.4E6B476D0D57CC44.title: "Help Yourself"
 	quest.5216E5CD256BB9E9.quest_desc: [
 		"The larger dragons finish by letting you climb on, and then try to throw you off. Hold on."
 	]
@@ -1995,6 +2014,11 @@
 	]
 	quest.1151DD4593D35711.quest_subtitle: "Eat every meal in the book"
 	quest.1151DD4593D35711.title: "Master Chef"
+	quest.14923740431395A7.quest_desc: [
+		"A cooked crab, bread and an egg. Less shell, more supper."
+	]
+	quest.14923740431395A7.quest_subtitle: "Make crab cakes"
+	quest.14923740431395A7.title: "Crab Cakes"
 	quest.14A276F5ACD14614.quest_desc: [
 		"A keg takes its temperature from what is around it. A lit fire or stove warms it. Ice cools it."
 	]
@@ -2005,6 +2029,13 @@
 	]
 	quest.173375F24B533C31.quest_subtitle: "Craft a keg"
 	quest.173375F24B533C31.title: "Down to the Cellar"
+	quest.18CF4F811332DAC0.quest_desc: [
+		"A fried egg, a slice of toast and cooked bacon. Stoick has two of these before sunrise."
+		""
+		"Shears in the crafting grid, or a knife on a cutting board, turn a porkchop into bacon."
+	]
+	quest.18CF4F811332DAC0.quest_subtitle: "Make a full breakfast"
+	quest.18CF4F811332DAC0.title: "Full Breakfast"
 	quest.1A71271C3068F072.quest_desc: [
 		"Kill a pig or a hoglin with a knife and now and then you come away with a whole ham."
 	]
@@ -2047,6 +2078,11 @@
 	]
 	quest.264A6A21694B2643.quest_subtitle: "Eat every food from the cellar"
 	quest.264A6A21694B2643.title: "Chef of the Ages"
+	quest.2E1305E162D33389.quest_desc: [
+		"Two pieces of cooked meat and a stick make a skewer. Chicken is the easy one. Beef, pork, mutton and rabbit go on a stick the same way, and so do squid and spider legs, if you are brave enough to cook them."
+	]
+	quest.2E1305E162D33389.quest_subtitle: "Make a cooked chicken skewer"
+	quest.2E1305E162D33389.title: "On a Stick"
 	quest.2FE78DD015C5B055.quest_desc: [
 		"Handcrafted adds chairs, tables, couches, cupboards and beds. The hammer changes how a placed piece looks."
 	]
@@ -2067,6 +2103,11 @@
 	]
 	quest.33F38AC0E9172145.quest_subtitle: "Craft an oven"
 	quest.33F38AC0E9172145.title: "Looks the Part"
+	quest.3552D18DAC5B81E4.quest_desc: [
+		"Milk in a bottle, a snowball, sugar and something for the taste. Berries, honey, cocoa and most kinds of fruit will do."
+	]
+	quest.3552D18DAC5B81E4.quest_subtitle: "Make ice cream"
+	quest.3552D18DAC5B81E4.title: "As If It Were Not Cold Enough"
 	quest.35872577D53D7DEF.quest_desc: [
 		"Not every tomato makes it to the pot. The bad ones can be thrown. Raiders deserve one."
 	]
@@ -2183,6 +2224,13 @@
 	]
 	quest.5290F05528BE2976.quest_subtitle: "Craft a wooden plate"
 	quest.5290F05528BE2976.title: "Set the Table"
+	quest.52F4BDA722E6C542.quest_desc: [
+		"Cook a bone on a campfire or in a furnace for gelatin, then set it between two sugar for a marshmallow."
+		""
+		"Put the marshmallow on a stick and toast it on a campfire or in a smoker. A furnace burns it black."
+	]
+	quest.52F4BDA722E6C542.quest_subtitle: "Toast a marshmallow"
+	quest.52F4BDA722E6C542.title: "Toasted"
 	quest.536A119BF629CAC2.quest_desc: [
 		"Put a fish through a blast furnace for its bones, or keep the fish bones that come up on the line or off the cutting board. A bowl and a water bottle make a bowl of water; add the bones and boil it in a furnace or the cooking pot for fish stock."
 		""
@@ -2269,6 +2317,13 @@
 	]
 	quest.6C067A438E550CA1.quest_subtitle: "Craft rope and nail"
 	quest.6C067A438E550CA1.title: "Afternoon Off"
+	quest.6CA1263B61A0AE86.quest_desc: [
+		"Crabs scuttle along sandy beaches, and they pinch anyone who crowds them. Lobsters keep to the sea floor offshore."
+		""
+		"Either one cooks whole on a campfire, in a smoker or in a furnace. A cooked crab is a good meal, and a tamed dragon will eat one too."
+	]
+	quest.6CA1263B61A0AE86.quest_subtitle: "Cook a crab"
+	quest.6CA1263B61A0AE86.title: "Shell Out"
 	quest.6D34D37BABCCB69F.quest_desc: [
 		"The rarest thing the sea gives up. It does not come from ore: open a Neptune's Bounty and it is inside, as ingots or as gear you can melt down in a blast furnace."
 	]
@@ -2351,25 +2406,6 @@
 	]
 	quest.7F730F1D357108A4.quest_subtitle: "Craft a neptunium fishing rod"
 	quest.7F730F1D357108A4.title: "The Last Rod"
-	quest.B2F4BDA722E6C542.quest_desc: [
-		"Cook a bone on a campfire or in a furnace for gelatin, then set it between two sugar for a marshmallow."
-		""
-		"Put the marshmallow on a stick and toast it on a campfire or in a smoker. A furnace burns it black."
-	]
-	quest.B2F4BDA722E6C542.quest_subtitle: "Toast a marshmallow"
-	quest.B2F4BDA722E6C542.title: "Toasted"
-	quest.CCA1263B61A0AE86.quest_desc: [
-		"Crabs scuttle along sandy beaches, and they pinch anyone who crowds them. Lobsters keep to the sea floor offshore."
-		""
-		"Either one cooks whole on a campfire, in a smoker or in a furnace. A cooked crab is a good meal, and a tamed dragon will eat one too."
-	]
-	quest.CCA1263B61A0AE86.quest_subtitle: "Cook a crab"
-	quest.CCA1263B61A0AE86.title: "Shell Out"
-	quest.FE1305E162D33389.quest_desc: [
-		"Two pieces of cooked meat and a stick make a skewer. Chicken is the easy one. Beef, pork, mutton and rabbit go on a stick the same way, and so do squid and spider legs, if you are brave enough to cook them."
-	]
-	quest.FE1305E162D33389.quest_subtitle: "Make a cooked chicken skewer"
-	quest.FE1305E162D33389.title: "On a Stick"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
 	chapter.336D65E59A5AD073.title: "Wilds"
 	quest.013F8BFF7194142E.quest_desc: [
@@ -2450,6 +2486,11 @@
 	]
 	quest.128EE299F3023D64.quest_subtitle: "Kill a Great Thrasher"
 	quest.128EE299F3023D64.title: "The Great Thrasher"
+	quest.12FF99FA2E1C02FC.quest_desc: [
+		"Seahorses drift along in small groups in any ocean, in every colour there is. Look straight at one for a moment and it is recorded."
+	]
+	quest.12FF99FA2E1C02FC.quest_subtitle: "Spot a seahorse"
+	quest.12FF99FA2E1C02FC.title: "Too Small to Ride"
 	quest.1832E0F3868E2781.quest_desc: [
 		"A vast temple under the sea, and its guardians are still on duty."
 	]
@@ -2464,6 +2505,30 @@
 	]
 	quest.190CFF1AFDF6856B.quest_subtitle: "Enter a trial chamber"
 	quest.190CFF1AFDF6856B.title: "Tried and Tested"
+	quest.1A85162912DEB36B.quest_desc: [
+		"Moose wander the taiga and the snowy plains, and they do not like to be crowded. Look straight at one for a moment and it is recorded."
+		""
+		"Give a calf an apple and it is yours. Once it is grown it will carry a saddle, and you with it."
+	]
+	quest.1A85162912DEB36B.quest_subtitle: "Spot a moose"
+	quest.1A85162912DEB36B.title: "Antlers"
+	quest.1ACEA40C1BF620C1.quest_desc: [
+		"Not every animal on the Edge has been here forever."
+		""
+		"Spot any three of the six animals around this quest, then tick it off."
+	]
+	quest.1ACEA40C1BF620C1.quest_subtitle: "Spot any three of the newcomers"
+	quest.1ACEA40C1BF620C1.title: "New Neighbours"
+	quest.1BB559A033B5028C.quest_desc: [
+		"Two lobsters in every hundred are blue. When you find one, scoop it up with a water bucket before it wanders off."
+	]
+	quest.1BB559A033B5028C.quest_subtitle: "Catch a blue lobster in a water bucket"
+	quest.1BB559A033B5028C.title: "Once in a Blue Lobster"
+	quest.1CE7894821E20D92.quest_desc: [
+		"Meerkats dig their warrens in the savanna, and one of them is always standing guard. They live in the badlands too. Look straight at one for a moment and it is recorded."
+	]
+	quest.1CE7894821E20D92.quest_subtitle: "Spot a meerkat"
+	quest.1CE7894821E20D92.title: "On the Lookout"
 	quest.1D507DFA4EE6F91F.quest_desc: [
 		"Now and then the ice in cold country has something frozen inside it: treasure, tools, and once in a while dragon scales, a roost map or a Draconic Root."
 		""
@@ -2478,16 +2543,33 @@
 	]
 	quest.1E78A0507B9BB4A9.quest_subtitle: "Enter a desert temple"
 	quest.1E78A0507B9BB4A9.title: "Beneath the Sand"
+	quest.1EAA627BC1040588.quest_desc: [
+		"Kangaroos live on the savanna and in wooded badlands. The young ones ride in a pouch and the old ones box, so mind your chin. Look straight at one for a moment and it is recorded."
+	]
+	quest.1EAA627BC1040588.quest_subtitle: "Spot a kangaroo"
+	quest.1EAA627BC1040588.title: "Put Them Up"
 	quest.2207ADFF6C121142.quest_desc: [
 		"Wild boar root about in the forests. They are not pigs, and they will remind you. Look straight at one for a moment and it is recorded."
 	]
 	quest.2207ADFF6C121142.quest_subtitle: "Spot a boar"
 	quest.2207ADFF6C121142.title: "Tusks"
+	quest.22619E066AFD3B48.quest_desc: [
+		"Manatees graze between the roots of mangrove swamps. Sailors far from home have mistaken them for mermaids. Look straight at one for a moment and it is recorded."
+	]
+	quest.22619E066AFD3B48.quest_subtitle: "Spot a manatee"
+	quest.22619E066AFD3B48.title: "Sea Cow"
 	quest.2337959E9DAAC1F7.quest_desc: [
 		"Nautiluses drift in warm seas. Look straight at one for a moment and it is recorded."
 	]
 	quest.2337959E9DAAC1F7.quest_subtitle: "Spot a nautilus"
 	quest.2337959E9DAAC1F7.title: "Living Shell"
+	quest.267FF60B0CC45FD5.quest_desc: [
+		"Lobsters crawl over the sea floor, a few blocks down and deeper, in groups. Look straight at one for a moment and it is recorded."
+		""
+		"A lobster cooks whole, and its claw is worth keeping: brewed into an awkward potion, it makes a potion of water breathing."
+	]
+	quest.267FF60B0CC45FD5.quest_subtitle: "Spot a lobster"
+	quest.267FF60B0CC45FD5.title: "Claws Out"
 	quest.27274792B644D3BB.quest_desc: [
 		"A dragon by name only. It has no wings and no fire, and it still bites. Look straight at one for a moment and it is recorded."
 	]
@@ -2550,6 +2632,11 @@
 	]
 	quest.3400DFECA029A17C.quest_subtitle: "Find the temple of light"
 	quest.3400DFECA029A17C.title: "Temple of Light"
+	quest.343D93B3368CB645.quest_desc: [
+		"The Book of Dragons has no page for these three, so somebody has to start one. Get a moose, a kangaroo and a raccoon into your photographs, one at a time or all together."
+	]
+	quest.343D93B3368CB645.quest_subtitle: "Photograph a moose, a kangaroo and a raccoon"
+	quest.343D93B3368CB645.title: "New Faces"
 	quest.3631B3E160A1A8A7.quest_desc: [
 		"Some of what is buried was never built by anyone. Brush fossiliferous dirt to see what is in it."
 	]
@@ -2565,6 +2652,11 @@
 	]
 	quest.37A0DDB0457C446D.quest_subtitle: "Find artifact shards"
 	quest.37A0DDB0457C446D.title: "Pieces of the Past"
+	quest.3ACA078304B4E58E.quest_desc: [
+		"Anteaters shuffle through jungle and savanna from one ant hill to the next. Look straight at one for a moment and it is recorded."
+	]
+	quest.3ACA078304B4E58E.quest_subtitle: "Spot an anteater"
+	quest.3ACA078304B4E58E.title: "Long Tongue"
 	quest.3CB083C99BCAAE8F.quest_desc: [
 		"Glares live in lush caves and dislike the dark as much as you do. Glow berries win them over."
 	]
@@ -2614,6 +2706,16 @@
 	]
 	quest.486E2087A59C0ACC.quest_subtitle: "Find an ocean ruin"
 	quest.486E2087A59C0ACC.title: "Sunken Stones"
+	quest.49D456AAD83B2B44.quest_desc: [
+		"Skunks live in forests and on plains. Bring sweet berries and you have a friend. Bring trouble and you have a smell. Look straight at one for a moment and it is recorded."
+	]
+	quest.49D456AAD83B2B44.quest_subtitle: "Spot a skunk"
+	quest.49D456AAD83B2B44.title: "Hold Your Nose"
+	quest.4B152FD4B1670197.quest_desc: [
+		"Raccoons come out of the woods and the swamps to see what is in your chests and barrels. Look straight at one for a moment and it is recorded."
+	]
+	quest.4B152FD4B1670197.quest_subtitle: "Spot a raccoon"
+	quest.4B152FD4B1670197.title: "Bandit"
 	quest.4C8BEDAD45618D56.quest_desc: [
 		"A rhino does not like to be approached. Use the spyglass. Look straight at one for a moment and it is recorded."
 	]
@@ -2674,6 +2776,11 @@
 	]
 	quest.561607D22A5D4016.quest_subtitle: "Take your first photograph"
 	quest.561607D22A5D4016.title: "Hold Still"
+	quest.564AA100CE0B60C3.quest_desc: [
+		"Whale sharks cruise the warm and lukewarm oceans with their mouths open. They are as long as a small boat and have no interest in you. Look straight at one for a moment and it is recorded."
+	]
+	quest.564AA100CE0B60C3.quest_subtitle: "Spot a whale shark"
+	quest.564AA100CE0B60C3.title: "Gentle Giant"
 	quest.5734EDAE169B7C96.quest_desc: [
 		"Rascals live in mineshafts and like a game. Catch sight of one and it hides again. Find it three times and it pays up."
 	]
@@ -2809,7 +2916,7 @@
 	quest.71764DEE87D4CC82.quest_subtitle: "Open 25 loot containers"
 	quest.71764DEE87D4CC82.title: "Finders Keepers"
 	quest.71F46B9E9A096A06.quest_desc: [
-		"Woodland, hot lands, jungle and swamp, coast and cold. Finish any two of the four rings below and tick this off."
+		"Woodland, hot lands, jungle and swamp, coast and cold, and the newcomers. Finish any two of the five rings below and tick this off."
 		""
 		"The last quest of the chapter asks for this one."
 	]
@@ -2869,13 +2976,6 @@
 	]
 	quest.7EEFF46D8AD61B63.quest_subtitle: "Enter a bastion"
 	quest.7EEFF46D8AD61B63.title: "Gilded Halls"
-	quest.F67FF60B0CC45FD5.quest_desc: [
-		"Lobsters crawl over the sea floor, a few blocks down and deeper, in groups. Look straight at one for a moment and it is recorded."
-		""
-		"A lobster cooks whole, and its claw is worth keeping: brewed into an awkward potion, it makes a potion of water breathing."
-	]
-	quest.F67FF60B0CC45FD5.quest_subtitle: "Spot a lobster"
-	quest.F67FF60B0CC45FD5.title: "Claws Out"
 	chapter.63D413ED862156DD.chapter_subtitle: ["Armour and weapons, enchanting, and trade."]
 	chapter.63D413ED862156DD.title: "Craft"
 	quest.000A0B32FA2005DD.quest_desc: [
@@ -3010,6 +3110,13 @@
 	]
 	quest.595C6D2CB83128C8.quest_subtitle: "Cure a zombie villager"
 	quest.595C6D2CB83128C8.title: "Zombie Doctor"
+	quest.5984BC436B68B125.quest_desc: [
+		"The enchanting table has learned a few more. Smelting hands you ingots straight from the rock. Deflection sends blocked arrows back to the archer, Sense lights up whatever has started hunting you, and Surefooted gets you out of roots, webs and brambles. Timber is for the trees that will not come down by themselves."
+		""
+		"Enchant an item with one of the five, or find a book that holds one."
+	]
+	quest.5984BC436B68B125.quest_subtitle: "Get one of the five newest enchantments"
+	quest.5984BC436B68B125.title: "New Words"
 	quest.59D1D7FC9005B201.quest_desc: [
 		"His cousin trades in the Nether. Look straight at one for a moment and it is recorded."
 	]
@@ -3569,6 +3676,105 @@
 	quest.740C6EACC68FF55C.quest_desc: ["Any six of the nine quests in this chapter. Gobber would like a word about a job."]
 	quest.740C6EACC68FF55C.quest_subtitle: "Finish any six of the nine"
 	quest.740C6EACC68FF55C.title: "Master Shipwright"
+	chapter.6DBAC9DEBFBF1C1D.chapter_subtitle: ["Rings in the sky, rings over the sea, and a course of your own."]
+	chapter.6DBAC9DEBFBF1C1D.title: "Dragon Races"
+	quest.1054C7549311EC99.quest_desc: [
+		"Far out on the ocean, stacks of rock stand in the water with rings strung between them. Sea tracks keep low, so you may well spot one from a ship first."
+	]
+	quest.1054C7549311EC99.quest_subtitle: "Fly into a sea track"
+	quest.1054C7549311EC99.title: "Out among the Stacks"
+	quest.11C6B12777B3D06B.quest_desc: [
+		"Bronze, silver, gold, and a course with your name on it. Astrid would like a rematch."
+	]
+	quest.11C6B12777B3D06B.quest_subtitle: "Win all three trophies and race on your own course"
+	quest.11C6B12777B3D06B.title: "Fastest on the Edge"
+	quest.11E129C9FE177DF1.quest_desc: [
+		"Two pieces of blaze powder, one above the other, make eight arrows. Put them where your course turns, or your guests will end up in the sea."
+	]
+	quest.11E129C9FE177DF1.quest_subtitle: "Craft racing arrows"
+	quest.11E129C9FE177DF1.title: "This Way"
+	quest.13415D5562C4DB92.quest_desc: [
+		"Set your rings up within 128 blocks of the one you want to start from. Give the Track ID Changer a name at an anvil, any name you like, and right-click every ring with it, the first one too."
+		""
+		"Look at the first ring, type /ssrr setStart and a space, and pick the long number from the list that comes up: that is the ring. Then add true and press Enter. The ring turns blue, and the race is on for anyone who flies through it. It ends at the blue ring too, so lead your course back to it. Right-click it to light the rings again afterwards."
+		""
+		"For a time limit, use /ssrr setCompletionTicks the same way, with 20 for every second."
+	]
+	quest.13415D5562C4DB92.quest_subtitle: "Race on a track you built"
+	quest.13415D5562C4DB92.title: "A Course of Your Own"
+	quest.13870C108A264256.quest_desc: [
+		"The rings glow, and that is all the light you get. Win on any track after dark, and stay on your dragon until the prize is in your hands."
+	]
+	quest.13870C108A264256.quest_subtitle: "Win a race at night"
+	quest.13870C108A264256.title: "By Starlight"
+	quest.1535363DF4606CF4.quest_desc: [
+		"Sea tracks are longer than sky tracks, and full of corners. The shorter one has ten rings and gives you sixteen seconds. The longer one has sixteen rings and gives you half a minute."
+		""
+		"Orange arrows point the way. A sea track ends where it began, at the same blue ring."
+	]
+	quest.1535363DF4606CF4.quest_subtitle: "Win a silver race trophy"
+	quest.1535363DF4606CF4.title: "Mind the Rocks"
+	quest.22541DECFECA1209.quest_desc: [
+		"Any blue ring will do, and you do not have to win. Not this time."
+	]
+	quest.22541DECFECA1209.quest_subtitle: "Start a race on the back of a dragon"
+	quest.22541DECFECA1209.title: "Through the Blue Ring"
+	quest.2795BF5C40008989.quest_desc: [
+		"There is a reason for that. Take a Night Fury through any track and win."
+	]
+	quest.2795BF5C40008989.quest_subtitle: "Win a race on a Night Fury"
+	quest.2795BF5C40008989.title: "Nobody Races Toothless"
+	quest.2D63C7ADA113B156.quest_desc: [
+		"A trophy in a chest impresses nobody. Hang it on a wall or plant it by the door."
+	]
+	quest.2D63C7ADA113B156.quest_subtitle: "Hang up a race trophy"
+	quest.2D63C7ADA113B156.title: "Something for the Hall"
+	quest.3B53322C65A00ABC.quest_desc: [
+		"The other kind of sky track runs straight ahead, drops forty blocks and climbs all the way back. Ten rings, fifteen seconds."
+		""
+		"It pays best of all: a collection item every time, and now and then the Jade Emblem or the Ancient Shield."
+	]
+	quest.3B53322C65A00ABC.quest_subtitle: "Win a gold race trophy"
+	quest.3B53322C65A00ABC.title: "The Plunge"
+	quest.3D372E103A3F3017.quest_desc: [
+		"Somebody has hung rings all over the Edge. Some climb through the sky, some wind between rocks far out at sea, and every set of them is a race track."
+		""
+		"The blue ring is the start. Fly through it and the clock runs. Take every orange ring, which turns grey behind you, and finish through a blue ring before the time is up."
+		""
+		"If you miss a ring or run out of time, right-click the blue ring to light the others and try again. If you win, the track hands over its prize and is gone, so look for the next one."
+		""
+		"Tick this off to begin."
+	]
+	quest.3D372E103A3F3017.quest_subtitle: "Read how a race works"
+	quest.3D372E103A3F3017.title: "Faster than the Wind"
+	quest.465A366B28A8CBD4.quest_desc: [
+		"One kind of sky track winds up and around in a spiral. It has a blue ring at the top and another at the bottom, so you can fly it either way. Ten rings, ten seconds."
+		""
+		"Every win brings a trophy banner along with the rest of the prize."
+	]
+	quest.465A366B28A8CBD4.quest_subtitle: "Win a bronze race trophy"
+	quest.465A366B28A8CBD4.title: "Up the Spiral"
+	quest.6ECA1CDD51AECD00.quest_desc: [
+		"Look up now and then. Sky tracks hang some eighty blocks above the ground, over any kind of country, and they are easy to miss from below."
+		""
+		"Fly in among the rings of one."
+	]
+	quest.6ECA1CDD51AECD00.quest_subtitle: "Fly into a sky track"
+	quest.6ECA1CDD51AECD00.title: "Rings in the Sky"
+	quest.7724ECCB13D47068.quest_desc: [
+		"Who says you have to wait for somebody else to build a track? Four pieces of blaze powder in a diamond, with nothing in the middle, make eight racing rings."
+		""
+		"Right-click a block to set up a ring. Hit it while sneaking to take it down again."
+	]
+	quest.7724ECCB13D47068.quest_subtitle: "Craft eight racing rings"
+	quest.7724ECCB13D47068.title: "Hoops of Fire"
+	quest.7785908E5213429A.quest_desc: [
+		"A racing ring, a stick and one thing more make a ring tool. There are four: one moves a ring, one turns it, one makes it larger or smaller, and the Track ID Changer tells it which track it belongs to."
+		""
+		"Hold one to read what its left and right click do."
+	]
+	quest.7785908E5213429A.quest_subtitle: "Craft the four ring tools"
+	quest.7785908E5213429A.title: "The Right Tools"
 	chapter_group.0D578979369BB77C.title: "Side Quests"
 	reward_table.2FBAD03F83D2F947.title: "Survivor's Kit"
 	reward_table.3856B139175B67B1.title: "Stock the Pot"

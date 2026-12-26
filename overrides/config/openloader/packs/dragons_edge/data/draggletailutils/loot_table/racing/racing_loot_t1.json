@@ -2,6 +2,48 @@
   "type": "minecraft:chest",
   "pools": [
     {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:brown_banner",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{\"text\":\"Bronze Race Trophy\",\"color\":\"gold\"}",
+                "minecraft:rarity": "rare",
+                "minecraft:banner_patterns": [
+                  {
+                    "color": "black",
+                    "pattern": "minecraft:triangles_bottom"
+                  },
+                  {
+                    "color": "black",
+                    "pattern": "minecraft:triangles_top"
+                  },
+                  {
+                    "color": "black",
+                    "pattern": "minecraft:rhombus"
+                  },
+                  {
+                    "color": "white",
+                    "pattern": "minecraft:circle"
+                  },
+                  {
+                    "color": "black",
+                    "pattern": "minecraft:flow"
+                  }
+                ],
+                "minecraft:hide_additional_tooltip": {}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "bonus_rolls": 0.0,
       "entries": [
         {

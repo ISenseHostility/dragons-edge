@@ -1,7 +1,5 @@
-#Generate distant terrain with Turbo for Distant Horizons instead of the Distant Horizons generator.
-enabled = true
-#Worker threads of the generator, 0 = two thirds of the CPU cores.
-#One LOD tile is split across all of them. Takes effect after a game restart.
+#Worker threads of the generator. 0 = automatic: up to two thirds of the CPU cores, fewer while frames or
+#server ticks take long because of it. Any other number is used as it is. Takes effect after a restart.
 # Default: 0
 # Range: 0 ~ 64
 threads = 4
@@ -52,3 +50,10 @@ share_worldgen = true
 #["minecraft:the_end", "twilightforest:twilight_forest"]. That generator then draws its rough surface; for
 #real chunks turn on real_chunks_nearby too. Applies to terrain generated from then on.
 excluded_dimensions = []
+#What generates distant terrain. TURBO: this mod. DISTANT_HORIZONS: the generator of Distant Horizons.
+#NONE: nothing, you see distant terrain only where you have been (or what a server sends).
+#Allowed Values: TURBO, DISTANT_HORIZONS, NONE
+generator = "TURBO"
+#Client: on a server that shares its world generation, generate distant terrain even when it does not match
+#the server's terrain. Turn on only if the log says it does not match and you know it does.
+trust_server_terrain = false

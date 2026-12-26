@@ -408,6 +408,26 @@
     {
       "id": "magistuarmory:tin_zweihander",
       "required": false
+    },
+    {
+      "id": "food_enhancements:bacon",
+      "required": false
+    },
+    {
+      "id": "food_enhancements:cooked_bacon",
+      "required": false
+    },
+    {
+      "id": "naturalist:lobster_bucket",
+      "required": false
+    },
+    {
+      "id": "naturalist:cooked_lobster",
+      "required": false
+    },
+    {
+      "id": "naturalist:zobster_claw",
+      "required": false
     }
   ]
 }

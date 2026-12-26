@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "racing": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "#bookofdragons:dragons"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{\"neoforge:attachments\":{\"ssrr:racing_data\":{inRace:1b}}}"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

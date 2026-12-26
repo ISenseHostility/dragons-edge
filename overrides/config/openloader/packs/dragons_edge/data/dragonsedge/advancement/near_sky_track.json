@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "near": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structures": "draggletailutils:racing_tracks/sky_track"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "dragonsedge:mend_sky_track"
+  }
+}

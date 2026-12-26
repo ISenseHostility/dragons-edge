@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Boot the server pack on a fresh world and check that it starts cleanly.
+# Boot the server pack on a fresh world, or an old one, and check that it starts cleanly.
 #
 #   tools/test_server.sh --accept-eula                  test build/DragonsEdge-Server-<version>.zip
 #   tools/test_server.sh --accept-eula path/to/pack     test another server pack (a zip or a folder)
@@ -7,6 +7,8 @@
 # Options:
 #   --accept-eula      required. A Minecraft server only starts with eula=true in eula.txt, and this
 #                      sets it, which accepts the Minecraft EULA (https://aka.ms/MinecraftEULA).
+#   --world DIR        start from a copy of this world in place of a new one, to see that a world from
+#                      an earlier version opens. The world itself is not touched.
 #   --memory 6G        heap for the test server, in place of the pack's 8 GB
 #   --command "..."    a console command to run once the server is up, such as
 #                      "locate structure towns_and_towers:wreckage_ocean". Repeat for more.
@@ -27,15 +29,16 @@
 set -euo pipefail
 
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
-eula=no; memory=""; timeout=900; keep=no; pack=""; commands=()
+eula=no; memory=""; timeout=900; keep=no; pack=""; world=""; commands=()
 while [ $# -gt 0 ]; do
   case "$1" in
     --accept-eula) eula=yes ;;
+    --world) world=${2%/}; shift ;;
     --memory) memory=$2; shift ;;
     --command) commands+=("$2"); shift ;;
     --timeout) timeout=$2; shift ;;
     --keep) keep=yes ;;
-    -h|--help) sed -n '2,26p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+    -h|--help) sed -n '2,28p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
     -*) echo "unknown option $1 (see --help)" >&2; exit 2 ;;
     *) pack=$1 ;;
   esac
@@ -55,6 +58,7 @@ import json, sys
 m = json.load(open(sys.argv[1]))
 print(m["version"], m["minecraft"]["modLoaders"][0]["id"].split("-", 1)[1])' "$ROOT/manifest.json")
 pack=${pack:-$ROOT/build/DragonsEdge-Server-$version.zip}
+if [ -n "$world" ] && [ ! -f "$world/level.dat" ]; then echo "no world in $world: it has no level.dat" >&2; exit 2; fi
 [ -e "$pack" ] || { echo "no server pack at $pack: build it first (see SERVER.md)" >&2; exit 2; }
 
 test_dir=$ROOT/build/server-test
@@ -62,6 +66,8 @@ cache=$ROOT/build/neoforge-$neoforge
 log_copy=$ROOT/build/server-test.log
 
 # ---------------------------------------------------------------- the pack, on a fresh world
+# The world may be the last test's own, so copy it before that test's folder goes.
+if [ -n "$world" ]; then old_world=$(mktemp -d "$ROOT/build/world.XXXXXX"); cp -R "$world" "$old_world/world"; fi
 rm -rf "$test_dir"
 if [ -d "$pack" ]; then
   cp -R "$pack" "$test_dir"
@@ -72,7 +78,8 @@ else
   if [ "$(echo "$inner" | wc -l)" -eq 1 ] && [ -d "$inner" ]; then mv "$inner" "$test_dir"; else mv "$tmp" "$test_dir"; fi
   rm -rf "$tmp"
 fi
-echo "Testing $(basename "$pack") in build/server-test"
+if [ -n "$world" ]; then mv "$old_world/world" "$test_dir/world"; rmdir "$old_world"; fi
+echo "Testing $(basename "$pack") in build/server-test${world:+ with the world from $world}"
 
 # ---------------------------------------------------------------- NeoForge, installed once
 if [ ! -f "$cache/libraries/net/neoforged/neoforge/$neoforge/unix_args.txt" ]; then

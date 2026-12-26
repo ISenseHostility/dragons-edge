@@ -8,11 +8,11 @@
   <img src="branding/badges/mods.png" alt="226 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.13.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.14.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 226 mods, resource packs and shaders in Dragon's Edge 1.13.0, grouped by what they do in the pack.<br>
+  All 226 mods, resource packs and shaders in Dragon's Edge 1.14.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -45,13 +45,13 @@ The dragons, and every other creature that shares their world.
 | [**Book of Dragons: Beyond the Bond**](https://www.curseforge.com/minecraft/mc-mods/beyond-the-bond) | Gives every dragon a personality and likes and dislikes of its own, from food and weather to how high it flies. Train its stats, play fetch, race and bathe together, and breed tamed dragons and hatch their eggs. Its pages are in the Book; J opens the dragon journal. | Dana3012 |
 | [**FAUNA Engine**](https://www.curseforge.com/minecraft/mc-mods/fauna-engine) | The animal behaviour engine Book of Dragons is built on. | MrMagister |
 | [**Draggle-Tail Utils**](https://www.curseforge.com/minecraft/mc-mods/draggle-tail-utils) | More for Book of Dragons: the Spatripper, a tidal-class dragon of swamps and rivers; eels, which dragons fear; dragon nip, dragon root and purple oleander, and the effects and potions made from them; the Dragon Eye, which draws a map to a structure once it is lit with dragon fire; a dragon feeder and fire bowls; and dragon lairs, hunter camps and ships, and racing tracks to find. | AliceTheKitsune |
-| [**Naturalist**](https://www.curseforge.com/minecraft/mc-mods/naturalist) | Real-world animals: bears, deer, alligators, birds, snakes and more. | crispytwig |
+| [**Naturalist**](https://www.curseforge.com/minecraft/mc-mods/naturalist) | Real-world animals: bears, deer, moose, kangaroos, raccoons, alligators, whale sharks, birds, snakes and more. Its lobsters are switched off, because Crustaceans has them. | crispytwig |
 | [**Critters and Companions**](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions) | Small creatures such as otters, ferrets, red pandas, koi and dragonflies. | joosh\_7889 |
 | [**Friends & Foes**](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge) | Mobs from Minecraft's mob votes: copper golems, glares, mooblooms, wildfires and more. | Faboslav |
 | [**Waddles**](https://www.curseforge.com/minecraft/mc-mods/waddles) | Adélie penguins on cold shores. | Girafi |
 | [**Upgrade Aquatic**](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic) | A livelier ocean: new fish, jellyfish, thrashers, coral and underwater blocks. | TeamAbnormals |
 | [**Nyf's Spiders**](https://www.curseforge.com/minecraft/mc-mods/nyfs-spiders) | Spiders climb walls and ceilings properly. | Nyfaria |
-| [**Crustaceans**](https://www.curseforge.com/minecraft/mc-mods/crustaceans) | Crabs on sandy beaches and lobsters on the sea floor. Catch them in a bucket and cook them; a crab's claw brews a Potion of Water Breathing. Mind the pinch. | SENSE |
+| [**Crustaceans**](https://www.curseforge.com/minecraft/mc-mods/crustaceans) | Crabs on sandy beaches and lobsters on the sea floor. Catch them in a bucket and cook them; a crab's claw brews a Potion of Water Breathing. Two lobsters in a hundred are blue. Mind the pinch. | SENSE |
 | [**Improved Slimes**](https://www.curseforge.com/minecraft/mc-mods/improved-slimes) | Tougher slimes that shrug off blades and knockback but fear fire and magic, so dragon fire makes short work of them. Now and then a giant one turns up. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
@@ -172,7 +172,7 @@ Crops, fishing, cooking and brewing.
 | [**Serene Seasons**](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) | Seasons that change the weather and which crops will grow. | TheAdubbz |
 | [**RightClickHarvest**](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest) | Right-click a ripe crop to harvest and replant it. | jamalam360 |
 | [**Snad**](https://www.curseforge.com/minecraft/mc-mods/snad) | Sand that grows sugar cane and cacti faster. | TheRoBrit |
-| [**Food Enhancements**](https://www.curseforge.com/minecraft/mc-mods/food-enhancements) | Over eighty foods and drinks from things you already have: skewers, pies, soups, juices, wines, caramel, marshmallows and toast. Spiders, squid and bats drop ingredients, and birch leaves now and then drop a green apple. | SENSE |
+| [**Food Enhancements**](https://www.curseforge.com/minecraft/mc-mods/food-enhancements) | Some ninety foods and drinks from things you already have: a full breakfast, ice cream, skewers, pies, soups, juices, wines, caramel, marshmallows and toast. Spiders, squid and bats drop ingredients, and birch leaves now and then drop a green apple. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -192,8 +192,8 @@ Armour, weapons, enchanting and spawners.
 | [**Apothic Spawners**](https://www.curseforge.com/minecraft/mc-mods/apothic-spawners) | Spawners you can pick up, move and modify. | Shadows\_of\_Fire |
 | [**Cosmetic Armor Reworked**](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | Wear one set of armour for looks and another for protection. | LainMI |
 | [**Wither Skeleton Tweaks**](https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks) | Changes to wither skeletons, including where they spawn. | Shadows\_of\_Fire |
-| [**Primitive Start**](https://www.curseforge.com/minecraft/mc-mods/primitive-start) | A harder first day. Trees need an axe, so the first tools are bone, bound with sticks from leaves. Iron needs a copper-reinforced pickaxe, and bone tools can be reinforced with copper and plated with gold. | SENSE |
-| [**Enchantment Enhancements**](https://www.curseforge.com/minecraft/mc-mods/enchantment-enhancements) | Twelve new enchantments, from Sickle and Beheading to Dodge and Reflection, and six new curses. The enchanting table can lay a curse on gear, though never on a book. | SENSE |
+| [**Primitive Start**](https://www.curseforge.com/minecraft/mc-mods/primitive-start) | A harder first day. Trees need an axe, so the first tools are bone, bound with sticks from leaves. Iron needs a copper-reinforced pickaxe, and bone tools can be reinforced with copper and plated with gold. A bone shield stops the first arrows. | SENSE |
+| [**Enchantment Enhancements**](https://www.curseforge.com/minecraft/mc-mods/enchantment-enhancements) | Seventeen new enchantments, from Sickle and Timber to Dodge and Deflection, and eight new curses. The enchanting table can lay a curse on gear, though never on a book. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -206,7 +206,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 560 quests in twelve chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 594 quests in thirteen chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |

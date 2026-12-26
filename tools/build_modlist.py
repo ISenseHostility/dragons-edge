@@ -231,6 +231,9 @@ def check_quests():
     quests, deps = {}, []
     for f in sorted(QUESTS.glob("*.snbt")):
         text = f.read_text(encoding="utf-8")
+        # FTB Quests cannot read these: it gives them a new number, which loses the title and the progress
+        problems += [f"id {i} in {f.name} is too large for FTB Quests: its first digit has to be 0 to 7"
+                     for i in re.findall(r'(?m)^\t+id: "([89A-F][0-9A-F]{15})"', text)]
         chapter = re.search(r'^\tid: "([0-9A-F]{16})"', text, re.M)
         if chapter:  # a whole chapter can be a dependency too
             quests[chapter.group(1)] = f.name

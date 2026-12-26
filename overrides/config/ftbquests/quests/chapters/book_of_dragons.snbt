@@ -2163,5 +2163,62 @@
 			x: 13.5d
 			y: 8.25d
 		}
+		{
+			dependencies: ["3B9366C59D1E71D6"]
+			hide_dependency_lines: true
+			icon: { id: "draggletailutils:dragon_feeder" }
+			id: "10EA61C90ABFE0FC"
+			optional: true
+			rewards: [
+				{
+					id: "3FBF8DB10306098C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "2AD8F4D6B5D70DD0"
+					item: { count: 16, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4E6A6970FD025F87"
+					item: { count: 1, id: "draggletailutils:dragon_feeder" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["10EA61C90ABFE0FC"]
+			icon: { id: "minecraft:salmon" }
+			id: "4E6B476D0D57CC44"
+			optional: true
+			rewards: [
+				{
+					id: "571487957C81D8D6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1053967658A388BE"
+					item: { count: 16, id: "minecraft:salmon" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:fill_feeder"
+					criterion: ""
+					icon: { id: "minecraft:salmon" }
+					id: "55B264E38E3039AF"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: -6.5d
+		}
 	]
 }

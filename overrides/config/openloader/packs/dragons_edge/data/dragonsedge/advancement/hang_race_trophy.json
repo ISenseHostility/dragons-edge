@@ -1,0 +1,59 @@
+{
+  "criteria": {
+    "bronze": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:brown_banner",
+              "components": {
+                "minecraft:item_name": "{\"text\":\"Bronze Race Trophy\",\"color\":\"gold\"}"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "silver": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:light_gray_banner",
+              "components": {
+                "minecraft:item_name": "{\"text\":\"Silver Race Trophy\",\"color\":\"gold\"}"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "gold": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:yellow_banner",
+              "components": {
+                "minecraft:item_name": "{\"text\":\"Gold Race Trophy\",\"color\":\"gold\"}"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bronze",
+      "silver",
+      "gold"
+    ]
+  ]
+}

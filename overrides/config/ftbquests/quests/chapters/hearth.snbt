@@ -2252,11 +2252,11 @@
 		{
 			dependencies: ["3AD0B51802D3A55E"]
 			icon: { id: "food_enhancements:cooked_chicken_skewer" }
-			id: "FE1305E162D33389"
+			id: "2E1305E162D33389"
 			optional: true
 			rewards: [
 				{
-					id: "C88CDF67E880EB8B"
+					id: "688CDF67E880EB8B"
 					type: "xp"
 					xp: 30
 				}
@@ -2268,7 +2268,7 @@
 			]
 			tasks: [
 				{
-					id: "D1629AE9E2E2ACFF"
+					id: "71629AE9E2E2ACFF"
 					item: { count: 1, id: "food_enhancements:cooked_chicken_skewer" }
 					type: "item"
 				}
@@ -2277,9 +2277,9 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["FE1305E162D33389"]
+			dependencies: ["2E1305E162D33389"]
 			icon: { id: "food_enhancements:smoldering_marshmallow" }
-			id: "B2F4BDA722E6C542"
+			id: "52F4BDA722E6C542"
 			optional: true
 			rewards: [
 				{
@@ -2288,7 +2288,7 @@
 					xp: 40
 				}
 				{
-					id: "F72ACEC073E4C2B7"
+					id: "272ACEC073E4C2B7"
 					item: { count: 8, id: "minecraft:sugar" }
 					type: "item"
 				}
@@ -2306,11 +2306,11 @@
 		{
 			dependencies: ["70311D1CA28FB747"]
 			icon: { id: "crustaceans:cooked_crab" }
-			id: "CCA1263B61A0AE86"
+			id: "6CA1263B61A0AE86"
 			optional: true
 			rewards: [
 				{
-					id: "9B0A850BD2C5ADCA"
+					id: "3B0A850BD2C5ADCA"
 					type: "xp"
 					xp: 40
 				}
@@ -2349,13 +2349,100 @@
 			]
 			tasks: [
 				{
-					id: "9EA5E0477ACC7997"
+					id: "3EA5E0477ACC7997"
 					item: { count: 1, id: "food_enhancements:fish_soup" }
 					type: "item"
 				}
 			]
 			x: 3.0d
 			y: 5.5d
+		}
+		{
+			dependencies: ["52F4BDA722E6C542"]
+			icon: { id: "food_enhancements:full_breakfast" }
+			id: "18CF4F811332DAC0"
+			optional: true
+			rewards: [
+				{
+					id: "61F0EE28A288A39F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "12764C4DFFCE4032"
+					item: { count: 8, id: "minecraft:egg" }
+					type: "item"
+				}
+				{
+					id: "17EB97D21F1A5610"
+					item: { count: 4, id: "minecraft:porkchop" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6D97FED03E1B0A42"
+					item: { count: 1, id: "food_enhancements:full_breakfast" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2E1305E162D33389"]
+			icon: { id: "food_enhancements:ice_cream" }
+			id: "3552D18DAC5B81E4"
+			optional: true
+			rewards: [
+				{
+					id: "43B318501429230E"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "6D320600ED0DDD3A"
+					item: { count: 8, id: "minecraft:sugar" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2F5110C010D8C53F"
+					item: { count: 1, id: "food_enhancements:ice_cream" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6CA1263B61A0AE86"]
+			hide_dependency_lines: true
+			icon: { id: "crustaceans:crab_cakes" }
+			id: "14923740431395A7"
+			optional: true
+			rewards: [
+				{
+					id: "1912E64A0777566D"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7D3D7D6F5F36EA5A"
+					item: { count: 4, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4A44F876040EC78A"
+					item: { count: 1, id: "crustaceans:crab_cakes" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 4.0d
 		}
 	]
 }

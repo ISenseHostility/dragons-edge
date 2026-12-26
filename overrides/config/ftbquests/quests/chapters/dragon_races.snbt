@@ -1,0 +1,466 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragon_races"
+	group: "0D578979369BB77C"
+	icon: { id: "ssrr:racing_ring_item" }
+	id: "6DBAC9DEBFBF1C1D"
+	images: [ ]
+	order_index: 12
+	quest_links: [
+		{
+			id: "2C7E1903C8E4AD10"
+			linked_quest: "3E15D639BF0CA376"
+			x: 7.5d
+			y: 1.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["53819A1B4628BFB0"]
+			icon: { id: "ssrr:racing_ring_item" }
+			id: "3D372E103A3F3017"
+			rewards: [
+				{
+					id: "214A8F899DC9464C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3211591E05F4DCA9"
+					item: { count: 16, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "653AF6B30A488A5C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D372E103A3F3017"]
+			icon: { id: "minecraft:feather" }
+			id: "6ECA1CDD51AECD00"
+			rewards: [
+				{
+					id: "3607386F038C5B31"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1CC91A0B2334CDF1"
+					item: { count: 1, id: "minecraft:spyglass" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "13FD052BD10EE06A"
+					structure: "draggletailutils:racing_tracks/sky_track"
+					type: "structure"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D372E103A3F3017"]
+			icon: { id: "minecraft:clock" }
+			id: "22541DECFECA1209"
+			rewards: [
+				{
+					id: "4476FC9305A791D6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1D75B5B688965D3A"
+					item: { count: 16, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:start_race"
+					criterion: ""
+					icon: { id: "minecraft:clock" }
+					id: "1B769CEED8629DE3"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6ECA1CDD51AECD00"]
+			icon: { components: { "minecraft:banner_patterns": [{ color: "black", pattern: "minecraft:triangles_bottom" }, { color: "black", pattern: "minecraft:triangles_top" }, { color: "black", pattern: "minecraft:rhombus" }, { color: "white", pattern: "minecraft:circle" }, { color: "black", pattern: "minecraft:flow" }], "minecraft:hide_additional_tooltip": { } }, id: "minecraft:brown_banner" }
+			id: "465A366B28A8CBD4"
+			rewards: [
+				{
+					id: "218C749DAD1B43D2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6B3C1F5628A94CD9"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:race_trophies"
+					criterion: "bronze"
+					icon: { components: { "minecraft:banner_patterns": [{ color: "black", pattern: "minecraft:triangles_bottom" }, { color: "black", pattern: "minecraft:triangles_top" }, { color: "black", pattern: "minecraft:rhombus" }, { color: "white", pattern: "minecraft:circle" }, { color: "black", pattern: "minecraft:flow" }], "minecraft:hide_additional_tooltip": { } }, id: "minecraft:brown_banner" }
+					id: "14B4D01EEDCC6E1C"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6ECA1CDD51AECD00"]
+			icon: { components: { "minecraft:banner_patterns": [{ color: "black", pattern: "minecraft:triangles_bottom" }, { color: "black", pattern: "minecraft:triangles_top" }, { color: "black", pattern: "minecraft:rhombus" }, { color: "white", pattern: "minecraft:circle" }, { color: "black", pattern: "minecraft:flow" }], "minecraft:hide_additional_tooltip": { } }, id: "minecraft:yellow_banner" }
+			id: "3B53322C65A00ABC"
+			rewards: [
+				{
+					id: "45301114BCA76249"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1CFF697650D75945"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "4249302F0F846CC7"
+					item: { count: 2, id: "minecraft:gold_block" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:race_trophies"
+					criterion: "gold"
+					icon: { components: { "minecraft:banner_patterns": [{ color: "black", pattern: "minecraft:triangles_bottom" }, { color: "black", pattern: "minecraft:triangles_top" }, { color: "black", pattern: "minecraft:rhombus" }, { color: "white", pattern: "minecraft:circle" }, { color: "black", pattern: "minecraft:flow" }], "minecraft:hide_additional_tooltip": { } }, id: "minecraft:yellow_banner" }
+					id: "3FEC32409DE7CA58"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D372E103A3F3017"]
+			icon: { id: "minecraft:nautilus_shell" }
+			id: "1054C7549311EC99"
+			rewards: [
+				{
+					id: "413ED82208EAEFCA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D753FA5A6699DB5"
+					item: { count: 4, id: "minecraft:lantern" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "157A25FF310E13DB"
+					structure: "draggletailutils:racing_tracks/sea_track"
+					type: "structure"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1054C7549311EC99"]
+			icon: { components: { "minecraft:banner_patterns": [{ color: "black", pattern: "minecraft:triangles_bottom" }, { color: "black", pattern: "minecraft:triangles_top" }, { color: "black", pattern: "minecraft:rhombus" }, { color: "white", pattern: "minecraft:circle" }, { color: "black", pattern: "minecraft:flow" }], "minecraft:hide_additional_tooltip": { } }, id: "minecraft:light_gray_banner" }
+			id: "1535363DF4606CF4"
+			rewards: [
+				{
+					id: "5085550FB8F29F4F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "376F8A2F908BB6B5"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:race_trophies"
+					criterion: "silver"
+					icon: { components: { "minecraft:banner_patterns": [{ color: "black", pattern: "minecraft:triangles_bottom" }, { color: "black", pattern: "minecraft:triangles_top" }, { color: "black", pattern: "minecraft:rhombus" }, { color: "white", pattern: "minecraft:circle" }, { color: "black", pattern: "minecraft:flow" }], "minecraft:hide_additional_tooltip": { } }, id: "minecraft:light_gray_banner" }
+					id: "307732AFBABC61B2"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22541DECFECA1209"]
+			icon: { id: "minecraft:glowstone_dust" }
+			id: "13870C108A264256"
+			optional: true
+			rewards: [
+				{
+					id: "260F096030CCDF1C"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "2FEE32199EB1C282"
+					item: { count: 8, id: "minecraft:glowstone" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:race_by_night"
+					criterion: ""
+					icon: { id: "minecraft:glowstone_dust" }
+					id: "1E720DC29509F8BB"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22541DECFECA1209"]
+			icon: { id: "bookofdragons:dragon_whistle" }
+			id: "2795BF5C40008989"
+			optional: true
+			rewards: [
+				{
+					id: "55B65DB30229C351"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "6F4ACF02C1163F40"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:race_on_night_fury"
+					criterion: ""
+					icon: { id: "bookofdragons:dragon_whistle" }
+					id: "65D1A2AEFC6D442A"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D372E103A3F3017"]
+			icon: { id: "ssrr:racing_ring_item" }
+			id: "7724ECCB13D47068"
+			rewards: [
+				{
+					id: "2AF3333B9334665B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "466FAA7C91F2E8FF"
+					item: { count: 4, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "76EB692E99CB4DEC"
+					item: { count: 8, id: "ssrr:racing_ring_item" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7724ECCB13D47068"]
+			icon: { id: "ssrr:racing_arrow_item" }
+			id: "11E129C9FE177DF1"
+			optional: true
+			rewards: [
+				{
+					id: "2DAB44C16589354B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "314FD8D8637701D8"
+					item: { count: 2, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "275A634832C5BFC3"
+					item: { count: 1, id: "ssrr:racing_arrow_item" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7724ECCB13D47068"]
+			icon: { id: "ssrr:ring_rotation_wand" }
+			id: "7785908E5213429A"
+			rewards: [
+				{
+					id: "1DE3A72C58A6D073"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "6BBD78F94B597358"
+					item: { count: 8, id: "ssrr:racing_ring_item" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5CC38CFD060F9CA4"
+					item: { count: 1, id: "ssrr:ring_moving_wand" }
+					type: "item"
+				}
+				{
+					id: "2C19FFF80625610B"
+					item: { count: 1, id: "ssrr:ring_rotation_wand" }
+					type: "item"
+				}
+				{
+					id: "2DE7A93D1CFB26F1"
+					item: { count: 1, id: "ssrr:ring_scaling_wand" }
+					type: "item"
+				}
+				{
+					id: "6B7917C5913E92C1"
+					item: { count: 1, id: "ssrr:ring_naming_wand" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7785908E5213429A"]
+			icon: { id: "minecraft:name_tag" }
+			id: "13415D5562C4DB92"
+			rewards: [
+				{
+					id: "733555CF5555AAA7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "32ED0FE56CF92B88"
+					item: { count: 16, id: "ssrr:racing_ring_item" }
+					type: "item"
+				}
+				{
+					id: "5629C0D7889FA45B"
+					item: { count: 8, id: "ssrr:racing_arrow_item" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:race_own_course"
+					criterion: ""
+					icon: { id: "minecraft:name_tag" }
+					id: "7AB5CCB7D7861445"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["465A366B28A8CBD4" "1535363DF4606CF4" "3B53322C65A00ABC"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:item_frame" }
+			id: "2D63C7ADA113B156"
+			min_required_dependencies: 1
+			optional: true
+			rewards: [
+				{
+					id: "16ECFDA754E071F8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "607DB9B4CC96BFF1"
+					item: { count: 16, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:hang_race_trophy"
+					criterion: ""
+					icon: { id: "minecraft:item_frame" }
+					id: "736444E83A78A11F"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"465A366B28A8CBD4"
+				"1535363DF4606CF4"
+				"3B53322C65A00ABC"
+				"13415D5562C4DB92"
+			]
+			hide_dependency_lines: true
+			icon: { components: { "minecraft:banner_patterns": [{ color: "black", pattern: "minecraft:triangles_bottom" }, { color: "black", pattern: "minecraft:triangles_top" }, { color: "black", pattern: "minecraft:rhombus" }, { color: "white", pattern: "minecraft:circle" }, { color: "black", pattern: "minecraft:flow" }], "minecraft:hide_additional_tooltip": { } }, id: "minecraft:yellow_banner" }
+			id: "11C6B12777B3D06B"
+			rewards: [
+				{
+					id: "2A37086CFE1A58BD"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "23EC33432A7E6BE7"
+					table_id: 4074658396091334813L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1757CC2DE13058D2"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+}
