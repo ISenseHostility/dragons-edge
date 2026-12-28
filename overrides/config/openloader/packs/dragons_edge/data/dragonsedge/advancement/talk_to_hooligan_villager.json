@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "talked": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"bookofdragons:hooligan\"}}"
+        }
+      }
+    }
+  }
+}

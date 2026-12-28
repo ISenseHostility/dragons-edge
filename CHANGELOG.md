@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.15.0
+
+A small update: fixes and newer versions of five mods. There are no new quests, and worlds from 1.14.0 carry on as they are.
+
+**Please do not update Book of Dragons or FAUNA Engine yourself**
+- Book of Dragons 1.4.3, with the Light Fury and the Hidden World, is out, but Beyond the Bond and Draggle-Tail Utils do not work with it yet. With the new version in the pack the game crashes while it loads. The pack stays on Book of Dragons 1.4.2 and FAUNA Engine 1.3 until both have caught up.
+
+**Quests**
+- Two quests that you had to tick off now notice it themselves. Follow the Vein, in Landfall, completes when you bring down a vein of three ores or more in one go. A Hooligan of Your Own, in Founding a Village, completes when you talk to your Hooligan trader. If you have ticked them off already, they stay done.
+- Northern Lights, in Cartographer, sends you the right way. It said to look for cold country, but cold has nothing to do with it: the lights only show far in the north, around Z -10000.
+
+**Fixes**
+- Naturalist's Zobster Claw no longer has a recipe that makes it fireproof. Nobody can get the claw, because zobsters are switched off.
+
+**Updates**
+- ModernFix 5.29.2, Sophisticated Backpacks 3.26.28, Sophisticated Core 1.5.54, Turbo for Distant Horizons 1.7.2 and Chat Heads 0.15.9.
+- MineColonies and its add-ons stay as they are: the newer add-ons need a MineColonies that is only out as a snapshot.
+
+**For pack makers**
+- The client test mines a vein, mines ore by hand to make sure that does not count, and talks to a Hooligan trader. A new step, `mine`, holds the attack button, with a key held down or not.
+
 ## 1.14.0
 
 **Dragon Races**

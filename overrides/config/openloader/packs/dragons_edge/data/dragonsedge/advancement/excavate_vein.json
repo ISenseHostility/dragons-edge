@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "vein": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

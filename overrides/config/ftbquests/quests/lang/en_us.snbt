@@ -36,7 +36,7 @@
 		""
 		"You can change the key under Controls, in the Ore Excavation section. It costs hunger and tool durability for every block."
 		""
-		"Tick this off once you have tried it."
+		"Bring down a vein of three ores or more in one go and this completes itself."
 	]
 	quest.20752EC81B42CCE3.quest_subtitle: "Mine a whole ore vein at once"
 	quest.20752EC81B42CCE3.title: "Follow the Vein"
@@ -792,7 +792,9 @@
 	chapter.2D16D7A5EC6D0C9A.chapter_subtitle: ["Chart the world: towers, roosts, landmarks and a village in the clouds."]
 	chapter.2D16D7A5EC6D0C9A.title: "Cartographer"
 	quest.008CBC1CDC1D4F66.quest_desc: [
-		"On some nights the sky itself puts on a show. Travel to cold country, wait for dark and look up."
+		"Far in the north, the sky itself puts on a show at night. It takes distance, not cold: around the middle of the world there is never anything to see, not even above the snow."
+		""
+		"Fly north until Z, the last of your three coordinates, is down to about -10000, and wait there for a clear night. Some nights stay dark. If yours does, stay up and try the next one: sleeping skips the time the lights need to change."
 		""
 		"Nothing can check this for you. Tick it off once you have seen one, ideally from the back of a dragon."
 	]
@@ -1335,7 +1337,7 @@
 	quest.318DC0C77F96EE97.quest_desc: [
 		"Place a Viking Anvil in your village and an unemployed villager can take it up as a Hooligan trader. No more waiting for the travelling merchant."
 		""
-		"This opens once you have a Viking Anvil. Nothing can check it for you: tick it off once your trader has set up shop."
+		"This opens once you have a Viking Anvil. Talk to your trader once the shop is open and this completes itself."
 	]
 	quest.318DC0C77F96EE97.quest_subtitle: "Give your village a Hooligan trader"
 	quest.318DC0C77F96EE97.title: "A Hooligan of Your Own"

@@ -79,7 +79,7 @@ Memory is set in `user_jvm_args.txt` (8 GB by default). The same file tunes the 
 
 ### An error when the server stops
 
-Every time the server stops, Small Ships 2.0.2 logs `Cannot call getFullPath() on non-file config null at path smallships-server.toml`, followed by `Uncaught exception in server thread`. It looks like a crash, but it happens at the very end, after the worlds and players have been saved: Small Ships reads its config file again after NeoForge has already unloaded it. Nothing is lost and the next start is normal. It is a bug in Small Ships, and until a version fixes it, it can be ignored.
+Every time the server stops, Small Ships 2.0.2 logs `Cannot call getFullPath() on non-file config null at path smallships-server.toml`, followed by `Uncaught exception in server thread`. It looks like a crash, but it happens at the very end, after the worlds and players have been saved: Small Ships reads its config file again after NeoForge has already unloaded it. Nothing is lost and the next start is normal. It is a bug in Small Ships, and until a version fixes it, it can be ignored. Players get the same message in their own log when they join. They still get in and can play.
 
 ### Testing a build
 
