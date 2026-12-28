@@ -22,3 +22,5 @@ scoreboard objectives add dragonsedge.vein.now dummy
 scoreboard objectives add dragonsedge.vein.before dummy
 scoreboard objectives add dragonsedge.vein.broken dummy
 scoreboard objectives add dragonsedge.vein.last dummy
+# How many raiders a player has beaten from the back of a dragon. count_dragonback_raider adds to it.
+scoreboard objectives add dragonsedge.raiders dummy

@@ -5,12 +5,15 @@
     python3 tools/check_updates.py --deps   also download each update and print what it requires
 
 It reads each project's files from api.cfwidget.com, a public mirror of CurseForge's file
-lists, and sorts what it finds into three groups:
+lists, and sorts what it finds into four groups:
 
   Release updates    a newer release file. These are normally safe to take.
   Beta updates       a newer beta or alpha of a mod the pack already runs as a beta or alpha.
   Held               a newer beta or alpha where the pack runs a release. Taking it would swap a
                      release for a test build, so these stay out unless one fixes something.
+  Other names        a newer file whose name starts differently from the one the pack has. The mod
+                     may have been renamed, or the project holds a second mod: SuperMartijn642's
+                     Config Lib shares its project with Papyrus. Look before taking one.
 
 Mods under left_out in tools/modlist.json are listed with their newest file, to see whether a
 release has come out since they were left out.
@@ -66,8 +69,22 @@ def fits(f):
     return "1.21.1" in v and ("NeoForge" in v or not v & LOADERS) and not SKIP.search(f["name"])
 
 
-def newest(files):
-    candidates = [f for f in files if fits(f)]
+def stem(name):
+    """What a file name starts with, without the version, the game and the loader: supermartijn642configlib."""
+    words = re.split(r"[^a-z0-9]+|(?<=[a-z])(?=\d+\.)", re.sub(r"\.(jar|zip)$", "", name.lower()))
+    out = []
+    for word in words:
+        if re.match(r"(v|mc|r|b)?\d+$|(neo)?forge|neo$|fabric|quilt|merged|universal|all$|common$|release$|beta$|alpha$|mc$|mod$", word):
+            if out and re.match(r"(v|mc|r|b)?\d+$", word):
+                break
+            continue
+        out.append(word)
+    return "".join(out)
+
+
+def newest(files, like=None):
+    """The newest file that fits; with like, only among files whose name starts the same way."""
+    candidates = [f for f in files if fits(f) and (like is None or stem(f["name"]) == stem(like))]
     return max(candidates, key=lambda f: f["uploaded_at"]) if candidates else None
 
 
@@ -109,7 +126,7 @@ def main():
         except Exception as e:  # report and go on with the rest
             return pid, fid, None, e
 
-    groups = {"Release updates": [], "Beta updates": [], "Held": []}
+    groups = {"Release updates": [], "Beta updates": [], "Held": [], "Other names": []}
     left_out, failed = [], []
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         for pid, fid, project, err in pool.map(look, wanted):
@@ -122,6 +139,9 @@ def main():
                 left_out.append((name, latest))
                 continue
             current = next((f for f in project["files"] if f["id"] == fid), None)
+            if current and latest and latest["uploaded_at"] > current["uploaded_at"] and stem(latest["name"]) != stem(current["name"]):
+                groups["Other names"].append((name, current, latest))
+                latest = newest(project["files"], current["name"])
             if not latest or latest["id"] == fid or (current and latest["uploaded_at"] <= current["uploaded_at"]):
                 continue
             was = current["type"] if current else "unknown"
@@ -138,7 +158,7 @@ def main():
         for name, current, latest in sorted(rows, key=lambda r: r[0].lower()):
             was = f"{current['name']} ({current['type']})" if current else "a file cfwidget does not list"
             print(f"  {name}: {was} -> {latest['name']} ({latest['type']}, {latest['uploaded_at'][:10]}, file {latest['id']})")
-            if args.deps and title != "Held":
+            if args.deps and title in ("Release updates", "Beta updates"):
                 try:
                     for mod, rng in requirements(latest):
                         print(f"      needs {mod} {rng}")

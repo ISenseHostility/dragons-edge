@@ -49,6 +49,10 @@ book 570C01BBE98918F1
 shot quests-shipwright
 book 6DBAC9DEBFBF1C1D
 shot quests-dragon-races
+book 317D947B6932BD9E
+mouse 1200 750
+wait 1
+shot quests-defenders-of-the-edge
 key Escape
 wait 1
 
@@ -183,6 +187,160 @@ mine 3 grave
 wait 1
 server execute as @a[advancements={dragonsedge:excavate_vein=true}] run say The vein counted.
 expect The vein counted.
+
+# Defenders of the Edge. A raider of one people, then of a second, is not enough for Every Flag They Fly. The
+# third is a captain, so Cut Off the Head completes too. Raiders from camps are used, because the ones that
+# come in a raid vanish without a colony.
+server ftbquests change_progress Tester reset 317D947B6932BD9E
+server ftbquests change_progress Tester complete 419A5D1DA0D3780E
+server ftbquests change_progress Tester complete 53FF58B8172B945C
+server advancement revoke Tester only dragonsedge:raid_captain
+server advancement revoke Tester only dragonsedge:raider_cultures
+server advancement revoke Tester only dragonsedge:raiders_from_dragonback
+server scoreboard players reset Tester dragonsedge.raiders
+server clear Tester
+server give Tester minecraft:netherite_sword
+server execute in minecraft:overworld run fill 996 251 968 1012 255 1010 minecraft:air
+server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 10
+key 1
+server execute in minecraft:overworld run summon minecolonies:campbarbarian 1000.5 251 969.5 {Health:1f,NoAI:1b,Tags:["raider"]}
+wait 2
+shot raider
+click 1
+wait 2
+server execute in minecraft:overworld run summon minecolonies:campnorsemenarcher 1000.5 251 969.5 {Health:1f,NoAI:1b,Tags:["raider"]}
+wait 2
+click 1
+wait 2
+server execute unless entity @e[tag=raider] as @a[advancements={dragonsedge:raider_cultures=false,dragonsedge:raid_captain=false}] run say Two peoples are not enough.
+expect Two peoples are not enough.
+server execute in minecraft:overworld run summon minecolonies:campchiefpirate 1000.5 251 969.5 {Health:1f,NoAI:1b,Tags:["raider"]}
+wait 2
+click 1
+wait 2
+server execute as @a[advancements={dragonsedge:raider_cultures=true,dragonsedge:raid_captain=true}] run say Three peoples and a captain counted.
+expect Three peoples and a captain counted.
+
+# Five raiders with a dragon's fire. The rider gets the credit, and the score has to count to five.
+server clear Tester
+server execute in minecraft:overworld run summon bookofdragons:gronckle 1000 251 966 {Inventory:[{Slot:0b,id:"minecraft:saddle",count:1}],CommandStance:0b,CommandModifier:0b,TamingRitualCompleted:1b,Owner:[I;-204305232,1915042993,-1158992467,-759264850],Social:[{F:0.0f,K:1.0f,L:1.0f,Id:[I;-204305232,1915042993,-1158992467,-759264850],Kd:"minecraft:player"}]}
+wait 2
+server ride Tester mount @e[type=bookofdragons:gronckle,limit=1]
+server execute in minecraft:overworld run summon minecolonies:campbarbarian 1000.5 251 972.5 {Health:1f,NoAI:1b,Tags:["raider"]}
+server execute in minecraft:overworld run summon minecolonies:campbarbarian 1001.5 251 972.5 {Health:1f,NoAI:1b,Tags:["raider"]}
+server execute in minecraft:overworld run summon minecolonies:campbarbarian 999.5 251 972.5 {Health:1f,NoAI:1b,Tags:["raider"]}
+server execute in minecraft:overworld run summon minecolonies:campbarbarian 1000.5 251 974 {Health:1f,NoAI:1b,Tags:["raider"]}
+wait 1
+look 0 90
+mine 3
+wait 2
+server execute as @a[advancements={dragonsedge:raiders_from_dragonback=false}] run say Four are not enough.
+expect Four are not enough.
+server execute in minecraft:overworld run summon minecolonies:campbarbarian 1000.5 251 972.5 {Health:1f,NoAI:1b,Tags:["raider"]}
+server execute in minecraft:overworld run summon minecolonies:campbarbarian 1001.5 251 972.5 {Health:1f,NoAI:1b,Tags:["raider"]}
+wait 1
+mine 3
+wait 1
+shot dragonback
+wait 1
+server execute as @a[advancements={dragonsedge:raiders_from_dragonback=true}] run say Five raiders from dragonback counted.
+expect Five raiders from dragonback counted.
+server ride Tester dismount
+server kill @e[type=bookofdragons:gronckle]
+server kill @e[tag=raider]
+
+# A cannon, lit with flint and steel. The one that lights it gets the credit for what the ball hits.
+server advancement revoke Tester only dragonsedge:cannon_kill
+server clear Tester
+server kill @e[type=item]
+server give Tester minecraft:flint_and_steel
+server give Tester supplementaries:cannon
+server execute in minecraft:overworld run fill 996 251 968 1012 255 1010 minecraft:air
+server execute in minecraft:overworld run setblock 1000 251 970 supplementaries:cannon[facing=up]{Items:[{Slot:0b,id:"minecraft:gunpowder",count:8},{Slot:1b,id:"supplementaries:cannonball",count:4}],fire_power:2b,yaw:180f,pitch:0f}
+server execute in minecraft:overworld run tp Tester 1000.5 251 968.5 0 40
+server execute in minecraft:overworld run summon minecraft:husk 1000.5 251 974.5 {NoAI:1b,Health:4f,Tags:["target"]}
+key 1
+wait 2
+click 3
+wait 1
+shot cannon
+wait 2
+server execute as @a[advancements={dragonsedge:cannon_kill=true}] run say The cannonball counted.
+expect The cannonball counted.
+server execute in minecraft:overworld run setblock 1000 251 970 minecraft:air
+
+# That makes four of the eight. With a fifth the last quest of the chapter completes itself.
+server ftbquests change_progress Tester complete 4115ACC77D3114B5
+quest 1C70617A97A1F93B
+
+# Dreadfall: a pumpkin on the head counts at night and not by day. Then a s'more, which is the mod's own
+# advancement.
+server clear Tester
+server advancement revoke Tester only dragonsedge:dreadfall_costume
+server time set 6000
+server item replace entity Tester armor.head with minecraft:carved_pumpkin
+wait 2
+server execute as @a[advancements={dragonsedge:dreadfall_costume=false}] run say A pumpkin by day did not count.
+expect A pumpkin by day did not count.
+server time set 18000
+wait 2
+server execute as @a[advancements={dragonsedge:dreadfall_costume=true}] run say The costume counted.
+expect The costume counted.
+server time set 1000
+server clear Tester
+server advancement revoke Tester only food_enhancements:campfire_stories
+server advancement revoke Tester only food_enhancements:warming_up
+server advancement revoke Tester only food_enhancements:dont_ask_whats_in_it
+server effect give Tester minecraft:hunger 4 255 true
+server give Tester food_enhancements:smore
+server give Tester food_enhancements:hot_cocoa
+server give Tester food_enhancements:mystery_pie
+server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 -30
+wait 2
+key 1
+hold mouse3 3
+key 2
+hold mouse3 3
+key 3
+hold mouse3 3
+wait 1
+server execute as @a[advancements={food_enhancements:campfire_stories=true,food_enhancements:warming_up=true,food_enhancements:dont_ask_whats_in_it=true}] run say The Dreadfall food counted.
+expect The Dreadfall food counted.
+
+# A crab that hears a jukebox, and the catch out of a crab pot. A pot takes minutes, so this one comes with a crab.
+server clear Tester
+server effect clear Tester
+server effect give Tester minecraft:resistance infinite 4 true
+server advancement revoke Tester only crustaceans:husbandry/dancing_crab
+server advancement revoke Tester only crustaceans:husbandry/crab_pot_catch
+server execute in minecraft:overworld run setblock 1000 251 969 minecraft:jukebox
+server execute in minecraft:overworld run summon crustaceans:crab 1002.5 251 970.5 {Tags:["target"]}
+server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 40
+key 1
+# By command, because a click can count twice, and then the disc comes out again.
+server execute in minecraft:overworld run item replace block 1000 251 969 container.0 with minecraft:music_disc_cat
+wait 5
+shot dancing-crab
+server execute as @a[advancements={crustaceans:husbandry/dancing_crab=true}] run say The crab danced.
+expect The crab danced.
+server kill @e[tag=target]
+server clear Tester
+server execute in minecraft:overworld run setblock 1000 251 969 crustaceans:crab_pot[contents=empty]
+server give Tester minecraft:cod
+wait 1
+click 3
+wait 1
+server execute in minecraft:overworld if block 1000 251 969 crustaceans:crab_pot[contents=bait] run say The pot has bait in it.
+expect The pot has bait in it.
+server execute in minecraft:overworld run setblock 1000 251 969 crustaceans:crab_pot[contents=crab]
+server clear Tester
+wait 1
+shot crab-pot
+click 3
+wait 1
+server execute as @a[advancements={crustaceans:husbandry/crab_pot_catch=true}] run say The catch counted.
+expect The catch counted.
+server execute in minecraft:overworld run setblock 1000 251 969 minecraft:air
 
 # A sky track where the world put one. The straight kind has start rings that cannot be won and have no
 # prize, and the pack mends them when a player comes near. This may be the other kind, so one such ring

@@ -18,6 +18,10 @@
 	#How many lobsters in 100 are blue, from 0 to 100. The others are red or brown. Counts for lobsters that spawn from now on, without a restart.
 	blueLobsterChance = 2.0
 
+[growing]
+	#If true, a baby crab drops a claw when it grows up.
+	growingCrabsDropClaws = true
+
 [pinching]
 	#Damage dealt by one pinch (in half-hearts), from 0 to 100. Set to 0 to turn pinching off.
 	damage = 2.0
@@ -31,3 +35,7 @@
 	sneakingAvoidsPinches = true
 	#If true, lobsters pinch whoever hits them from 2 blocks away or closer.
 	lobstersPinchBack = true
+
+[crabPot]
+	#How many minutes a baited crab pot under water takes to catch something, on average, from 0.05 to 1440. Each catch takes between half and one and a half times this long.
+	minutesPerCatch = 5.0

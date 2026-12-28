@@ -456,7 +456,9 @@
 			tasks: [
 				{
 					id: "1757CC2DE13058D2"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 9.0d

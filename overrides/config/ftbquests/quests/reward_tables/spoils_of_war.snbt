@@ -1,0 +1,11 @@
+{
+	id: "500667DE847E2E1F"
+	loot_size: 1
+	order_index: 39
+	rewards: [
+		{ id: "37988EF6516F13F5", item: { count: 1, id: "minecraft:totem_of_undying" }, type: "item" }
+		{ id: "289D4CE73FF263F6", item: { count: 5, id: "minecraft:diamond" }, type: "item" }
+		{ id: "304E81136D66E271", item: { count: 2, id: "minecraft:netherite_scrap" }, type: "item" }
+		{ id: "5EFCEF9A6E225A8E", item: { count: 24, id: "supplementaries:cannonball" }, type: "item" }
+	]
+}

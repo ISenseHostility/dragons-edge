@@ -272,7 +272,9 @@
 			tasks: [
 				{
 					id: "14ED6210D0649343"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 6.0d

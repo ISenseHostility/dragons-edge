@@ -1,6 +1,12 @@
 [brokenToolDrops]
-	#Enables material drops from broken tools. Uses the tool's repair material: planks, cobblestone, iron, gold, diamond or netherite.
+	#Enables material drops from broken tools. Uses the tool's repair material: planks, cobblestone, iron, gold or diamond (netherite: see overrides).
 	enabled = true
+	#The chance that a broken tool drops anything, in percent (0 to 100).
+	chance = 100
+	#Broken armor drops its material too: leather, an iron or gold ingot, a diamond, a turtle scute, ...
+	armor = false
+	#What drops instead of the material, as "<material or tool> -> <item>". A tool's own entry wins over its material's, and "-> minecraft:air" drops nothing. Things without a material, like a fishing rod or a shield, drop something only with an entry of their own.
+	overrides = ["minecraft:netherite_ingot -> minecraft:netherite_scrap"]
 
 [crackBricks]
 	#Lets pickaxes (the more_interactions:is_pickaxe item tag) crack bricks.
@@ -24,11 +30,15 @@
 	#How bad food poisoning is: WEAK, MILD or SEVERE (Hunger I, II or III). AUTO follows the difficulty: none on Peaceful, WEAK on Easy, MILD on Normal and SEVERE on Hard.
 	#Allowed Values: AUTO, WEAK, MILD, SEVERE
 	severity = "AUTO"
+	#Shows a message above the hotbar when food poisoning hits, so it isn't mistaken for the Hunger that raw chicken and rotten flesh give by themselves.
+	message = true
+	#Plays a sound when food poisoning hits.
+	sound = true
 
 [touchCactus]
-	#Enables getting hurt by punching a cactus.
+	#Enables getting hurt by punching something prickly.
 	enabled = true
-	#Damage taken from punching a cactus, in half hearts.
+	#Damage taken from punching something prickly, in half hearts.
 	damage = 2.0
 
 [pluckFeathers]
@@ -46,13 +56,13 @@
 	attackBoats = true
 	#Damage done by one squid bite, in half hearts. A boat breaks when it takes more than 4 damage in a short time.
 	damage = 3.0
-	#Squid bites can break a boat. When false, bites only rock the boat.
+	#Squid bites can break a boat. When false, or when the mobGriefing game rule is off, bites only rock the boat.
 	breakBoats = false
 	#Squid bites can also break a boat or raft with a chest, which spills its cargo into the water. Needs breakBoats.
 	breakChestBoats = false
 
 [touchFire]
-	#Enables getting burned by punching fire.
+	#Enables getting burned by punching something hot.
 	enabled = true
-	#How long you burn after punching fire, in seconds.
+	#How long you burn after punching something hot, in seconds.
 	burnSeconds = 4

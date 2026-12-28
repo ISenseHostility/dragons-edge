@@ -1,11 +1,54 @@
 # Changelog
 
+## 1.16.0
+
+The raiders are coming, and now there is a chapter for it. This version also brings an autumn festival, a few small quests by the sea and in the kitchen, and newer versions of thirteen mods. Worlds from 1.15.0 carry on as they are.
+
+**Defenders of the Edge**
+- A new side chapter with 16 quests about defending your village. It opens once you have built a Guard Tower.
+- Beat raiders at your own wall or in their camps, bring down their captains, face three different peoples, and fight from the back of your dragon.
+- Build one of Supplementaries' cannons, fire it, and take it to sea on a boat.
+- Three enemies will not come to you: the Iceologer in the high snow, the Illusioner in the taiga and the Wildfire in its citadel in the Nether.
+- Finish any five of the eight main quests to become a Defender of the Edge. The rewards have a table of their own, Spoils of War.
+
+**Dreadfall**
+- A third festival, in autumn, with six quests in Festivals: carve lanterns, go out in costume after dark, eat a s'more, drink hot cocoa and try the pie nobody asks about. Like the other two it is open all year.
+
+**More quests**
+- Wilds: catch something in a crab pot, breed two lobsters and play a crab some music.
+- Hearth: eat ice cream in all eight flavours, and jelly in all eight.
+- 621 quests in all, up from 594. Quests you have finished stay finished.
+- Four new loading-screen tips: raider camps, cannons, crab pots and Dreadfall.
+
+**No more ticking off**
+- Thirty quests that asked you to finish a number of others and then tick them off now complete themselves. If you had done the others but not ticked yet, the quest completes the next time you play. What you have ticked already stays done.
+- The quests at the end of a chapter, and the ones that are there to be read, still wait for your tick.
+
+**Fixes**
+- The minimap no longer takes up half the height of the screen. It now fits itself to the size of your window, and you can change the size in its settings, which open with Y.
+- The notes for 1.15.0 said Book of Dragons 1.4.3 adds the Hidden World. It does not, and the notes are corrected.
+
+**Updates**
+- Crustaceans 1.6.0: crab pots, lobsters that breed, crabs that dance to a jukebox, and young crabs that drop a claw when they grow up.
+- Food Enhancements 21.1.8: hot cocoa, mystery pie, s'mores, a mushroom omelette and pancakes. Ice cream and jelly do something different for each flavour.
+- Naturalist 2.1.3: hedgehogs no longer grow gigantic and mammoths no longer freeze in place.
+- More Interactions 21.1.4: a message tells you when raw food has made you ill, and broken netherite tools leave a piece of their material too.
+- Improved Slimes 21.1.0.5: magma cubes have settings of their own. They stay as they were in this pack.
+- AllTheLeaks 2.0.0, Amendments 2.3.8, AzureLib 3.2.17, Enchantment Enhancements 1.12.1, ImmediatelyFast 1.6.16, Primitive Start 21.1.9, Sophisticated Core 1.5.55 and Turbo for Distant Horizons 1.7.3.
+- Book of Dragons stays at 1.4.2 and FAUNA Engine at 1.3, because Beyond the Bond and Draggle-Tail Utils do not work with the newer ones yet. Please do not update them yourself.
+- MineColonies and its add-ons stay as they are: the newer add-ons need a MineColonies that is only out as a snapshot.
+
+**For pack makers**
+- `tools/check_updates.py` has a fourth group, Other names, for a newer file whose name starts differently. SuperMartijn642's Config Lib shares its project with another mod, Papyrus, which the script took for an update.
+- The pack's own recipe for Honeyed Wheat is gone, because Food Enhancements now has the same one.
+- The client test beats raiders on foot and from a dragon, fires a cannon, goes out in costume and checks that a quest completes itself. A new step, `quest`, waits for a quest to complete, and `hold` takes mouse buttons too.
+
 ## 1.15.0
 
 A small update: fixes and newer versions of six mods. There are no new quests, and worlds from 1.14.0 carry on as they are.
 
 **Please do not update Book of Dragons or FAUNA Engine yourself**
-- Book of Dragons 1.4.3, with the Light Fury and the Hidden World, is out, but Beyond the Bond and Draggle-Tail Utils do not work with it yet. The pack stays on Book of Dragons 1.4.2 and FAUNA Engine 1.3 until both have caught up.
+- Book of Dragons 1.4.3, with the Light Fury, yaks and stink bombs, is out, but Beyond the Bond and Draggle-Tail Utils do not work with it yet. The pack stays on Book of Dragons 1.4.2 and FAUNA Engine 1.3 until both have caught up.
 - If a newer version does end up in your pack, the game no longer crashes while it loads. It tells you what does not fit and which versions to go back to.
 
 **Quests**

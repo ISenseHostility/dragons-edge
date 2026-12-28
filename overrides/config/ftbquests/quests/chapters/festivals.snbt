@@ -316,7 +316,9 @@
 			tasks: [
 				{
 					id: "1E7D714596715CBC"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 4.5d
@@ -358,7 +360,9 @@
 			tasks: [
 				{
 					id: "5E3FFA3028E05C2B"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 4.5d
@@ -426,6 +430,190 @@
 			]
 			x: 1.5d
 			y: 2.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:jack_o_lantern" }
+			id: "56D7DA20DB8FA8D6"
+			rewards: [
+				{
+					id: "43AE11C4A033AC44"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "325D251F228BFEEF"
+					item: { count: 16, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "28227C16D4641449"
+					item: { count: 4, id: "minecraft:jack_o_lantern" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:carved_pumpkin" }
+			id: "0774E39EBDFC5E06"
+			rewards: [
+				{
+					id: "3C9841F648C6D4AD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "490E8DE45D00923C"
+					item: { count: 4, id: "minecraft:pumpkin_pie" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:dreadfall_costume"
+					criterion: ""
+					icon: { id: "minecraft:carved_pumpkin" }
+					id: "740A2894FFE7B88B"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "food_enhancements:smore" }
+			id: "51E6A2361B86CBC3"
+			rewards: [
+				{
+					id: "4634E1E126F9F308"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "29202E10A3CDC452"
+					item: { count: 8, id: "minecraft:cookie" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "food_enhancements:campfire_stories"
+					criterion: ""
+					icon: { id: "food_enhancements:smore" }
+					id: "2ED6B695F42BBB71"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "food_enhancements:hot_cocoa" }
+			id: "77A0958D770D28EF"
+			rewards: [
+				{
+					id: "4FAEC52CBF2778FD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2E22129D26ED580A"
+					item: { count: 8, id: "minecraft:cocoa_beans" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "food_enhancements:warming_up"
+					criterion: ""
+					icon: { id: "food_enhancements:hot_cocoa" }
+					id: "03CB5084D92720E1"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["48156783E53016D5"]
+			hide_dependency_lines: true
+			icon: { id: "food_enhancements:mystery_pie" }
+			id: "7A2573AD40E4F049"
+			rewards: [
+				{
+					id: "22BFE48DDA05A6A7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "23E43BDC4A0C5AE9"
+					item: { count: 1, id: "minecraft:milk_bucket" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "food_enhancements:dont_ask_whats_in_it"
+					criterion: ""
+					icon: { id: "food_enhancements:mystery_pie" }
+					id: "5D19C214EF1D49A7"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"56D7DA20DB8FA8D6"
+				"0774E39EBDFC5E06"
+				"51E6A2361B86CBC3"
+				"77A0958D770D28EF"
+				"7A2573AD40E4F049"
+			]
+			icon: { id: "minecraft:jack_o_lantern" }
+			id: "0341C6018723C41E"
+			rewards: [
+				{
+					id: "11CBA25940B2D23C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "0CF27BDAA81AA529"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "51AD4A39A61C2E0A"
+					item: { count: 16, id: "supplementaries:candy" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "683411E55C212854"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
+				}
+			]
+			x: 4.5d
+			y: 7.5d
 		}
 	]
 }

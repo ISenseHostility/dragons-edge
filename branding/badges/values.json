@@ -1,9 +1,9 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "mods": 226,
-  "quests": 594,
+  "quests": 621,
   "java": "21",
   "memory": "8 GB"
 }

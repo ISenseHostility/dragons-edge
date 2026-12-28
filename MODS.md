@@ -8,11 +8,11 @@
   <img src="branding/badges/mods.png" alt="226 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.15.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.16.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 226 mods, resource packs and shaders in Dragon's Edge 1.15.0, grouped by what they do in the pack.<br>
+  All 226 mods, resource packs and shaders in Dragon's Edge 1.16.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -51,7 +51,7 @@ The dragons, and every other creature that shares their world.
 | [**Waddles**](https://www.curseforge.com/minecraft/mc-mods/waddles) | Adélie penguins on cold shores. | Girafi |
 | [**Upgrade Aquatic**](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic) | A livelier ocean: new fish, jellyfish, thrashers, coral and underwater blocks. | TeamAbnormals |
 | [**Nyf's Spiders**](https://www.curseforge.com/minecraft/mc-mods/nyfs-spiders) | Spiders climb walls and ceilings properly. | Nyfaria |
-| [**Crustaceans**](https://www.curseforge.com/minecraft/mc-mods/crustaceans) | Crabs on sandy beaches and lobsters on the sea floor. Catch them in a bucket and cook them; a crab's claw brews a Potion of Water Breathing. Two lobsters in a hundred are blue. Mind the pinch. | SENSE |
+| [**Crustaceans**](https://www.curseforge.com/minecraft/mc-mods/crustaceans) | Crabs on sandy beaches and lobsters on the sea floor. Catch them in a bucket or a baited crab pot and cook them; a crab's claw brews a Potion of Water Breathing. Two lobsters in a hundred are blue. Mind the pinch. | SENSE |
 | [**Improved Slimes**](https://www.curseforge.com/minecraft/mc-mods/improved-slimes) | Tougher slimes that shrug off blades and knockback but fear fire and magic, so dragon fire makes short work of them. Now and then a giant one turns up. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
@@ -172,7 +172,7 @@ Crops, fishing, cooking and brewing.
 | [**Serene Seasons**](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) | Seasons that change the weather and which crops will grow. | TheAdubbz |
 | [**RightClickHarvest**](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest) | Right-click a ripe crop to harvest and replant it. | jamalam360 |
 | [**Snad**](https://www.curseforge.com/minecraft/mc-mods/snad) | Sand that grows sugar cane and cacti faster. | TheRoBrit |
-| [**Food Enhancements**](https://www.curseforge.com/minecraft/mc-mods/food-enhancements) | Some ninety foods and drinks from things you already have: a full breakfast, ice cream, skewers, pies, soups, juices, wines, caramel, marshmallows and toast. Spiders, squid and bats drop ingredients, and birch leaves now and then drop a green apple. | SENSE |
+| [**Food Enhancements**](https://www.curseforge.com/minecraft/mc-mods/food-enhancements) | Some ninety foods and drinks from things you already have: a full breakfast, ice cream, s'mores, hot cocoa, skewers, pies, soups, juices, wines, caramel, marshmallows and toast. Spiders, squid and bats drop ingredients, and birch leaves now and then drop a green apple. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -206,7 +206,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 594 quests in thirteen chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 621 quests in fourteen chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |

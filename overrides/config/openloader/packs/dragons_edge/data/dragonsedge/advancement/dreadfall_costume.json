@@ -1,0 +1,62 @@
+{
+  "criteria": {
+    "pumpkin": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "head": {
+                  "items": "minecraft:carved_pumpkin"
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:time_check",
+            "period": 24000,
+            "value": {
+              "min": 13000,
+              "max": 23000
+            }
+          }
+        ]
+      }
+    },
+    "head": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "head": {
+                  "items": "#minecraft:skulls"
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:time_check",
+            "period": 24000,
+            "value": {
+              "min": 13000,
+              "max": 23000
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "pumpkin",
+      "head"
+    ]
+  ]
+}
