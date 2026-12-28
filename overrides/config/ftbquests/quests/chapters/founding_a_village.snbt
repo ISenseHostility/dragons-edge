@@ -1477,8 +1477,11 @@
 			]
 			tasks: [
 				{
+					advancement: "dragonsedge:talk_to_hooligan_villager"
+					criterion: ""
+					icon: { id: "bookofdragons:viking_anvil" }
 					id: "2B8CD0131A830D3A"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 18.0d

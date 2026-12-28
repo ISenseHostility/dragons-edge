@@ -20,6 +20,7 @@ A steps file has one step to a line, and "--steps -" reads them from standard in
     key KEY [N]        press a key, N times; names as xdotool has them, such as F6, e or Escape
     hold KEY SECONDS   hold a key down
     click BUTTON [N]   click a mouse button: 1 left, 3 right
+    mine SECONDS [KEY] hold the attack button down, and KEY with it, such as w to walk along
     mouse X Y          move the pointer (in a menu)
     look DX DY         turn the view
     say TEXT           type a line into the chat
@@ -340,6 +341,15 @@ class Run:
                 time.sleep(0.15)
                 self.tool("xdotool", "mouseup", words[0])
                 time.sleep(0.35)
+        elif verb == "mine":
+            if len(words) > 1:
+                self.tool("xdotool", "keydown", words[1])
+                time.sleep(0.3)
+            self.tool("xdotool", "mousedown", "1")
+            time.sleep(float(words[0]))
+            self.tool("xdotool", "mouseup", "1")
+            if len(words) > 1:
+                self.tool("xdotool", "keyup", words[1])
         elif verb == "mouse":
             self.tool("xdotool", "mousemove", *words)
         elif verb == "look":

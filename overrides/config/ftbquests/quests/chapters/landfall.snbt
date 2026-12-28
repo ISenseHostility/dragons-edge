@@ -718,8 +718,11 @@
 			]
 			tasks: [
 				{
+					advancement: "dragonsedge:excavate_vein"
+					criterion: ""
+					icon: { id: "minecraft:raw_iron" }
 					id: "30D1D5A8D07F32D4"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 16.5d

@@ -1285,10 +1285,6 @@
       "required": false
     },
     {
-      "id": "naturalist:zobster_claw",
-      "required": false
-    },
-    {
       "id": "primitivestart:bone_axe",
       "required": false
     },

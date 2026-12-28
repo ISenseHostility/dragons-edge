@@ -82,34 +82,35 @@ server kill @e[type=bookofdragons:gronckle]
 
 # A race through four rings at night: a blue start ring, two orange ones and a blue one to finish.
 # Only the ring where a race starts counts the others, so the finish has to be told that there are two.
+# The first ring is well away from the start ring: a dragon that touches both at once ends the race there.
 # The rings have to count the dragon, the loot table has to hand over the trophy, and the pack's
 # advancements have to see the race, the course's name, the trophy and the dark.
 server advancement revoke Tester only dragonsedge:start_race
 server advancement revoke Tester only dragonsedge:race_own_course
 server advancement revoke Tester only dragonsedge:race_trophies
 server advancement revoke Tester only dragonsedge:race_by_night
-server kill @e[type=ssrr:racing_ring]
+server kill @e[type=ssrr:racing_ring,nbt={TrackID:"TestCourse"}]
 server clear Tester
 server time set 18000
 server tp Tester 1000.5 251 967.5 0 0
 server summon ssrr:racing_ring 1000.5 251 975 {TrackID:"TestCourse",isStart:1b,Active:1b,Scale:3f,winTicks:900,canRepeat:1b,detectionRange:64f,LootTableID:"draggletailutils:racing/racing_loot_t1",destroyOnWin:1b}
-server summon ssrr:racing_ring 1000.5 251 978 {TrackID:"TestCourse",Active:1b,Scale:3f,winTicks:-1,canRepeat:1b,detectionRange:64f}
-server summon ssrr:racing_ring 1000.5 251 981 {TrackID:"TestCourse",Active:1b,Scale:3f,winTicks:-1,canRepeat:1b,detectionRange:64f}
-server summon ssrr:racing_ring 1000.5 251 984 {TrackID:"TestCourse",isStart:1b,maxRings:2,Active:1b,Scale:3f,winTicks:900,canRepeat:1b,detectionRange:64f,LootTableID:"draggletailutils:racing/racing_loot_t1",destroyOnWin:1b}
+server summon ssrr:racing_ring 1000.5 251 982 {TrackID:"TestCourse",Active:1b,Scale:3f,winTicks:-1,canRepeat:1b,detectionRange:64f}
+server summon ssrr:racing_ring 1000.5 251 985 {TrackID:"TestCourse",Active:1b,Scale:3f,winTicks:-1,canRepeat:1b,detectionRange:64f}
+server summon ssrr:racing_ring 1000.5 251 988 {TrackID:"TestCourse",isStart:1b,maxRings:2,Active:1b,Scale:3f,winTicks:900,canRepeat:1b,detectionRange:64f,LootTableID:"draggletailutils:racing/racing_loot_t1",destroyOnWin:1b}
 server summon bookofdragons:gronckle 1000 251 970 {Inventory:[{Slot:0b,id:"minecraft:saddle",count:1}],CommandStance:0b,CommandModifier:0b,TamingRitualCompleted:1b,Owner:[I;-204305232,1915042993,-1158992467,-759264850],Social:[{F:0.0f,K:1.0f,L:1.0f,Id:[I;-204305232,1915042993,-1158992467,-759264850],Kd:"minecraft:player"}]}
 wait 2
 server ride Tester mount @e[type=bookofdragons:gronckle,limit=1]
 wait 1
 shot race
-# A Gronckle on foot covers about a block in a second.
-hold w 20
+# A Gronckle on foot covers a little over a block in a second.
+hold w 22
 server execute as @a[advancements={dragonsedge:start_race=true,dragonsedge:race_own_course=true}] run say The race on a home-made course counted.
 expect The race on a home-made course counted.
 server execute as @a[advancements={dragonsedge:race_trophies={bronze=true},dragonsedge:race_by_night=true}] run say The race was won by night, with a trophy.
 expect The race was won by night, with a trophy.
 server ride Tester dismount
 server kill @e[type=bookofdragons:gronckle]
-server kill @e[type=ssrr:racing_ring]
+server kill @e[type=ssrr:racing_ring,nbt={TrackID:"TestCourse"}]
 server time set 1000
 
 # Hanging up the trophy the race gave, and looking into a feeder with food in it.
@@ -135,6 +136,53 @@ shot feeder
 server execute as @a[advancements={dragonsedge:fill_feeder=true}] run say The feeder has food in it.
 expect The feeder has food in it.
 key Escape
+
+# Only a Hooligan counts as a trader for A Hooligan of Your Own, not any villager.
+server clear Tester
+server execute in minecraft:overworld run fill 996 251 968 1012 255 1010 minecraft:air
+server advancement revoke Tester only dragonsedge:talk_to_hooligan_villager
+server execute in minecraft:overworld run summon minecraft:villager 1004.5 251 969.5 {NoAI:1b,VillagerData:{profession:"minecraft:farmer",level:2,type:"minecraft:plains"},Tags:["trader"]}
+server execute in minecraft:overworld run summon minecraft:villager 1000.5 251 969.5 {NoAI:1b,VillagerData:{profession:"bookofdragons:hooligan",level:2,type:"minecraft:plains"},Tags:["trader"]}
+server execute in minecraft:overworld run tp Tester 1004.5 251 967.5 0 10
+wait 1
+click 3
+wait 1
+key Escape
+server execute as @a[advancements={dragonsedge:talk_to_hooligan_villager=false}] run say The farmer did not count.
+expect The farmer did not count.
+server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 10
+wait 1
+click 3
+wait 1
+shot trader
+key Escape
+server execute as @a[advancements={dragonsedge:talk_to_hooligan_villager=true}] run say The Hooligan counted.
+expect The Hooligan counted.
+server kill @e[tag=trader]
+
+# Mining a row of coal by hand, as fast as a player can, is no vein. Six iron ores with the Excavate key are.
+server advancement revoke Tester only dragonsedge:excavate_vein
+server give Tester minecraft:netherite_pickaxe[enchantments={levels:{"minecraft:efficiency":5}}]
+server effect give Tester minecraft:haste 60 1 true
+server execute in minecraft:overworld run fill 1000 252 970 1000 252 1005 minecraft:coal_ore
+server scoreboard players set Tester dragonsedge.vein.coal 0
+server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 0
+key 1
+wait 1
+mine 10 w
+server execute as @a[advancements={dragonsedge:excavate_vein=false},scores={dragonsedge.vein.coal=10..}] run say Mining by hand did not count.
+expect Mining by hand did not count.
+server effect clear Tester minecraft:haste
+server clear Tester
+server give Tester minecraft:iron_pickaxe
+server execute in minecraft:overworld run fill 996 251 968 1004 255 1010 minecraft:air
+server execute in minecraft:overworld run fill 998 251 970 1000 252 970 minecraft:iron_ore
+server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 10
+wait 1
+mine 3 grave
+wait 1
+server execute as @a[advancements={dragonsedge:excavate_vein=true}] run say The vein counted.
+expect The vein counted.
 
 # A sky track where the world put one. The straight kind has start rings that cannot be won and have no
 # prize, and the pack mends them when a player comes near. This may be the other kind, so one such ring
