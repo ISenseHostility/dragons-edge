@@ -18,7 +18,7 @@ A steps file has one step to a line, and "--steps -" reads them from standard in
     server COMMAND     run a command on the server console (the player is an operator)
     book ID            open the quest book at a chapter or quest, for the player
     key KEY [N]        press a key, N times; names as xdotool has them, such as F6, e or Escape
-    hold KEY SECONDS   hold a key down
+    hold KEY SECONDS   hold a key down, or a mouse button: mouse3 to eat what is in the hand
     click BUTTON [N]   click a mouse button: 1 left, 3 right
     mine SECONDS [KEY] hold the attack button down, and KEY with it, such as w to walk along
     mouse X Y          move the pointer (in a menu)
@@ -27,12 +27,14 @@ A steps file has one step to a line, and "--steps -" reads them from standard in
     wait SECONDS
     visit STRUCTURE    take the player, as a spectator, to the nearest structure of this kind
     await SELECTOR     wait until the server finds such an entity; fails after two minutes
+    quest ID           save the world until the quest ID is complete in it; fails after 40 seconds
     expect TEXT        fail unless the server's log has TEXT since the last expect; waits up to 60 s
     shot NAME          save build/client-test/NAME.png
 
-Exit status 0 means the client started and joined, every expect was met, every default key in
+Exit status 0 means the client started and joined, every await, quest and expect was met, every default key in
 defaultoptions/keybindings.txt arrived in the game, and nothing crashed. It needs Xvfb, xdotool,
-ImageMagick, Java 21 and about 12 GB of memory, and only runs on Linux.
+ImageMagick, Java 21 and about 12 GB of memory, and only runs on Linux. The server takes as much
+as its pack says, 8 GB, unless test_server.sh was given --memory: with 16 GB, give it --memory 5G.
 """
 import argparse
 import concurrent.futures
@@ -332,9 +334,11 @@ class Run:
                 self.tool("xdotool", "key", "--delay", "150", words[0])
                 time.sleep(0.3)
         elif verb == "hold":
-            self.tool("xdotool", "keydown", words[0])
+            button = re.fullmatch(r"mouse(\d)", words[0])
+            down, up, what = ("mousedown", "mouseup", button[1]) if button else ("keydown", "keyup", words[0])
+            self.tool("xdotool", down, what)
             time.sleep(float(words[1]))
-            self.tool("xdotool", "keyup", words[0])
+            self.tool("xdotool", up, what)
         elif verb == "click":
             for _ in range(int(words[1]) if len(words) > 1 else 1):
                 self.tool("xdotool", "mousedown", words[0])
@@ -378,6 +382,18 @@ class Run:
                 found = self.server_log.wait(r"Test passed", 3, since=since)
             if not found:
                 self.fail(f"no such entity: {rest}")
+        elif verb == "quest":
+            # The quest book's data is only on disk after a save.
+            end, found = time.time() + 40, False
+            while not found and time.time() < end and self.running():
+                self.command("save-all")
+                time.sleep(2)
+                found = any(re.search(rf'(?ms)^\tcompleted: \{{[^}}]*\b{words[0]}\b', f.read_text(encoding="utf-8"))
+                            for f in (SERVER / "world" / "ftbquests").glob("*.snbt"))
+            if found:
+                print(f"  ok: quest {words[0]} is complete")
+            else:
+                self.fail(f"not complete: quest {words[0]}")
         elif verb == "expect":
             found = self.server_log.wait(re.escape(rest), 60, since=self.server_log.mark)
             if found:

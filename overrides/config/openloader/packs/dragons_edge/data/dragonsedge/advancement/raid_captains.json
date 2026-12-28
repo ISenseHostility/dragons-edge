@@ -1,0 +1,113 @@
+{
+  "criteria": {
+    "barbarians": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": [
+            "minecolonies:chiefbarbarian",
+            "minecolonies:campchiefbarbarian"
+          ]
+        }
+      }
+    },
+    "norsemen": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": [
+            "minecolonies:norsemenchief",
+            "minecolonies:campnorsemenchief"
+          ]
+        }
+      }
+    },
+    "pirates": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": [
+            "minecolonies:chiefpirate",
+            "minecolonies:campchiefpirate",
+            "minecolonies:drownedchiefpirate",
+            "minecolonies:campdrownedchiefpirate"
+          ]
+        }
+      }
+    },
+    "amazons": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": [
+            "minecolonies:amazonchief",
+            "minecolonies:campamazonchief"
+          ]
+        }
+      }
+    },
+    "mummies": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": [
+            "minecolonies:pharao",
+            "minecolonies:camppharao"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "barbarians",
+      "norsemen",
+      "pirates"
+    ],
+    [
+      "barbarians",
+      "norsemen",
+      "amazons"
+    ],
+    [
+      "barbarians",
+      "norsemen",
+      "mummies"
+    ],
+    [
+      "barbarians",
+      "pirates",
+      "amazons"
+    ],
+    [
+      "barbarians",
+      "pirates",
+      "mummies"
+    ],
+    [
+      "barbarians",
+      "amazons",
+      "mummies"
+    ],
+    [
+      "norsemen",
+      "pirates",
+      "amazons"
+    ],
+    [
+      "norsemen",
+      "pirates",
+      "mummies"
+    ],
+    [
+      "norsemen",
+      "amazons",
+      "mummies"
+    ],
+    [
+      "pirates",
+      "amazons",
+      "mummies"
+    ]
+  ]
+}

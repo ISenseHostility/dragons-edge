@@ -1,0 +1,494 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "defenders_of_the_edge"
+	group: "0D578979369BB77C"
+	icon: { id: "minecraft:shield" }
+	id: "317D947B6932BD9E"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["419A5D1DA0D3780E"]
+			icon: { id: "minecraft:goat_horn" }
+			id: "53FF58B8172B945C"
+			rewards: [
+				{
+					id: "045DA9E655D68A48"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "556ED4BE702700C7"
+					item: { count: 32, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "164363673CEC16CA"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:iron_axe" }
+			id: "4115ACC77D3114B5"
+			rewards: [
+				{
+					id: "14F9A47DA502DE67"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "14D6957013D91A52"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecolonies:barbarian"
+					entityTypeTag: "#dragonsedge:raiders"
+					icon: { id: "minecraft:iron_axe" }
+					id: "626216E5BFABD3CA"
+					type: "kill"
+					value: 10L
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "minecolonies:chiefsword" }
+			id: "3637187F7B989C84"
+			rewards: [
+				{
+					id: "4802F04821398F40"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "655C786B252C5D78"
+					item: { count: 1, id: "minecolonies:ancienttome" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:raid_captain"
+					criterion: ""
+					icon: { id: "minecolonies:chiefsword" }
+					id: "4FE91E4309B154FC"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:red_banner" }
+			id: "12CC6514E8306464"
+			rewards: [
+				{
+					id: "1754E6348FBA096D"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4B66FFE94600314D"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:raider_cultures"
+					criterion: ""
+					icon: { id: "minecraft:red_banner" }
+					id: "1C4D705B18277BD7"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:saddle" }
+			id: "20CF57A625149A9D"
+			rewards: [
+				{
+					id: "3A997620C80A79F4"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "24C47904ABD71F33"
+					item: { count: 4, id: "bookofdragons:gronckle_iron" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:raiders_from_dragonback"
+					criterion: ""
+					icon: { id: "minecraft:saddle" }
+					id: "2414EFC30B0DD4F0"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3637187F7B989C84"]
+			hide_dependency_lines: true
+			icon: { id: "minecolonies:pharaoscepter" }
+			id: "58F3EA50BAA11D7E"
+			optional: true
+			rewards: [
+				{
+					id: "5EB91C58E8E63E48"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "04873CB2CCEB9E7C"
+					item: { count: 2, id: "minecolonies:scroll_buff" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:raid_captains"
+					criterion: ""
+					icon: { id: "minecolonies:pharaoscepter" }
+					id: "61B8DB3F281265F3"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "supplementaries:cannon" }
+			id: "6131253E39616CAA"
+			rewards: [
+				{
+					id: "3CAEF64E472E44A0"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1ACCD95EB64CB6AE"
+					item: { count: 16, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3A9A40FE4345E653"
+					item: { count: 1, id: "supplementaries:cannon" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6131253E39616CAA"]
+			hide_dependency_lines: true
+			icon: { id: "supplementaries:cannonball" }
+			id: "1CBA3B696C9EB18D"
+			rewards: [
+				{
+					id: "253BDC572505C2EB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "186F14B356C00C2D"
+					item: { count: 8, id: "supplementaries:cannonball" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:cannon_kill"
+					criterion: ""
+					icon: { id: "supplementaries:cannonball" }
+					id: "59B0FF6B387FDBC9"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6131253E39616CAA"]
+			hide_dependency_lines: true
+			icon: { id: "supplementaries:cannon_boat_oak" }
+			id: "6780C06D0BE9D809"
+			optional: true
+			rewards: [
+				{
+					id: "3736CB1F43D84E8C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "19E80C4D3E4A87F5"
+					item: { count: 8, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:cannon_boat"
+					criterion: ""
+					icon: { id: "supplementaries:cannon_boat_oak" }
+					id: "65ED19089543BCD4"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6131253E39616CAA"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:feather" }
+			id: "04FCF939A05051FE"
+			optional: true
+			rewards: [
+				{
+					id: "6F6BDB35F391FBB1"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "6B586731251EE673"
+					item: { count: 4, id: "minecraft:hay_block" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "supplementaries:adventure/cannon"
+					criterion: ""
+					icon: { id: "minecraft:feather" }
+					id: "321DF3AE7363ECAF"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "friendsandfoes:totem_of_freezing" }
+			id: "579366CF444DA752"
+			rewards: [
+				{
+					id: "467010D58771556C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "20D97E8AE8C1A789"
+					item: { count: 4, id: "minecraft:blue_ice" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "friendsandfoes:adventure/kill_iceologer"
+					criterion: ""
+					icon: { id: "friendsandfoes:totem_of_freezing" }
+					id: "75E63BCC68B4A0DD"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "friendsandfoes:totem_of_illusion" }
+			id: "30744DE6CD6EFC36"
+			rewards: [
+				{
+					id: "30FEE06952F8D70E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "03A24BF9323D3CD7"
+					item: { count: 4, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "friendsandfoes:adventure/kill_illusioner"
+					criterion: ""
+					icon: { id: "friendsandfoes:totem_of_illusion" }
+					id: "1594F3F6CEB0FFE8"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:nether_bricks" }
+			id: "46A8160D3D995343"
+			rewards: [
+				{
+					id: "3228AE71E87F3B5B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "06F7C86C3B8DD2AA"
+					item: { count: 4, id: "minecraft:magma_cream" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "friendsandfoes:nether/find_citadel"
+					criterion: ""
+					icon: { id: "minecraft:nether_bricks" }
+					id: "5F373544496B4624"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["46A8160D3D995343"]
+			hide_dependency_lines: true
+			icon: { id: "friendsandfoes:wildfire_crown_fragment" }
+			id: "79A161EA20D7F7EC"
+			rewards: [
+				{
+					id: "19D3749EA881F080"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2867B8699C474EAF"
+					item: { count: 8, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "friendsandfoes:nether/kill_wildfire"
+					criterion: ""
+					icon: { id: "friendsandfoes:wildfire_crown_fragment" }
+					id: "2CFACB046B4B42D0"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["79A161EA20D7F7EC"]
+			hide_dependency_lines: true
+			icon: { id: "friendsandfoes:wildfire_crown" }
+			id: "114F7B64078F7FAB"
+			optional: true
+			rewards: [
+				{
+					id: "45BEA1803EAB1705"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0401492BC869A1C5"
+					item: { count: 1, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "friendsandfoes:nether/obtain_wildfire_crown"
+					criterion: ""
+					icon: { id: "friendsandfoes:wildfire_crown" }
+					id: "3C1A9D642C36FAC6"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4115ACC77D3114B5"
+				"3637187F7B989C84"
+				"12CC6514E8306464"
+				"20CF57A625149A9D"
+				"1CBA3B696C9EB18D"
+				"579366CF444DA752"
+				"30744DE6CD6EFC36"
+				"79A161EA20D7F7EC"
+			]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:shield" }
+			id: "1C70617A97A1F93B"
+			min_required_dependencies: 5
+			rewards: [
+				{
+					id: "4E1F1CBF49E2AF32"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "3674D9E22C31087C"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "6A78AF6EB5E9CF9F"
+					table_id: 5766410578297761311L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7A499E2DD6FC5DA8"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
+				}
+			]
+			x: 9.75d
+			y: 0.0d
+		}
+	]
+}

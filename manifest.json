@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Dragon's Edge",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "author": "ISenseHostility",
   "overrides": "overrides",
   "files": [
@@ -96,7 +96,7 @@
     },
     {
       "projectID": 686911,
-      "fileID": 9165518,
+      "fileID": 10664787,
       "required": true,
       "isLocked": false
     },
@@ -306,7 +306,7 @@
     },
     {
       "projectID": 896746,
-      "fileID": 10420494,
+      "fileID": 10672067,
       "required": true,
       "isLocked": false
     },
@@ -336,7 +336,7 @@
     },
     {
       "projectID": 627986,
-      "fileID": 10630836,
+      "fileID": 10666730,
       "required": true,
       "isLocked": false
     },
@@ -642,7 +642,7 @@
     },
     {
       "projectID": 1734835,
-      "fileID": 10636792,
+      "fileID": 10668724,
       "required": true,
       "isLocked": false
     },
@@ -696,7 +696,7 @@
     },
     {
       "projectID": 618298,
-      "fileID": 10646033,
+      "fileID": 10659179,
       "required": true,
       "isLocked": false
     },
@@ -1272,7 +1272,7 @@
     },
     {
       "projectID": 1091339,
-      "fileID": 9498307,
+      "fileID": 10671851,
       "required": true,
       "isLocked": false
     },
@@ -1302,37 +1302,37 @@
     },
     {
       "projectID": 616035,
-      "fileID": 10635854,
+      "fileID": 10663126,
       "required": true,
       "isLocked": false
     },
     {
       "projectID": 508538,
-      "fileID": 10635562,
+      "fileID": 10663049,
       "required": true,
       "isLocked": false
     },
     {
       "projectID": 430471,
-      "fileID": 10596883,
+      "fileID": 10664096,
       "required": true,
       "isLocked": false
     },
     {
       "projectID": 616110,
-      "fileID": 10596820,
+      "fileID": 10663278,
       "required": true,
       "isLocked": false
     },
     {
       "projectID": 721551,
-      "fileID": 10508542,
+      "fileID": 10665937,
       "required": true,
       "isLocked": false
     },
     {
       "projectID": 649820,
-      "fileID": 10509489,
+      "fileID": 10664832,
       "required": true,
       "isLocked": false
     },
@@ -1350,7 +1350,7 @@
     },
     {
       "projectID": 817423,
-      "fileID": 10626938,
+      "fileID": 10668769,
       "required": true,
       "isLocked": false
     },

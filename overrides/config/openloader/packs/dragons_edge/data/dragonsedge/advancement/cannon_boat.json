@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "boat": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#supplementaries:cannon_boats"
+          }
+        ]
+      }
+    }
+  }
+}

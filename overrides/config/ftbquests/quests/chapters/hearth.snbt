@@ -2444,5 +2444,65 @@
 			x: 10.5d
 			y: 4.0d
 		}
+		{
+			dependencies: ["3552D18DAC5B81E4"]
+			hide_dependency_lines: true
+			icon: { id: "food_enhancements:ice_cream" }
+			id: "52D27959514E4B24"
+			optional: true
+			rewards: [
+				{
+					id: "07A37288F44F11D8"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1C72004B1A3FA38B"
+					item: { count: 16, id: "minecraft:snowball" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "food_enhancements:the_inside_scoop"
+					criterion: ""
+					icon: { id: "food_enhancements:ice_cream" }
+					id: "5CE1891EBE782059"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["52F4BDA722E6C542"]
+			hide_dependency_lines: true
+			icon: { id: "food_enhancements:jelly" }
+			id: "606D5A4B2F3E0031"
+			optional: true
+			rewards: [
+				{
+					id: "163AE3AAC1612AE6"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1BB29C5117EE6EE8"
+					item: { count: 16, id: "minecraft:sugar" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "food_enhancements:wobbly_rainbow"
+					criterion: ""
+					icon: { id: "food_enhancements:jelly" }
+					id: "3B091981CD0E2F16"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: -2.5d
+		}
 	]
 }

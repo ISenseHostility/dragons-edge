@@ -1,0 +1,52 @@
+{
+  "values": [
+    {
+      "id": "minecolonies:chiefbarbarian",
+      "required": false
+    },
+    {
+      "id": "minecolonies:campchiefbarbarian",
+      "required": false
+    },
+    {
+      "id": "minecolonies:norsemenchief",
+      "required": false
+    },
+    {
+      "id": "minecolonies:campnorsemenchief",
+      "required": false
+    },
+    {
+      "id": "minecolonies:chiefpirate",
+      "required": false
+    },
+    {
+      "id": "minecolonies:campchiefpirate",
+      "required": false
+    },
+    {
+      "id": "minecolonies:drownedchiefpirate",
+      "required": false
+    },
+    {
+      "id": "minecolonies:campdrownedchiefpirate",
+      "required": false
+    },
+    {
+      "id": "minecolonies:amazonchief",
+      "required": false
+    },
+    {
+      "id": "minecolonies:campamazonchief",
+      "required": false
+    },
+    {
+      "id": "minecolonies:pharao",
+      "required": false
+    },
+    {
+      "id": "minecolonies:camppharao",
+      "required": false
+    }
+  ]
+}

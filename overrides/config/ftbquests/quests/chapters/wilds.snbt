@@ -255,7 +255,9 @@
 			tasks: [
 				{
 					id: "72A699B4F3DBE6F5"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 3.75d
@@ -476,7 +478,9 @@
 			tasks: [
 				{
 					id: "4C17CB974A406B17"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 8.25d
@@ -698,7 +702,9 @@
 			tasks: [
 				{
 					id: "752B210AF957C3CF"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 12.75d
@@ -920,7 +926,9 @@
 			tasks: [
 				{
 					id: "56CD8AC0C27522F4"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 17.25d
@@ -960,7 +968,9 @@
 			tasks: [
 				{
 					id: "1A45E7050C8B1A6F"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 10.5d
@@ -1901,7 +1911,9 @@
 			tasks: [
 				{
 					id: "0C1BA992F5123B3D"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 3.75d
@@ -2115,7 +2127,9 @@
 			tasks: [
 				{
 					id: "5A2631BBE59D7A08"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 8.25d
@@ -2578,7 +2592,9 @@
 			tasks: [
 				{
 					id: "33B71B6120D17D90"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 15.0d
@@ -2799,7 +2815,9 @@
 			tasks: [
 				{
 					id: "52FA89BD4AE60DA3"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 21.75d
@@ -2953,6 +2971,96 @@
 			]
 			x: 0.0d
 			y: -7.0d
+		}
+		{
+			dependencies: ["6283F89EDBD2FC3D"]
+			hide_dependency_lines: true
+			icon: { id: "crustaceans:crab_pot" }
+			id: "06436FFB3136D5AE"
+			optional: true
+			rewards: [
+				{
+					id: "0E54AFD37B42EA40"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7EB963F8C9764A9E"
+					item: { count: 8, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "crustaceans:husbandry/crab_pot_catch"
+					criterion: ""
+					icon: { id: "crustaceans:crab_pot" }
+					id: "6986B968B0C7DC2C"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["267FF60B0CC45FD5"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:seagrass" }
+			id: "23AE082914808B69"
+			optional: true
+			rewards: [
+				{
+					id: "5893971234FD44FE"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "27DEA552A82CA282"
+					item: { count: 16, id: "minecraft:seagrass" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "crustaceans:husbandry/breed_lobsters"
+					criterion: ""
+					icon: { id: "minecraft:seagrass" }
+					id: "7C034EA07D9FB8E4"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6283F89EDBD2FC3D"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:jukebox" }
+			id: "1EB8B12054D50569"
+			optional: true
+			rewards: [
+				{
+					id: "0504D882313B0828"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "4F1C64530F6798BA"
+					item: { count: 4, id: "minecraft:note_block" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "crustaceans:husbandry/dancing_crab"
+					criterion: ""
+					icon: { id: "minecraft:jukebox" }
+					id: "423CEF33B290156F"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 3.5d
 		}
 	]
 }

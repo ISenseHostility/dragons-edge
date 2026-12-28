@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "raider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "#bookofdragons:dragons"
+          }
+        },
+        "entity": {
+          "type": "#dragonsedge:raiders"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "dragonsedge:count_dragonback_raider"
+  }
+}

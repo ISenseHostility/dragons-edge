@@ -554,7 +554,7 @@
 	quest.405669CFE834F100.quest_desc: [
 		"You know your dragons' minds, their games and their families."
 		""
-		"Finish any five of the eleven quests below this one, then tick it off."
+		"Finish any five of the eleven quests below this one and it completes itself."
 	]
 	quest.405669CFE834F100.quest_subtitle: "Finish any five bonding quests"
 	quest.405669CFE834F100.title: "Kindred Spirits"
@@ -778,14 +778,14 @@
 	quest.7B5CE66561A375CB.quest_desc: [
 		"Every species you befriend gives you something the others cannot."
 		""
-		"Finish any five of the ten scale quests to the left, then tick this off."
+		"Finish any five of the ten scale quests to the left and this completes itself."
 	]
 	quest.7B5CE66561A375CB.quest_subtitle: "Craft with the scales of five species"
 	quest.7B5CE66561A375CB.title: "Scalesmith"
 	quest.7F8F3459DEE6282E.quest_desc: [
 		"Named, fed, sheared, scrubbed and never alone. Your dragons are well kept."
 		""
-		"Finish any four of the five quests below this one, then tick it off."
+		"Finish any four of the five quests below this one and it completes itself."
 	]
 	quest.7F8F3459DEE6282E.quest_subtitle: "Finish any four keeping quests"
 	quest.7F8F3459DEE6282E.title: "Dragon Keeper"
@@ -905,7 +905,7 @@
 	quest.1D6A0F63C6898DA5.quest_subtitle: "Craft a Nature’s Compass"
 	quest.1D6A0F63C6898DA5.title: "Which Way Is Up"
 	quest.1DB1AA29960DA564.quest_desc: [
-		"One tower is a landmark. Five is a hobby. Reach five different kinds, then tick this off."
+		"One tower is a landmark. Five is a hobby. Reach five different kinds and this completes itself."
 	]
 	quest.1DB1AA29960DA564.quest_subtitle: "Reach five different kinds of tower"
 	quest.1DB1AA29960DA564.title: "Tower Collector"
@@ -924,12 +924,12 @@
 	quest.25BC32FED4A5FDF6.quest_subtitle: "Find a classic village"
 	quest.25BC32FED4A5FDF6.title: "The Old Ways"
 	quest.292897318A38C3DC.quest_desc: [
-		"Between the towers and the great ruins are smaller places: a pub, a camp, a well. Find any two of the five, then tick this off."
+		"Between the towers and the great ruins are smaller places: a pub, a camp, a well. Find any two of the five and this completes itself."
 	]
 	quest.292897318A38C3DC.quest_subtitle: "Find any two wayside stops"
 	quest.292897318A38C3DC.title: "Wayside Stops"
 	quest.29D1E6B0B70E0C67.quest_desc: [
-		"Villagers live in more places than the plains. Find any three of the nine villages above this one, then tick this off."
+		"Villagers live in more places than the plains. Find any three of the nine villages above this one and it completes itself."
 	]
 	quest.29D1E6B0B70E0C67.quest_subtitle: "Find any three villages"
 	quest.29D1E6B0B70E0C67.title: "Villages of the World"
@@ -983,7 +983,7 @@
 	quest.38E4A2244F0D2871.quest_subtitle: "Find this landmark"
 	quest.38E4A2244F0D2871.title: "Ghost Ship"
 	quest.393849EF77BB6377.quest_desc: [
-		"The world holds structures far larger and stranger than towers. Find any two of the eight landmarks, then tick this off."
+		"The world holds structures far larger and stranger than towers. Find any two of the eight landmarks and this completes itself."
 	]
 	quest.393849EF77BB6377.quest_subtitle: "Find any two great landmarks"
 	quest.393849EF77BB6377.title: "Landmarks"
@@ -1181,12 +1181,12 @@
 	quest.703C313032EB0DC6.quest_subtitle: "Find a Nordic village"
 	quest.703C313032EB0DC6.title: "Kin in the North"
 	quest.74FA2D0434E1346E.quest_desc: [
-		"A cartographer who has only seen one coastline is not much of a cartographer. Visit any five of the eight kinds of country, then tick this off."
+		"A cartographer who has only seen one coastline is not much of a cartographer. Visit any five of the eight kinds of country and this completes itself."
 	]
 	quest.74FA2D0434E1346E.quest_subtitle: "Stand in five kinds of country"
 	quest.74FA2D0434E1346E.title: "Lay of the Land"
 	quest.7504BFE0297E80BF.quest_desc: [
-		"Tall stone towers dot the wild. Reach any one of the nine tower types, then tick this off."
+		"Tall stone towers dot the wild. Reach any one of the nine tower types and this completes itself."
 		""
 		"Towers are easy to spot from the air and make good landmarks."
 	]
@@ -1200,7 +1200,7 @@
 	quest.75C5349B1A886F10.quest_subtitle: "Stand somewhere snowy"
 	quest.75C5349B1A886F10.title: "The White"
 	quest.76DFD7A5BE259BB6.quest_desc: [
-		"Visit a cliff, cave, glade, wetland and barrens roost, then tick this off. By then you will know where every kind of dragon makes its home."
+		"Visit a cliff, cave, glade, wetland and barrens roost and this completes itself. By then you will know where every kind of dragon makes its home."
 	]
 	quest.76DFD7A5BE259BB6.quest_subtitle: "Visit all five kinds of roost"
 	quest.76DFD7A5BE259BB6.title: "Every Roost"
@@ -1562,7 +1562,7 @@
 	quest.12CCA20C0FB4EFB3.quest_subtitle: "Have a Miner dig down to bedrock"
 	quest.12CCA20C0FB4EFB3.title: "Rock Bottom"
 	quest.1429B99D4806E265.quest_desc: [
-		"A village that makes everything it needs. Craft any four of the eight specialist huts, then tick this off."
+		"A village that makes everything it needs. Craft any four of the eight specialist huts and this completes itself."
 	]
 	quest.1429B99D4806E265.quest_subtitle: "Craft any four specialist huts"
 	quest.1429B99D4806E265.title: "Master Crafters"
@@ -1822,7 +1822,7 @@
 	quest.61F724A02FF7D60D.quest_desc: [
 		"Your village is not the only thing that has grown on the Edge. Bandits and Illagers hold towers, forts and ships of their own."
 		""
-		"Find any three of the ten, then tick this off."
+		"Find any three of the ten and this completes itself."
 	]
 	quest.61F724A02FF7D60D.quest_subtitle: "Find any three raider holds"
 	quest.61F724A02FF7D60D.title: "Raiders’ Bane"
@@ -1942,7 +1942,7 @@
 	quest.7CAA69180AC1ADE6.quest_desc: [
 		"Not every chief goes looking for trouble. This ring is for the ones who do."
 		""
-		"Enter any three of the six strongholds, then tick this off."
+		"Enter any three of the six strongholds and this completes itself."
 	]
 	quest.7CAA69180AC1ADE6.quest_subtitle: "Enter any three great strongholds"
 	quest.7CAA69180AC1ADE6.title: "Into the Deep End"
@@ -2408,6 +2408,20 @@
 	]
 	quest.7F730F1D357108A4.quest_subtitle: "Craft a neptunium fishing rod"
 	quest.7F730F1D357108A4.title: "The Last Rod"
+	quest.52D27959514E4B24.quest_desc: [
+		"There are eight: red, orange, yellow, green, purple, brown, white and fiery. Apples or berries make red, pumpkin or caramel orange, honey or glow berries yellow, a green apple green, chorus fruit purple, cocoa brown, milk or a marshmallow white, and blaze powder or magma cream fiery."
+		""
+		"Each flavour does something of its own to you for a while. The fiery one keeps you from burning."
+	]
+	quest.52D27959514E4B24.quest_subtitle: "Eat ice cream in all eight flavours"
+	quest.52D27959514E4B24.title: "One of Each, Please"
+	quest.606D5A4B2F3E0031.quest_desc: [
+		"Sugar, two gelatin and something for the taste make a jelly."
+		""
+		"There are eight: red, orange, yellow, green, purple, brown, white and fiery. Apples or berries make red, pumpkin or caramel orange, honey or glow berries yellow, a green apple green, chorus fruit purple, cocoa brown, milk or a marshmallow white, and blaze powder or magma cream fiery."
+	]
+	quest.606D5A4B2F3E0031.quest_subtitle: "Eat jelly in all eight flavours"
+	quest.606D5A4B2F3E0031.title: "It Moves by Itself"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
 	chapter.336D65E59A5AD073.title: "Wilds"
 	quest.013F8BFF7194142E.quest_desc: [
@@ -2425,7 +2439,7 @@
 	quest.04892B281A4C6D1D.quest_desc: [
 		"Rivers, coasts and the frozen north."
 		""
-		"Spot any three of the six animals around this quest, then tick it off."
+		"Spot any three of the six animals around this quest and it completes itself."
 	]
 	quest.04892B281A4C6D1D.quest_subtitle: "Spot any three animals of the water and the cold"
 	quest.04892B281A4C6D1D.title: "Coast and Cold"
@@ -2517,7 +2531,7 @@
 	quest.1ACEA40C1BF620C1.quest_desc: [
 		"Not every animal on the Edge has been here forever."
 		""
-		"Spot any three of the six animals around this quest, then tick it off."
+		"Spot any three of the six animals around this quest and it completes itself."
 	]
 	quest.1ACEA40C1BF620C1.quest_subtitle: "Spot any three of the newcomers"
 	quest.1ACEA40C1BF620C1.title: "New Neighbours"
@@ -2677,7 +2691,7 @@
 	quest.3E310A67D09BA683.quest_desc: [
 		"Forests, plains and farmland close to home."
 		""
-		"Spot any three of the six animals around this quest, then tick it off."
+		"Spot any three of the six animals around this quest and it completes itself."
 	]
 	quest.3E310A67D09BA683.quest_subtitle: "Spot any three woodland animals"
 	quest.3E310A67D09BA683.title: "Woodland Watcher"
@@ -2738,7 +2752,7 @@
 	quest.5052A066A2172220.quest_desc: [
 		"Temples and halls built by people long gone."
 		""
-		"Visit any three of the six places around this quest, then tick it off."
+		"Visit any three of the six places around this quest and it completes itself."
 	]
 	quest.5052A066A2172220.quest_subtitle: "Enter any three great ruins"
 	quest.5052A066A2172220.title: "Old Stones"
@@ -2791,7 +2805,7 @@
 	quest.5A4F3B057EEDC2D4.quest_desc: [
 		"The five hardest places in any world, and none of them wants visitors."
 		""
-		"Enter any three of the five places around this quest, then tick it off."
+		"Enter any three of the five places around this quest and it completes itself."
 	]
 	quest.5A4F3B057EEDC2D4.quest_subtitle: "Enter any three deep places"
 	quest.5A4F3B057EEDC2D4.title: "Deep Places"
@@ -2842,7 +2856,7 @@
 	quest.64E9A01057B25040.quest_desc: [
 		"Jungle, bamboo and swamp."
 		""
-		"Spot any three of the six animals around this quest, then tick it off."
+		"Spot any three of the six animals around this quest and it completes itself."
 	]
 	quest.64E9A01057B25040.quest_subtitle: "Spot any three jungle and swamp animals"
 	quest.64E9A01057B25040.title: "Under the Canopy’s Eyes"
@@ -2866,7 +2880,7 @@
 	quest.6A5B68F53AA3046E.quest_desc: [
 		"Savanna and the dry country beyond it."
 		""
-		"Spot any three of the six animals around this quest, then tick it off."
+		"Spot any three of the six animals around this quest and it completes itself."
 	]
 	quest.6A5B68F53AA3046E.quest_subtitle: "Spot any three animals of the hot lands"
 	quest.6A5B68F53AA3046E.title: "On Safari"
@@ -2918,7 +2932,7 @@
 	quest.71764DEE87D4CC82.quest_subtitle: "Open 25 loot containers"
 	quest.71764DEE87D4CC82.title: "Finders Keepers"
 	quest.71F46B9E9A096A06.quest_desc: [
-		"Woodland, hot lands, jungle and swamp, coast and cold, and the newcomers. Finish any two of the five rings below and tick this off."
+		"Woodland, hot lands, jungle and swamp, coast and cold, and the newcomers. Finish any two of the five rings below and this completes itself."
 		""
 		"The last quest of the chapter asks for this one."
 	]
@@ -2937,7 +2951,7 @@
 	quest.788749BF3839220F.quest_desc: [
 		"Smaller places that are easy to walk past."
 		""
-		"Visit any three of the six places around this quest, then tick it off."
+		"Visit any three of the six places around this quest and it completes itself."
 	]
 	quest.788749BF3839220F.quest_subtitle: "Find any three strange places"
 	quest.788749BF3839220F.title: "Odd Corners"
@@ -2978,6 +2992,23 @@
 	]
 	quest.7EEFF46D8AD61B63.quest_subtitle: "Enter a bastion"
 	quest.7EEFF46D8AD61B63.title: "Gilded Halls"
+	quest.06436FFB3136D5AE.quest_desc: [
+		"Four sticks, four string and an iron ingot make a crab pot. Put it in water, right-click it with a cod, a salmon, a tropical fish or rotten flesh for bait, and come back in five minutes or so."
+		""
+		"In the open sea it catches lobsters, and anywhere else crabs. It needs fresh bait after every catch. A hopper underneath empties it for you."
+	]
+	quest.06436FFB3136D5AE.quest_subtitle: "Take a catch out of a crab pot"
+	quest.06436FFB3136D5AE.title: "Pot Luck"
+	quest.23AE082914808B69.quest_desc: [
+		"Feed seagrass to two lobsters and they will do the rest. The seabed is the easiest place for it, if you can hold your breath."
+	]
+	quest.23AE082914808B69.quest_subtitle: "Breed two lobsters"
+	quest.23AE082914808B69.title: "Shellmates"
+	quest.1EB8B12054D50569.quest_desc: [
+		"Take a jukebox and a music disc down to the beach and play something close to a crab. Stay near enough to watch."
+	]
+	quest.1EB8B12054D50569.quest_subtitle: "Play a crab some music"
+	quest.1EB8B12054D50569.title: "Any Dance Will Do"
 	chapter.63D413ED862156DD.chapter_subtitle: ["Armour and weapons, enchanting, and trade."]
 	chapter.63D413ED862156DD.title: "Craft"
 	quest.000A0B32FA2005DD.quest_desc: [
@@ -3176,7 +3207,7 @@
 	]
 	quest.7F66910CA9EB4402.quest_subtitle: "Craft a steel plate"
 	quest.7F66910CA9EB4402.title: "Beaten Flat"
-	chapter.75918141BCA1687A.chapter_subtitle: ["Snoggletog at midwinter and Thawfest in spring."]
+	chapter.75918141BCA1687A.chapter_subtitle: ["Snoggletog at midwinter, Thawfest in spring and Dreadfall in autumn."]
 	chapter.75918141BCA1687A.title: "Festivals"
 	quest.139BC806CAB9B57C.quest_desc: [
 		"Lights hung, gifts wrapped and the hall full. Happy Snoggletog!"
@@ -3241,13 +3272,13 @@
 	quest.44BF2A174CBA46DD.quest_subtitle: "Catch 25 fish"
 	quest.44BF2A174CBA46DD.title: "The Fishing Contest"
 	quest.48156783E53016D5.quest_desc: [
-		"Berk keeps two great festivals. Snoggletog comes at midwinter, with lights, gifts and a feast. Thawfest comes in spring, when Vikings compete at fishing, archery, kite flying and dragon racing."
+		"Berk keeps three great festivals. Snoggletog comes at midwinter, with lights, gifts and a feast. Thawfest comes in spring, when Vikings compete at fishing, archery, kite flying and dragon racing. Dreadfall comes in autumn, with lanterns, costumes and stories by the fire."
 		""
-		"The quest book cannot tell the season, so both festivals are open all year. A Serene Seasons calendar shows when each one falls."
+		"The quest book cannot tell the season, so all three are open all year. A Serene Seasons calendar shows when each one falls."
 		""
 		"Tick this off to begin."
 	]
-	quest.48156783E53016D5.quest_subtitle: "Snoggletog and Thawfest, open all year"
+	quest.48156783E53016D5.quest_subtitle: "Snoggletog, Thawfest and Dreadfall, open all year"
 	quest.48156783E53016D5.title: "Berk Celebrates"
 	quest.4E843B40C9300D84.quest_desc: [
 		"Between the contests, Berk flies kites. Three dyes, two sticks, two leather and a lead make a kite, and the dyes colour its wings and tail."
@@ -3265,6 +3296,40 @@
 	]
 	quest.67969D174B5164DC.quest_subtitle: "Hit a bullseye from 30 blocks away"
 	quest.67969D174B5164DC.title: "On Target"
+	quest.56D7DA20DB8FA8D6.quest_desc: [
+		"Dreadfall comes in autumn, when the nights grow long and whatever is out there seems to come a little closer. Berk puts faces out to scare it off."
+		""
+		"Shears carve a pumpkin, and the carved pumpkin with a torch makes a jack o'lantern."
+	]
+	quest.56D7DA20DB8FA8D6.quest_subtitle: "Make four jack o'lanterns"
+	quest.56D7DA20DB8FA8D6.title: "Faces in the Dark"
+	quest.0774E39EBDFC5E06.quest_desc: [
+		"On Dreadfall nobody goes out as themselves. Put a carved pumpkin or the head of some creature on your own, in the helmet slot of your inventory, and take a walk at night."
+		""
+		"Behind a pumpkin you can even look an Enderman in the eye."
+	]
+	quest.0774E39EBDFC5E06.quest_subtitle: "Wear a pumpkin or a head after dark"
+	quest.0774E39EBDFC5E06.title: "Not Quite Yourself"
+	quest.51E6A2361B86CBC3.quest_desc: [
+		"Toast a marshmallow on a stick, then put it together with a cookie and cocoa beans. Eat it by the fire while somebody tells the one about the ghost ship."
+	]
+	quest.51E6A2361B86CBC3.quest_subtitle: "Eat a s'more"
+	quest.51E6A2361B86CBC3.title: "Tales by the Fire"
+	quest.77A0958D770D28EF.quest_desc: [
+		"Cocoa beans in a bottle of milk make chocolate milk. Heat it on a campfire, in a smoker or in a furnace, and take it outside where it is cold enough to enjoy."
+	]
+	quest.77A0958D770D28EF.quest_subtitle: "Drink a hot cocoa"
+	quest.77A0958D770D28EF.title: "Something Warm"
+	quest.7A2573AD40E4F049.quest_desc: [
+		"Every Dreadfall table has one pie that nobody owns up to. It is wheat, a red mushroom and the flesh of an illager. Pillagers and their kind leave some behind."
+	]
+	quest.7A2573AD40E4F049.quest_subtitle: "Eat a mystery pie"
+	quest.7A2573AD40E4F049.title: "Nobody Asks"
+	quest.0341C6018723C41E.quest_desc: [
+		"The lanterns have burned low, the pie is gone and everybody is still here. That is a good Dreadfall."
+	]
+	quest.0341C6018723C41E.quest_subtitle: "Finish the five Dreadfall quests"
+	quest.0341C6018723C41E.title: "Dreadfall"
 	chapter.108AE84152141EB1.chapter_subtitle: ["The people who net dragons, the plants that calm them, and the Eye that finds them."]
 	chapter.108AE84152141EB1.title: "Dragon Hunters"
 	quest.1208F702D04798FE.quest_desc: [
@@ -3314,7 +3379,7 @@
 	quest.342959C2B8F68C5B.quest_desc: [
 		"Word gets around, among hunters and among dragons."
 		""
-		"Finish any four of the seven quests below, then tick this off."
+		"Finish any four of the seven quests below and this completes itself."
 	]
 	quest.342959C2B8F68C5B.quest_subtitle: "Finish four of the quests below"
 	quest.342959C2B8F68C5B.title: "No More Cages"
@@ -3778,6 +3843,116 @@
 	quest.7785908E5213429A.quest_subtitle: "Craft the four ring tools"
 	quest.7785908E5213429A.title: "The Right Tools"
 	chapter_group.0D578979369BB77C.title: "Side Quests"
+	chapter.317D947B6932BD9E.chapter_subtitle: ["Raiders at the gate, cannons on the wall, and three enemies worth travelling for."]
+	chapter.317D947B6932BD9E.title: "Defenders of the Edge"
+	quest.53FF58B8172B945C.quest_desc: [
+		"Around eight people and as many buildings are enough for raiders to take an interest in your village. After that a raid comes every few weeks, at night, and never two within ten nights. Who you get depends mostly on where you live: barbarians and Norsemen in most places, Norsemen in the taiga, mummies in the desert, Amazons in the jungle and pirates where there is deep water."
+		""
+		"You need not wait for them. Barbarians camp in plains, forests and hills, mummies in the desert, Amazons live in jungle pyramids, and pirates and Norsemen sail the oceans. Those count too."
+		""
+		"The top row of this chapter is about raiders and the middle row about cannons. The bottom row has three enemies who will not come to you. Tick this off to begin."
+	]
+	quest.53FF58B8172B945C.quest_subtitle: "Hear who is coming and why"
+	quest.53FF58B8172B945C.title: "To the Walls!"
+	quest.4115ACC77D3114B5.quest_desc: [
+		"Raiders do not break your walls, but they do come through doors. Meet them outside, where there is room to swing."
+		""
+		"Only raiders you finish off yourself count, with a blade, a bow or a cannon. The ones your guards or your dragon get do not."
+	]
+	quest.4115ACC77D3114B5.quest_subtitle: "Defeat ten raiders"
+	quest.4115ACC77D3114B5.title: "Hold the Line"
+	quest.3637187F7B989C84.quest_desc: [
+		"Every raid has somebody in charge: a chief, a Pirate Captain, an Amazon Leader or a Pharaoh. They hit harder than the rest and are harder to bring down."
+		""
+		"Every camp has one too, and most ships."
+	]
+	quest.3637187F7B989C84.quest_subtitle: "Defeat a raiders' captain"
+	quest.3637187F7B989C84.title: "Cut Off the Head"
+	quest.12CC6514E8306464.quest_desc: [
+		"Barbarians, Norsemen, pirates, Amazons and mummies. Beat at least one raider from any three of the five. Pirates count whether they have drowned or not."
+		""
+		"Your village mostly draws one or two kinds, so for the third you will have to go visiting."
+	]
+	quest.12CC6514E8306464.quest_subtitle: "Defeat raiders of three peoples"
+	quest.12CC6514E8306464.title: "Every Flag They Fly"
+	quest.20CF57A625149A9D.quest_desc: [
+		"This is what they never planned for. Beat five raiders without getting off your dragon. Its fire counts as well as your bow, as long as you are in the saddle when the raider falls."
+		""
+		"Watch the archers. Your dragon is a big target."
+	]
+	quest.20CF57A625149A9D.quest_subtitle: "Defeat five raiders from the back of a dragon"
+	quest.20CF57A625149A9D.title: "Death from Above"
+	quest.58F3EA50BAA11D7E.quest_desc: [
+		"One captain might have been luck. Beat three, each from a different people."
+	]
+	quest.58F3EA50BAA11D7E.quest_subtitle: "Defeat the captains of three peoples"
+	quest.58F3EA50BAA11D7E.title: "Three Crowns"
+	quest.6131253E39616CAA.quest_desc: [
+		"Five iron ingots, three planks and a dispenser make a cannon that stands on your wall. Right-click it to load it: gunpowder in one place, and whatever you want to fire in the other."
+		""
+		"Sneak and right-click it to take aim. More gunpowder sends the shot further."
+	]
+	quest.6131253E39616CAA.quest_subtitle: "Build a cannon"
+	quest.6131253E39616CAA.title: "Iron and Thunder"
+	quest.1CBA3B696C9EB18D.quest_desc: [
+		"Five blocks of iron, set in a cross, make eight of Supplementaries' cannonballs. They punch through whatever is in the way, walls included, so mind where your own village is."
+		""
+		"Any creature will do, as long as the cannonball finishes it."
+	]
+	quest.1CBA3B696C9EB18D.quest_subtitle: "Defeat something with a cannonball"
+	quest.1CBA3B696C9EB18D.title: "Fire!"
+	quest.6780C06D0BE9D809.quest_desc: [
+		"Some raiders come by sea. A cannon and any boat or raft make one that shoots back. Every shot pushes the boat the other way."
+	]
+	quest.6780C06D0BE9D809.quest_subtitle: "Put a cannon on a boat or a raft"
+	quest.6780C06D0BE9D809.title: "Small Boat, Big Noise"
+	quest.04FCF939A05051FE.quest_desc: [
+		"A cannon will fire anything. With empty hands, sneak and right-click the mouth of one that has gunpowder in it. You climb in, and then you fire."
+		""
+		"Think about where you will land first."
+	]
+	quest.04FCF939A05051FE.quest_subtitle: "Fire yourself out of a cannon"
+	quest.04FCF939A05051FE.title: "Viking, Airborne"
+	quest.579366CF444DA752.quest_desc: [
+		"The Iceologer lives in a cabin in the high snow and drops great blocks of ice on visitors. When one hangs over you, move."
+		""
+		"It drops a Totem of Freezing."
+	]
+	quest.579366CF444DA752.quest_subtitle: "Defeat an Iceologer"
+	quest.579366CF444DA752.title: "Cold Reception"
+	quest.30744DE6CD6EFC36.quest_desc: [
+		"The Illusioner keeps a shack in the taiga. It vanishes, blinds you and leaves copies of itself to shoot at you in the meantime."
+		""
+		"A copy is gone in one hit. The one that is not gone is the one you want. It drops a Totem of Illusion."
+	]
+	quest.30744DE6CD6EFC36.quest_subtitle: "Defeat an Illusioner"
+	quest.30744DE6CD6EFC36.title: "Which One Is Real?"
+	quest.46A8160D3D995343.quest_desc: [
+		"Not every enemy lives under the sky. Citadels stand in every part of the Nether, though never right beside a fortress or a bastion."
+		""
+		"Take potions of fire resistance if you have them. This counts as soon as you set foot inside."
+	]
+	quest.46A8160D3D995343.quest_subtitle: "Find a citadel in the Nether"
+	quest.46A8160D3D995343.title: "The Burning Keep"
+	quest.79A161EA20D7F7EC.quest_desc: [
+		"The Wildfire rules the citadel. It hides behind shields, calls blazes to its side and throws back anyone who comes too close."
+		""
+		"Break the shields first. There are four, nothing gets through while one is left, and each one hurts whoever breaks it. Leave the Wildfire alone for a while and they grow back."
+	]
+	quest.79A161EA20D7F7EC.quest_subtitle: "Defeat the Wildfire"
+	quest.79A161EA20D7F7EC.title: "Fight Fire with Vikings"
+	quest.114F7B64078F7FAB.quest_desc: [
+		"A Wildfire leaves three to five pieces of its crown behind, and five make a whole one. With bad luck you will need a second Wildfire."
+	]
+	quest.114F7B64078F7FAB.quest_subtitle: "Craft a Wildfire Crown"
+	quest.114F7B64078F7FAB.title: "Heavy Is the Head"
+	quest.1C70617A97A1F93B.quest_desc: [
+		"They have started telling stories about this place, over on the other side. In the stories you are taller."
+		""
+		"Finish any five of these eight and this completes itself: Hold the Line, Cut Off the Head, Every Flag They Fly, Death from Above, Fire!, Cold Reception, Which One Is Real? and Fight Fire with Vikings."
+	]
+	quest.1C70617A97A1F93B.quest_subtitle: "Finish any five of the eight"
+	quest.1C70617A97A1F93B.title: "Defender of the Edge"
 	reward_table.2FBAD03F83D2F947.title: "Survivor's Kit"
 	reward_table.3856B139175B67B1.title: "Stock the Pot"
 	reward_table.249BA068BD4F282C.title: "Smith's Choice"
@@ -3817,5 +3992,38 @@
 	reward_table.300BF43F172749B2.title: "From the Hunters' Hold"
 	reward_table.1664DFAE514CC4E6.title: "A Dragon's Hoard"
 	reward_table.37251FAD94088545.title: "Prizes from Deep Places"
+	reward_table.500667DE847E2E1F.title: "Spoils of War"
 	task.2CA3877F8F7CDAAB.title: "Catch a fish with any rod"
+	task.7A499E2DD6FC5DA8.title: "Completes itself"
+	task.683411E55C212854.title: "Completes itself"
+	task.1E7D714596715CBC.title: "Completes itself"
+	task.5E3FFA3028E05C2B.title: "Completes itself"
+	task.2DBE6787397BF5C3.title: "Completes itself"
+	task.29EEA64ADF87EC1C.title: "Completes itself"
+	task.68CEE1E580D46ECE.title: "Completes itself"
+	task.6331DFFECC240C92.title: "Completes itself"
+	task.18F1AE5D9D89E96D.title: "Completes itself"
+	task.58E4167F24E94C44.title: "Completes itself"
+	task.1DE5CEDD65B4FA8F.title: "Completes itself"
+	task.3C76FF655B66AB19.title: "Completes itself"
+	task.246F6A759D8F2F16.title: "Completes itself"
+	task.5DB51764F5111C2A.title: "Completes itself"
+	task.28264D1EC53C3AE2.title: "Completes itself"
+	task.7F015FAFC4E2BF9E.title: "Completes itself"
+	task.0722F8CCEC6AB1E6.title: "Completes itself"
+	task.306544FBA9F88769.title: "Completes itself"
+	task.1757CC2DE13058D2.title: "Completes itself"
+	task.14ED6210D0649343.title: "Completes itself"
+	task.72A699B4F3DBE6F5.title: "Completes itself"
+	task.4C17CB974A406B17.title: "Completes itself"
+	task.752B210AF957C3CF.title: "Completes itself"
+	task.56CD8AC0C27522F4.title: "Completes itself"
+	task.1A45E7050C8B1A6F.title: "Completes itself"
+	task.0C1BA992F5123B3D.title: "Completes itself"
+	task.5A2631BBE59D7A08.title: "Completes itself"
+	task.33B71B6120D17D90.title: "Completes itself"
+	task.52FA89BD4AE60DA3.title: "Completes itself"
+	task.4A98EE31E214DDEC.title: "Completes itself"
+	task.421D882F8BF4EE94.title: "Completes itself"
+	task.3154C34460CC7835.title: "Completes itself"
 }
