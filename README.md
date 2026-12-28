@@ -124,7 +124,7 @@ You need the [CurseForge app](https://www.curseforge.com/download/app) and 8 GB 
 
 Then create a new world (Tectonic changes terrain, so old worlds will not match), open the quest book and begin **Landfall**. Your first iron brings the Hooligan merchant who sells the Book of Dragons.
 
-**Please do not update Book of Dragons or FAUNA Engine on their own.** Beyond the Bond and Draggle-Tail Utils do not work with Book of Dragons 1.4.3 or FAUNA Engine 1.4 yet, and the game crashes while loading.
+**Please do not update Book of Dragons or FAUNA Engine on their own.** Beyond the Bond and Draggle-Tail Utils do not work with Book of Dragons 1.4.3 or FAUNA Engine 1.4 yet, and the game will not start with them.
 
 <details>
 <summary><b>Recommended Java arguments (12 GB or more)</b></summary>
