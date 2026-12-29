@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="branding/banner-server.png" alt="Dragon's Edge server guide" width="100%">
+  <img src="branding/banner-server.gif" alt="Dragon's Edge server guide" width="100%">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 <br>
 
 <a name="setup"></a>
-<img src="branding/server/setup.png" alt="Setting up" width="100%">
+<img src="branding/server/setup.gif" alt="Setting up" width="100%">
 
 ### Requirements
 
@@ -147,7 +147,7 @@ spark is a profiler for when the server falls behind. As an operator, run `/spar
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
 <a name="distant-horizons"></a>
-<img src="branding/server/dh.png" alt="Distant Horizons" width="100%">
+<img src="branding/server/dh.gif" alt="Distant Horizons" width="100%">
 
 **The server runs Distant Horizons and generates distant terrain for its players.** Without it, a player on a server only sees distant terrain for places someone has already walked, and a pack about flying loses its views.
 
@@ -177,7 +177,7 @@ Distant Horizons logs a suggestion to use ZGC. On a server with 12 GB or more, r
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
 <a name="teams"></a>
-<img src="branding/server/teams.png" alt="Teams, claims and colonies" width="100%">
+<img src="branding/server/teams.gif" alt="Teams, claims and colonies" width="100%">
 
 Three mods have their own idea of a group. The pack is set up so that one group covers all three.
 
@@ -222,7 +222,7 @@ So keep other parties' claims out of your colony's border, and found colonies at
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
 <a name="client-only"></a>
-<img src="branding/server/left.png" alt="Client-only mods" width="100%">
+<img src="branding/server/left.gif" alt="Client-only mods" width="100%">
 
 49 of the pack's mods are not on the server. All are client-only: rendering and shaders (Sodium, Iris, Entity Culling, ImmediatelyFast, Dynamic FPS and the entity texture mods), interface (FancyMenu, tooltips, Controlling, Catalogue, Configured), client utilities (Default Options, Crash Assistant), sound, and player animation mods. Shader packs and resource packs stay on the client too.
 
