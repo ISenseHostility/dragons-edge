@@ -207,6 +207,14 @@
       "note": "Villages on floating islands above the clouds."
     },
     {
+      "projectID": 1318315,
+      "name": "Beyond The Clouds",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/beyond-the-clouds",
+      "category": "world",
+      "note": "Clusters of floating islands high above the overworld, in six styles: plain, lake, cherry, dark oak, mossy and swamp. Floatberries, brushed out of the suspicious sand on the lake islands and grown on bushes, lift you up and let you float back down."
+    },
+    {
       "projectID": 626761,
       "name": "Towns and Towers",
       "author": "Biban_Auriu",
@@ -693,6 +701,14 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/brewin-and-chewin",
       "category": "food",
       "note": "Kegs for mead, beer and cheese."
+    },
+    {
+      "projectID": 1914248,
+      "name": "Buried Delight",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/buried-delight",
+      "category": "food",
+      "note": "Cook by burying your food: light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. Nine dishes, and mud, sand and moss each give them a bonus of their own."
     },
     {
       "projectID": 60028,

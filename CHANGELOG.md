@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.17.0
+
+**New mods**
+- Beyond The Clouds: clusters of floating islands high above the overworld, in six styles, about one cluster to every 960 by 960 blocks. The suspicious sand on the lake islands can hold floatberries. Eat them to float up and drift back down, or plant them to grow more.
+- Its gaseous vents, which lift you on a column of rising air, are only in the creative inventory for now, so JEI does not list them.
+- Buried Delight: cook by burying your food. Light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. There are nine dishes, and three of them need the right ground: mud, sand or moss. JEI shows them all.
+- In a world you already have, the floating islands appear only in land nobody has visited yet.
+
 ## 1.16.0
 
 The raiders are coming, and now there is a chapter for it. This version also brings an autumn festival, a few small quests by the sea and in the kitchen, and newer versions of thirteen mods. Worlds from 1.15.0 carry on as they are.

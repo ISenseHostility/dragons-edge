@@ -48,7 +48,7 @@ Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Frien
 
 <img src="branding/header-2-explore.gif" alt="Explore" width="100%">
 
-A world made to be seen from the air, with wind that changes with the weather, the seasons and height and pushes a flying dragon off its line. Terralith and Tectonic shape the terrain; Towers of the Wild, Sky Villages, Towns and Towers, When Dungeons Arise, Better Archeology and YUNG's Better dungeons, mineshafts, strongholds, temples, monuments, fortresses and witch huts fill it.
+A world made to be seen from the air, with wind that changes with the weather, the seasons and height and pushes a flying dragon off its line. Terralith and Tectonic shape the terrain; Towers of the Wild, Sky Villages, Towns and Towers, When Dungeons Arise, Better Archeology and YUNG's Better dungeons, mineshafts, strongholds, temples, monuments, fortresses and witch huts fill it, and Beyond The Clouds hangs clusters of floating islands high above.
 
 Before you can fly, Small Ships builds you a ship, with a Viking knarr, longship and transport drakkar among them. Xaero's Minimap and World Map, Nature's Compass, Explorer's Compass and Waystones help you find your way, and Lootr gives every player their own loot in every structure chest. Towers, sky villages and treasure rooms can hold roost maps, saddles and Gronckle Iron.
 
@@ -60,7 +60,7 @@ For everything you build by hand: the full Macaw's set (roofs, bridges, doors, w
 
 <img src="branding/header-4-food.gif" alt="Farm, Fish and Feast" width="100%">
 
-Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats, kegs for mead and cheese from Brewin' and Chewin', deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
+Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats, kegs for mead and cheese from Brewin' and Chewin', dinners buried over hot stones with Buried Delight, deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
 
 <img src="branding/header-5-quests.gif" alt="Guided by Quests" width="100%">
 
