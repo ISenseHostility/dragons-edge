@@ -342,6 +342,78 @@ server execute as @a[advancements={crustaceans:husbandry/crab_pot_catch=true}] r
 expect The catch counted.
 server execute in minecraft:overworld run setblock 1000 251 969 minecraft:air
 
+# Seven quests about Buried Delight and Beyond The Clouds. Beggar's Chicken, from a pit walled with mud, has to
+# count for Dig In and as the first of the three in Down to Earth. The other two are handed over. The food is in
+# the pit from the start: a slow client takes a click for a held button, which puts an item in and out again.
+server ftbquests change_progress Tester reset 13ED46B2F823BA64
+server ftbquests change_progress Tester reset 1B4AE7C7FAAD28A5
+server ftbquests change_progress Tester reset 1E61E536ACBF06E5
+server ftbquests change_progress Tester reset 30FEC78843BFF633
+server ftbquests change_progress Tester complete 3AD0B51802D3A55E
+server advancement revoke Tester only dragonsedge:pit_dinner
+server clear Tester
+server execute in minecraft:overworld run fill 996 249 964 1004 249 974 minecraft:dirt
+server execute in minecraft:overworld run fill 996 250 964 1004 250 974 minecraft:grass_block
+server execute in minecraft:overworld run fill 996 251 964 1004 256 974 minecraft:air
+server execute in minecraft:overworld run fill 999 250 968 1001 250 970 minecraft:mud
+server execute in minecraft:overworld run setblock 1000 250 969 buried_delight:cooking_pit[stage=wrapped]{ingredients:[{id:"minecraft:chicken",count:1},{id:"minecraft:chicken",count:1},{id:"minecraft:brown_mushroom",count:1},{id:"farmersdelight:rice",count:1}],wrap:{id:"minecraft:oak_leaves",count:1}}
+server execute in minecraft:overworld run tp Tester 1000.5 251 968.5 0 67
+server item replace entity Tester container.0 with minecraft:dirt
+server item replace entity Tester container.1 with minecraft:iron_shovel
+server item replace entity Tester container.8 with buried_delight:fire_stones
+quest 13ED46B2F823BA64
+key 1
+click 3
+wait 1
+shot pit
+server execute in minecraft:overworld if block 1000 250 969 buried_delight:cooking_pit[stage=cooking] run say Dinner is in the ground.
+expect Dinner is in the ground.
+server tick sprint 2500
+expect Sprint completed
+key 2
+click 3
+wait 1
+key 3
+click 3
+wait 1
+server execute if items entity Tester container.* buried_delight:beggars_chicken run say The mud made it Beggar's Chicken.
+expect The mud made it Beggar's Chicken.
+quest 1B4AE7C7FAAD28A5
+server give Tester buried_delight:moss_smoked_salmon
+server give Tester buried_delight:sand_baked_bread
+quest 1E61E536ACBF06E5
+server give Tester buried_delight:charred_leftovers
+quest 30FEC78843BFF633
+
+# A pond from a floating island: brushing the sand on its bed has to turn something up, and eating a floatberry
+# has to lift the player and count. Lootr makes the sand its own, so that every player finds something.
+server ftbquests change_progress Tester reset 1D5C797B20D3176C
+server ftbquests change_progress Tester reset 1DDB3A6CF4A7C95B
+server ftbquests change_progress Tester complete 01345820440E8AB9
+server advancement revoke Tester only dragonsedge:eat_floatberry
+server clear Tester
+server execute in minecraft:overworld run place template beyond_the_clouds:floating_island/small/stone/lake 1000 253 980
+server item replace entity Tester container.0 with minecraft:brush
+server execute in minecraft:overworld run tp Tester 1005.5 270 983.5 0 90
+wait 3
+key 1
+hold mouse3 9
+shot pond
+server execute if items entity Tester container.1 * run say There was something in the sand.
+expect There was something in the sand.
+server item replace entity Tester container.1 with beyond_the_clouds:floatberries
+key 2
+hold mouse3 2.5
+server execute if entity @a[name=Tester,nbt={active_effects:[{id:"minecraft:levitation"}]}] run say The floatberry lifts.
+expect The floatberry lifts.
+quest 1D5C797B20D3176C
+server give Tester beyond_the_clouds:floatberries 16
+quest 1DDB3A6CF4A7C95B
+server effect clear Tester
+server effect give Tester minecraft:resistance infinite 4 true
+server clear Tester
+server execute in minecraft:overworld run fill 1000 253 980 1008 273 988 minecraft:air
+
 # A sky track where the world put one. The straight kind has start rings that cannot be won and have no
 # prize, and the pack mends them when a player comes near. This may be the other kind, so one such ring
 # is set down next to the player.

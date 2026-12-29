@@ -8,6 +8,11 @@
 - Buried Delight: cook by burying your food. Light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. There are nine dishes, and three of them need the right ground: mud, sand or moss. JEI shows them all.
 - In a world you already have, the floating islands appear only in land nobody has visited yet.
 
+**More quests**
+- Cartographer: set foot on a floating island, eat a floatberry and gather a crop of them.
+- Hearth: craft fire stones, cook a dinner in the ground, cook one each in mud, moss and sand, and leave one in too long.
+- 628 quests in all, up from 621. All seven are optional, and quests you have finished stay finished.
+
 ## 1.16.0
 
 The raiders are coming, and now there is a chapter for it. This version also brings an autumn festival, a few small quests by the sea and in the kitchen, and newer versions of thirteen mods. Worlds from 1.15.0 carry on as they are.
