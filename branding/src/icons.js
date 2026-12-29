@@ -436,12 +436,150 @@ const ICONS = {
 
 };
 
+
+// ---- icons that move --------------------------------------------------------
+
+// How each icon moves in the section headers: a function from the still icon,
+// as rows of 14 colours (null where it is see-through), and the moment of the
+// loop, from 0 to 1, to the rows to draw. At 0 nothing has moved yet.
+
+const each = (g, f) => g.map((row, j) => row.map((c, i) => f(c, i, j)));
+const turnTo = (g, from, to) => each(g, c => (c === ICON_COLORS[from] ? ICON_COLORS[to] : c));
+const swing = (t, times = 1) => Math.round(Math.sin(2 * Math.PI * times * t));
+const between = (t, a, b) => t >= a && t < b;
+
+// Move the pixels that `what` picks by (dx, dy), over the ones that stay.
+function nudge(g, dx, dy, what = () => true) {
+  const out = each(g, (c, i, j) => (c && what(c, i, j) ? null : c));
+  g.forEach((row, j) => row.forEach((c, i) => {
+    if (c && what(c, i, j) && out[j + dy] && i + dx >= 0 && i + dx < 14) out[j + dy][i + dx] = c;
+  }));
+  return out;
+}
+
+// A shine that runs over the icon from the top left.
+function shine(g, t) {
+  const at = Math.round(t * 60) - 3;
+  return each(g, (c, i, j) => (c && t && i + j >= at && i + j < at + 3 ? mixed(c, '#ffffff', i + j === at + 1 ? 0.6 : 0.3) : c));
+}
+
+function mixed(a, b, t) {
+  const [p, q] = [hex(a), hex(b)];
+  return '#' + p.map((v, k) => Math.round(v + (q[k] - v) * t).toString(16).padStart(2, '0')).join('');
+}
+
+const one = (...keys) => c => keys.some(k => c === ICON_COLORS[k]);
+
+const MOVES = {
+  // breathes, and blinks once
+  dragon: (g, t) => nudge(between(t, 0.6, 0.66) ? turnTo(turnTo(g, 'm', 'G'), 'k', 'G') : g, 0, swing(t, 2) > 0 ? 1 : 0, (c, i, j) => j < 13),
+  // the needle looks for north
+  compass: (g, t) => {
+    const a = 0.9 * Math.sin(4 * Math.PI * t) * (1 - t);
+    if (Math.abs(a) < 0.12) return g;
+    const P = ICON_COLORS, I = new Pix(14, 14), tip = (r, b) => [7 + r * Math.sin(b), 7 - r * Math.cos(b)];
+    I.disc(7, 7, 4.9, P.p);
+    [[2, 6], [2, 7], [11, 6], [11, 7]].forEach(([x, y]) => I.px(x, y, P.P));
+    const side = b => [tip(2.2, a + Math.PI / 2), tip(2.2, a - Math.PI / 2)];
+    poly(I, [tip(5.2, a), ...side()], P.r);
+    poly(I, [tip(5.2, a + Math.PI), ...side()], P.s);
+    I.rect(6, 6, 2, 2, P.G);
+    const now = pixels(I);
+    return each(g, (c, i, j) => now[j][i] || c);
+  },
+  // somebody walks past the window
+  house: (g, t) => each(g, (c, i) => (c === ICON_COLORS.y && ((i === 2 && between(t, 0.3, 0.5)) || (i === 3 && between(t, 0.4, 0.6))) ? ICON_COLORS.G : c)),
+  // swims, with a beat of its tail
+  fish: (g, t) => nudge(nudge(g, 0, swing(t, 4), (c, i) => i < 2), Math.max(0, swing(t)) - 0, 0, (c, i) => i < 13),
+  book: shine,
+  // the lid opens on something bright
+  chest: (g, t) => {
+    const up = between(t, 0.35, 0.8) ? 2 : between(t, 0.3, 0.85) ? 1 : 0;
+    const open = nudge(g, 0, -up, (c, i, j) => j < 6);
+    return each(open, (c, i, j) => (j >= 6 - up && j < 6 && i > 0 && i < 13 ? (i === 1 || i === 12 ? ICON_COLORS.d : j === 5 ? ICON_COLORS.y : ICON_COLORS.f) : c));
+  },
+  // rides the waves, which roll by
+  ship: (g, t) => {
+    const waves = g[12], roll = Math.floor(t * 14);
+    return nudge(g, 0, swing(t, 2) > 0 ? 1 : 0, (c, i, j) => j < 11).map((row, j) => (j === 12 ? waves.map((_, i) => waves[(i + roll) % 14]) : row));
+  },
+  // two beats, then a rest
+  heart: (g, t) => (between(t, 0.3, 0.38) || between(t, 0.46, 0.54)
+    ? each(g, (c, i, j) => c || ([[1, 0], [-1, 0], [0, 1], [0, -1]].some(([x, y]) => (g[j + y] || [])[i + x]) ? ICON_COLORS.r : null)) : g),
+  // the route is walked again, up to the cross
+  map: (g, t) => {
+    const gone = Math.max(0, Math.floor((t - 0.2) * 14)), route = [[1, 11], [3, 9], [5, 7], [7, 6]];
+    if (t < 0.2 || gone > 6) return g;
+    return each(g, (c, i, j) => (route.some(([x, y], k) => x === i && y === j && k >= gone) || (one('r')(c) && gone < 5) ? (i > 4 && i < 9 ? ICON_COLORS.P : ICON_COLORS.p) : c));
+  },
+  shield: shine,
+  // they jump for joy, one after the other
+  people: (g, t) => nudge(nudge(g, 0, between(t, 0.55, 0.7) ? -1 : 0, one('h', 'H', 'o')), 0, between(t, 0.25, 0.4) ? -1 : 0, one('g')),
+  // the small star goes out when the big one is at its brightest
+  sparkle: (g, t) => (between(t, 0.35, 0.65) ? each(g, (c, i, j) => (i > 7 && j < 6 ? null : c === ICON_COLORS.g && Math.abs(i - 5) + Math.abs(j - 8) < 4 ? ICON_COLORS.h : c)) : g),
+  // each colour is dipped into once
+  palette: (g, t) => each(g, (c, i, j) => {
+    const k = ['r', 'y', 'e', 'b'].findIndex(key => c === ICON_COLORS[key]);
+    return k >= 0 && between(t, 0.15 + k * 0.2, 0.3 + k * 0.2) ? mixed(c, '#ffffff', 0.55) : c;
+  }),
+  // a hop with every step
+  backpack: (g, t) => nudge(g, 0, swing(t, 3) > 0 ? 1 : 0),
+  // flashes twice
+  bolt: (g, t) => (between(t, 0.3, 0.38) || between(t, 0.46, 0.5) ? each(g, c => c && (one('y')(c) ? '#ffffff' : ICON_COLORS.y)) : g),
+  // the top book is pulled out a little and put back
+  books: (g, t) => nudge(g, -Math.round(1.6 * Math.max(0, Math.sin(2 * Math.PI * t))), 0, (c, i, j) => j < 4),
+  // its lights blink
+  server: (g, t) => each(g, (c, i, j) => {
+    const k = Math.floor(j / 4), on = one('e', 'y', 'm')(c);
+    return on && Math.floor(t * 12 + k * 5 + i) % 4 === 1 && t > 0 ? '#3b4552' : c;
+  }),
+  // the sun behind the peaks rises a little and sinks again
+  mountains: (g, t) => {
+    const up = swing(t);
+    if (!up) return g;
+    const I = new Pix(14, 14);
+    I.disc(3, 3 - up, 2.4, ICON_COLORS.h);
+    const sun = pixels(I);
+    return each(g, (c, i, j) => (c && !(i < 6 && j < 6 && one('h')(c)) ? c : sun[j][i]));
+  },
+  // the tick is drawn again
+  monitor: (g, t) => each(g, (c, i) => (one('e')(c) && between(t, 0.2, 0.85) && i > 2 + (t - 0.35) * 18 ? ICON_COLORS.N : c)),
+  // slides into the tray
+  download: (g, t) => nudge(g, 0, swing(t, 2) > 0 ? 1 : 0, (c, i, j) => j < 9),
+  // the brackets make room
+  code: (g, t) => {
+    const out = between(t, 0.25, 0.6) ? 1 : 0;
+    return out ? nudge(nudge(g, 0, -1, one('h')), 0, 1, one('g')) : g;
+  },
+  // the lines are written one by one
+  scroll: (g, t) => {
+    const written = 2 + (t - 0.2) * 11;
+    return each(g, (c, i, j) => (between(t, 0.2, 0.9) && ((one('k')(c) && j > written) || (one('r', 'R')(c) && j > 8 && written < 9.5 && j < 12)) ? ICON_COLORS.p : c));
+  },
+  // the links are pulled, and hold
+  chain: (g, t) => shine(g, t),
+};
+
+function pixels(I) {
+  const a = I.x.getImageData(0, 0, 14, 14).data;
+  return Array.from({ length: 14 }, (_, j) => Array.from({ length: 14 }, (_, i) => {
+    const k = (j * 14 + i) * 4;
+    return a[k + 3] ? '#' + [0, 1, 2].map(n => a[k + n].toString(16).padStart(2, '0')).join('') : null;
+  }));
+}
+
 const iconCache = new Map();
 
-function icon(key) {
-  if (iconCache.has(key)) return iconCache.get(key);
+// `time` is the moment of the loop in a picture that moves, from 0 to 1.
+function icon(key, time = 0) {
+  if (!time && iconCache.has(key)) return iconCache.get(key);
   const I = new Pix(14, 14);
   ICONS[key](I);
+  if (time && MOVES[key]) {
+    const g = MOVES[key](pixels(I), time);
+    I.clear();
+    each(g, (c, i, j) => c && I.px(i, j, c));
+  }
   const O = new Pix(16, 16);
   const a = I.x.getImageData(0, 0, 14, 14).data;
   const on = (i, j) => i >= 0 && j >= 0 && i < 14 && j < 14 && a[(j * 14 + i) * 4 + 3] > 0;

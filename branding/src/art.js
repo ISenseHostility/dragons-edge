@@ -47,11 +47,13 @@ function chip(P, str, x, y, o = {}) {
 // ---- banners -------------------------------------------------------------
 
 function banner(p) {
+  const time = (p.frame || 0) / (p.frames || 1), s = p.fine ? 0.5 : 0.25;
+  const L = { ...BANNER, s, time, dragon: flying(BANNER.dragon, time, s, 2) };
   const P = new Pix(400, 130);
-  if (p.fine) scene(P, { ...BANNER, s: 0.5, stars: 70 });
+  if (p.fine) scene(P, { ...L, stars: 70 });
   else {
     const Q = new Pix(200, 65);
-    scene(Q, { ...BANNER, s: 0.25 });
+    scene(Q, L);
     P.stamp(Q, 0, 0, 2);
   }
   const x0 = 22;
@@ -98,19 +100,23 @@ const HEADERS = {
 };
 
 function header(p) {
+  const time = (p.frame || 0) / (p.frames || 1);
   const [title, iconKey] = HEADERS[p.k];
   const W = 400, H = 34;
   const P = new Pix(W, H);
   stops(P, 0, 0, W, H, [[0, '#0a1730'], [0.3, '#0d1c36'], [0.62, '#10223f'], [0.85, '#132849']], 2);
-  stars(P, p.k.length * 31 + 5, 24, [150, 3, W - 20, 21], [[W - 52, 13, 15]]);
+  stars(P, p.k.length * 31 + 5, 24, [150, 3, W - 20, 21], [[W - 52, 13, 15]], time);
   // a strip of the banner's evening on the right: sunset, sea, a sea stack with a hut
   const R = new Pix(W, H), hz = 25, x0 = 236;
   stops(R, 0, 13, W, hz, [[0, '#132849'], [0.25, '#1f4062'], [0.45, '#3a4a64'], [0.62, '#6e5563'], [0.76, '#b0674f'], [0.9, '#e3945a']], 1);
   stops(R, 0, hz, W, H, [[0, '#f3c27c'], [0.12, '#2f6078'], [0.45, '#1f4b63'], [0.8, '#163a50']], 1);
-  reflection(R, W - 52, hz, H - 2, 5, 3);
-  R.shape('M400 34V16l-3-3-4 4h-8l-2 4-2 6-5 3-4 4z', '#081420');
-  R.shape('M384 17v-4l4-5 4 5v4z', '#081420');
-  R.px(387, 13, '#ffcf6b');
+  reflection(R, W - 52, hz, H - 2, 5, 3, time);
+  const rock = Q => {
+    Q.shape('M400 34V16l-3-3-4 4h-8l-2 4-2 6-5 3-4 4z', '#081420');
+    Q.shape('M384 17v-4l4-5 4 5v4z', '#081420');
+    Q.px(387, 13, '#ffcf6b');
+  };
+  rock(R);
   R.shape('M300 34l2-6 2-2 2 2 2 6z', '#0b1a2c');
   for (let x = 0; x < W; x++) {
     const t = Math.max(0, Math.min(1, (x - x0) / 40));
@@ -120,8 +126,16 @@ function header(p) {
   R.x.clearRect(0, 0, W, 13);
   P.stamp(R);
   moon(P, W - 52, 12, 7.5, [[W - 55, 10, 1.3], [W - 49, 15, 1.6]]);
+  if (time) {
+    visitor(P, W, time);
+    // the rock once more, in front of it
+    const Q = new Pix(W, H);
+    rock(Q);
+    Q.clear(0, 0, W, 13);
+    P.stamp(Q);
+  }
   // icon and title
-  P.stamp(icon(iconKey), 8, 9);
+  P.stamp(icon(iconKey, time), 8, 9);
   text(P, title, 31, 12, { font: 'jersey', fill: '#fff3d6', fill2: '#f6dcae', split: 6, outline: '#060e1a', shadow: '#060e1a', shadowY: 1 });
   P.frame(0, 0, W, H, '#060e1a', ['#c98a3e', '#060e1a']);
   return { pix: P, scale: 4 };

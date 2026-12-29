@@ -136,23 +136,24 @@ function reflection(P, cx, y0, y1, half, seed, time = 0) {
 // A layout: design-space shapes plus where the sky, sea and moon sit. L.time is
 // the moment of the loop in a picture that moves, from 0 to 1.
 function scene(P, L) {
+  const time = L.time || 0;
   const s = L.s;
   const hz = Math.round(L.horizon * s);
   stops(P, 0, 0, P.w, hz, SKY, L.blend || 2);
   stops(P, 0, hz, P.w, P.h, SEA, 1);
   if (L.stars) stars(P, L.seed || 7, L.stars, [0, 0, P.w, Math.round(hz * 0.72)],
-    [[L.moon.x * s, L.moon.y * s, L.moon.r * s * 1.9], ...(L.starAvoid || [])], L.time);
+    [[L.moon.x * s, L.moon.y * s, L.moon.r * s * 1.9], ...(L.starAvoid || [])], time);
   if (L.preDraw) L.preDraw(P, s);
   moon(P, L.moon.x * s, L.moon.y * s, L.moon.r * s, (L.moon.craters || []).map(([x, y, r]) => [x * s, y * s, r * s]), L.moon.glow ?? 1);
-  reflection(P, L.moon.x * s, hz, P.h, L.moon.r * s * 0.55, (L.seed || 7) + 3, L.time);
+  reflection(P, L.moon.x * s, hz, P.h, L.moon.r * s * 0.55, (L.seed || 7) + 3, time);
   for (const [d, col] of L.far || []) P.shape(d, col, s);
-  if (L.ship) ship(P, s, L.ship);
+  if (L.ship) ship(P, s, L.ship, time);
   for (const [d, col, rimCol] of L.near || []) {
     const m = P.shape(d, col, s);
     if (rimCol) P.rim(m, rimCol, 0, -1);
   }
   // lamps flicker, each in its own time
-  const lamp = i => (Math.sin(6 * Math.PI * (L.time || 0) + i * 2.4) - Math.sin(i * 2.4) > 0.7 ? C.gold2 : C.lamp);
+  const lamp = i => (Math.sin(6 * Math.PI * time + i * 2.4) - Math.sin(i * 2.4) > 0.7 ? C.gold2 : C.lamp);
   (L.windows || []).forEach(([x, y, w, h], i) =>
     P.rect(Math.round(x * s), Math.round(y * s), Math.max(1, Math.round(w * s)), Math.max(1, Math.round(h * s)), lamp(i)));
   (L.lights || []).forEach(([x, y], i) => P.px(Math.round(x * s), Math.round(y * s), lamp(i + 2)));
@@ -161,10 +162,24 @@ function scene(P, L) {
   if (L.postDraw) L.postDraw(P, s);
 }
 
-function ship(P, s, o) {
-  const k = o.k || 1, X = o.x, Y = o.y;
+// The longship rides the waves and its flag flaps in a picture that moves.
+function ship(P, s, o, time = 0) {
+  const k = o.k || 1, X = o.x, Y = o.y + Math.round(0.8 * Math.sin(4 * Math.PI * time)) / s;
   P.shape(o.hull, C.sil, s * k, s * X, s * Y);
   const mx = Math.round((X + o.mast[0] * k) * s), top = Math.round((Y + o.mast[1] * k) * s), bot = Math.round((Y + o.mast[2] * k) * s);
   P.rect(mx, top, Math.max(1, Math.round(o.mastW * k * s)), bot - top, C.sil);
-  P.shape(o.flag, C.sil, s * k, s * X, s * Y);
+  P.shape(o.flag, C.sil, s * k, s * X, s * Y - Math.round(0.9 * Math.sin(12 * Math.PI * time)));
+}
+
+// A dragon far away over the strip of evening in a header: it leaves its rock
+// on the right, crosses the moon and is gone over the top of the picture.
+// `time` runs from 0 to 1. It is out of sight at both ends, as long as the rock
+// is drawn over it.
+function visitor(P, W, time) {
+  if (!time) return;
+  const flip = d => d.replace(/([\d.]+) ([\d.]+)/g, (_, x, y) => `${370 - x} ${y}`); // facing left
+  const x = Math.round(W - 14 - 150 * time), y = Math.round(16 - 6 * Math.sin(1.4 * Math.PI * time) - 24 * time ** 3);
+  const up = Math.cos(12 * Math.PI * time), s = 0.055;
+  const wings = flip(beat(DRAGON.wing, 198, up) + beat(DRAGON.far, 188, up));
+  P.paint(P.mask(flip(DRAGON.body) + wings, s, x - 185 * s, y - 200 * s), C.sil);
 }

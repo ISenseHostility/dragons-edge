@@ -63,24 +63,31 @@ const V = {
 const MENU_ASSETS = 'overrides/config/fancymenu/assets/dragons_edge';
 const LOGO = { x: 20, y: -100 };
 
+// A picture that moves is saved twice: the whole loop as a GIF, and its first
+// frame as a PNG. The CurseForge pages that are online load the PNGs.
+const moving = (out, kind, params) => [
+  [`${out}.png`, kind, params],
+  [`${out}.gif`, kind, { ...params, frames: 48, delay: 80 }],
+];
+
 const jobs = [
-  ['branding/banner.png', 'banner', {
+  ...moving('branding/banner', 'banner', {
     t: "Dragon's Edge", s1: 'Befriend dragons. Chart the wild.', s2: 'Build a home.',
     chips: [`MC ${V.minecraft}`, 'NEOFORGE', `${V.mods} MODS`, `${V.quests} QUESTS`],
-  }],
-  ['branding/banner-mods.png', 'banner', {
+  }),
+  ...moving('branding/banner-mods', 'banner', {
     t: 'The Mod List', s1: 'Every mod in the pack,', s2: 'and what it is there for.',
     chips: [`${V.mods} MODS`, `MC ${V.minecraft}`, 'NEOFORGE'],
-  }],
-  ['branding/banner-server.png', 'banner', {
+  }),
+  ...moving('branding/banner-server', 'banner', {
     t: 'Server Guide', s1: 'Bring your friends', s2: 'to the edge of the world.',
     chips: [`JAVA ${V.java}`, `NEOFORGE ${V.neoforge}`, V.memory.toUpperCase()],
-  }],
+  }),
   ...['dragons', 'explore', 'village', 'food', 'quests', 'more', 'start', 'credits']
-    .map((k, i) => [`branding/header-${i + 1}-${k}.png`, 'header', { k }]),
+    .flatMap((k, i) => moving(`branding/header-${i + 1}-${k}`, 'header', { k })),
   ...['dragons', 'world', 'travel', 'village', 'food', 'gear', 'quests', 'together', 'looks', 'packs', 'qol', 'perf', 'libs']
-    .map(k => [`branding/mods/${k}.png`, 'header', { k: 'm-' + k }]),
-  ...['setup', 'dh', 'teams', 'left'].map(k => [`branding/server/${k}.png`, 'header', { k: 's-' + k }]),
+    .flatMap(k => moving(`branding/mods/${k}`, 'header', { k: 'm-' + k })),
+  ...['setup', 'dh', 'teams', 'left'].flatMap(k => moving(`branding/server/${k}`, 'header', { k: 's-' + k })),
   ['branding/icon.png', 'packIcon', { scale: 10 }],
   ['branding/icon.gif', 'packIcon', { scale: 10, frames: 24, delay: 80 }],
   ['profileImage/touch_400x400.jpeg', 'packIcon', { scale: 5, type: 'image/jpeg', quality: 0.95 }],
@@ -105,25 +112,51 @@ const jobs = [
   ['branding/badges/github.png', 'badge', { icon: 'code', cap: 'SOURCE ON', val: 'GitHub' }],
 ].filter(([out]) => !filters.length || filters.some(f => out.includes(f)));
 
-// PNG frames as one looping GIF, with the exact colours of the art. Pixels
-// that stay the same are left out, which keeps the file small.
+// PNG frames as one looping GIF. Pixels that stay the same are left out,
+// which keeps the file small.
 function gif(shots, delay) {
   const frames = shots.map(shot => PNG.sync.read(shot));
-  const { width, height } = frames[0];
-  const colors = new Map(); // entry 0 of the palette is see-through
-  const indexed = frames.map(({ data }) => Array.from({ length: width * height }, (_, p) => {
-    if (data[p * 4 + 3] < 128) return 0;
-    const rgb = data.readUIntBE(p * 4, 3);
-    if (!colors.has(rgb)) colors.set(rgb, colors.size + 1);
-    return colors.get(rgb);
-  }));
-  if (colors.size > 255) throw new Error(`a GIF holds 255 colours, not ${colors.size}`);
-  const palette = [[0, 0, 0], ...[...colors.keys()].map(rgb => [rgb >> 16, (rgb >> 8) & 255, rgb & 255])];
+  const { width, height } = frames[0], size = width * height;
+  const pixels = frames.map(({ data }) => new Uint32Array(data.buffer, data.byteOffset, size)); // each one is 0xAABBGGRR
+  const split = color => [color & 255, (color >> 8) & 255, (color >> 16) & 255];
+  const seen = new Map();
+  for (const frame of pixels) {
+    for (let p = 0, from = 0; p < size; from = p) {
+      while (++p < size && frame[p] === frame[from]);
+      seen.set(frame[from], (seen.get(frame[from]) || 0) + p - from);
+    }
+  }
+  // One palette for the whole loop, or colours would flicker. It holds 255
+  // colours, and entry 0 is see-through. With more colours, those that look
+  // nearly the same share an entry, the most used ones first.
+  const used = [...seen.keys()].filter(color => color >>> 24 > 127).sort((a, b) => seen.get(b) - seen.get(a) || a - b);
+  let palette, index;
+  for (let apart = 0; !palette || palette.length > 256; apart += 2) {
+    palette = [[0, 0, 0]];
+    index = new Map();
+    for (const color of used) {
+      const [r, g, b] = split(color);
+      let best = 0, distance = apart * apart;
+      for (let i = 1; apart && i < palette.length; i++) {
+        const d = (palette[i][0] - r) ** 2 + (palette[i][1] - g) ** 2 + (palette[i][2] - b) ** 2;
+        if (d <= distance) { best = i; distance = d; }
+      }
+      if (!best && palette.push([r, g, b]) > 256) break;
+      index.set(color, best || palette.length - 1);
+    }
+  }
   const encoder = GIFEncoder();
-  indexed.forEach((frame, number) => {
-    const changed = Uint8Array.from(frame, (color, p) => (number && color === indexed[number - 1][p] ? 0 : color));
-    encoder.writeFrame(changed, width, height, { palette: number ? undefined : palette, delay, transparent: true, transparentIndex: 0, dispose: 1, repeat: 0 });
-  });
+  let shown = null;
+  for (const frame of pixels) {
+    const full = new Uint8Array(size);
+    for (let p = 0, from = 0; p < size; from = p) {
+      while (++p < size && frame[p] === frame[from]);
+      full.fill(index.get(frame[from]) || 0, from, p);
+    }
+    const changed = shown ? full.map((color, p) => (color === shown[p] ? 0 : color)) : full;
+    encoder.writeFrame(changed, width, height, { palette: shown ? undefined : palette, delay, transparent: true, transparentIndex: 0, dispose: 1, repeat: 0 });
+    shown = full;
+  }
   encoder.finish();
   return Buffer.from(encoder.bytes());
 }

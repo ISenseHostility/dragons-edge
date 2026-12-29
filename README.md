@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="branding/banner.png" alt="Dragon's Edge: befriend dragons, chart the wild, build a home" width="100%">
+  <img src="branding/banner.gif" alt="Dragon's Edge: befriend dragons, chart the wild, build a home" width="100%">
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@ The pack has two pillars. **Exploration**: the world is worth travelling, and dr
 
 There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.
 
-<img src="branding/header-1-dragons.png" alt="Befriend Dragons" width="100%">
+<img src="branding/header-1-dragons.gif" alt="Befriend Dragons" width="100%">
 
 Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.
 
@@ -46,23 +46,23 @@ Draggle-Tail Utils brings the dragon hunters, with camps, outposts and ships to 
 
 Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Friends & Foes, Waddles and Crustaceans fill out the rest of the wildlife, with duplicate animals between them switched off. Exposure's cameras let you photograph them, and a few quests ask for pictures.
 
-<img src="branding/header-2-explore.png" alt="Explore" width="100%">
+<img src="branding/header-2-explore.gif" alt="Explore" width="100%">
 
 A world made to be seen from the air, with wind that changes with the weather, the seasons and height and pushes a flying dragon off its line. Terralith and Tectonic shape the terrain; Towers of the Wild, Sky Villages, Towns and Towers, When Dungeons Arise, Better Archeology and YUNG's Better dungeons, mineshafts, strongholds, temples, monuments, fortresses and witch huts fill it.
 
 Before you can fly, Small Ships builds you a ship, with a Viking knarr, longship and transport drakkar among them. Xaero's Minimap and World Map, Nature's Compass, Explorer's Compass and Waystones help you find your way, and Lootr gives every player their own loot in every structure chest. Towers, sky villages and treasure rooms can hold roost maps, saddles and Gronckle Iron.
 
-<img src="branding/header-3-village.png" alt="Build a Village" width="100%">
+<img src="branding/header-3-village.gif" alt="Build a Village" width="100%">
 
 MineColonies turns your camp into a living settlement. Place a town hall, recruit citizens, and put builders, farmers, fishers, cooks and guards to work, with Stylecolonies for extra building styles and TownTalk for citizen voices.
 
 For everything you build by hand: the full Macaw's set (roofs, bridges, doors, windows, paths, stairs, trapdoors, fences and lights), Handcrafted, Chipped, Supplementaries, Amendments, Storage Drawers, Sophisticated Backpacks, Comforts, Trading Post and Goblin Traders.
 
-<img src="branding/header-4-food.png" alt="Farm, Fish and Feast" width="100%">
+<img src="branding/header-4-food.gif" alt="Farm, Fish and Feast" width="100%">
 
 Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats, kegs for mead and cheese from Brewin' and Chewin', deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
 
-<img src="branding/header-5-quests.png" alt="Guided by Quests" width="100%">
+<img src="branding/header-5-quests.gif" alt="Guided by Quests" width="100%">
 
 ### Questlines
 
@@ -90,7 +90,7 @@ Nine side chapters can be done at any time:
 | **Dragon Races** | 15 | The race tracks in the sky and out at sea: how a race works, a bronze, a silver and a gold trophy to win, a race by night and one on a Night Fury, then rings, arrows and ring tools for a course of your own. |
 | **Defenders of the Edge** | 16 | Raiders and their captains, fought at the wall, in their own camps and from the back of a dragon; cannons to build, fire and take to sea; and three enemies worth travelling for: the Iceologer, the Illusioner and the Wildfire in its citadel. Finish any five of eight. |
 
-<img src="branding/header-6-more.png" alt="Also in the Pack" width="100%">
+<img src="branding/header-6-more.gif" alt="Also in the Pack" width="100%">
 
 - **Looks and sound:** Distant Horizons, Iris with Complementary Reimagined and Euphoria Patches, Dynamic Trees, Living Wind, Snow! Real Magic!, Auroras, AmbientSounds, Sound Physics Remastered and a main menu of its own.
 - **A harder start:** Primitive Start puts bone tools before stone: logs need an axe, sticks come from leaves, and iron needs a copper-reinforced pickaxe. More Interactions adds food poisoning from raw meat, squids that harry boats, feather plucking and shearing with a sword, Improved Slimes makes slimes tougher but weak to fire, and Enchantment Enhancements adds seventeen enchantments and eight curses.
@@ -109,7 +109,7 @@ The pack is built for small groups. One FTB Teams party shares a quest book and,
 
 Each release comes with a ready-made server pack without the client-only mods, and it can also be built with one command. [`SERVER.md`](SERVER.md) covers getting it, the settings it ships, Distant Horizons on a server, and how teams, claims and colonies fit together.
 
-<img src="branding/header-7-start.png" alt="Getting Started" width="100%">
+<img src="branding/header-7-start.gif" alt="Getting Started" width="100%">
 
 ### Installing
 
@@ -173,7 +173,7 @@ To play an unreleased version, zip `manifest.json`, `modlist.html` and the `over
 | `server/` | Server pack builder, the list of client-only mods and server-only settings |
 | `tools/` | Mod list data, the script that builds `MODS.md` from it and checks the settings that name pack files or the version, the default keys and the quest book's item counts, titles and links (`python3 tools/build_modlist.py --check`), the script that looks for keys two mods share (`python3 tools/check_keys.py`), the script that builds the dragon species files and the favourite-food advancement, the script that writes the fireproofing recipes for every piece of gear in the pack, the script that draws the dragon egg textures, the script that gives two MineColonies guards a voice, the script that checks CurseForge for mod updates (`python3 tools/check_updates.py`), the script that finds items nobody can get (`python3 tools/check_sources.py`), the scripts that start the server pack and the real game to test them (`tools/test_server.sh` and `python3 tools/test_client.py`), the script that builds everything a release needs (`python3 tools/build_release.py`), and the script that renders the art (`node tools/build_branding.js`, which needs Playwright, gifenc and pngjs) |
 | `.github/workflows/` | Runs `python3 tools/build_modlist.py --check` on every push, and drafts a release with both zips when a version tag is pushed |
-| `branding/` | Icon, banners, section headers, badges and the main menu preview. All of it is pixel art drawn by the code in `branding/src/`, which also draws the main menu images in `overrides/config/fancymenu/assets/`; the pixel fonts there are under the SIL Open Font Licence |
+| `branding/` | Icon, banners, section headers, badges and the main menu preview. The ones that move are GIFs, each next to a PNG of its first frame. All of it is pixel art drawn by the code in `branding/src/`, which also draws the main menu images in `overrides/config/fancymenu/assets/`; the pixel fonts there are under the SIL Open Font Licence |
 | `profileImage/` | Pack icon |
 | `SERVER.md` | Building and running a server |
 | `CHANGELOG.md` | What changed in each version |
@@ -184,7 +184,7 @@ Mod jars are not stored here. Worlds, logs, caches and other per-machine files a
 
 </details>
 
-<img src="branding/header-8-credits.png" alt="Credits" width="100%">
+<img src="branding/header-8-credits.gif" alt="Credits" width="100%">
 
 Every mod belongs to its author; the full list, with what each one does and who made it, is in the [mod list](MODS.md). Special thanks to MrMagister for Book of Dragons. The default shader is [Complementary Reimagined](https://www.complementary.dev) by EminGT, with [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) by SpacEagle17.
 
