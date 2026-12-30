@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "pit_dinner": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "buried_delight:ember_roots",
+              "buried_delight:ash_bread",
+              "buried_delight:sand_baked_bread",
+              "buried_delight:leaf_wrapped_salmon",
+              "buried_delight:moss_smoked_salmon",
+              "buried_delight:pit_chicken",
+              "buried_delight:beggars_chicken",
+              "buried_delight:pulled_pork_parcel",
+              "buried_delight:pit_roast"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

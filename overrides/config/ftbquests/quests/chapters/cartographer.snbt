@@ -1869,5 +1869,93 @@
 			x: 9.0d
 			y: -8.0d
 		}
+		{
+			dependencies: [
+				"09F005A0CAA33B4B"
+				"53819A1B4628BFB0"
+			]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:cherry_leaves" }
+			id: "01345820440E8AB9"
+			optional: true
+			rewards: [
+				{
+					id: "1D9063A5F9CB98C0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3383067F9CAF78BB"
+					item: { count: 1, id: "minecraft:brush" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "340E8280512B6A89"
+					structure: "beyond_the_clouds:floating_islands"
+					type: "structure"
+				}
+			]
+			x: 19.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["01345820440E8AB9"]
+			icon: { id: "beyond_the_clouds:floatberries" }
+			id: "1D5C797B20D3176C"
+			optional: true
+			rewards: [
+				{
+					id: "2761485E65879D3B"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1CE7FB7503CC8A71"
+					item: { count: 2, id: "beyond_the_clouds:floatberries" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:eat_floatberry"
+					criterion: ""
+					icon: { id: "beyond_the_clouds:floatberries" }
+					id: "0F46C4C8A0680799"
+					type: "advancement"
+				}
+			]
+			x: 20.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1D5C797B20D3176C"]
+			icon: { id: "minecraft:bone_meal" }
+			id: "1DDB3A6CF4A7C95B"
+			optional: true
+			rewards: [
+				{
+					id: "0E45B7BF19972CB1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0FEC683B8D3F09FD"
+					item: { count: 6, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0285D5C42828028A"
+					item: { count: 16, id: "beyond_the_clouds:floatberries" }
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 3.5d
+		}
 	]
 }

@@ -2,6 +2,14 @@
   "replace": false,
   "values": [
     {
+      "id": "beyond_the_clouds:gaseous_vent",
+      "required": false
+    },
+    {
+      "id": "beyond_the_clouds:active_gaseous_vent",
+      "required": false
+    },
+    {
       "id": "beyondthebond:debug_gender_stick",
       "required": false
     },

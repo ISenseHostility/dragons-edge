@@ -48,7 +48,7 @@ Book of Dragons runs on FAUNA Engine. Naturalist, Critters and Companions, Frien
 
 <img src="branding/header-2-explore.gif" alt="Explore" width="100%">
 
-A world made to be seen from the air, with wind that changes with the weather, the seasons and height and pushes a flying dragon off its line. Terralith and Tectonic shape the terrain; Towers of the Wild, Sky Villages, Towns and Towers, When Dungeons Arise, Better Archeology and YUNG's Better dungeons, mineshafts, strongholds, temples, monuments, fortresses and witch huts fill it.
+A world made to be seen from the air, with wind that changes with the weather, the seasons and height and pushes a flying dragon off its line. Terralith and Tectonic shape the terrain; Towers of the Wild, Sky Villages, Towns and Towers, When Dungeons Arise, Better Archeology and YUNG's Better dungeons, mineshafts, strongholds, temples, monuments, fortresses and witch huts fill it, and Beyond The Clouds hangs clusters of floating islands high above.
 
 Before you can fly, Small Ships builds you a ship, with a Viking knarr, longship and transport drakkar among them. Xaero's Minimap and World Map, Nature's Compass, Explorer's Compass and Waystones help you find your way, and Lootr gives every player their own loot in every structure chest. Towers, sky villages and treasure rooms can hold roost maps, saddles and Gronckle Iron.
 
@@ -60,19 +60,19 @@ For everything you build by hand: the full Macaw's set (roofs, bridges, doors, w
 
 <img src="branding/header-4-food.gif" alt="Farm, Fish and Feast" width="100%">
 
-Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats, kegs for mead and cheese from Brewin' and Chewin', deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
+Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats, kegs for mead and cheese from Brewin' and Chewin', dinners buried over hot stones with Buried Delight, deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
 
 <img src="branding/header-5-quests.gif" alt="Guided by Quests" width="100%">
 
 ### Questlines
 
-A quest book with **621 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
+A quest book with **628 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
 
 | # | Questline | Quests | What it covers |
 |:-:|---|:-:|---|
 | 1 | **Landfall** | 34 | The first day and night, then food, then iron: bone tools, shelter, a campfire, a bone shield, a farm, fishing, livestock and a kitchen. Iron takes a copper-reinforced pickaxe, and getting it brings the travelling Hooligan merchant who sells the Book of Dragons. Optional quests sail a Viking knarr and longship. |
 | 2 | **The Book of Dragons** | 74 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. Optional keeping quests cover naming, feeding, shearing and washing a dragon, a feeder that does the feeding for you, and taming a second species; optional scale quests craft each species' scales into something useful and fireproof your gear with Fireproof Scalemail; optional bonding quests cover a dragon's personality, games, Draconic Roots and potions (Fatebrew, Alpha's Essence and the albino and melanistic essences), breeding and hatching an egg, rare white and black scales, and a King of Dragons. Optional quests also photograph five species, hang scales on a trophy wall, and find, tame and craft with the eleventh species, the Spatripper. |
-| 3 | **Cartographer** | 63 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country, villages of the world and dragon roosts. Ends above the clouds at a sky village. |
+| 3 | **Cartographer** | 66 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country, villages of the world and dragon roosts. Optional quests land on a floating island and grow what is found there. Ends above the clouds at a sky village. |
 | 4 | **Founding a Village** | 54 | Found a MineColonies colony and grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons. |
 | 5 | **Chief** | 69 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. Optional quests ask for a dragon stat trained to rank A, eggs hatched from three species, a photograph of every species, a kitchen, a nether mine, a stable, a gatehouse, the Undertaker's work and raider outposts. |
 
@@ -80,7 +80,7 @@ Nine side chapters can be done at any time:
 
 | Chapter | Quests | What it covers |
 |---|:-:|---|
-| **Hearth** | 85 | The garden, the kitchen (down to ice cream and jelly in all eight flavours), the cellar (kegs, cheese and brews), the fishing shed, the home and the weather. |
+| **Hearth** | 89 | The garden, the kitchen (down to ice cream and jelly in all eight flavours), dinners cooked in the ground, the cellar (kegs, cheese and brews), the fishing shed, the home and the weather. |
 | **Wilds** | 99 | Spotting animals by habitat, from forest deer to whale sharks, photography, the sea (crab pots, lobsters, shipwrecks, a wreck run aground, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples, Rare Ice and the Nether fortress) and the deep places (trial chambers, ancient cities, mansions, bastions and End cities). |
 | **Craft** | 36 | The forge (Epic Knights steel, chainmail and plate), the enchanter (with new enchantments and curses), spawners and trade. |
 | **Festivals** | 19 | Snoggletog at midwinter (festive lanterns, candles, buntings for the Great Hall, a wrapped present and a feast with mead), Thawfest in spring (flags and pinwheels, a fishing contest, archery, kite flying and a dragon race between a village, a tower and a roost) and Dreadfall in autumn (carved lanterns, a costume, tales and treats by the fire, and a pie nobody asks about). All three are open all year. |

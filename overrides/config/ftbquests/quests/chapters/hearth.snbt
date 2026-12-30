@@ -2504,5 +2504,126 @@
 			x: 9.0d
 			y: -2.5d
 		}
+		{
+			dependencies: ["3AD0B51802D3A55E"]
+			hide_dependency_lines: true
+			icon: { id: "buried_delight:fire_stones" }
+			id: "13ED46B2F823BA64"
+			optional: true
+			rewards: [
+				{
+					id: "2152736E1D860F8F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "22D54A3BE584D45F"
+					item: { count: 4, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "25C13D397352C2EC"
+					item: { count: 1, id: "buried_delight:fire_stones" }
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: -5.5d
+		}
+		{
+			dependencies: ["13ED46B2F823BA64"]
+			icon: { id: "buried_delight:pit_roast" }
+			id: "1B4AE7C7FAAD28A5"
+			optional: true
+			rewards: [
+				{
+					id: "035C4D41FBE77A9F"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "37022A65854BAF7F"
+					item: { count: 4, id: "farmersdelight:onion" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:pit_dinner"
+					criterion: ""
+					icon: { id: "buried_delight:pit_roast" }
+					id: "0A336A08E2FA659E"
+					type: "advancement"
+				}
+			]
+			x: 12.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1B4AE7C7FAAD28A5"]
+			icon: { id: "buried_delight:beggars_chicken" }
+			id: "1E61E536ACBF06E5"
+			optional: true
+			rewards: [
+				{
+					id: "2ABC3780E9DD5C9A"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "250EB698E0903A84"
+					item: { count: 4, id: "farmersdelight:rich_soil" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3CE77C630632F861"
+					item: { count: 1, id: "buried_delight:beggars_chicken" }
+					type: "item"
+				}
+				{
+					id: "10D51E16738D4AA2"
+					item: { count: 1, id: "buried_delight:moss_smoked_salmon" }
+					type: "item"
+				}
+				{
+					id: "3F0C7658B0ABD2D3"
+					item: { count: 1, id: "buried_delight:sand_baked_bread" }
+					type: "item"
+				}
+			]
+			x: 14.25d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1B4AE7C7FAAD28A5"]
+			icon: { id: "buried_delight:charred_leftovers" }
+			id: "30FEC78843BFF633"
+			optional: true
+			rewards: [
+				{
+					id: "2E62104D8D926621"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "25FD84F7952EEF95"
+					item: { count: 4, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "32239A3FC24AD521"
+					item: { count: 1, id: "buried_delight:charred_leftovers" }
+					type: "item"
+				}
+			]
+			x: 12.75d
+			y: -4.0d
+		}
 	]
 }

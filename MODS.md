@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="branding/badges/mods.png" alt="226 mods" height="50">
+  <img src="branding/badges/mods.png" alt="228 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.16.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.17.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 226 mods, resource packs and shaders in Dragon's Edge 1.16.0, grouped by what they do in the pack.<br>
+  All 228 mods, resource packs and shaders in Dragon's Edge 1.17.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -26,8 +26,8 @@
 <br>
 
 <p align="center">
-  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>12</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>22</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
-  <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>9</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>9</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
+  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>12</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>23</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
+  <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>10</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>9</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
   <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>16</sub><br>
   <a href="#libs">Libraries</a>&nbsp;<sub>43</sub>
 </p>
@@ -69,6 +69,7 @@ Terrain, biomes and the places worth flying to.
 | [**Tectonic**](https://www.curseforge.com/minecraft/mc-mods/tectonic) | Bigger mountains, deeper valleys and more dramatic terrain. | Apollo |
 | [**Towers of the Wild Modded**](https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-modded) | Towers in nearly every biome, with loot at the top. | celsiusqc |
 | [**Sky Villages**](https://www.curseforge.com/minecraft/mc-mods/sky-villages-forge) | Villages on floating islands above the clouds. | Aureljz |
+| [**Beyond The Clouds**](https://www.curseforge.com/minecraft/mc-mods/beyond-the-clouds) | Clusters of floating islands high above the overworld, in six styles: plain, lake, cherry, dark oak, mossy and swamp. Floatberries, brushed out of the suspicious sand on the lake islands and grown on bushes, lift you up and let you float back down. | SENSE |
 | [**Towns and Towers**](https://www.curseforge.com/minecraft/mc-mods/towns-and-towers) | Varied villages and pillager outposts for every kind of biome. | Biban\_Auriu |
 | [**When Dungeons Arise**](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise) | Huge structures to raid: fortresses, ships, keeps and towers. | Aureljz |
 | [**YUNG's Better Dungeons**](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons-neoforge) | Vanilla dungeons replaced with larger, themed ones. | YUNGNICKYOUNG |
@@ -166,6 +167,7 @@ Crops, fishing, cooking and brewing.
 |:--|:--|:--|
 | [**Farmer's Delight**](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | Cooking pots, cutting boards, new crops and dozens of meals. | vectorwing |
 | [**Brewin' and Chewin'**](https://www.curseforge.com/minecraft/mc-mods/brewin-and-chewin) | Kegs for mead, beer and cheese. | lumpazl |
+| [**Buried Delight**](https://www.curseforge.com/minecraft/mc-mods/buried-delight) | Cook by burying your food: light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. Nine dishes, and mud, sand and moss each give them a bonus of their own. | SENSE |
 | [**Aquaculture 2**](https://www.curseforge.com/minecraft/mc-mods/aquaculture) | Deeper fishing: dozens of fish, tackle, lures and fillet knives. | Shadow |
 | [**Aquaculture Delight**](https://www.curseforge.com/minecraft/mc-mods/aquaculture-delight) | Cook Aquaculture's fish in Farmer's Delight recipes. | NoCube |
 | [**Fisherman's Trap**](https://www.curseforge.com/minecraft/mc-mods/fishermans-trap) | A trap that catches fish while you are away. | TooManyKitKats |
@@ -206,7 +208,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 621 quests in fourteen chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 628 quests in fourteen chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |

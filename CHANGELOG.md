@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.17.0
+
+There is land above the clouds now, and dinner under the ground: two new mods with seven quests of their own. This version also makes the cannon quest count as it should and brings newer versions of fourteen mods. Worlds from 1.16.0 carry on as they are.
+
+**New mods**
+- Beyond The Clouds: clusters of floating islands high above the overworld, in six styles, about one cluster to every 960 by 960 blocks. The suspicious sand on the lake islands can hold floatberries. Eat them to float up and drift back down, or plant them to grow more.
+- Its gaseous vents, which lift you on a column of rising air, are only in the creative inventory for now, so JEI does not list them.
+- Buried Delight: cook by burying your food. Light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. There are nine dishes, and three of them need the right ground: mud, sand or moss. JEI shows them all.
+- In a world you already have, the floating islands appear only in land nobody has visited yet.
+
+**More quests**
+- Cartographer: set foot on a floating island, eat a floatberry and gather a crop of them.
+- Hearth: craft fire stones, cook a dinner in the ground, cook one each in mud, moss and sand, and leave one in too long.
+- 628 quests in all, up from 621. All seven are optional, and quests you have finished stay finished.
+
+**Fixes**
+- Fire! in Defenders of the Edge now counts when you light the cannon with flint and steel. The cannon did not know who had lit it, so the kill usually went to nobody. Moonlight Lib 3.9.12 puts that right.
+
+**Updates**
+- Towers of the Wild Modded 1.1.6: the tower advancements no longer all unlock when you join a world. Each one waits until you reach that tower.
+- Crustaceans 1.6.1: lobsters stay in the water, and pufferfish leave lobsters and crabs alone.
+- Food Enhancements 21.1.10: apple pie and mulled cider, and milk straight from the cow into a glass bottle. Pies can go on the compost heap.
+- Primitive Start 21.1.11: Naturalist's ducks, ostriches and turkeys can be plucked, more kinds of animals drop extra bones, and improvised planks turn back into sticks.
+- More Interactions 21.1.5: a pickaxe no longer cracks bricks when you want to use what is in your other hand, such as a shield or a painting. With a sword and shears, the shears now do the shearing.
+- Enchantment Enhancements 1.12.2: Enduring and Curse of Detonation work on tridents you have thrown.
+- Double Doors 7.7: double doors open together with any redstone signal.
+- Improved Slimes 21.1.0.6: a fix for its stronger magma cubes, which this pack keeps switched off.
+- Collective 9.11, Jade 15.11.0, Sophisticated Backpacks 3.26.30, Sophisticated Core 1.5.56 and Supplementaries 4.1.10.
+- Book of Dragons stays at 1.4.2 and FAUNA Engine at 1.3, because Beyond the Bond and Draggle-Tail Utils do not work with the newer ones yet. Please do not update them yourself.
+
 ## 1.16.0
 
 The raiders are coming, and now there is a chapter for it. This version also brings an autumn festival, a few small quests by the sea and in the kitchen, and newer versions of thirteen mods. Worlds from 1.15.0 carry on as they are.

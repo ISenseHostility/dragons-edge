@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "eat_floatberry": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "beyond_the_clouds:floatberries"
+        }
+      }
+    }
+  }
+}

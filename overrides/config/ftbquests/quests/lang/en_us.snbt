@@ -1230,6 +1230,27 @@
 	]
 	quest.7F46EC5EEE14BD44.quest_subtitle: "Craft a spyglass"
 	quest.7F46EC5EEE14BD44.title: "A Closer Look"
+	quest.01345820440E8AB9.quest_desc: [
+		"Whole islands hang up there with nothing under them: a meadow, a pond, a cherry tree, a scrap of swamp. Land your dragon on one and have a look around."
+		""
+		"They come in clusters, high above the clouds, so this opens once you have taken off in The Book of Dragons. An Explorer's Compass knows them as Floating Islands. This counts as soon as you set foot on one."
+	]
+	quest.01345820440E8AB9.quest_subtitle: "Set foot on a floating island"
+	quest.01345820440E8AB9.title: "Adrift"
+	quest.1D5C797B20D3176C.quest_desc: [
+		"Some of the smallest islands are little more than a pond. Brush the suspicious sand on its bed and a floatberry may come out. If the first pond has none, try the next one."
+		""
+		"Eat it and you rise for ten seconds, then drift back down without a scratch. Look up first: a roof or a dragon in the way spoils the fun."
+	]
+	quest.1D5C797B20D3176C.quest_subtitle: "Eat a floatberry"
+	quest.1D5C797B20D3176C.title: "Light Lunch"
+	quest.1DDB3A6CF4A7C95B.quest_desc: [
+		"Floatberries grow just as well at home as in the sky. Plant one on grass, dirt or farmland, give it light, and pick two or three whenever the bush is ripe. Bone meal hurries it along."
+		""
+		"Keep a few in your pocket on a long flight, in case you and your saddle part ways."
+	]
+	quest.1DDB3A6CF4A7C95B.quest_subtitle: "Gather 16 floatberries"
+	quest.1DDB3A6CF4A7C95B.title: "Bumper Crop"
 	chapter.3E75DF048785092F.chapter_subtitle: ["Turn empty ground into a living village, with room for dragons."]
 	chapter.3E75DF048785092F.title: "Founding a Village"
 	quest.029988953A16BB80.quest_desc: [
@@ -2422,6 +2443,34 @@
 	]
 	quest.606D5A4B2F3E0031.quest_subtitle: "Eat jelly in all eight flavours"
 	quest.606D5A4B2F3E0031.title: "It Moves by Itself"
+	quest.13ED46B2F823BA64.quest_desc: [
+		"Before Berk had ovens, it had holes in the ground. Three cobblestones and a lump of coal make fire stones."
+		""
+		"Dig a hole one block deep with solid ground on all four sides, put the stones at the bottom and light them with flint and steel. Then mind your feet."
+	]
+	quest.13ED46B2F823BA64.quest_subtitle: "Craft fire stones"
+	quest.13ED46B2F823BA64.title: "Hot Rocks"
+	quest.1B4AE7C7FAAD28A5.quest_desc: [
+		"Put the food on the hot stones piece by piece, lay leaves over it and cover the hole with dirt. Thin steam means it is cooking. When the steam is thick, dig dinner up with a shovel."
+		""
+		"Two pieces of beef or mutton, a potato, a carrot and an onion make a Pit Roast for three. Two lumps of dough make Ash Bread. JEI shows the rest."
+	]
+	quest.1B4AE7C7FAAD28A5.quest_subtitle: "Cook a dinner in the ground"
+	quest.1B4AE7C7FAAD28A5.title: "Dig In"
+	quest.1E61E536ACBF06E5.quest_desc: [
+		"The ground is half the recipe. Two chickens, a mushroom and some rice buried in mud come up as Beggar's Chicken. Two salmon with sweet berries and kelp smoke in moss, and dough bakes crisp in sand."
+		""
+		"A pit has four walls and a cover. At least three of those five have to be the right kind of ground."
+	]
+	quest.1E61E536ACBF06E5.quest_subtitle: "Cook a dish in mud, one in moss and one in sand"
+	quest.1E61E536ACBF06E5.title: "Down to Earth"
+	quest.30FEC78843BFF633.quest_desc: [
+		"Black smoke means you forgot about it. Five minutes after a dinner is ready, there is only charcoal left."
+		""
+		"It is not wasted. Charred Leftovers burn in a furnace and rot nicely on the compost heap. Gobber asks for seconds."
+	]
+	quest.30FEC78843BFF633.quest_subtitle: "Leave a dinner in the ground too long"
+	quest.30FEC78843BFF633.title: "Well Done"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
 	chapter.336D65E59A5AD073.title: "Wilds"
 	quest.013F8BFF7194142E.quest_desc: [
