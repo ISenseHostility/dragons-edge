@@ -16,6 +16,18 @@
 **Fixes**
 - Fire! in Defenders of the Edge now counts when you light the cannon with flint and steel. The cannon did not know who had lit it, so the kill usually went to nobody. Moonlight Lib 3.9.12 puts that right.
 
+**Updates**
+- Towers of the Wild Modded 1.1.6: the tower advancements no longer all unlock when you join a world. Each one waits until you reach that tower.
+- Crustaceans 1.6.1: lobsters stay in the water, and pufferfish leave lobsters and crabs alone.
+- Food Enhancements 21.1.10: apple pie and mulled cider, and milk straight from the cow into a glass bottle. Pies can go on the compost heap.
+- Primitive Start 21.1.11: Naturalist's ducks, ostriches and turkeys can be plucked, more kinds of animals drop extra bones, and improvised planks turn back into sticks.
+- More Interactions 21.1.5: a pickaxe no longer cracks bricks when you want to use what is in your other hand, such as a shield or a painting. With a sword and shears, the shears now do the shearing.
+- Enchantment Enhancements 1.12.2: Enduring and Curse of Detonation work on tridents you have thrown.
+- Double Doors 7.7: double doors open together with any redstone signal.
+- Improved Slimes 21.1.0.6: a fix for its stronger magma cubes, which this pack keeps switched off.
+- Collective 9.11, Jade 15.11.0, Sophisticated Backpacks 3.26.30, Sophisticated Core 1.5.56 and Supplementaries 4.1.10.
+- Book of Dragons stays at 1.4.2 and FAUNA Engine at 1.3, because Beyond the Bond and Draggle-Tail Utils do not work with the newer ones yet. Please do not update them yourself.
+
 ## 1.16.0
 
 The raiders are coming, and now there is a chapter for it. This version also brings an autumn festival, a few small quests by the sea and in the kitchen, and newer versions of thirteen mods. Worlds from 1.15.0 carry on as they are.
