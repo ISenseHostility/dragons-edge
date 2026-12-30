@@ -13,6 +13,9 @@
 - Hearth: craft fire stones, cook a dinner in the ground, cook one each in mud, moss and sand, and leave one in too long.
 - 628 quests in all, up from 621. All seven are optional, and quests you have finished stay finished.
 
+**Fixes**
+- Fire! in Defenders of the Edge now counts when you light the cannon with flint and steel. The cannon did not know who had lit it, so the kill usually went to nobody. Moonlight Lib 3.9.12 puts that right.
+
 ## 1.16.0
 
 The raiders are coming, and now there is a chapter for it. This version also brings an autumn festival, a few small quests by the sea and in the kitchen, and newer versions of thirteen mods. Worlds from 1.15.0 carry on as they are.

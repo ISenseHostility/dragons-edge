@@ -249,7 +249,8 @@ server ride Tester dismount
 server kill @e[type=bookofdragons:gronckle]
 server kill @e[tag=raider]
 
-# A cannon, lit with flint and steel. The one that lights it gets the credit for what the ball hits.
+# A cannon, lit with flint and steel. The one that lights it gets the credit for what the ball hits. Moonlight Lib
+# before 3.9.12 did not tell the cannon who that was, so look for the name as well.
 server advancement revoke Tester only dragonsedge:cannon_kill
 server clear Tester
 server kill @e[type=item]
@@ -263,6 +264,8 @@ key 1
 wait 2
 click 3
 wait 1
+server execute in minecraft:overworld if data block 1000 251 970 ignited_by run say The cannon knows who lit it.
+expect The cannon knows who lit it.
 shot cannon
 wait 2
 server execute as @a[advancements={dragonsedge:cannon_kill=true}] run say The cannonball counted.
