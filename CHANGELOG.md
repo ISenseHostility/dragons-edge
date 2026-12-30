@@ -2,6 +2,8 @@
 
 ## 1.17.0
 
+There is land above the clouds now, and dinner under the ground: two new mods with seven quests of their own. This version also makes the cannon quest count as it should and brings newer versions of fourteen mods. Worlds from 1.16.0 carry on as they are.
+
 **New mods**
 - Beyond The Clouds: clusters of floating islands high above the overworld, in six styles, about one cluster to every 960 by 960 blocks. The suspicious sand on the lake islands can hold floatberries. Eat them to float up and drift back down, or plant them to grow more.
 - Its gaseous vents, which lift you on a column of rising air, are only in the creative inventory for now, so JEI does not list them.
