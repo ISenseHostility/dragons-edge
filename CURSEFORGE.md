@@ -31,7 +31,7 @@ Each badge gives a width as well as a height: CurseForge drops an image's height
 <p><strong>Explore a wild world, befriend dragons, and build a village worth coming home to.</strong></p>
 <p>Dragon's Edge is a <em>How to Train Your Dragon</em> modpack built around <a href="https://www.curseforge.com/minecraft/mc-mods/book-of-dragons">Book of Dragons</a>. You wash ashore with nothing. By the end you ride a dragon whose trust you earned, over a village you founded.</p>
 <p>There is no tech tree, no gear grind and no rush. Progress is measured by how far you have flown and what you have built.</p>
-<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>228 mods</strong>, <strong>628 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
+<ul><li><strong>Minecraft</strong> 1.21.1</li><li><strong>NeoForge</strong> 21.1.268</li><li><strong>231 mods</strong>, <strong>628 quests</strong></li><li><strong>8 GB RAM</strong> recommended</li></ul>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-1-dragons.gif" alt="Befriend Dragons" width="800"></p>
 <p>Book of Dragons is the heart of the pack. Dragons here are animals with their own temperaments, not mounts waiting to be clicked. Watch them, learn what each species wants, earn its trust, then fly.</p>
 <p>A tamed dragon sheds scales you can shear. Each species' scales craft into something of their own, from Monstrous Nightmare fire charges to the Whispering Death Pick, and Fireproof Scalemail makes your gear fireproof, as netherite is.</p>
@@ -42,7 +42,7 @@ Each badge gives a width as well as a height: CurseForge drops an image's height
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-3-village.gif" alt="Build a Village" width="800"></p>
 <p>MineColonies turns your camp into a living settlement. Place a town hall, recruit citizens, and put builders, farmers, fishers, cooks and guards to work. A full set of roofs, bridges, windows, furniture and decorative blocks is there for everything you build by hand, including a home for your dragons.</p>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-4-food.gif" alt="Farm, Fish and Feast" width="800"></p>
-<p>Farmer's Delight cooking, skewers and campfire treats, kegs for mead and cheese, dinners buried over hot stones, deep fishing with Aquaculture, crabs and lobsters, and seasons that change what grows.</p>
+<p>Farmer's Delight cooking, skewers and campfire treats, kegs for mead and cheese, dinners buried over hot stones, food left out for the sun, rain, snow and lightning to cook, deep fishing with Aquaculture, crabs and lobsters, and seasons that change what grows.</p>
 <p><img src="https://raw.githubusercontent.com/ISenseHostility/dragons-edge/main/branding/header-5-quests.gif" alt="Guided by Quests" width="800"></p>
 <p>A quest book with <strong>628 quests</strong> leads you through the pack without forcing an order. Every quest pays out something that fits it, and the gate quests let you choose your reward.</p>
 <p><strong>Five main questlines</strong></p>

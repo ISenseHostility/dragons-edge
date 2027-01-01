@@ -56,11 +56,11 @@ Before you can fly, Small Ships builds you a ship, with a Viking knarr, longship
 
 MineColonies turns your camp into a living settlement. Place a town hall, recruit citizens, and put builders, farmers, fishers, cooks and guards to work, with Stylecolonies for extra building styles and TownTalk for citizen voices.
 
-For everything you build by hand: the full Macaw's set (roofs, bridges, doors, windows, paths, stairs, trapdoors, fences and lights), Handcrafted, Chipped, Supplementaries, Amendments, Storage Drawers, Sophisticated Backpacks, Comforts, Trading Post and Goblin Traders.
+For everything you build by hand: the full Macaw's set (roofs, bridges, doors, windows, paths, stairs, trapdoors, fences and lights), Handcrafted, Chipped, Supplementaries, Amendments, Simple Spikes for your defences, the Wand of Variance to mix plain walls, Storage Drawers, Sophisticated Backpacks, Comforts, Trading Post and Goblin Traders.
 
 <img src="branding/header-4-food.gif" alt="Farm, Fish and Feast" width="100%">
 
-Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats, kegs for mead and cheese from Brewin' and Chewin', dinners buried over hot stones with Buried Delight, deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
+Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats, kegs for mead and cheese from Brewin' and Chewin', dinners buried over hot stones with Buried Delight, food cooked by the weather with Shepherd's Delight, deep fishing with Aquaculture 2 and Aquaculture Delight, Upgrade Aquatic, Fisherman's Trap, Fancy Crops, and Serene Seasons changing what grows.
 
 <img src="branding/header-5-quests.gif" alt="Guided by Quests" width="100%">
 

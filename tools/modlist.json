@@ -687,6 +687,22 @@
       "note": "Break one half of a double slab at a time."
     },
     {
+      "projectID": 662608,
+      "name": "Simple Spikes",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/simple-spikes",
+      "category": "village",
+      "note": "Spikes for walls, pits and mob farms, from bamboo and wood to netherite, on floors, walls and ceilings and under water. Colonists, villagers and pets walk around them."
+    },
+    {
+      "projectID": 1251630,
+      "name": "Wand of Variance",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/wand-of-variance",
+      "category": "village",
+      "note": "Turns a plain wall, floor or roof into a mix of the blocks you choose, a patch at a time. Stairs, slabs and logs keep their direction."
+    },
+    {
       "projectID": 398521,
       "name": "Farmer's Delight",
       "author": "vectorwing",
@@ -708,7 +724,15 @@
       "author": "SENSE",
       "url": "https://www.curseforge.com/minecraft/mc-mods/buried-delight",
       "category": "food",
-      "note": "Cook by burying your food: light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. Nine dishes, and mud, sand and moss each give them a bonus of their own."
+      "note": "Cook by burying your food: light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. Ten dishes, and mud, sand, moss and clay each do something of their own."
+    },
+    {
+      "projectID": 1915937,
+      "name": "Shepherd's Delight",
+      "author": "SENSE",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/shepherds-delight",
+      "category": "food",
+      "note": "Let the weather cook: food left on a Weather Rack under the open sky turns into something new in sunshine, rain, snow or lightning, and the Four Skies Pie takes one of each. Serene Seasons decides whether it rains or snows."
     },
     {
       "projectID": 60028,
@@ -1638,7 +1662,7 @@
       "author": "BlayTheNinth",
       "url": "https://www.curseforge.com/minecraft/mc-mods/balm",
       "category": "libs",
-      "note": "Required by Crafting Tweaks, Crustaceans, Enchantment Enhancements, Food Enhancements, Improved Slimes, Inventory Essentials, KleeSlabs, More Interactions, NetherPortalFix, Primitive Start, TrashSlot and Waystones."
+      "note": "Required by Crafting Tweaks, Crustaceans, Enchantment Enhancements, Food Enhancements, Improved Slimes, Inventory Essentials, KleeSlabs, More Interactions, NetherPortalFix, Primitive Start, Simple Spikes, TrashSlot, Wand of Variance and Waystones."
     },
     {
       "projectID": 522992,
@@ -1930,9 +1954,9 @@
     },
     {
       "projectID": 438332,
-      "name": "SuperMartijn642's Config Lib",
+      "name": "Papyrus Config Library",
       "author": "SuperMartijn642",
-      "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/papyrus-config-lib",
       "category": "libs",
       "note": "Required by Durability Tooltip."
     },

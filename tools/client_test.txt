@@ -248,6 +248,8 @@ expect Five raiders from dragonback counted.
 server ride Tester dismount
 server kill @e[type=bookofdragons:gronckle]
 server kill @e[tag=raider]
+# A dying dragon still pushes the player, who then misses the cannon.
+wait 2
 
 # A cannon, lit with flint and steel. The one that lights it gets the credit for what the ball hits. Moonlight Lib
 # before 3.9.12 did not tell the cannon who that was, so look for the name as well.
@@ -416,6 +418,63 @@ server effect clear Tester
 server effect give Tester minecraft:resistance infinite 4 true
 server clear Tester
 server execute in minecraft:overworld run fill 1000 253 980 1008 273 988 minecraft:air
+
+# Clay-Baked Ham, which Buried Delight got later than the quests, counts as a dinner for Dig In too.
+server advancement revoke Tester only dragonsedge:pit_dinner
+server clear Tester
+server give Tester buried_delight:clay_baked_ham
+wait 1
+server execute as @a[advancements={dragonsedge:pit_dinner=true}] run say The ham is a dinner.
+expect The ham is a dinner.
+
+# Shepherd's Delight: kelp on a Weather Rack dries in the sun, and lightning turns the beef next to it into a
+# Thunder Steak. The food is on the rack from the start, for the same reason as the food in the pit.
+server clear Tester
+server execute in minecraft:overworld run fill 996 250 964 1004 250 974 minecraft:stone
+server execute in minecraft:overworld run setblock 1000 251 969 shepherdsdelight:weather_rack{Slots:[{Slot:0b,Item:{id:"minecraft:kelp",count:1}},{Slot:1b,Item:{id:"minecraft:beef",count:1}}]}
+server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 30
+server tick sprint 1300
+expect Sprint completed
+server execute in minecraft:overworld run summon minecraft:lightning_bolt 1000.5 251 971.5
+wait 3
+shot weather-rack
+click 3
+wait 1
+server execute if items entity Tester container.* minecraft:dried_kelp run say The sun dried the kelp.
+expect The sun dried the kelp.
+server execute if items entity Tester container.* shepherdsdelight:thunder_steak run say Lightning cooked the steak.
+expect Lightning cooked the steak.
+server execute in minecraft:overworld run fill 996 251 964 1004 256 974 minecraft:air
+
+# Simple Spikes hurt whatever stands on them, and MineColonies has to know them as something to walk around.
+server execute in minecraft:overworld run setblock 1000 251 969 simple_spikes:iron_spikes
+server execute in minecraft:overworld run summon minecraft:husk 1000.5 251.6 969.5 {Silent:1b,Tags:["spiked"],attributes:[{id:"minecraft:generic.movement_speed",base:0.0d}]}
+wait 1
+server execute if entity @e[tag=spiked,nbt=!{Health:20.0f}] run say The spikes hurt.
+expect The spikes hurt.
+shot spikes
+server execute in minecraft:overworld if block 1000 251 969 #minecolonies:dangerousblocks run say Colonists keep off the spikes.
+expect Colonists keep off the spikes.
+server execute in minecraft:overworld run setblock 1000 251 969 minecraft:air
+server kill @e[tag=spiked]
+wait 2
+
+# The Wand of Variance turns a plain wall into a mix, from a distance, and gives back the blocks it takes out.
+server execute in minecraft:overworld run fill 998 251 974 1002 255 974 minecraft:stone_bricks
+server item replace entity Tester container.0 with wandofvariance:wand_of_variance[container=[{slot:36,item:{id:"minecraft:stone_bricks"}},{slot:37,item:{id:"minecraft:cracked_stone_bricks"}},{slot:38,item:{id:"minecraft:mossy_stone_bricks"}}]]
+server give Tester minecraft:cracked_stone_bricks 64
+server give Tester minecraft:mossy_stone_bricks 64
+server execute in minecraft:overworld run tp Tester 1000.5 251 966.5 0 0
+key 1
+wait 1
+click 3
+wait 3
+shot wand
+server execute in minecraft:overworld unless block 1000 253 974 minecraft:stone_bricks unless block 1000 253 974 minecraft:air if items entity Tester container.* minecraft:stone_bricks run say The wall is a mix.
+expect The wall is a mix.
+server execute in minecraft:overworld run fill 998 251 974 1002 255 974 minecraft:air
+server execute in minecraft:overworld run fill 996 250 964 1004 250 974 minecraft:grass_block
+server clear Tester
 
 # A sky track where the world put one. The straight kind has start rings that cannot be won and have no
 # prize, and the pack mends them when a player comes near. This may be the other kind, so one such ring
