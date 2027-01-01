@@ -2625,5 +2625,154 @@
 			x: 12.75d
 			y: -4.0d
 		}
+		{
+			dependencies: ["3AD0B51802D3A55E"]
+			hide_dependency_lines: true
+			icon: { id: "shepherdsdelight:weather_rack" }
+			id: "411A4EF25903639A"
+			optional: true
+			rewards: [
+				{
+					id: "7706729BCDB08DE0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2755825C05337D6E"
+					item: { count: 4, id: "farmersdelight:tomato" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6BC9DEBD65531E95"
+					item: { count: 1, id: "shepherdsdelight:weather_rack" }
+					type: "item"
+				}
+			]
+			x: 12.75d
+			y: -9.0d
+		}
+		{
+			dependencies: ["411A4EF25903639A"]
+			icon: { id: "shepherdsdelight:sun_dried_tomatoes" }
+			id: "3879FBBBAD525493"
+			optional: true
+			rewards: [
+				{
+					id: "1492C9957E2269D2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4427817006030EA3"
+					item: { count: 4, id: "minecraft:dried_kelp" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:sun_food"
+					criterion: ""
+					icon: { id: "shepherdsdelight:sun_dried_tomatoes" }
+					id: "4EEE73CEE8035D95"
+					type: "advancement"
+				}
+			]
+			x: 14.25d
+			y: -10.5d
+		}
+		{
+			dependencies: ["411A4EF25903639A"]
+			icon: { id: "shepherdsdelight:raindrop_cake" }
+			id: "71FDA7F2B69C1ED2"
+			optional: true
+			rewards: [
+				{
+					id: "67860B3B6BA539EC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "40006DE5C5612BA7"
+					item: { count: 1, id: "minecraft:lightning_rod" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "18C20144388409D6"
+					item: { count: 1, id: "shepherdsdelight:raindrop_cake" }
+					type: "item"
+				}
+				{
+					id: "5EC0884664516702"
+					item: { count: 1, id: "shepherdsdelight:berry_snow_cone" }
+					type: "item"
+				}
+			]
+			x: 14.25d
+			y: -9.0d
+		}
+		{
+			dependencies: ["411A4EF25903639A"]
+			icon: { id: "shepherdsdelight:thunder_steak" }
+			id: "3F183EA1BA7DF7F0"
+			optional: true
+			rewards: [
+				{
+					id: "6B9C7D18AC41F23F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "315E5B5B083A1BB3"
+					item: { count: 4, id: "minecraft:baked_potato" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:lightning_food"
+					criterion: ""
+					icon: { id: "shepherdsdelight:thunder_steak" }
+					id: "3305E7546E50A9E9"
+					type: "advancement"
+				}
+			]
+			x: 14.25d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"3879FBBBAD525493"
+				"71FDA7F2B69C1ED2"
+				"3F183EA1BA7DF7F0"
+			]
+			icon: { id: "shepherdsdelight:four_skies_pie" }
+			id: "66D1D5BBB14C24A3"
+			optional: true
+			rewards: [
+				{
+					id: "3869FF5D1C8D3E0A"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "35772C01AB04ED39"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "15E01B71DD4CFD84"
+					item: { count: 1, id: "shepherdsdelight:four_skies_pie" }
+					type: "item"
+				}
+			]
+			x: 15.75d
+			y: -9.0d
+		}
 	]
 }

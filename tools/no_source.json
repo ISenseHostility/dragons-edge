@@ -82,6 +82,10 @@
   "Another item after use: weathered, carved, unlocked, planted or served": [
     "friendsandfoes:exposed_*",
     "friendsandfoes:weathered_*",
+    "simple_spikes:exposed_copper_spikes",
+    "simple_spikes:weathered_copper_spikes",
+    "simple_spikes:oxidized_copper_spikes",
+    "simple_spikes:waxed_*_copper_spikes",
     "draggletailutils:*_carved_log*",
     "draggletailutils:cursed_statue",
     "draggletailutils:unlocked_dragon_eye",

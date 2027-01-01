@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "spikes": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#simple_spikes:spikes"
+          }
+        ]
+      }
+    }
+  }
+}

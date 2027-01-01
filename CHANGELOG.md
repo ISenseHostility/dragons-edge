@@ -1,5 +1,40 @@
 # Changelog
 
+## 1.18.0
+
+Spikes for your walls, a rack that lets the weather do the cooking, and a wand that breaks up a plain grey wall: three new mods with nine quests of their own. This version also brings newer versions of eighteen mods. Worlds from 1.17.0 carry on as they are.
+
+**New mods**
+- Simple Spikes: spikes for walls, pits and mob farms, from bamboo and wood to netherite. They go on floors, walls and ceilings, and under water. Gold and diamond ones hurt but never kill, and copper ones get blunter as they age unless you wax them.
+- Spikes hurt everyone who steps on them, your dragon and your colonists too. Colonists, villagers and pets such as wolves walk around them.
+- Shepherd's Delight: leave food on a Weather Rack under the open sky and let the weather cook it. Sunshine dries tomatoes, meat and kelp, rain and snow make a Raindrop Cake and a Berry Snow Cone, and lightning close by makes a Thunder Steak or a Zapped Potato. The seasons decide whether it rains or snows, and JEI shows every recipe.
+- Wand of Variance: turns a plain wall, floor or roof into a mix of up to five blocks you choose. Sneak and use it to pick the blocks, which come out of your inventory. Stairs, slabs and logs keep their direction. It takes a nether star and a netherite scrap to make. In this pack you have to stand within 10 blocks of the wall instead of 100, so that nobody can change a wall inside somebody else's claim.
+
+**More quests**
+- Hearth: craft a Weather Rack, cook something in the sun, in the rain, in the snow and with lightning, and bake a Four Skies Pie. A Skrill you have bonded with can bring the lightning.
+- Defenders of the Edge: craft spikes, and finish something off with them.
+- Chief: craft a Wand of Variance and load it with a mix of blocks.
+- 637 quests in all, up from 628. All nine are optional, and quests you have finished stay finished.
+
+**Fixes**
+- Dig In in Hearth counts Clay-Baked Ham too, the new dish in Buried Delight.
+
+**Updates**
+- Buried Delight 21.1.4: a tenth dish, Clay-Baked Ham, cooked in clay, which also keeps food from burning. Use a buried pit with an empty hand to hear how dinner is doing, and a comparator behind one of its walls reads it too. Mining the cover a moment too long no longer breaks the pit.
+- Farmer's Delight 1.3.5: wild rice and wild tomatoes no longer grow in biomes where they do not belong, tomatoes stop at three blocks high, and a splash of water puts out a stove.
+- Enchantment Enhancements 1.14.0: Deflection sends back the fireballs of ghasts and blazes and the skulls of withers, Timber fells huge crimson and warped fungi, Sickle harvests sweet berries, and Enduring goes on everything that wears out, such as elytra, shields and fishing rods.
+- Food Enhancements 21.1.11: baked apples and fish skewers, and hot soups and stews thaw you after powder snow.
+- Crustaceans 1.6.3: crabs and lobsters leave turtle eggs whole, magma on the sea floor no longer kills lobsters, dancing crabs do not pinch, and Impaling works on both.
+- Improved Slimes 21.1.0.9: explosions push slimes half as far, as other knockback does, slimes that were already in your world no longer turn into giant ones, and magic and weapons from other mods count as what they are.
+- Primitive Start 21.1.12: the game's tutorial tells you to break leaves for sticks, as this pack wants, and no longer to punch a tree.
+- Sounds 3.0.1: a new settings screen with profiles, where you can change the sound of any block, item or menu. Your settings are kept.
+- Durability Tooltip 1.3.0.1, with more styles and colours to choose from. It now uses Papyrus Config Library, the new name of SuperMartijn642's Config Lib.
+- Turbo for Distant Horizons 1.8.0: distant land shows what world generation adds in its later steps, such as the basalt pillars in soul sand valleys.
+- More Interactions 21.1.7: a pickaxe no longer cracks bricks when you want to eat, drink, throw or shoot what is in your other hand. Squids leave alone boats that are not in the water, and no longer bite through ice and walls.
+- Apothic Spawners 1.4.1: a spawner that ignores spawn conditions does so for iron golems and ocelots too, and extra starting health works on slimes.
+- Collective 9.13, Moonlight Lib 3.9.14, MRU 1.0.49, Sophisticated Backpacks 3.26.30.2330 and Sophisticated Core 1.5.56.2579.
+- Book of Dragons stays at 1.4.2 and FAUNA Engine at 1.3, because Beyond the Bond and Draggle-Tail Utils do not work with the newer ones yet. Please do not update them yourself.
+
 ## 1.17.0
 
 There is land above the clouds now, and dinner under the ground: two new mods with seven quests of their own. This version also makes the cannon quest count as it should and brings newer versions of fourteen mods. Worlds from 1.16.0 carry on as they are.

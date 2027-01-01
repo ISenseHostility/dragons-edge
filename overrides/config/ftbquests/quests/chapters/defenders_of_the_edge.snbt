@@ -490,5 +490,64 @@
 			x: 9.75d
 			y: 0.0d
 		}
+		{
+			dependencies: ["53FF58B8172B945C"]
+			hide_dependency_lines: true
+			icon: { id: "simple_spikes:iron_spikes" }
+			id: "7EFB8E98AC67A72C"
+			optional: true
+			rewards: [
+				{
+					id: "70A88A8709C2F3C9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "27F43D9E6DD1FF3C"
+					item: { count: 4, id: "simple_spikes:iron_spikes" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:craft_spikes"
+					criterion: ""
+					icon: { id: "simple_spikes:iron_spikes" }
+					id: "6F865434088616A2"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7EFB8E98AC67A72C"]
+			icon: { id: "simple_spikes:prismarine_spikes" }
+			id: "4D0B22A96F8A12A7"
+			optional: true
+			rewards: [
+				{
+					id: "2F586119A0008999"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5B29B786CCF0E803"
+					item: { count: 8, id: "simple_spikes:prismarine_spikes" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsedge:spike_kill"
+					criterion: ""
+					icon: { id: "simple_spikes:prismarine_spikes" }
+					id: "2F338281BFDB1339"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 4.0d
+		}
 	]
 }

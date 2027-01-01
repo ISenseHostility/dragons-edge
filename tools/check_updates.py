@@ -12,8 +12,8 @@ lists, and sorts what it finds into four groups:
   Held               a newer beta or alpha where the pack runs a release. Taking it would swap a
                      release for a test build, so these stay out unless one fixes something.
   Other names        a newer file whose name starts differently from the one the pack has. The mod
-                     may have been renamed, or the project holds a second mod: SuperMartijn642's
-                     Config Lib shares its project with Papyrus. Look before taking one.
+                     may have been renamed, as SuperMartijn642's Config Lib became Papyrus Config
+                     Library, or the project holds a second mod. Look before taking one.
 
 Mods under left_out in tools/modlist.json are listed with their newest file, to see whether a
 release has come out since they were left out.

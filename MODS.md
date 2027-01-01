@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="branding/badges/mods.png" alt="228 mods" height="50">
+  <img src="branding/badges/mods.png" alt="231 mods" height="50">
   <a href="https://www.minecraft.net"><img src="branding/badges/minecraft.png" alt="Minecraft 1.21.1" height="50"></a>
   <a href="https://neoforged.net"><img src="branding/badges/neoforge.png" alt="NeoForge 21.1.268" height="50"></a>
-  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.17.0" height="50"></a>
+  <a href="https://github.com/ISenseHostility/dragons-edge/releases/latest"><img src="branding/badges/version.png" alt="Pack version 1.18.0" height="50"></a>
 </p>
 
 <p align="center">
-  All 228 mods, resource packs and shaders in Dragon's Edge 1.17.0, grouped by what they do in the pack.<br>
+  All 231 mods, resource packs and shaders in Dragon's Edge 1.18.0, grouped by what they do in the pack.<br>
   Names link to CurseForge. Mods marked <sub><b>client only</b></sub> are left out of the server pack.
 </p>
 
@@ -26,8 +26,8 @@
 <br>
 
 <p align="center">
-  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>12</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>23</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>29</sub><br>
-  <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>10</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>9</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
+  <a href="#dragons">Dragons &amp; Wildlife</a>&nbsp;<sub>12</sub> · <a href="#world">World &amp; Structures</a>&nbsp;<sub>23</sub> · <a href="#travel">Maps &amp; Travel</a>&nbsp;<sub>12</sub> · <a href="#village">Village &amp; Building</a>&nbsp;<sub>31</sub><br>
+  <a href="#food">Farm, Fish &amp; Feast</a>&nbsp;<sub>11</sub> · <a href="#gear">Gear &amp; Combat</a>&nbsp;<sub>9</sub> · <a href="#quests">Quests &amp; Guidance</a>&nbsp;<sub>4</sub> · <a href="#together">Playing Together</a>&nbsp;<sub>8</sub><br>
   <a href="#looks">Looks &amp; Sound</a>&nbsp;<sub>20</sub> · <a href="#packs">Resource Packs &amp; Shaders</a>&nbsp;<sub>11</sub> · <a href="#qol">Quality of Life</a>&nbsp;<sub>31</sub> · <a href="#perf">Performance &amp; Fixes</a>&nbsp;<sub>16</sub><br>
   <a href="#libs">Libraries</a>&nbsp;<sub>43</sub>
 </p>
@@ -153,6 +153,8 @@ Your colony, and everything you build by hand.
 | [**Storage Drawers**](https://www.curseforge.com/minecraft/mc-mods/storage-drawers) | Drawer blocks for tidy bulk storage. | Texelsaur |
 | [**Double Doors**](https://www.curseforge.com/minecraft/mc-mods/double-doors) | Opening one half of a double door opens both. | Serilum |
 | [**KleeSlabs**](https://www.curseforge.com/minecraft/mc-mods/kleeslabs) | Break one half of a double slab at a time. | BlayTheNinth |
+| [**Simple Spikes**](https://www.curseforge.com/minecraft/mc-mods/simple-spikes) | Spikes for walls, pits and mob farms, from bamboo and wood to netherite, on floors, walls and ceilings and under water. Colonists, villagers and pets walk around them. | SENSE |
+| [**Wand of Variance**](https://www.curseforge.com/minecraft/mc-mods/wand-of-variance) | Turns a plain wall, floor or roof into a mix of the blocks you choose, a patch at a time. Stairs, slabs and logs keep their direction. | SENSE |
 
 <p align="right"><sub><a href="#top">Back to top ↑</a></sub></p>
 
@@ -167,7 +169,8 @@ Crops, fishing, cooking and brewing.
 |:--|:--|:--|
 | [**Farmer's Delight**](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | Cooking pots, cutting boards, new crops and dozens of meals. | vectorwing |
 | [**Brewin' and Chewin'**](https://www.curseforge.com/minecraft/mc-mods/brewin-and-chewin) | Kegs for mead, beer and cheese. | lumpazl |
-| [**Buried Delight**](https://www.curseforge.com/minecraft/mc-mods/buried-delight) | Cook by burying your food: light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. Nine dishes, and mud, sand and moss each give them a bonus of their own. | SENSE |
+| [**Buried Delight**](https://www.curseforge.com/minecraft/mc-mods/buried-delight) | Cook by burying your food: light fire stones in a hole, lay leaves over the ingredients, cover them with earth and dig dinner up when the steam is thick. Ten dishes, and mud, sand, moss and clay each do something of their own. | SENSE |
+| [**Shepherd's Delight**](https://www.curseforge.com/minecraft/mc-mods/shepherds-delight) | Let the weather cook: food left on a Weather Rack under the open sky turns into something new in sunshine, rain, snow or lightning, and the Four Skies Pie takes one of each. Serene Seasons decides whether it rains or snows. | SENSE |
 | [**Aquaculture 2**](https://www.curseforge.com/minecraft/mc-mods/aquaculture) | Deeper fishing: dozens of fish, tackle, lures and fillet knives. | Shadow |
 | [**Aquaculture Delight**](https://www.curseforge.com/minecraft/mc-mods/aquaculture-delight) | Cook Aquaculture's fish in Farmer's Delight recipes. | NoCube |
 | [**Fisherman's Trap**](https://www.curseforge.com/minecraft/mc-mods/fishermans-trap) | A trap that catches fish while you are away. | TooManyKitKats |
@@ -208,7 +211,7 @@ The quest book and what helps you along.
 
 | Mod | What it does | By |
 |:--|:--|:--|
-| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 628 quests in fourteen chapters. | FTB |
+| [**FTB Quests**](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | The quest book: 637 quests in fourteen chapters. | FTB |
 | [**Better Advancements**](https://www.curseforge.com/minecraft/mc-mods/better-advancements)<br><sub>client only</sub> | A larger, clearer advancements screen. | way2muchnoise |
 | [**Advancement Plaques**](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)<br><sub>client only</sub> | Advancements pop up as plaques at the top of the screen. | Grend\_G |
 | [**Tips**](https://www.curseforge.com/minecraft/mc-mods/tips)<br><sub>client only</sub> | Gameplay tips on loading screens. | DarkhaxDev |
@@ -373,7 +376,7 @@ Code that other mods need. Each says which mods require it.
 | [**Architectury API**](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | Required by Better Archeology, Critters and Companions, Epic Knights, FTB Library, FTB Quests, FTB Teams, JamLib, Rare Ice, RightClickHarvest, Simple Discord Rich Presence and Sky Villages. | shedaniel |
 | [**Athena**](https://www.curseforge.com/minecraft/mc-mods/athena) | Required by Chipped. | terrariumearth |
 | [**AzureLib**](https://www.curseforge.com/minecraft/mc-mods/azurelib) | Required by Draggle-Tail Utils. | AzureDoomC |
-| [**Balm**](https://www.curseforge.com/minecraft/mc-mods/balm) | Required by Crafting Tweaks, Crustaceans, Enchantment Enhancements, Food Enhancements, Improved Slimes, Inventory Essentials, KleeSlabs, More Interactions, NetherPortalFix, Primitive Start, TrashSlot and Waystones. | BlayTheNinth |
+| [**Balm**](https://www.curseforge.com/minecraft/mc-mods/balm) | Required by Crafting Tweaks, Crustaceans, Enchantment Enhancements, Food Enhancements, Improved Slimes, Inventory Essentials, KleeSlabs, More Interactions, NetherPortalFix, Primitive Start, Simple Spikes, TrashSlot, Wand of Variance and Waystones. | BlayTheNinth |
 | [**BlockUI**](https://www.curseforge.com/minecraft/mc-mods/blockui) | Required by MineColonies and Structurize. | Raycoms |
 | [**Blueprint**](https://www.curseforge.com/minecraft/mc-mods/blueprint) | Required by Upgrade Aquatic. | TeamAbnormals |
 | [**Bookshelf**](https://www.curseforge.com/minecraft/mc-mods/bookshelf) | Required by Tips. | DarkhaxDev |
@@ -410,7 +413,7 @@ Code that other mods need. Each says which mods require it.
 | [**Searchables**](https://www.curseforge.com/minecraft/mc-mods/searchables)<br><sub>client only</sub> | Required by Controlling. | Jaredlll08 |
 | [**Sophisticated Core**](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | Required by Sophisticated Backpacks. | P3pp3rF1y |
 | [**Super Simple Racing Rings**](https://www.curseforge.com/minecraft/mc-mods/super-simple-racing-rings) | Rings to build race tracks from, with time limits and rewards. The pack adds recipes for the rings, the arrows that point to the next one and the four tools that set them up. Required by Draggle-Tail Utils, whose racing tracks are made of them. | AliceTheKitsune |
-| [**SuperMartijn642's Config Lib**](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) | Required by Durability Tooltip. | SuperMartijn642 |
+| [**Papyrus Config Library**](https://www.curseforge.com/minecraft/mc-mods/papyrus-config-lib) | Required by Durability Tooltip. | SuperMartijn642 |
 | [**YetAnotherConfigLib**](https://www.curseforge.com/minecraft/mc-mods/yacl) | Required by Critters and Companions and Sounds. | isXander |
 | [**YUNG's API**](https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge) | Required by all eight YUNG's Better mods. | YUNGNICKYOUNG |
 

@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "struck": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#shepherdsdelight:lightning_foods"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1880,6 +1880,20 @@
 	]
 	quest.6CC1AC741397BB05.quest_subtitle: "Give your Undertaker a Totem of Undying"
 	quest.6CC1AC741397BB05.title: "A Powerful Charm"
+	quest.48DA05D2E809195D.quest_desc: [
+		"A village built of stone bricks looks like a village built of stone bricks. This wand breaks up a plain wall, a patch at a time."
+		""
+		"It takes a nether star, a netherite scrap and a stick. The star comes from the Wither, so pick somewhere far away from your village to fight it."
+	]
+	quest.48DA05D2E809195D.quest_subtitle: "Craft a Wand of Variance"
+	quest.48DA05D2E809195D.title: "Not Another Grey Wall"
+	quest.730183D5EB715CE9.quest_desc: [
+		"Sneak and right-click with the wand. The first square is for the block you want to replace, the five after it are for the mix. This only tells the wand what to look for and uses nothing up. Add the old block to the mix as well if some of the wall should stay as it is."
+		""
+		"Then right-click a wall no more than ten blocks away. The new blocks come out of your inventory and the old ones go into it. Stairs, slabs and logs keep their direction."
+	]
+	quest.730183D5EB715CE9.quest_subtitle: "Load the wand with a block to replace and three to mix in"
+	quest.730183D5EB715CE9.title: "The Spice of Life"
 	quest.6EEB923D51253255.quest_desc: [
 		"The rarest and the fastest. Never engage this dragon. Your only chance: hide and pray it does not find you."
 		""
@@ -2471,6 +2485,41 @@
 	]
 	quest.30FEC78843BFF633.quest_subtitle: "Leave a dinner in the ground too long"
 	quest.30FEC78843BFF633.title: "Well Done"
+	quest.411A4EF25903639A.quest_desc: [
+		"There is finally a use for the weather. Three sticks, two copper ingots, two planks and a piece of string or canvas make a Weather Rack."
+		""
+		"Put it under the open sky, lay up to four pieces of food on it and walk away. What becomes of them depends on what falls on them. JEI shows every recipe."
+	]
+	quest.411A4EF25903639A.quest_subtitle: "Craft a Weather Rack"
+	quest.411A4EF25903639A.title: "Leave It Out"
+	quest.3879FBBBAD525493.quest_desc: [
+		"Tomatoes, beef, mutton and pork need two minutes of sunshine, kelp only one. At night and in the rain they wait."
+		""
+		"Right-click the rack with an empty hand to take them off. Both are gone in two bites, which makes them good food for the saddle."
+	]
+	quest.3879FBBBAD525493.quest_subtitle: "Make jerky or sun-dried tomatoes"
+	quest.3879FBBBAD525493.title: "Out to Dry"
+	quest.71FDA7F2B69C1ED2.quest_desc: [
+		"Dried kelp left in the rain turns into a Raindrop Cake, which puts you out if you are on fire. Berries left in the snow turn into a Berry Snow Cone, which keeps fire off you for twenty seconds. Anyone who trains dragons will find a use for both."
+		""
+		"Each takes a minute. The season decides which of the two falls, so in many places you can have both if you wait for winter."
+	]
+	quest.71FDA7F2B69C1ED2.quest_subtitle: "Make a Raindrop Cake and a Berry Snow Cone"
+	quest.71FDA7F2B69C1ED2.title: "Come Rain, Come Snow"
+	quest.3F183EA1BA7DF7F0.quest_desc: [
+		"Lightning within four blocks of the rack turns beef into a Thunder Steak and a potato into a Zapped Potato, all in one go. Either one will have you running."
+		""
+		"A lightning rod next to the rack brings the next thunderstorm to it. If you have bonded with a Skrill there is no need to wait: ride it up to the rack and use its Lightning Shield, its second ability. Clear the yard first, because that hits everyone within eight blocks but its rider."
+	]
+	quest.3F183EA1BA7DF7F0.quest_subtitle: "Cook something with lightning"
+	quest.3F183EA1BA7DF7F0.title: "Flash in the Pan"
+	quest.66D1D5BBB14C24A3.quest_desc: [
+		"One food from the sun, one from the rain, one from the snow and one from the lightning, in a pie crust or a loaf of bread. Some sagas took less time."
+		""
+		"Set it down and it feeds four, or cut it into slices with a knife. Each slice keeps you nourished for five minutes."
+	]
+	quest.66D1D5BBB14C24A3.quest_subtitle: "Make a Four Skies Pie"
+	quest.66D1D5BBB14C24A3.title: "Pie in the Sky"
 	chapter.336D65E59A5AD073.chapter_subtitle: ["The animals, the sea and the ruins people left behind."]
 	chapter.336D65E59A5AD073.title: "Wilds"
 	quest.013F8BFF7194142E.quest_desc: [
@@ -3899,7 +3948,7 @@
 		""
 		"You need not wait for them. Barbarians camp in plains, forests and hills, mummies in the desert, Amazons live in jungle pyramids, and pirates and Norsemen sail the oceans. Those count too."
 		""
-		"The top row of this chapter is about raiders and the middle row about cannons. The bottom row has three enemies who will not come to you. Tick this off to begin."
+		"The top row of this chapter is about raiders, the second about cannons. The third has three enemies who will not come to you, and the last is about spikes. Tick this off to begin."
 	]
 	quest.53FF58B8172B945C.quest_subtitle: "Hear who is coming and why"
 	quest.53FF58B8172B945C.title: "To the Walls!"
@@ -4002,6 +4051,20 @@
 	]
 	quest.1C70617A97A1F93B.quest_subtitle: "Finish any five of the eight"
 	quest.1C70617A97A1F93B.title: "Defender of the Edge"
+	quest.7EFB8E98AC67A72C.quest_desc: [
+		"Three planks or three cobblestones make three spikes. They go on the ground, on a wall or under a ceiling, and under water too. Iron and copper bite harder, but copper grows blunt as it turns green, unless you wax it."
+		""
+		"They hurt whoever steps on them, you and your dragon included. Your citizens know to walk around them."
+	]
+	quest.7EFB8E98AC67A72C.quest_subtitle: "Craft any kind of spikes"
+	quest.7EFB8E98AC67A72C.title: "Mind Your Step"
+	quest.4D0B22A96F8A12A7.quest_desc: [
+		"Raiders do not look where they put their feet, and neither do zombies. Strike the first blow yourself, then let the spikes finish the job within five seconds. Otherwise nobody can say whose work it was."
+		""
+		"A pit with spikes at the bottom is better still, because falling on them hurts twice as much as falling on stone. Gold and diamond spikes never kill, so they will not do here. The reward is for your moat: prismarine spikes hurt twice as much under water."
+	]
+	quest.4D0B22A96F8A12A7.quest_subtitle: "Finish something off with spikes"
+	quest.4D0B22A96F8A12A7.title: "After You"
 	reward_table.2FBAD03F83D2F947.title: "Survivor's Kit"
 	reward_table.3856B139175B67B1.title: "Stock the Pot"
 	reward_table.249BA068BD4F282C.title: "Smith's Choice"
