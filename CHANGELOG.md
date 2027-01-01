@@ -2,6 +2,8 @@
 
 ## 1.18.0
 
+Spikes for your walls, a rack that lets the weather do the cooking, and a wand that breaks up a plain grey wall: three new mods with nine quests of their own. This version also brings newer versions of eighteen mods. Worlds from 1.17.0 carry on as they are.
+
 **New mods**
 - Simple Spikes: spikes for walls, pits and mob farms, from bamboo and wood to netherite. They go on floors, walls and ceilings, and under water. Gold and diamond ones hurt but never kill, and copper ones get blunter as they age unless you wax them.
 - Spikes hurt everyone who steps on them, your dragon and your colonists too. Colonists, villagers and pets such as wolves walk around them.
