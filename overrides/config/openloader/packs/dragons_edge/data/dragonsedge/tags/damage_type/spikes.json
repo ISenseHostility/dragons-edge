@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "simple_spikes:simple_spike",
+      "required": false
+    },
+    {
+      "id": "simple_spikes:simple_spike_ignore_armor",
+      "required": false
+    },
+    {
+      "id": "simple_spikes:simple_spike_fall",
+      "required": false
+    },
+    {
+      "id": "simple_spikes:simple_spike_slime",
+      "required": false
+    }
+  ]
+}

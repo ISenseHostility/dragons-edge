@@ -14,6 +14,7 @@ wait 8
 server execute in minecraft:overworld run fill 976 251 960 1023 260 1023 minecraft:air
 server execute in minecraft:overworld run fill 976 250 960 1023 250 1023 minecraft:grass_block
 server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 0
+# Whenever time is sped up below, the player is in creative: some worlds have a castle full of archers next to this place.
 server gamemode survival Tester
 server effect give Tester minecraft:resistance infinite 4 true
 # On a new world the server first has to make the land, and the client to load it.
@@ -373,8 +374,10 @@ wait 1
 shot pit
 server execute in minecraft:overworld if block 1000 250 969 buried_delight:cooking_pit[stage=cooking] run say Dinner is in the ground.
 expect Dinner is in the ground.
+server gamemode creative Tester
 server tick sprint 2500
 expect Sprint completed
+server gamemode survival Tester
 key 2
 click 3
 wait 1
@@ -427,43 +430,134 @@ wait 1
 server execute as @a[advancements={dragonsedge:pit_dinner=true}] run say The ham is a dinner.
 expect The ham is a dinner.
 
-# Shepherd's Delight: kelp on a Weather Rack dries in the sun, and lightning turns the beef next to it into a
-# Thunder Steak. The food is on the rack from the start, for the same reason as the food in the pit.
+# Five quests about Shepherd's Delight. Kelp and tomatoes on a Weather Rack dry in the sun, and lightning cooks the
+# potato next to them. The food is on the rack from the start, for the same reason as the food in the pit. The ground
+# becomes plains, where the season decides between rain and snow.
+server ftbquests change_progress Tester reset 411A4EF25903639A
+server ftbquests change_progress Tester reset 3879FBBBAD525493
+server ftbquests change_progress Tester reset 71FDA7F2B69C1ED2
+server ftbquests change_progress Tester reset 3F183EA1BA7DF7F0
+server ftbquests change_progress Tester reset 66D1D5BBB14C24A3
+server ftbquests change_progress Tester complete 3AD0B51802D3A55E
+server advancement revoke Tester only dragonsedge:sun_food
+server advancement revoke Tester only dragonsedge:lightning_food
+server clear Tester
+server give Tester shepherdsdelight:weather_rack
+quest 411A4EF25903639A
 server clear Tester
 server execute in minecraft:overworld run fill 996 250 964 1004 250 974 minecraft:stone
-server execute in minecraft:overworld run setblock 1000 251 969 shepherdsdelight:weather_rack{Slots:[{Slot:0b,Item:{id:"minecraft:kelp",count:1}},{Slot:1b,Item:{id:"minecraft:beef",count:1}}]}
+server execute in minecraft:overworld run fillbiome 996 248 964 1004 260 974 minecraft:plains
+server execute in minecraft:overworld run setblock 1000 251 969 shepherdsdelight:weather_rack{Slots:[{Slot:0b,Item:{id:"minecraft:kelp",count:1}},{Slot:1b,Item:{id:"minecraft:potato",count:1}},{Slot:2b,Item:{id:"farmersdelight:tomato",count:1}}]}
 server execute in minecraft:overworld run tp Tester 1000.5 251 967.5 0 30
-server tick sprint 1300
+server season set mid_spring
+server gamemode creative Tester
+server tick sprint 2500
 expect Sprint completed
+server gamemode survival Tester
 server execute in minecraft:overworld run summon minecraft:lightning_bolt 1000.5 251 971.5
 wait 3
 shot weather-rack
+# With another slot in hand, because the first food would land in the hand, and a slow click lays it back on the rack.
+key 9
 click 3
-wait 1
+quest 3879FBBBAD525493
+quest 3F183EA1BA7DF7F0
 server execute if items entity Tester container.* minecraft:dried_kelp run say The sun dried the kelp.
 expect The sun dried the kelp.
-server execute if items entity Tester container.* shepherdsdelight:thunder_steak run say Lightning cooked the steak.
-expect Lightning cooked the steak.
+server execute if items entity Tester container.* shepherdsdelight:zapped_potato run say Lightning cooked the potato.
+expect Lightning cooked the potato.
+server execute in minecraft:overworld run fill 996 251 964 1004 256 974 minecraft:air
+server execute in minecraft:overworld run setblock 1000 251 969 shepherdsdelight:weather_rack{Slots:[{Slot:0b,Item:{id:"minecraft:dried_kelp",count:1}},{Slot:1b,Item:{id:"minecraft:sweet_berries",count:1}}]}
+server weather rain
+server gamemode creative Tester
+server tick sprint 1400
+expect Sprint completed
+server gamemode survival Tester
+server execute in minecraft:overworld if data block 1000 251 969 Slots[{Item:{id:"shepherdsdelight:raindrop_cake"}}] if data block 1000 251 969 Slots[{Item:{id:"minecraft:sweet_berries"}}] run say It rained on the kelp.
+expect It rained on the kelp.
+server season set mid_winter
+server gamemode creative Tester
+server tick sprint 1400
+expect Sprint completed
+server gamemode survival Tester
+server execute in minecraft:overworld if data block 1000 251 969 Slots[{Item:{id:"shepherdsdelight:berry_snow_cone"}}] run say It snowed on the berries.
+expect It snowed on the berries.
+wait 2
+shot weather-rack-snow
+click 3
+quest 71FDA7F2B69C1ED2
+server give Tester shepherdsdelight:four_skies_pie
+quest 66D1D5BBB14C24A3
+server weather clear
+server season set early_spring
+server clear Tester
+
+# The quest says a Skrill can bring the lightning, with its second ability, which needs a bond of level 4. It does not
+# work in the rain, which takes a while to stop.
+wait 8
+server execute in minecraft:overworld run setblock 1000 251 969 minecraft:air
+server execute in minecraft:overworld run setblock 1000 251 969 shepherdsdelight:weather_rack{Slots:[{Slot:0b,Item:{id:"minecraft:potato",count:1}}]}
+server execute in minecraft:overworld run summon bookofdragons:skrill 1000.5 251 966 {Inventory:[{Slot:0b,id:"minecraft:saddle",count:1}],CommandStance:0b,CommandModifier:0b,TamingRitualCompleted:1b,Owner:[I;-204305232,1915042993,-1158992467,-759264850],Social:[{F:0.0f,K:1.0f,L:1.0f,B:1000.0f,Id:[I;-204305232,1915042993,-1158992467,-759264850],Kd:"minecraft:player"}]}
+wait 2
+server ride Tester mount @e[type=bookofdragons:skrill,limit=1]
+wait 1
+hold Alt_L 0.3
+wait 1
+shot skrill-rack
+wait 1
+server execute in minecraft:overworld if data block 1000 251 969 Slots[{Item:{id:"shepherdsdelight:zapped_potato"}}] run say The Skrill cooked the potato.
+expect The Skrill cooked the potato.
+server ride Tester dismount
+server kill @e[type=bookofdragons:skrill]
 server execute in minecraft:overworld run fill 996 251 964 1004 256 974 minecraft:air
 
-# Simple Spikes hurt whatever stands on them, and MineColonies has to know them as something to walk around.
-server execute in minecraft:overworld run setblock 1000 251 969 simple_spikes:iron_spikes
-server execute in minecraft:overworld run summon minecraft:husk 1000.5 251.6 969.5 {Silent:1b,Tags:["spiked"],attributes:[{id:"minecraft:generic.movement_speed",base:0.0d}]}
+# Two quests about Simple Spikes. The player has to knock a husk onto them and get the credit when they finish it.
+# MineColonies has to know spikes as something to walk around.
+server ftbquests change_progress Tester reset 7EFB8E98AC67A72C
+server ftbquests change_progress Tester reset 4D0B22A96F8A12A7
+server ftbquests change_progress Tester complete 53FF58B8172B945C
+server advancement revoke Tester only dragonsedge:craft_spikes
+server advancement revoke Tester only dragonsedge:spike_kill
+server clear Tester
+server give Tester simple_spikes:oak_spikes
+quest 7EFB8E98AC67A72C
+server clear Tester
+server item replace entity Tester container.0 with minecraft:stone_sword[enchantments={levels:{"minecraft:knockback":1}}]
+server execute in minecraft:overworld run fill 998 251 970 1002 251 974 simple_spikes:iron_spikes
+server execute in minecraft:overworld run tp Tester 1000.5 251 966.5 0 15
+server execute in minecraft:overworld run summon minecraft:husk 1000.5 251 968.7 {Silent:1b,Health:14.0f,Tags:["spiked"],attributes:[{id:"minecraft:generic.movement_speed",base:0.0d}]}
+key 1
 wait 1
-server execute if entity @e[tag=spiked,nbt=!{Health:20.0f}] run say The spikes hurt.
-expect The spikes hurt.
+click 1
+wait 1
 shot spikes
-server execute in minecraft:overworld if block 1000 251 969 #minecolonies:dangerousblocks run say Colonists keep off the spikes.
+wait 4
+server execute as @a[advancements={dragonsedge:spike_kill=true}] run say The spikes got the husk.
+expect The spikes got the husk.
+quest 4D0B22A96F8A12A7
+server execute in minecraft:overworld if block 1000 251 971 #minecolonies:dangerousblocks run say Colonists keep off the spikes.
 expect Colonists keep off the spikes.
-server execute in minecraft:overworld run setblock 1000 251 969 minecraft:air
+server execute in minecraft:overworld run fill 996 251 964 1004 256 974 minecraft:air
 server kill @e[tag=spiked]
 wait 2
 
-# The Wand of Variance turns a plain wall into a mix, from a distance, and gives back the blocks it takes out.
+# Two quests about the Wand of Variance, which turns a plain wall into a mix, from a distance, and gives back the
+# blocks it takes out. Three blocks in the wand are not enough for the second quest.
+server ftbquests change_progress Tester reset 48DA05D2E809195D
+server ftbquests change_progress Tester reset 730183D5EB715CE9
+server ftbquests change_progress Tester complete 27F46741F23582EF
+server advancement revoke Tester only dragonsedge:load_wand
+server clear Tester
 server execute in minecraft:overworld run fill 998 251 974 1002 255 974 minecraft:stone_bricks
 server item replace entity Tester container.0 with wandofvariance:wand_of_variance[container=[{slot:36,item:{id:"minecraft:stone_bricks"}},{slot:37,item:{id:"minecraft:cracked_stone_bricks"}},{slot:38,item:{id:"minecraft:mossy_stone_bricks"}}]]
+quest 48DA05D2E809195D
+server execute as @a[advancements={dragonsedge:load_wand=false}] run say Two blocks are no mix.
+expect Two blocks are no mix.
+server item replace entity Tester container.0 with wandofvariance:wand_of_variance[container=[{slot:36,item:{id:"minecraft:stone_bricks"}},{slot:37,item:{id:"minecraft:cracked_stone_bricks"}},{slot:38,item:{id:"minecraft:mossy_stone_bricks"}},{slot:39,item:{id:"minecraft:andesite"}}]]
+quest 730183D5EB715CE9
 server give Tester minecraft:cracked_stone_bricks 64
 server give Tester minecraft:mossy_stone_bricks 64
+server give Tester minecraft:andesite 64
 server execute in minecraft:overworld run tp Tester 1000.5 251 966.5 0 0
 key 1
 wait 1

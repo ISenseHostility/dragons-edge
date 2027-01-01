@@ -101,7 +101,7 @@ tools/test_server.sh --accept-eula --keep
 python3 tools/test_client.py --accept-eula
 ```
 
-It follows the steps in `tools/client_test.txt`: open every chapter of the quest book, ride a dragon through two lessons, win a race, hang up the trophy, look into a dragon feeder, beat raiders on foot and from a dragon, fire a cannon, keep Dreadfall, bury a dinner, eat a floatberry and visit a sky track, and see that all of it counted. Then it checks that every default key arrived and that nothing crashed. The screenshots are in `build/client-test`; look through them, because a script cannot see a wrong texture. `--steps FILE` runs other steps. It needs Xvfb, xdotool and ImageMagick, and its first run downloads the game and all the mods. The client takes about 6 GB of memory on top of the server's; on a machine with 16 GB, give `test_server.sh` `--memory 5G` as well.
+It follows the steps in `tools/client_test.txt`: open every chapter of the quest book, ride a dragon through two lessons, win a race, hang up the trophy, look into a dragon feeder, beat raiders on foot and from a dragon, fire a cannon, keep Dreadfall, bury a dinner, eat a floatberry, cook with the weather, finish a husk off with spikes and visit a sky track, and see that all of it counted. Then it checks that every default key arrived and that nothing crashed. The screenshots are in `build/client-test`; look through them, because a script cannot see a wrong texture. `--steps FILE` runs other steps. It needs Xvfb, xdotool and ImageMagick, and its first run downloads the game and all the mods. The client takes about 6 GB of memory on top of the server's; on a machine with 16 GB, give `test_server.sh` `--memory 5G` as well.
 
 ### Settings the pack ships
 

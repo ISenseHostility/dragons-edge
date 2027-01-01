@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "dried": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#shepherdsdelight:sun_foods"
+          }
+        ]
+      }
+    }
+  }
+}

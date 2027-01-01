@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "spikes": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "dragonsedge:spikes",
+              "expected": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

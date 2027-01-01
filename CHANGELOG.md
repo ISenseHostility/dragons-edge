@@ -8,6 +8,12 @@
 - Shepherd's Delight: leave food on a Weather Rack under the open sky and let the weather cook it. Sunshine dries tomatoes, meat and kelp, rain and snow make a Raindrop Cake and a Berry Snow Cone, and lightning close by makes a Thunder Steak or a Zapped Potato. The seasons decide whether it rains or snows, and JEI shows every recipe.
 - Wand of Variance: turns a plain wall, floor or roof into a mix of up to five blocks you choose. Sneak and use it to pick the blocks, which come out of your inventory. Stairs, slabs and logs keep their direction. It takes a nether star and a netherite scrap to make. In this pack you have to stand within 10 blocks of the wall instead of 100, so that nobody can change a wall inside somebody else's claim.
 
+**More quests**
+- Hearth: craft a Weather Rack, cook something in the sun, in the rain, in the snow and with lightning, and bake a Four Skies Pie. A Skrill you have bonded with can bring the lightning.
+- Defenders of the Edge: craft spikes, and finish something off with them.
+- Chief: craft a Wand of Variance and load it with a mix of blocks.
+- 637 quests in all, up from 628. All nine are optional, and quests you have finished stay finished.
+
 **Fixes**
 - Dig In in Hearth counts Clay-Baked Ham too, the new dish in Buried Delight.
 

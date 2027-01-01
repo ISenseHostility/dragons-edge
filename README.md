@@ -66,7 +66,7 @@ Farmer's Delight cooking, Food Enhancements' skewers, juices and campfire treats
 
 ### Questlines
 
-A quest book with **628 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
+A quest book with **637 quests** leads you through the pack without forcing an order. Every quest pays out something that fits it, such as dragon food, saddles, maps or colony supplies, and the gate quests let you choose your reward. Each chapter is laid out in stages, and the larger hexagon quests are the gates its final quest asks for; most of the rest are optional.
 
 | # | Questline | Quests | What it covers |
 |:-:|---|:-:|---|
@@ -74,13 +74,13 @@ A quest book with **628 quests** leads you through the pack without forcing an o
 | 2 | **The Book of Dragons** | 74 | Meet the Hooligans, study dragons, earn trust and tame your first, keep and command it, then saddle up, fly and find a roost. Optional keeping quests cover naming, feeding, shearing and washing a dragon, a feeder that does the feeding for you, and taming a second species; optional scale quests craft each species' scales into something useful and fireproof your gear with Fireproof Scalemail; optional bonding quests cover a dragon's personality, games, Draconic Roots and potions (Fatebrew, Alpha's Essence and the albino and melanistic essences), breeding and hatching an egg, rare white and black scales, and a King of Dragons. Optional quests also photograph five species, hang scales on a trophy wall, and find, tame and craft with the eleventh species, the Spatripper. |
 | 3 | **Cartographer** | 66 | Compasses and a village, then sets of places to find: towers, wayside stops, great landmarks, kinds of country, villages of the world and dragon roosts. Optional quests land on a floating island and grow what is found there. Ends above the clouds at a sky village. |
 | 4 | **Founding a Village** | 54 | Found a MineColonies colony and grow three branches: shelter, food and industry. Ends with ten citizens and a home for your dragons. |
-| 5 | **Chief** | 69 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. Optional quests ask for a dragon stat trained to rank A, eggs hatched from three species, a photograph of every species, a kitchen, a nether mine, a stable, a gatehouse, the Undertaker's work and raider outposts. |
+| 5 | **Chief** | 71 | Mastery, with no final boss: the five feared dragons, a Night Fury, one of every species, a complete Book, 50 citizens and a level 5 Town Hall. Optional quests ask for a dragon stat trained to rank A, eggs hatched from three species, a photograph of every species, a kitchen, a nether mine, a stable, a gatehouse, the Undertaker's work, raider outposts and a Wand of Variance. |
 
 Nine side chapters can be done at any time:
 
 | Chapter | Quests | What it covers |
 |---|:-:|---|
-| **Hearth** | 89 | The garden, the kitchen (down to ice cream and jelly in all eight flavours), dinners cooked in the ground, the cellar (kegs, cheese and brews), the fishing shed, the home and the weather. |
+| **Hearth** | 94 | The garden, the kitchen (down to ice cream and jelly in all eight flavours), dinners cooked in the ground and by the weather, the cellar (kegs, cheese and brews), the fishing shed, the home and the weather. |
 | **Wilds** | 99 | Spotting animals by habitat, from forest deer to whale sharks, photography, the sea (crab pots, lobsters, shipwrecks, a wreck run aground, the ocean monument, thrashers) and the ruins (fossils, artifacts, temples, Rare Ice and the Nether fortress) and the deep places (trial chambers, ancient cities, mansions, bastions and End cities). |
 | **Craft** | 36 | The forge (Epic Knights steel, chainmail and plate), the enchanter (with new enchantments and curses), spawners and trade. |
 | **Festivals** | 19 | Snoggletog at midwinter (festive lanterns, candles, buntings for the Great Hall, a wrapped present and a feast with mead), Thawfest in spring (flags and pinwheels, a fishing contest, archery, kite flying and a dragon race between a village, a tower and a roost) and Dreadfall in autumn (carved lanterns, a costume, tales and treats by the fire, and a pie nobody asks about). All three are open all year. |
@@ -88,7 +88,7 @@ Nine side chapters can be done at any time:
 | **Dragon Academy** | 20 | Lessons in a dragon's six stats and an obedience lesson, then games, a swim, a rest together, a barrel roll and a flight through a storm. Every one completes itself when you have done it. |
 | **Shipwright** | 11 | Better ships: copper plating, cotton sails and iron scantlings, the caravel, the transport drakkar and the galleon, and what to load the cannons with. |
 | **Dragon Races** | 15 | The race tracks in the sky and out at sea: how a race works, a bronze, a silver and a gold trophy to win, a race by night and one on a Night Fury, then rings, arrows and ring tools for a course of your own. |
-| **Defenders of the Edge** | 16 | Raiders and their captains, fought at the wall, in their own camps and from the back of a dragon; cannons to build, fire and take to sea; and three enemies worth travelling for: the Iceologer, the Illusioner and the Wildfire in its citadel. Finish any five of eight. |
+| **Defenders of the Edge** | 18 | Raiders and their captains, fought at the wall, in their own camps and from the back of a dragon; cannons to build, fire and take to sea; spikes to lay; and three enemies worth travelling for: the Iceologer, the Illusioner and the Wildfire in its citadel. Finish any five of eight. |
 
 <img src="branding/header-6-more.gif" alt="Also in the Pack" width="100%">
 

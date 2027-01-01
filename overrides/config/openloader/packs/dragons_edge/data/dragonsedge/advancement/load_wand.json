@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "loaded": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "wandofvariance:wand_of_variance",
+            "predicates": {
+              "minecraft:container": {
+                "items": {
+                  "size": {
+                    "min": 4
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
