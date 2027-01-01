@@ -1,0 +1,4 @@
+#Determines the radius of the effect of the wand.
+wandRadius = 5
+#Determines the range the wand can be used in blocks.
+wandRange = 10

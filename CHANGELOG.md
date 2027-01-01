@@ -6,7 +6,7 @@
 - Simple Spikes: spikes for walls, pits and mob farms, from bamboo and wood to netherite. They go on floors, walls and ceilings, and under water. Gold and diamond ones hurt but never kill, and copper ones get blunter as they age unless you wax them.
 - Spikes hurt everyone who steps on them, your dragon and your colonists too. Colonists, villagers and pets such as wolves walk around them.
 - Shepherd's Delight: leave food on a Weather Rack under the open sky and let the weather cook it. Sunshine dries tomatoes, meat and kelp, rain and snow make a Raindrop Cake and a Berry Snow Cone, and lightning close by makes a Thunder Steak or a Zapped Potato. The seasons decide whether it rains or snows, and JEI shows every recipe.
-- Wand of Variance: turns a plain wall, floor or roof into a mix of up to five blocks you choose. Sneak and use it to pick the blocks, which come out of your inventory. Stairs, slabs and logs keep their direction. It takes a nether star and a netherite scrap to make.
+- Wand of Variance: turns a plain wall, floor or roof into a mix of up to five blocks you choose. Sneak and use it to pick the blocks, which come out of your inventory. Stairs, slabs and logs keep their direction. It takes a nether star and a netherite scrap to make. In this pack you have to stand within 10 blocks of the wall instead of 100, so that nobody can change a wall inside somebody else's claim.
 
 **Fixes**
 - Dig In in Hearth counts Clay-Baked Ham too, the new dish in Buried Delight.
